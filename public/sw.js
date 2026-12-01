@@ -228,7 +228,9 @@ function createLibcurlEpoxyAdapter() {
           parsedHost === "tiktok.com" ||
           parsedHost.endsWith(".tiktok.com") ||
           parsedHost.endsWith(".tiktokv.com") ||
-          parsedHost.endsWith(".tiktokcdn.com")
+          parsedHost.endsWith(".tiktokcdn.com") ||
+          parsedHost.endsWith(".ttwstatic.com") ||
+          parsedHost.endsWith(".musical.ly")
         ) {
           const hasHeader = (name) => headerEntries.some((pair) => pair[0] === name);
           if (!hasHeader("user-agent")) {
@@ -239,6 +241,18 @@ function createLibcurlEpoxyAdapter() {
           }
           if (!hasHeader("accept-language")) {
             headerEntries.push(["accept-language", "en-US,en;q=0.9"]);
+          }
+          if (!hasHeader("referer")) {
+            headerEntries.push(["referer", "https://www.tiktok.com/"]);
+          }
+          if (!hasHeader("sec-fetch-site")) {
+            headerEntries.push(["sec-fetch-site", "same-site"]);
+          }
+          if (!hasHeader("sec-fetch-mode")) {
+            headerEntries.push(["sec-fetch-mode", "cors"]);
+          }
+          if (!hasHeader("sec-fetch-dest")) {
+            headerEntries.push(["sec-fetch-dest", "empty"]);
           }
           if (!hasHeader("sec-ch-ua")) {
             headerEntries.push(["sec-ch-ua", '"Chromium";v="131", "Not_A Brand";v="24"']);
@@ -629,6 +643,7 @@ self.addEventListener("fetch", (event) => {
               "cross-origin-opener-policy",
               "cross-origin-embedder-policy",
               "cross-origin-resource-policy",
+              "permissions-policy",
             ];
             let needsStrip = false;
             for (let i = 0; i < headersToStrip.length; i++) {
@@ -642,7 +657,12 @@ self.addEventListener("fetch", (event) => {
               for (let i = 0; i < headersToStrip.length; i++) {
                 cleanHeaders.delete(headersToStrip[i]);
               }
-              return new Response(proxiedResp.body, {
+              const isNullBodyStatus =
+                proxiedResp.status === 204 ||
+                proxiedResp.status === 205 ||
+                proxiedResp.status === 304 ||
+                event.request.method === "HEAD";
+              return new Response(isNullBodyStatus ? null : proxiedResp.body, {
                 status: proxiedResp.status,
                 statusText: proxiedResp.statusText,
                 headers: cleanHeaders,

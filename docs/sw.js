@@ -32,6 +32,62 @@ const HOP_BY_HOP_REQUEST_HEADERS = new Set([
 let bareClientInstance = null;
 let libcurlBridgeAdapter = null;
 let activeTransportMode = "libcurl";
+let adblockEnabled = true;
+let adblockBlockedCount = 0;
+
+const AD_TRACKER_HOSTS = [
+  "doubleclick.net",
+  "googlesyndication.com",
+  "googleadservices.com",
+  "googletagmanager.com",
+  "google-analytics.com",
+  "adservice.google.com",
+  "pagead2.googlesyndication.com",
+  "adnxs.com",
+  "adsrvr.org",
+  "amazon-adsystem.com",
+  "taboola.com",
+  "outbrain.com",
+  "criteo.com",
+  "pubmatic.com",
+  "rubiconproject.com",
+  "openx.net",
+  "casalemedia.com",
+  "scorecardresearch.com",
+  "quantserve.com",
+  "moatads.com",
+  "demdex.net",
+  "krxd.net",
+  "hotjar.com",
+  "mixpanel.com",
+  "segment.io",
+  "amplitude.com",
+  "sentry.io",
+  "popads.net",
+  "popcash.net",
+  "propellerads.com",
+  "adsterra.com",
+  "exoclick.com",
+  "trafficjunky.net",
+  "juicyads.com",
+  "yandex.ru",
+  "mc.yandex.ru",
+  "connect.facebook.net",
+  "analytics.tiktok.com",
+  "ads-twitter.com",
+];
+
+function isBlockedAdHost(hostname) {
+  const host = String(hostname || "").toLowerCase().replace(/\.$/, "");
+  if (!host) return false;
+  for (let i = 0; i < AD_TRACKER_HOSTS.length; i++) {
+    const blocked = AD_TRACKER_HOSTS[i];
+    if (host === blocked || host.endsWith("." + blocked)) {
+      return true;
+    }
+  }
+  return /(^|\.)(ads|adserver|adservice|telemetry|tracker|pixel|analytics)\./i.test(host);
+}
 
 function getBareClient() {
   if (bareClientInstance) return bareClientInstance;
@@ -172,7 +228,9 @@ function createLibcurlEpoxyAdapter() {
           parsedHost === "tiktok.com" ||
           parsedHost.endsWith(".tiktok.com") ||
           parsedHost.endsWith(".tiktokv.com") ||
-          parsedHost.endsWith(".tiktokcdn.com")
+          parsedHost.endsWith(".tiktokcdn.com") ||
+          parsedHost.endsWith(".ttwstatic.com") ||
+          parsedHost.endsWith(".musical.ly")
         ) {
           const hasHeader = (name) => headerEntries.some((pair) => pair[0] === name);
           if (!hasHeader("user-agent")) {
@@ -183,6 +241,18 @@ function createLibcurlEpoxyAdapter() {
           }
           if (!hasHeader("accept-language")) {
             headerEntries.push(["accept-language", "en-US,en;q=0.9"]);
+          }
+          if (!hasHeader("referer")) {
+            headerEntries.push(["referer", "https://www.tiktok.com/"]);
+          }
+          if (!hasHeader("sec-fetch-site")) {
+            headerEntries.push(["sec-fetch-site", "same-site"]);
+          }
+          if (!hasHeader("sec-fetch-mode")) {
+            headerEntries.push(["sec-fetch-mode", "cors"]);
+          }
+          if (!hasHeader("sec-fetch-dest")) {
+            headerEntries.push(["sec-fetch-dest", "empty"]);
           }
           if (!hasHeader("sec-ch-ua")) {
             headerEntries.push(["sec-ch-ua", '"Chromium";v="131", "Not_A Brand";v="24"']);
@@ -395,7 +465,28 @@ self.addEventListener("message", (event) => {
           ok: Boolean(scramjet),
           hasConfig: Boolean(scramjet && scramjet.config && scramjet.config.codec),
           wisp: scramjet && scramjet.config ? scramjet.config.wisp : null,
+          adblockEnabled,
+          adblockBlockedCount,
         });
+      } catch (_e) {}
+    }
+    return;
+  }
+
+  if (event.data.scramjet$type === "setAdblockEnabled") {
+    adblockEnabled = event.data.enabled !== false;
+    if (replyPort) {
+      try {
+        replyPort.postMessage({ ok: true, enabled: adblockEnabled, blockedCount: adblockBlockedCount });
+      } catch (_e) {}
+    }
+    return;
+  }
+
+  if (event.data.scramjet$type === "getAdblockStats") {
+    if (replyPort) {
+      try {
+        replyPort.postMessage({ ok: true, enabled: adblockEnabled, blockedCount: adblockBlockedCount });
       } catch (_e) {}
     }
     return;
@@ -510,6 +601,35 @@ self.addEventListener("fetch", (event) => {
         );
       }
 
+      if (adblockEnabled && event.request.destination !== "document") {
+        try {
+          let decodedTarget = "";
+          if (typeof scramjet.decodeUrl === "function") {
+            decodedTarget = scramjet.decodeUrl(event.request.url);
+          }
+          if (decodedTarget && /^https?:\/\//i.test(decodedTarget)) {
+            const targetHost = new URL(decodedTarget).hostname;
+            if (isBlockedAdHost(targetHost)) {
+              adblockBlockedCount += 1;
+              const dest = event.request.destination;
+              if (dest === "script") {
+                return new Response("/* blocked by Vux Adblocker */", {
+                  status: 200,
+                  headers: { "Content-Type": "application/javascript; charset=utf-8" },
+                });
+              }
+              if (dest === "style") {
+                return new Response("/* blocked by Vux Adblocker */", {
+                  status: 200,
+                  headers: { "Content-Type": "text/css; charset=utf-8" },
+                });
+              }
+              return new Response(null, { status: 204 });
+            }
+          }
+        } catch (_adErr) {}
+      }
+
       bindLibcurlBridge();
 
       try {
@@ -523,6 +643,7 @@ self.addEventListener("fetch", (event) => {
               "cross-origin-opener-policy",
               "cross-origin-embedder-policy",
               "cross-origin-resource-policy",
+              "permissions-policy",
             ];
             let needsStrip = false;
             for (let i = 0; i < headersToStrip.length; i++) {
@@ -536,7 +657,12 @@ self.addEventListener("fetch", (event) => {
               for (let i = 0; i < headersToStrip.length; i++) {
                 cleanHeaders.delete(headersToStrip[i]);
               }
-              return new Response(proxiedResp.body, {
+              const isNullBodyStatus =
+                proxiedResp.status === 204 ||
+                proxiedResp.status === 205 ||
+                proxiedResp.status === 304 ||
+                event.request.method === "HEAD";
+              return new Response(isNullBodyStatus ? null : proxiedResp.body, {
                 status: proxiedResp.status,
                 statusText: proxiedResp.statusText,
                 headers: cleanHeaders,

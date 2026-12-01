@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { Search, Star, TrendingUp, Code2, Globe, RotateCw, Loader2, ExternalLink, Play } from 'lucide-react';
 import {
@@ -35,6 +35,8 @@ export const GnMathPortalView: React.FC<GnMathPortalViewProps> = ({
   const [period, setPeriod] = useState<PopularityPeriod>('week');
   const [query, setQuery] = useState('');
   const [selectedTag, setSelectedTag] = useState<string>('all');
+  const [visibleCount, setVisibleCount] = useState(48);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
   const [scriptHtml, setScriptHtml] = useState<string | null>(null);
   const [scriptLoading, setScriptLoading] = useState(false);
   const [scriptError, setScriptError] = useState<string | null>(null);
@@ -67,6 +69,27 @@ export const GnMathPortalView: React.FC<GnMathPortalViewProps> = ({
       popularityMap: currentPopularity,
     });
   }, [gnZones, selectedTag, query, favorites, currentPopularity]);
+
+  const displayedZones = useMemo(() => filteredZones.slice(0, visibleCount), [filteredZones, visibleCount]);
+
+  useEffect(() => {
+    setVisibleCount(48);
+  }, [query, selectedTag, period]);
+
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || visibleCount >= filteredZones.length || typeof IntersectionObserver !== 'function') return;
+    const obs = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVisibleCount((c) => Math.min(filteredZones.length, c + 48));
+        }
+      },
+      { rootMargin: '240px' }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [visibleCount, filteredZones.length]);
 
   useEffect(() => {
     onLoadPeriod(period);
@@ -216,8 +239,9 @@ export const GnMathPortalView: React.FC<GnMathPortalViewProps> = ({
                 <span className="text-xs font-mono">Loading gn-math zones.json from jsDelivr...</span>
               </div>
             ) : (
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3.5">
-                {filteredZones.slice(0, 120).map((zone) => {
+              <>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-3.5">
+                  {displayedZones.map((zone) => {
                   const isFav = favSet.has(zone.id) || favSet.has(zone.name);
                   const hits = typeof zone.numericId === 'number' ? currentPopularity[zone.numericId] : undefined;
                   return (
@@ -240,6 +264,7 @@ export const GnMathPortalView: React.FC<GnMathPortalViewProps> = ({
                             src={zone.cover}
                             alt={zone.name}
                             loading="lazy"
+                            decoding="async"
                             referrerPolicy="no-referrer"
                             className="w-full h-full object-cover transition-transform duration-200 group-hover:scale-[1.04]"
                           />
@@ -275,7 +300,19 @@ export const GnMathPortalView: React.FC<GnMathPortalViewProps> = ({
                     </div>
                   );
                 })}
-              </div>
+                </div>
+                {visibleCount < filteredZones.length && (
+                  <div ref={sentinelRef} className="flex justify-center pt-2 pb-4">
+                    <button
+                      type="button"
+                      onClick={() => setVisibleCount((c) => c + 48)}
+                      className="h-9 px-5 rounded-lg bg-[#121826] hover:bg-[#192235] border border-white/[0.08] text-xs font-semibold text-slate-200 cursor-pointer"
+                    >
+                      Load More ({filteredZones.length - visibleCount} remaining)
+                    </button>
+                  </div>
+                )}
+              </>
             )}
           </div>
         </div>

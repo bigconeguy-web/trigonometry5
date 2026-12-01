@@ -11,12 +11,12 @@ import {
   getContrastInk,
 } from './themeCatalog';
 
-test('THEMES_CATALOG includes 200 unique themes across all 7 Studio categories', () => {
-  assert.equal(THEMES_CATALOG.length, 200);
+test('THEMES_CATALOG includes 201 unique themes across all 7 Studio categories', () => {
+  assert.equal(THEMES_CATALOG.length, 201);
   const ids = new Set(THEMES_CATALOG.map((t) => t.id));
   const names = new Set(THEMES_CATALOG.map((t) => t.name));
-  assert.equal(ids.size, 200, 'Every theme must have a unique id');
-  assert.equal(names.size, 200, 'Every theme must have a unique name');
+  assert.equal(ids.size, 201, 'Every theme must have a unique id');
+  assert.equal(names.size, 201, 'Every theme must have a unique name');
 
   for (const cat of THEME_CATEGORIES) {
     const count = THEMES_CATALOG.filter((t) => t.category === cat).length;
@@ -29,9 +29,11 @@ test('THEMES_CATALOG includes 200 unique themes across all 7 Studio categories',
   }
 
   assert.equal(THEMES_CATALOG[0].id, 'amoled-black');
+  assert.equal(THEMES_CATALOG[1].id, 'liquid-glass');
 
   const requiredNames = [
     'All-Black AMOLED',
+    'Liquid Glass',
     'Midnight OLED',
     'Cyber Neon Green',
     'Dracula Purple',
@@ -65,7 +67,7 @@ test('THEMES_CATALOG includes 200 unique themes across all 7 Studio categories',
   }
 });
 
-test('all 200 themes specify valid hex tokens and meet WCAG AA contrast', () => {
+test('all 201 themes specify valid hex tokens and meet WCAG AA contrast', () => {
   const hexRegex = /^#[0-9a-f]{6}$/i;
   for (const t of THEMES_CATALOG) {
     assert.match(t.bgPrimary, hexRegex);

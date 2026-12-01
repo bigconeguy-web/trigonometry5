@@ -1,5 +1,14 @@
 import type { StudyModuleItem } from '../data/studyCatalog.js';
 import { normalizeTitleKey } from './ugsCatalog.js';
+import {
+  buildBlobTargetUrl,
+  buildStandaloneBlobDocument,
+  VUX_CLASSROOM_FAVICON_URL,
+  VUX_PANIC_REDIRECT_URL,
+  VUX_STANDALONE_IFRAME_NAME,
+  VUX_STANDALONE_WINDOW_FEATURES,
+  VUX_STANDALONE_WINDOW_NAME,
+} from './blobLauncher.js';
 
 export const RENDER_WISP_URL = 'wss://my-wisp-server-ocnq.onrender.com/wisp/';
 export const MERCURY_WISP_URL = 'wss://wisp.mercurywork.shop/';
@@ -8,12 +17,11 @@ export const VUX_AI_TARGET_URL = 'https://duck.ai';
 export const LEGACY_DEFAULT_WISP_URLS = [
   'wss://my-wisp-server-ocnq.onrender.com/',
 ];
-export const PANIC_REDIRECT_URL = 'https://classroom.google.com';
-export const CLASSROOM_FAVICON_URL = 'https://ssl.gstatic.com/classroom/ic_product_classroom_144.png';
-export const STANDALONE_WINDOW_NAME = 'VALemStandalone';
-export const STANDALONE_IFRAME_NAME = 'VALemStandaloneFrame';
-export const STANDALONE_WINDOW_FEATURES =
-  'popup=yes,width=1280,height=800,left=100,top=100,menubar=no,toolbar=no,location=no,status=no,resizable=yes';
+export const PANIC_REDIRECT_URL = VUX_PANIC_REDIRECT_URL;
+export const CLASSROOM_FAVICON_URL = VUX_CLASSROOM_FAVICON_URL;
+export const STANDALONE_WINDOW_NAME = VUX_STANDALONE_WINDOW_NAME;
+export const STANDALONE_IFRAME_NAME = VUX_STANDALONE_IFRAME_NAME;
+export const STANDALONE_WINDOW_FEATURES = VUX_STANDALONE_WINDOW_FEATURES;
 
 export interface KeyboardTriggerLike {
   key?: string;
@@ -34,7 +42,11 @@ export function isInsideStandaloneBlobFrame(
 ): boolean {
   try {
     const params = new URLSearchParams(String(search || ''));
-    return params.get('vb') === '1' && String(windowName || '') === STANDALONE_IFRAME_NAME;
+    const wName = String(windowName || '');
+    return (
+      params.get('vb') === '1' &&
+      (wName === STANDALONE_IFRAME_NAME || wName === 'VuxStandaloneFrame')
+    );
   } catch {
     return false;
   }
@@ -199,13 +211,14 @@ export function isScramjetScope(scope: string | null | undefined, origin: string
 
 export function buildScramjetThemeParams(): string {
   const params = new URLSearchParams({
-    bg: '#000000',
-    bgSec: '#050505',
-    surface: '#0a0a0a',
-    text: '#ffffff',
-    muted: '#9ca3af',
-    border: '#1f1f1f',
-    primary: '#ffffff',
+    presetId: 'liquid-glass',
+    bg: '#060913',
+    bgSec: '#0d1424',
+    surface: '#0d1424',
+    text: '#f8fafc',
+    muted: '#94a3b8',
+    border: '#2d3b59',
+    primary: '#e2e8f0',
     light: '0',
   });
   return params.toString();
@@ -331,96 +344,14 @@ export function filterAndSortModules(
 }
 
 export function buildValBrowseOriginUrl(currentHref: string): string {
-  try {
-    const parsed = new URL(currentHref);
-    parsed.searchParams.set('vb', '1');
-    return parsed.toString();
-  } catch {
-    const clean = String(currentHref || '').split('#')[0];
-    if (!clean) return '/?vb=1';
-    return clean.includes('?') ? `${clean}&vb=1` : `${clean}?vb=1`;
-  }
+  return buildBlobTargetUrl(currentHref);
 }
 
 export function buildStandaloneBlobWrapperHtml(
   targetFrameUrl: string,
   panicTargetUrl: string = PANIC_REDIRECT_URL
 ): string {
-  const safeSrc = String(targetFrameUrl || '/?vb=1')
-    .replace(/&/g, '&amp;')
-    .replace(/"/g, '&quot;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
-  const safePanicJson = JSON.stringify(panicTargetUrl).replace(/<\//g, '<\\/');
-
-  return `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home - Classroom</title>
-  <link rel="icon" type="image/png" href="${CLASSROOM_FAVICON_URL}" />
-  <style>
-    html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: #000000;
-    }
-    iframe {
-      width: 100vw;
-      height: 100vh;
-      border: none;
-      display: block;
-    }
-  </style>
-</head>
-<body>
-  <iframe
-    name="${STANDALONE_IFRAME_NAME}"
-    src="${safeSrc}"
-    title="Home - Classroom"
-    allow="autoplay; gamepad; fullscreen; clipboard-read; clipboard-write"
-  ></iframe>
-  <script>
-    (function () {
-      var panicUrl = ${safePanicJson};
-      function panicNow() {
-        try {
-          if (document.documentElement) document.documentElement.style.display = 'none';
-        } catch (_e) {}
-        try {
-          if (window.top && window.top.opener && typeof window.top.close === 'function') {
-            window.top.close();
-          }
-        } catch (_e) {}
-        try {
-          if (window.top && window.top !== window) {
-            window.top.location.replace(panicUrl);
-            return;
-          }
-        } catch (_e) {}
-        try {
-          window.location.replace(panicUrl);
-        } catch (_e) {}
-      }
-      window.addEventListener('keydown', function (e) {
-        if (e && e.key === 'Escape') {
-          e.preventDefault();
-          panicNow();
-        }
-      }, true);
-      window.addEventListener('message', function (ev) {
-        if (ev && ev.data && ev.data.type === 'valbrowse-panic') {
-          panicNow();
-        }
-      });
-    })();
-  </script>
-</body>
-</html>`;
+  return buildStandaloneBlobDocument(targetFrameUrl, panicTargetUrl, STANDALONE_IFRAME_NAME);
 }
 
 export function triggerPanicRedirect(

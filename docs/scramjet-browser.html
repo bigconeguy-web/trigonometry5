@@ -9,23 +9,23 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --primary: #ffffff;
-      --primary-hover: #e5e7eb;
+      --primary: #e2e8f0;
+      --primary-hover: #f8fafc;
       --primary-ink: #09090b;
-      --primary-soft: rgba(255, 255, 255, 0.12);
-      --primary-glow: rgba(255, 255, 255, 0.22);
-      --bg: #000000;
-      --bg-secondary: #050505;
-      --surface: #0a0a0a;
-      --surface-hover: #141414;
-      --text: #ffffff;
-      --text-muted: #9ca3af;
-      --border: #1f1f1f;
-      --border-strong: rgba(255, 255, 255, 0.16);
+      --primary-soft: rgba(226, 232, 240, 0.14);
+      --primary-glow: rgba(226, 232, 240, 0.24);
+      --bg: #060913;
+      --bg-secondary: #0d1424;
+      --surface: #0d1424;
+      --surface-hover: #121b30;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #2d3b59;
+      --border-strong: rgba(255, 255, 255, 0.22);
       --radius: 12px;
       --ui-radius: 12px;
       --glow-strength: 1;
-      --glass-blur: 14px;
+      --glass-blur: 24px;
       --font-scale: 1;
       --ease: cubic-bezier(0.16, 1, 0.3, 1);
       --font-display: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -79,6 +79,21 @@
     body[data-global-fx="1"] .clock-card {
       background: color-mix(in srgb, var(--surface) 62%, transparent);
       backdrop-filter: blur(var(--glass-blur));
+    }
+
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .tabs-strip,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .browser-chrome,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .home-search-box,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .shortcut-tile,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .clock-card,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .wisp-popover,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .workspaces-popover,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .shortcut-modal-card {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 32px rgba(0, 0, 0, 0.45);
     }
 
     body.browser-fs-fallback {
@@ -209,6 +224,16 @@
 
     .sj-tab.loading .sj-tab-dot::after {
       content: '';
+    }
+
+    .sj-tab.sleeping {
+      opacity: 0.62;
+    }
+
+    .sj-tab.sleeping .sj-tab-dot::after {
+      content: 'z';
+      font-size: 9px;
+      text-transform: lowercase;
     }
 
     .sj-tab-title {
@@ -815,6 +840,68 @@
     body[data-reduced-motion="1"] *::after {
       transition-duration: 0.01ms !important;
       animation-duration: 0.01ms !important;
+    }
+
+    body[data-lite-mode="1"] *,
+    body[data-lite-mode="1"] *::before,
+    body[data-lite-mode="1"] *::after {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    body[data-lite-mode="1"] .tabs-strip,
+    body[data-lite-mode="1"] .browser-chrome,
+    body[data-lite-mode="1"] .wisp-popover,
+    body[data-lite-mode="1"] .workspaces-popover,
+    body[data-lite-mode="1"] .home-search-box,
+    body[data-lite-mode="1"] .shortcut-card,
+    body[data-lite-mode="1"] .sj-loading-overlay {
+      background: #0a0a0a !important;
+      box-shadow: none !important;
+    }
+
+    .ultra-low-end,
+    .ultra-low-end body,
+    body.ultra-low-end {
+      background: #000000 !important;
+      background-image: none !important;
+      --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+      --font-display: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+    }
+    .ultra-low-end *,
+    .ultra-low-end *::before,
+    .ultra-low-end *::after {
+      animation: none !important;
+      transition: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: none !important;
+      text-shadow: none !important;
+    }
+    .ultra-low-end .tabs-strip,
+    .ultra-low-end .browser-chrome,
+    .ultra-low-end .wisp-popover,
+    .ultra-low-end .workspaces-popover,
+    .ultra-low-end .home-search-box,
+    .ultra-low-end .shortcut-card,
+    .ultra-low-end .shortcut-tile,
+    .ultra-low-end .clock-card,
+    .ultra-low-end .sj-loading-overlay,
+    .ultra-low-end .doge-bookmark-bar,
+    .ultra-low-end .pyrus-telemetry-strip {
+      background: #0a0a0a !important;
+      background-image: none !important;
+    }
+    .ultra-low-end .sj-tab.active,
+    .ultra-low-end .ctl-btn.primary {
+      background: var(--primary, #ffffff) !important;
+      color: var(--primary-ink, #09090b) !important;
+      border-color: var(--primary, #ffffff) !important;
+    }
+    .ultra-low-end .ctl-btn.is-open {
+      background: var(--primary-soft, rgba(255, 255, 255, 0.14)) !important;
+      border-color: var(--primary, #ffffff) !important;
+      color: var(--primary, #ffffff) !important;
     }
 
     .home-screen {
@@ -1577,6 +1664,306 @@
       color: var(--text-muted);
       line-height: 1.45;
     }
+
+    /* ---------------- 15 PROXY UI SHELL TRANSFORMATIONS ---------------- */
+    .doge-bookmark-bar,
+    .pyrus-telemetry-strip,
+    .google-stealth-brand,
+    .google-stealth-actions,
+    .shadow-stealth-bar,
+    .studyhub-home-widgets {
+      display: none;
+    }
+
+    /* Doge Browser-First: Chrome-style top tabs + Bookmark quick-links bar */
+    .doge-bookmark-bar {
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      padding: 0.32rem 0.75rem;
+      background: var(--bg-secondary);
+      border-bottom: 1px solid var(--border);
+      z-index: 38;
+    }
+    body[data-ui-shell="doge-browser-first"] .doge-bookmark-bar { display: flex; }
+    body[data-ui-shell="doge-browser-first"] .tabs-strip {
+      padding: 0.38rem 0.75rem 0;
+      border-bottom: none;
+    }
+    body[data-ui-shell="doge-browser-first"] .sj-tab {
+      border-radius: 10px 10px 0 0;
+      border-bottom: none;
+      height: 33px;
+    }
+    body[data-ui-shell="doge-browser-first"] .sj-tab.active {
+      background: var(--bg-secondary);
+      color: var(--text);
+      border-color: var(--border);
+      box-shadow: none;
+    }
+    body[data-ui-shell="doge-browser-first"] .omnibar-wrap {
+      border-radius: 999px;
+      height: 34px;
+      border-color: var(--border-strong);
+    }
+
+    /* Pyrus Neon Cyber: Glowing neon borders, angled sci-fi tabs, telemetry strip */
+    .pyrus-telemetry-strip {
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      padding: 0.28rem 0.85rem;
+      background: color-mix(in srgb, var(--primary) 8%, var(--bg-secondary));
+      border-bottom: 1px solid color-mix(in srgb, var(--primary) 42%, var(--border));
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      z-index: 38;
+    }
+    body[data-ui-shell="pyrus-neon-cyber"] .pyrus-telemetry-strip { display: flex; }
+    body[data-ui-shell="pyrus-neon-cyber"] .sj-tab {
+      border-radius: 0;
+      clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+      padding: 0 0.9rem;
+      border-color: color-mix(in srgb, var(--primary) 35%, transparent);
+    }
+    body[data-ui-shell="pyrus-neon-cyber"] .sj-tab.active {
+      box-shadow: 0 0 18px var(--primary-glow);
+    }
+    body[data-ui-shell="pyrus-neon-cyber"] .home-search-box,
+    body[data-ui-shell="pyrus-neon-cyber"] .omnibar-wrap {
+      border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+      box-shadow: 0 0 16px color-mix(in srgb, var(--primary) 22%, transparent);
+    }
+
+    /* Emerald Minimalist */
+    body[data-ui-shell="emerald-minimalist"] .hero-top-row {
+      justify-content: center;
+      text-align: center;
+    }
+    body[data-ui-shell="emerald-minimalist"] .hero-brand-wrap {
+      align-items: center;
+      text-align: center;
+    }
+    body[data-ui-shell="emerald-minimalist"] .home-search-box {
+      border-radius: 999px;
+      padding: 0.45rem 0.5rem 0.45rem 1.25rem;
+      box-shadow: 0 0 38px rgba(16, 185, 129, 0.2);
+    }
+    body[data-ui-shell="emerald-minimalist"] .home-search-submit {
+      border-radius: 999px;
+    }
+
+    /* Interstellar Cosmic: Circular quick-launch app grid */
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-tile-shell {
+      width: 92px;
+      flex: 0 0 92px;
+    }
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-tile {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: transparent;
+      border-color: transparent;
+      padding: 0.45rem 0.25rem;
+      gap: 0.42rem;
+    }
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-tile:hover {
+      background: rgba(129, 140, 248, 0.12);
+      border-color: var(--primary);
+    }
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+    }
+    body[data-ui-shell="interstellar-cosmic"] .shortcut-desc { display: none; }
+
+    /* Nebula Glass Dock & Utopia Futuristic */
+    body[data-ui-shell="nebula-glass-dock"] .home-screen,
+    body[data-ui-shell="utopia-futuristic"] .home-screen {
+      padding-bottom: 5.2rem;
+    }
+    body[data-ui-shell="utopia-futuristic"] .hero-top-row {
+      flex-direction: column-reverse;
+      align-items: center;
+      text-align: center;
+      gap: 0.65rem;
+    }
+    body[data-ui-shell="utopia-futuristic"] .hero-brand-wrap {
+      align-items: center;
+      text-align: center;
+    }
+    body[data-ui-shell="utopia-futuristic"] .clock-card {
+      background: transparent;
+      border: none;
+      backdrop-filter: none;
+      align-items: center;
+      padding: 0;
+    }
+    body[data-ui-shell="utopia-futuristic"] .clock-time {
+      font-size: clamp(2.8rem, 6vw, 4.3rem);
+      letter-spacing: -0.04em;
+      color: var(--primary);
+      text-shadow: 0 0 28px var(--primary-glow);
+    }
+
+    /* Lucide Sleek Split & Fern Nature Glass & Shuttle Space */
+    body[data-ui-shell="fern-nature-glass"] .shortcut-tile,
+    body[data-ui-shell="fern-nature-glass"] .home-search-box,
+    body[data-ui-shell="fern-nature-glass"] .clock-card {
+      border-radius: 18px;
+    }
+    body[data-ui-shell="shuttle-space"] .home-search-box {
+      border-radius: 999px;
+      border-width: 1.5px;
+      box-shadow: 0 14px 36px rgba(167, 139, 250, 0.18);
+    }
+
+    /* Rammerhead Classic Retro: Sharp corners, no heavy blur, rectangular omnibar */
+    body[data-ui-shell="rammerhead-classic"] * {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    body[data-ui-shell="rammerhead-classic"] .sj-tab,
+    body[data-ui-shell="rammerhead-classic"] .omnibar-wrap,
+    body[data-ui-shell="rammerhead-classic"] .home-search-box,
+    body[data-ui-shell="rammerhead-classic"] .home-search-submit,
+    body[data-ui-shell="rammerhead-classic"] .shortcut-tile,
+    body[data-ui-shell="rammerhead-classic"] .ctl-btn,
+    body[data-ui-shell="rammerhead-classic"] .tab-mini-btn {
+      border-radius: 4px !important;
+    }
+    body[data-ui-shell="rammerhead-classic"] .home-search-box {
+      border-width: 2px;
+      box-shadow: none;
+    }
+
+    /* Shadow Stealth: Low-profile matte charcoal & front Cloak bar */
+    .shadow-stealth-bar {
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+    body[data-ui-shell="shadow-stealth"] .shadow-stealth-bar { display: flex; }
+    body[data-ui-shell="shadow-stealth"] .tabs-strip {
+      min-height: 34px;
+      padding: 0.25rem 0.65rem;
+    }
+    body[data-ui-shell="shadow-stealth"] .sj-tab {
+      height: 26px;
+      font-size: 0.72rem;
+    }
+
+    /* Arc Vertical Workspace: Hide top horizontal strip inside workspace so vertical rail leads */
+    body[data-ui-shell="arc-vertical"] .tabs-strip {
+      display: none;
+    }
+    body[data-ui-shell="arc-vertical"] .browser-chrome {
+      background: transparent;
+      border-bottom-color: var(--border);
+    }
+
+    /* StudyHub Academic Stealth */
+    .studyhub-home-widgets {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 0.85rem;
+      width: 100%;
+    }
+    body[data-ui-shell="studyhub-academic"] .studyhub-home-widgets { display: grid; }
+    body[data-ui-shell="studyhub-academic"] .shortcut-row { display: none; }
+    .sh-card {
+      padding: 0.9rem 1rem;
+      border-radius: var(--ui-radius);
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      text-align: left;
+    }
+    .sh-pomo-digits {
+      font-family: var(--font-mono);
+      font-size: 1.75rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--primary);
+    }
+    .sh-notes-box {
+      width: 100%;
+      min-height: 82px;
+      resize: vertical;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 0.55rem 0.65rem;
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      outline: none;
+    }
+    .sh-notes-box:focus { border-color: var(--primary); }
+
+    /* Google Search Stealth Disguise */
+    .google-stealth-brand {
+      font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(3rem, 7vw, 4.75rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      justify-content: center;
+      margin-bottom: 0.35rem;
+      user-select: none;
+    }
+    .google-stealth-actions {
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+    }
+    .g-stealth-btn {
+      height: 36px;
+      padding: 0 1.15rem;
+      border-radius: 6px;
+      border: 1px solid #3c4043;
+      background: #303134;
+      color: #e8eaed;
+      font-family: var(--font-ui);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .g-stealth-btn:hover {
+      border-color: #5f6368;
+      background: #3c4043;
+    }
+    body[data-ui-shell="google-stealth"] .google-stealth-brand,
+    body[data-ui-shell="google-stealth"] .google-stealth-actions { display: flex; }
+    body[data-ui-shell="google-stealth"] .hero-top-row,
+    body[data-ui-shell="google-stealth"] .shortcut-row,
+    body[data-ui-shell="google-stealth"] .quick-links-bar,
+    body[data-ui-shell="google-stealth"] .tabs-strip {
+      display: none !important;
+    }
+    body[data-ui-shell="google-stealth"] .home-search-box {
+      border-radius: 999px;
+      background: #202124;
+      border-color: #5f6368;
+      box-shadow: none;
+      max-width: 584px;
+      margin: 0 auto;
+    }
+    body[data-ui-shell="google-stealth"] .home-search-submit {
+      display: none;
+    }
   </style>
 </head>
 <body>
@@ -1632,8 +2019,10 @@
 
     <button type="button" class="ctl-btn solid" id="toolbar-transport-chip" title="Click to toggle BareMux transport (Libcurl / Epoxy)">Libcurl</button>
     <button type="button" class="ctl-btn solid" id="toolbar-wisp-chip" title="Click to toggle Wisp server (Render / Mercury)">Render</button>
+    <button type="button" class="ctl-btn solid" id="toolbar-adblock-chip" title="Toggle Scramjet Ad &amp; Tracker Blocker">Shield: On</button>
     <button type="button" class="ctl-btn solid" id="btn-eruda-inspect" title="Toggle Eruda Inspect Console (&lt;/&gt;)">&lt;/&gt;</button>
     <button type="button" class="ctl-btn solid" id="btn-pop-pip" title="Pop current tab into floating Picture-in-Picture widget">PiP</button>
+    <button type="button" class="ctl-btn solid" id="btn-ui-hub-toolbar" title="Open Proxy UI Hub (15 Complete Interface Shells)">UI Hub</button>
     <button type="button" class="ctl-btn solid" id="btn-wisp-toggle" aria-expanded="false" aria-controls="wisp-popover" title="Wisp &amp; Browser Settings">Wisp</button>
     <button type="button" class="ctl-btn solid" id="btn-fullscreen" title="Toggle Fullscreen (Alt+F)">Fullscreen</button>
 
@@ -1688,14 +2077,58 @@
         </select>
       </div>
 
+      <div class="popover-field">
+        <label>Built-In Proxy Ad &amp; Tracker Blocker</label>
+        <div class="popover-quick-actions" style="align-items:center;justify-content:space-between;">
+          <button type="button" class="ctl-btn primary" style="height:29px;font-size:0.75rem;" id="btn-adblock-toggle">Adblocker: On</button>
+          <span class="popover-status" id="adblock-popover-status" style="margin:0;">0 blocked</span>
+        </div>
+      </div>
+
+      <div class="popover-field">
+        <label>Memory Optimization</label>
+        <div class="popover-quick-actions" style="align-items:center;justify-content:space-between;">
+          <button type="button" class="ctl-btn solid" style="height:29px;font-size:0.75rem;" id="btn-autosleep-toggle">Auto-Sleep Tabs: Off</button>
+          <span class="popover-status" style="margin:0;">Suspends idle tabs after 5m</span>
+        </div>
+      </div>
+
       <div class="popover-shortcuts">
         <span><code>/</code> Search</span>
         <span><code>Alt+T</code> New Tab</span>
         <span><code>Alt+W</code> Close Tab</span>
         <span><code>Alt+F</code> Fullscreen</span>
+        <span><code>Shift×2</code> Boss Doc</span>
         <span><code>Esc</code> Panic</span>
       </div>
     </div>
+  </div>
+
+  <!-- Doge Browser-First Quick Bookmarks Ribbon -->
+  <div class="doge-bookmark-bar" id="doge-bookmark-bar" aria-label="Browser Bookmarks Bar">
+    <button type="button" class="quick-link-btn" data-go="https://discord.com/app">Discord</button>
+    <button type="button" class="quick-link-btn" data-go="https://www.youtube.com">YouTube</button>
+    <button type="button" class="quick-link-btn" data-go="https://github.com">GitHub</button>
+    <button type="button" class="quick-link-btn" data-go="https://www.desmos.com/calculator">Desmos</button>
+    <button type="button" class="quick-link-btn" data-go="https://en.wikipedia.org">Wikipedia</button>
+    <span style="margin-left:auto;display:inline-flex;gap:0.25rem;flex-wrap:wrap;">
+      <button type="button" class="quick-link-btn" data-parent-tab="modules">Games</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="movies">Movies</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="music">Music</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="ai">Vux.ai</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="chat">Chat</button>
+    </span>
+  </div>
+
+  <!-- Pyrus Neon Cyber Telemetry Ribbon -->
+  <div class="pyrus-telemetry-strip" id="pyrus-telemetry-strip">
+    <span>PYRUS SHELL · SCRAMJET V2 · LIBCURL/WISP ENCRYPTED</span>
+    <span style="display:inline-flex;gap:0.5rem;">
+      <button type="button" class="quick-link-btn" data-parent-tab="modules" style="padding:0.1rem 0.4rem;">ARCADE</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="movies" style="padding:0.1rem 0.4rem;">CINEMA</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="music" style="padding:0.1rem 0.4rem;">AUDIO</button>
+      <button type="button" class="quick-link-btn" data-parent-tab="ai" style="padding:0.1rem 0.4rem;">VUX.AI</button>
+    </span>
   </div>
 
   <div class="error-banner" id="sj-error-banner" role="alert">
@@ -1770,6 +2203,10 @@
             </div>
           </div>
 
+          <div class="google-stealth-brand" id="google-stealth-brand" aria-label="Google">
+            <span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>
+          </div>
+
           <form class="home-search-box" id="home-form">
             <span class="home-search-icon" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -1778,6 +2215,45 @@
             <button type="button" class="hero-engine-btn" id="hero-engine-cycle" title="Switch Search Engine">Brave</button>
             <button type="submit" class="home-search-submit" aria-label="Search or Navigate">&#8594;</button>
           </form>
+
+          <div class="google-stealth-actions" id="google-stealth-buttons">
+            <button type="button" class="g-stealth-btn" id="btn-google-search">Google Search</button>
+            <button type="button" class="g-stealth-btn" id="btn-google-lucky">I&apos;m Feeling Lucky</button>
+          </div>
+
+          <div class="shadow-stealth-bar" id="shadow-stealth-bar">
+            <button type="button" class="ctl-btn solid" id="btn-shadow-cloak-hero">Instant Cloak (Classroom)</button>
+            <button type="button" class="ctl-btn solid" id="btn-shadow-boss-hero">Boss Doc Overlay (Shift×2)</button>
+            <button type="button" class="ctl-btn solid" id="btn-shadow-uihub-hero">Switch UI Shell</button>
+          </div>
+
+          <div class="studyhub-home-widgets" id="studyhub-home-widgets">
+            <div class="sh-card">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+                <strong style="font-size:0.86rem;">Study Timer (Pomodoro)</strong>
+                <span style="font-size:0.72rem;color:var(--text-muted);" id="sh-pomo-mode">Focus Session</span>
+              </div>
+              <div class="sh-pomo-digits" id="sh-pomo-time">25:00</div>
+              <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+                <button type="button" class="ctl-btn primary" id="sh-pomo-start" style="height:28px;font-size:0.74rem;">Start</button>
+                <button type="button" class="ctl-btn solid" id="sh-pomo-reset" style="height:28px;font-size:0.74rem;">Reset</button>
+                <button type="button" class="ctl-btn solid" data-parent-tab="music" style="height:28px;font-size:0.74rem;">Lo-Fi Player</button>
+              </div>
+            </div>
+            <div class="sh-card">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+                <strong style="font-size:0.86rem;">Quick Study Notes</strong>
+                <span style="font-size:0.72rem;color:var(--text-muted);">Auto-saved</span>
+              </div>
+              <textarea id="sh-notes-input" class="sh-notes-box" placeholder="Jot down lecture notes, formulas, or reading reminders..."></textarea>
+              <div style="display:flex;gap:0.35rem;flex-wrap:wrap;">
+                <button type="button" class="quick-link-btn" data-parent-tab="ai">Vux.ai Tutor</button>
+                <button type="button" class="quick-link-btn" data-parent-tab="modules">Break Games</button>
+                <button type="button" class="quick-link-btn" data-parent-tab="movies">Movies</button>
+                <button type="button" class="quick-link-btn" data-parent-tab="chat">Study Chat</button>
+              </div>
+            </div>
+          </div>
 
           <div class="omni-math-preview" id="omni-math-preview">
             <span>Instant Answer: <strong class="omni-math-val" id="omni-math-val"></strong></span>
@@ -1791,6 +2267,9 @@
               <button type="button" class="quick-link-btn" data-go="https://en.wikipedia.org">Wikipedia</button>
               <button type="button" class="quick-link-btn" data-go="https://www.desmos.com/calculator">Desmos</button>
               <button type="button" class="quick-link-btn" data-go="https://github.com">GitHub</button>
+              <button type="button" class="quick-link-btn" data-parent-tab="modules">Games</button>
+              <button type="button" class="quick-link-btn" data-parent-tab="movies">Movies</button>
+              <button type="button" class="quick-link-btn" data-parent-tab="music">Music</button>
               <button type="button" class="quick-link-btn" id="home-open-wisp">Wisp Endpoint</button>
             </div>
           </div>
@@ -1923,6 +2402,10 @@
 
       function applyThemeTokens(t) {
         var root = document.documentElement;
+        if (t.presetId) {
+          root.setAttribute('data-theme-preset', String(t.presetId));
+          if (document.body) document.body.setAttribute('data-theme-preset', String(t.presetId));
+        }
         if (t.bg) root.style.setProperty('--bg', t.bg);
         if (t.bgSec) root.style.setProperty('--bg-secondary', t.bgSec);
         if (t.surface) {
@@ -1953,6 +2436,7 @@
       }
 
       applyThemeTokens({
+        presetId: params.get('presetId') || 'liquid-glass',
         bg: params.get('bg'),
         bgSec: params.get('bgSec'),
         surface: params.get('surface'),
@@ -2009,8 +2493,96 @@
       var layoutSelect = document.getElementById('layout-select');
       var toolbarTransportChip = document.getElementById('toolbar-transport-chip');
       var toolbarWispChip = document.getElementById('toolbar-wisp-chip');
+      var toolbarAdblockChip = document.getElementById('toolbar-adblock-chip');
+      var adblockToggleBtn = document.getElementById('btn-adblock-toggle');
+      var adblockPopoverStatusEl = document.getElementById('adblock-popover-status');
       var switchEpoxyBannerBtn = document.getElementById('btn-switch-epoxy');
       var switchMercuryBannerBtn = document.getElementById('btn-switch-mercury');
+
+      var adblockEnabled = true;
+      try {
+        adblockEnabled = localStorage.getItem('vux_adblock_enabled') !== '0';
+      } catch (_e) {}
+
+      function loadUserscriptsFromStorage() {
+        try {
+          var rawUs = localStorage.getItem('vux_userscripts_v1');
+          var parsedUs = rawUs ? JSON.parse(rawUs) : [];
+          return Array.isArray(parsedUs) ? parsedUs : [];
+        } catch (_e) {
+          return [];
+        }
+      }
+
+      var userscriptsList = loadUserscriptsFromStorage();
+
+      function syncAdblockUi(blockedCount) {
+        if (toolbarAdblockChip) {
+          toolbarAdblockChip.textContent = adblockEnabled ? 'Shield: On' : 'Shield: Off';
+          toolbarAdblockChip.classList.toggle('primary', adblockEnabled);
+        }
+        if (adblockToggleBtn) {
+          adblockToggleBtn.textContent = adblockEnabled ? 'Adblocker: On' : 'Adblocker: Off';
+          adblockToggleBtn.classList.toggle('primary', adblockEnabled);
+        }
+        if (adblockPopoverStatusEl && typeof blockedCount === 'number') {
+          adblockPopoverStatusEl.textContent = blockedCount + ' blocked';
+        }
+      }
+      syncAdblockUi(0);
+
+      async function syncAdblockToSw(workerOpt) {
+        try {
+          var sw = workerOpt || (typeof getScramServiceWorker === 'function' ? await getScramServiceWorker() : null);
+          if (!sw || typeof sendSwMessage !== 'function') return;
+          var res = await sendSwMessage(sw, { scramjet$type: 'setAdblockEnabled', enabled: adblockEnabled }, 1500);
+          if (res && typeof res.blockedCount === 'number') {
+            syncAdblockUi(res.blockedCount);
+          }
+        } catch (_e) {}
+      }
+
+      function matchesUserscriptPattern(pattern, targetUrl) {
+        var pat = String(pattern || '*').trim() || '*';
+        var url = String(targetUrl || '');
+        if (!url || pat === '*' || pat === '*://*/*') return true;
+        try {
+          var escaped = pat.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
+          return new RegExp('^' + escaped + '$', 'i').test(url);
+        } catch (_e) {
+          return url.toLowerCase().indexOf(pat.toLowerCase()) !== -1;
+        }
+      }
+
+      function injectUserscriptsIntoTab(tab) {
+        if (!tab || tab.isHome || !tab.frameEl) return;
+        userscriptsList = loadUserscriptsFromStorage();
+        if (!userscriptsList.length) return;
+        try {
+          var doc = tab.frameEl.contentDocument;
+          var cw = tab.frameEl.contentWindow;
+          if (!doc || !cw || !doc.documentElement) return;
+          var targetUrl = tab.url || '';
+          if (!targetUrl && cw.location && cw.location.href && scramjet && typeof scramjet.decodeUrl === 'function') {
+            var dec = scramjet.decodeUrl(cw.location.href);
+            if (/^https?:\/\//i.test(dec)) targetUrl = dec;
+          }
+          var navMark = String(tab.navToken || 0) + ':' + targetUrl;
+          userscriptsList.forEach(function (us) {
+            if (!us || us.enabled === false || !us.code) return;
+            if (!matchesUserscriptPattern(us.match, targetUrl)) return;
+            var markerId = 'vux-us-' + String(us.id || 'item').replace(/[^a-zA-Z0-9_-]/g, '');
+            var existing = doc.getElementById(markerId);
+            if (existing && existing.getAttribute('data-nav-mark') === navMark) return;
+            if (existing) existing.remove();
+            var sc = doc.createElement('script');
+            sc.id = markerId;
+            sc.setAttribute('data-nav-mark', navMark);
+            sc.textContent = 'try{\n' + String(us.code) + '\n}catch(_vuxUsErr){console.warn("Vux userscript error:", _vuxUsErr);}';
+            (doc.head || doc.documentElement || doc.body).appendChild(sc);
+          });
+        } catch (_e) {}
+      }
 
       function normalizeTransportMode(raw) {
         return String(raw || '').trim().toLowerCase() === 'epoxy' ? 'epoxy' : 'libcurl';
@@ -2018,6 +2590,12 @@
 
       function getTransportPath(mode) {
         return mode === 'epoxy' ? '/epoxy/index.mjs' : '/libcurl/index.mjs';
+      }
+
+      function getTransportOptions(wispUrl, mode) {
+        return mode === 'epoxy'
+          ? [{ wisp: wispUrl }]
+          : [{ wisp: wispUrl, connections: [64, 48, 12] }];
       }
 
       var activeTransport = 'libcurl';
@@ -2061,16 +2639,25 @@
         if (!fontName) {
           document.documentElement.style.setProperty('--font-ui', "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif");
           document.documentElement.style.setProperty('--font-display', "'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif");
+          var oldLnk = document.getElementById('vux-scram-active-font');
+          if (oldLnk) oldLnk.remove();
           return;
         }
         var clean = String(fontName).replace(/['"]/g, '');
-        if (googleSpec && !loadedScramFonts[clean]) {
-          loadedScramFonts[clean] = true;
+        if (googleSpec) {
+          var nextHref = 'https://fonts.googleapis.com/css2?family=' + googleSpec + '&display=swap';
           try {
-            var lnk = document.createElement('link');
-            lnk.rel = 'stylesheet';
-            lnk.href = 'https://fonts.googleapis.com/css2?family=' + googleSpec + '&display=swap';
-            document.head.appendChild(lnk);
+            var lnk = document.getElementById('vux-scram-active-font');
+            if (!lnk) {
+              lnk = document.createElement('link');
+              lnk.id = 'vux-scram-active-font';
+              lnk.rel = 'stylesheet';
+              document.head.appendChild(lnk);
+            }
+            if (lnk.getAttribute('href') !== nextHref) {
+              lnk.href = nextHref;
+            }
+            loadedScramFonts[clean] = true;
           } catch (_e) {}
         }
         var stack = "'" + clean + "', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif";
@@ -2078,9 +2665,39 @@
         document.documentElement.style.setProperty('--font-display', stack);
       }
 
+      var autoSleepTabsEnabled = false;
+      var autoSleepToggleBtn = document.getElementById('btn-autosleep-toggle');
+      var AUTO_SLEEP_IDLE_MS = 5 * 60 * 1000;
+
+      function syncAutoSleepUi() {
+        if (autoSleepToggleBtn) {
+          autoSleepToggleBtn.textContent = 'Auto-Sleep Tabs: ' + (autoSleepTabsEnabled ? 'On' : 'Off');
+          autoSleepToggleBtn.classList.toggle('primary', autoSleepTabsEnabled);
+        }
+      }
+
+      if (autoSleepToggleBtn) {
+        autoSleepToggleBtn.addEventListener('click', function () {
+          autoSleepTabsEnabled = !autoSleepTabsEnabled;
+          syncAutoSleepUi();
+          try {
+            var raw = localStorage.getItem('valem_custom_settings');
+            var cur = raw ? (JSON.parse(raw) || {}) : {};
+            cur.autoSleepTabs = autoSleepTabsEnabled;
+            localStorage.setItem('valem_custom_settings', JSON.stringify(cur));
+          } catch (_e) {}
+          try {
+            window.parent.postMessage({ type: 'vux-autosleep-sync', enabled: autoSleepTabsEnabled }, '*');
+          } catch (_e) {}
+        });
+      }
+
       function applyCustomSettingsToBrowser(cfg) {
         if (!cfg || typeof cfg !== 'object') return;
         var root = document.documentElement;
+        if (cfg.uiShell) {
+          document.body.setAttribute('data-ui-shell', String(cfg.uiShell));
+        }
         if (cfg.bgStyle) document.body.setAttribute('data-bg-style', String(cfg.bgStyle));
         if (cfg.homeLayout) {
           var nextLayout = normalizeHomeLayout(String(cfg.homeLayout));
@@ -2091,13 +2708,36 @@
         if (typeof cfg.glowStrength === 'number') root.style.setProperty('--glow-strength', String(cfg.glowStrength));
         if (typeof cfg.glassBlur === 'number') root.style.setProperty('--glass-blur', cfg.glassBlur + 'px');
         if (typeof cfg.fontScale === 'number') root.style.setProperty('--font-scale', String(cfg.fontScale));
-        if (typeof cfg.fontFamily === 'string') applyScramFontFamily(cfg.fontFamily, cfg.fontSpec || '');
+        if (typeof cfg.ultraLowEnd === 'boolean') {
+          root.classList.toggle('ultra-low-end', cfg.ultraLowEnd);
+          document.body.classList.toggle('ultra-low-end', cfg.ultraLowEnd);
+        }
+        if (cfg.ultraLowEnd) {
+          applyScramFontFamily('', '');
+          var sysScramStack = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+          root.style.setProperty('--font-ui', sysScramStack);
+          root.style.setProperty('--font-display', sysScramStack);
+        } else if (typeof cfg.fontFamily === 'string') {
+          applyScramFontFamily(cfg.fontFamily, cfg.fontSpec || '');
+        }
         if (typeof cfg.showClock === 'boolean') document.body.setAttribute('data-show-clock', cfg.showClock ? '1' : '0');
         if (typeof cfg.showShortcuts === 'boolean') document.body.setAttribute('data-show-shortcuts', cfg.showShortcuts ? '1' : '0');
         if (typeof cfg.reducedMotion === 'boolean') document.body.setAttribute('data-reduced-motion', cfg.reducedMotion ? '1' : '0');
-        var fxOn = typeof cfg.hasGlobalFx === 'boolean'
-          ? cfg.hasGlobalFx
-          : Boolean((cfg.animatedBgId && cfg.animatedBgId !== 'off') || (cfg.dynamicBgId && cfg.dynamicBgId !== 'off'));
+        if (typeof cfg.liteMode === 'boolean') {
+          document.body.setAttribute('data-lite-mode', cfg.liteMode ? '1' : '0');
+        }
+        if (typeof cfg.autoSleepTabs === 'boolean') {
+          autoSleepTabsEnabled = cfg.autoSleepTabs;
+          syncAutoSleepUi();
+        } else if (typeof cfg.liteMode === 'boolean' && cfg.liteMode) {
+          autoSleepTabsEnabled = true;
+          syncAutoSleepUi();
+        }
+        var fxOn = cfg.ultraLowEnd
+          ? false
+          : (typeof cfg.hasGlobalFx === 'boolean'
+            ? cfg.hasGlobalFx
+            : Boolean(!cfg.liteMode && ((cfg.animatedBgId && cfg.animatedBgId !== 'off') || (cfg.dynamicBgId && cfg.dynamicBgId !== 'off'))));
         document.documentElement.setAttribute('data-global-fx', fxOn ? '1' : '0');
         document.body.setAttribute('data-global-fx', fxOn ? '1' : '0');
         if (cfg.panicUrl && /^https?:\/\//i.test(String(cfg.panicUrl).trim())) {
@@ -2112,12 +2752,19 @@
           document.documentElement.setAttribute('data-global-fx', '1');
           document.body.setAttribute('data-global-fx', '1');
         }
+        var bootShellId = localStorage.getItem('vux_ui_shell_id');
+        if (bootShellId && !document.body.getAttribute('data-ui-shell')) {
+          document.body.setAttribute('data-ui-shell', bootShellId);
+        }
       } catch (_e) {
         document.documentElement.setAttribute('data-global-fx', '1');
         document.body.setAttribute('data-global-fx', '1');
       }
       if (!document.body.getAttribute('data-home-layout')) {
         document.body.setAttribute('data-home-layout', 'split');
+      }
+      if (!document.body.getAttribute('data-ui-shell')) {
+        document.body.setAttribute('data-ui-shell', 'vux-amoled');
       }
 
       if (layoutSelect) {
@@ -2287,10 +2934,36 @@
             var cw = tab.frameEl.contentWindow;
             if (cw && !cw.__valbrowsePanicAttached) {
               cw.__valbrowsePanicAttached = true;
+              var innerCleanShift = false;
+              var innerLastShiftAt = 0;
               cw.addEventListener('keydown', function (ev) {
                 if (ev && ev.key === 'Escape') {
                   ev.preventDefault();
                   triggerLocalPanic();
+                } else if (ev && ev.key === 'Shift') {
+                  if (!ev.repeat && !ev.ctrlKey && !ev.altKey && !ev.metaKey) {
+                    innerCleanShift = true;
+                  } else {
+                    innerCleanShift = false;
+                  }
+                } else {
+                  innerCleanShift = false;
+                }
+              }, true);
+              cw.addEventListener('keyup', function (ev) {
+                if (ev && ev.key === 'Shift' && innerCleanShift) {
+                  innerCleanShift = false;
+                  var nowShift = Date.now();
+                  if (nowShift - innerLastShiftAt <= 420) {
+                    innerLastShiftAt = 0;
+                    try {
+                      if (window.parent && window.parent !== window) {
+                        window.parent.postMessage({ type: 'vux-boss-toggle' }, '*');
+                      }
+                    } catch (_be) {}
+                  } else {
+                    innerLastShiftAt = nowShift;
+                  }
                 }
               }, true);
             }
@@ -2341,6 +3014,8 @@
               }
             }
           } catch (e) {}
+          injectUserscriptsIntoTab(tab);
+          syncAdblockToSw();
           if (tab.id === activeTabId) {
             setLoading(false);
             if (typeof syncBookmarkStarState === 'function') syncBookmarkStarState();
@@ -2540,7 +3215,7 @@
         var frameEl = document.createElement('iframe');
         frameEl.className = 'sj-frame';
         frameEl.title = 'Vux Tab Frame';
-        frameEl.setAttribute('allow', 'autoplay; gamepad; fullscreen; encrypted-media; picture-in-picture');
+        frameEl.setAttribute('allow', 'autoplay; gamepad; fullscreen; encrypted-media; picture-in-picture; clipboard-read; clipboard-write; accelerometer; gyroscope; microphone; camera');
         framesHostEl.appendChild(frameEl);
 
         var tab = {
@@ -2548,6 +3223,9 @@
           title: opts.title || 'New Tab',
           url: '',
           isHome: true,
+          sleeping: false,
+          sleepSavedUrl: '',
+          lastActiveAt: Date.now(),
           loading: false,
           loadingMessage: '',
           navToken: 0,
@@ -2568,6 +3246,14 @@
         var target = getTab(id);
         if (!target) return;
         activeTabId = id;
+        target.lastActiveAt = Date.now();
+        if (target.sleeping && target.sleepSavedUrl) {
+          var wakeUrl = target.sleepSavedUrl;
+          target.sleeping = false;
+          target.sleepSavedUrl = '';
+          navigateTab(target, wakeUrl);
+          return;
+        }
         syncStageToActiveTab();
         renderTabsStrip();
       }
@@ -2579,6 +3265,8 @@
             only.navToken += 1;
             clearTabTimeout(only);
             only.isHome = true;
+            only.sleeping = false;
+            only.sleepSavedUrl = '';
             only.url = '';
             only.title = 'New Tab';
             only.loading = false;
@@ -2603,6 +3291,16 @@
         if (activeTabId === id) {
           var nextTab = tabs[Math.max(0, idx - 1)] || tabs[0];
           activeTabId = nextTab ? nextTab.id : null;
+          if (nextTab) {
+            nextTab.lastActiveAt = Date.now();
+            if (nextTab.sleeping && nextTab.sleepSavedUrl) {
+              var wakeNext = nextTab.sleepSavedUrl;
+              nextTab.sleeping = false;
+              nextTab.sleepSavedUrl = '';
+              navigateTab(nextTab, wakeNext);
+              return;
+            }
+          }
         }
         syncStageToActiveTab();
         renderTabsStrip();
@@ -2624,8 +3322,37 @@
         renderTabsStrip();
       }
 
+      function suspendIdleTabs() {
+        if (!autoSleepTabsEnabled) return;
+        var now = Date.now();
+        var changed = false;
+        for (var i = 0; i < tabs.length; i++) {
+          var t = tabs[i];
+          if (!t || t.id === activeTabId || t.isHome || t.sleeping || !t.url) continue;
+          if (now - (t.lastActiveAt || now) >= AUTO_SLEEP_IDLE_MS) {
+            t.sleeping = true;
+            t.sleepSavedUrl = t.url;
+            t.loading = false;
+            t.navToken += 1;
+            clearTabTimeout(t);
+            if (t.readyPollId) { clearInterval(t.readyPollId); t.readyPollId = null; }
+            t.scramFrame = null;
+            try { t.frameEl.src = 'about:blank'; } catch (_e) {}
+            changed = true;
+          }
+        }
+        if (changed) renderTabsStrip();
+      }
+      setInterval(suspendIdleTabs, 30000);
+
       function syncStageToActiveTab() {
         var active = getActiveTab();
+        try {
+          window.parent.postMessage({
+            type: 'vux-proxy-tab-state',
+            hasActiveProxyTab: Boolean(active && !active.isHome && !active.sleeping)
+          }, '*');
+        } catch (_e) {}
         for (var i = 0; i < tabs.length; i++) {
           var isCur = active && tabs[i].id === active.id && !tabs[i].isHome;
           tabs[i].frameEl.classList.toggle('active', Boolean(isCur));
@@ -2659,17 +3386,17 @@
         for (var i = 0; i < tabs.length; i++) {
           (function (t) {
             var tabEl = document.createElement('div');
-            tabEl.className = 'sj-tab' + (t.id === activeTabId ? ' active' : '') + (t.loading ? ' loading' : '');
+            tabEl.className = 'sj-tab' + (t.id === activeTabId ? ' active' : '') + (t.loading ? ' loading' : '') + (t.sleeping ? ' sleeping' : '');
             tabEl.setAttribute('role', 'tab');
             tabEl.setAttribute('aria-selected', t.id === activeTabId ? 'true' : 'false');
-            tabEl.title = t.url || t.title;
+            tabEl.title = t.sleeping ? ('Sleeping tab (click to wake): ' + (t.sleepSavedUrl || t.title)) : (t.url || t.title);
 
             var dot = document.createElement('span');
             dot.className = 'sj-tab-dot';
 
             var titleSpan = document.createElement('span');
             titleSpan.className = 'sj-tab-title';
-            titleSpan.textContent = t.title || 'New Tab';
+            titleSpan.textContent = t.sleeping ? ((t.title || 'Tab') + ' (Sleep)') : (t.title || 'New Tab');
 
             var closeBtn = document.createElement('button');
             closeBtn.type = 'button';
@@ -2706,6 +3433,17 @@
         if (closeOthersBtn) {
           closeOthersBtn.style.display = tabs.length > 1 ? 'inline-flex' : 'none';
         }
+        try {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage({
+              type: 'vux-tabs-snapshot',
+              activeTabId: activeTabId,
+              tabs: tabs.map(function (t) {
+                return { id: t.id, title: t.sleeping ? ((t.title || 'Tab') + ' (Sleep)') : (t.title || 'New Tab'), url: t.url || '' };
+              })
+            }, '*');
+          }
+        } catch (_te) {}
       }
 
       /* ---------------- FULLSCREEN SUPPORT ---------------- */
@@ -3099,7 +3837,7 @@
           var transportName = activeTransport === 'epoxy' ? 'Epoxy' : 'Libcurl';
           setLoading(true, 'Connecting ' + transportName + ' transport via Wisp...');
           connection = new BareMux.BareMuxConnection('/baremux/worker.js');
-          await connection.setTransport(transportPath, [{ wisp: activeWisp }]);
+          await connection.setTransport(transportPath, getTransportOptions(activeWisp, activeTransport));
 
           setLoading(true, 'Initializing Vux Service Worker & IndexedDB...');
           await ensureCleanScramjetIDB();
@@ -3174,6 +3912,7 @@
           if (swSync && swSync.hasCodec === false) {
             throw new Error('Scramjet Service Worker could not load config codec from IndexedDB.');
           }
+          await syncAdblockToSw(activeWorker);
 
           syncToolbarTransportChips(activeWisp, activeTransport);
           if (wispStatusEl) {
@@ -3245,6 +3984,9 @@
 
         var isSearchQuery = !/^https?:\/\//i.test(trimmed) && !looksLikeDomainOrHost(trimmed);
         tab.url = targetUrl;
+        tab.sleeping = false;
+        tab.sleepSavedUrl = '';
+        tab.lastActiveAt = Date.now();
         tab.loading = true;
         tab.loadingMessage = 'Connecting to Vux proxy...';
         try {
@@ -3449,12 +4191,28 @@
         } else if (ev.data.type === 'valem-custom-settings' && ev.data.settings) {
           applyCustomSettingsToBrowser(ev.data.settings);
           if (embedMode === 'ai') applyEmbeddedAiSkinToTab(getActiveTab());
+        } else if (ev.data.type === 'vux-proxy-extensions') {
+          if (typeof ev.data.adblockEnabled === 'boolean') {
+            adblockEnabled = ev.data.adblockEnabled;
+            try { localStorage.setItem('vux_adblock_enabled', adblockEnabled ? '1' : '0'); } catch (_e) {}
+            syncAdblockUi();
+            syncAdblockToSw();
+          }
+          if (Array.isArray(ev.data.userscripts)) {
+            userscriptsList = ev.data.userscripts;
+            try { localStorage.setItem('vux_userscripts_v1', JSON.stringify(userscriptsList)); } catch (_e) {}
+            injectUserscriptsIntoTab(getActiveTab());
+          }
         } else if (ev.data.type === 'omni-navigate' && typeof ev.data.query === 'string') {
           if (ev.data.newTab) {
             createTab({ initialQuery: ev.data.query });
           } else {
             navigateProxy(ev.data.query);
           }
+        } else if (ev.data.type === 'vux-tab-action') {
+          if (ev.data.action === 'newTab') createTab();
+          else if (ev.data.action === 'activate' && ev.data.tabId) activateTab(ev.data.tabId);
+          else if (ev.data.action === 'close' && ev.data.tabId) closeTab(ev.data.tabId);
         } else if (ev.data.type === 'valem-resolve-scram-url' && typeof ev.data.targetUrl === 'string') {
           var reqId = ev.data.requestId || '';
           var rawTarget = ev.data.targetUrl;
@@ -3470,7 +4228,7 @@
                   connection = new BareMux.BareMuxConnection('/baremux/worker.js');
                 }
                 if (connection) {
-                  await connection.setTransport(getTransportPath(activeTransport), [{ wisp: customWisp }]);
+                  await connection.setTransport(getTransportPath(activeTransport), getTransportOptions(customWisp, activeTransport));
                 }
                 if (scramjet && typeof scramjet.modifyConfig === 'function') {
                   await scramjet.modifyConfig({ prefix: SCRAM_PREFIX, wisp: customWisp });
@@ -3582,7 +4340,7 @@
                 connection = new BareMux.BareMuxConnection('/baremux/worker.js');
               }
               if (connection) {
-                connection.setTransport(getTransportPath(activeTransport), [{ wisp: savedWisp || DEFAULT_WISP_URL }]).catch(function () {});
+                connection.setTransport(getTransportPath(activeTransport), getTransportOptions(savedWisp || DEFAULT_WISP_URL, activeTransport)).catch(function () {});
               }
             } catch (_e) {}
           }
@@ -3614,6 +4372,27 @@
           var isMercury = String(savedWisp || '').toLowerCase().indexOf('mercurywork.shop') !== -1;
           switchToEndpoint(isMercury ? RENDER_WISP_URL : MERCURY_WISP_URL, isMercury ? 'Render Wisp' : 'Mercury Wisp backup');
         });
+      }
+
+      async function toggleAdblockerState() {
+        adblockEnabled = !adblockEnabled;
+        try {
+          localStorage.setItem('vux_adblock_enabled', adblockEnabled ? '1' : '0');
+        } catch (_e) {}
+        syncAdblockUi();
+        await syncAdblockToSw();
+        try {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage({ type: 'vux-adblock-sync', enabled: adblockEnabled }, '*');
+          }
+        } catch (_e) {}
+      }
+
+      if (toolbarAdblockChip) {
+        toolbarAdblockChip.addEventListener('click', toggleAdblockerState);
+      }
+      if (adblockToggleBtn) {
+        adblockToggleBtn.addEventListener('click', toggleAdblockerState);
       }
 
       if (switchEpoxyBannerBtn) {
@@ -3689,6 +4468,132 @@
           navigateProxy(btn.getAttribute('data-go'));
         });
       });
+
+      document.querySelectorAll('[data-parent-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var t = btn.getAttribute('data-parent-tab');
+          if (!t) return;
+          try {
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'gn-switch-tab', tab: t }, '*');
+            }
+          } catch (_e) {}
+        });
+      });
+
+      var uiHubToolbarBtn = document.getElementById('btn-ui-hub-toolbar');
+      var shadowUiHubHeroBtn = document.getElementById('btn-shadow-uihub-hero');
+      [uiHubToolbarBtn, shadowUiHubHeroBtn].forEach(function (btn) {
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          try {
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'vux-open-ui-hub' }, '*');
+            }
+          } catch (_e) {}
+        });
+      });
+
+      var shadowCloakHeroBtn = document.getElementById('btn-shadow-cloak-hero');
+      if (shadowCloakHeroBtn) {
+        shadowCloakHeroBtn.addEventListener('click', function () {
+          try {
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'vux-cloak-instant' }, '*');
+            }
+          } catch (_e) {}
+        });
+      }
+      var shadowBossHeroBtn = document.getElementById('btn-shadow-boss-hero');
+      if (shadowBossHeroBtn) {
+        shadowBossHeroBtn.addEventListener('click', function () {
+          try {
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'vux-boss-toggle' }, '*');
+            }
+          } catch (_e) {}
+        });
+      }
+
+      /* Google Search Stealth Buttons */
+      var googleSearchBtn = document.getElementById('btn-google-search');
+      var googleLuckyBtn = document.getElementById('btn-google-lucky');
+      if (googleSearchBtn) {
+        googleSearchBtn.addEventListener('click', function () {
+          var q = (homeInputEl && homeInputEl.value ? homeInputEl.value : '').trim();
+          navigateProxy(q || 'https://www.google.com');
+        });
+      }
+      if (googleLuckyBtn) {
+        googleLuckyBtn.addEventListener('click', function () {
+          var q = (homeInputEl && homeInputEl.value ? homeInputEl.value : '').trim();
+          if (!q) {
+            navigateProxy('https://en.wikipedia.org/wiki/Special:Random');
+            return;
+          }
+          if (/^https?:\/\//i.test(q) || (q.indexOf('.') !== -1 && q.indexOf(' ') === -1)) {
+            navigateProxy(q);
+            return;
+          }
+          navigateProxy('https://duckduckgo.com/?q=' + encodeURIComponent('! ' + q));
+        });
+      }
+
+      /* StudyHub Academic Pomodoro Timer & Scratchpad Sync */
+      var shPomoTimeEl = document.getElementById('sh-pomo-time');
+      var shPomoModeEl = document.getElementById('sh-pomo-mode');
+      var shPomoStartBtn = document.getElementById('sh-pomo-start');
+      var shPomoResetBtn = document.getElementById('sh-pomo-reset');
+      var shNotesEl = document.getElementById('sh-notes-input');
+      var shPomoSec = 25 * 60;
+      var shPomoTimer = 0;
+
+      function syncStudyHubPomoUi() {
+        var m = Math.floor(shPomoSec / 60);
+        var s = shPomoSec % 60;
+        if (shPomoTimeEl) {
+          shPomoTimeEl.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+        }
+        if (shPomoStartBtn) {
+          shPomoStartBtn.textContent = shPomoTimer ? 'Pause' : 'Start';
+        }
+      }
+      if (shPomoStartBtn) {
+        shPomoStartBtn.addEventListener('click', function () {
+          if (shPomoTimer) {
+            clearInterval(shPomoTimer);
+            shPomoTimer = 0;
+            syncStudyHubPomoUi();
+            return;
+          }
+          shPomoTimer = setInterval(function () {
+            if (shPomoSec > 0) {
+              shPomoSec -= 1;
+              syncStudyHubPomoUi();
+            } else {
+              clearInterval(shPomoTimer);
+              shPomoTimer = 0;
+              if (shPomoModeEl) shPomoModeEl.textContent = 'Break Ready!';
+              syncStudyHubPomoUi();
+            }
+          }, 1000);
+          syncStudyHubPomoUi();
+        });
+      }
+      if (shPomoResetBtn) {
+        shPomoResetBtn.addEventListener('click', function () {
+          if (shPomoTimer) { clearInterval(shPomoTimer); shPomoTimer = 0; }
+          shPomoSec = 25 * 60;
+          if (shPomoModeEl) shPomoModeEl.textContent = 'Focus Session';
+          syncStudyHubPomoUi();
+        });
+      }
+      if (shNotesEl) {
+        try { shNotesEl.value = localStorage.getItem('vux_scratchpad_notes') || ''; } catch (_e) {}
+        shNotesEl.addEventListener('input', function () {
+          try { localStorage.setItem('vux_scratchpad_notes', shNotesEl.value); } catch (_e) {}
+        });
+      }
 
       document.getElementById('btn-home').addEventListener('click', function () {
         var active = getActiveTab();
@@ -4478,6 +5383,36 @@
         }
       });
 
+      var scramCleanShift = false;
+      var scramLastShiftAt = 0;
+      document.addEventListener('keydown', function (e) {
+        if (e && e.key === 'Shift') {
+          if (!e.repeat && !e.ctrlKey && !e.altKey && !e.metaKey) {
+            scramCleanShift = true;
+          } else {
+            scramCleanShift = false;
+          }
+        } else {
+          scramCleanShift = false;
+        }
+      }, true);
+      document.addEventListener('keyup', function (e) {
+        if (e && e.key === 'Shift' && scramCleanShift) {
+          scramCleanShift = false;
+          var nowShift = Date.now();
+          if (nowShift - scramLastShiftAt <= 420) {
+            scramLastShiftAt = 0;
+            try {
+              if (window.parent && window.parent !== window) {
+                window.parent.postMessage({ type: 'vux-boss-toggle' }, '*');
+              }
+            } catch (_be) {}
+          } else {
+            scramLastShiftAt = nowShift;
+          }
+        }
+      }, true);
+
       /* ---------------- ERUDA DEVTOOLS & SMART TIKTOK FALLBACK ---------------- */
       var erudaInspectBtn = document.getElementById('btn-eruda-inspect');
       var tiktokBannerEl = document.getElementById('tiktok-fallback-banner');
@@ -4722,7 +5657,7 @@
             wispBadge = 'Mercury Wisp · Connected';
             try {
               if (connection) {
-                await connection.setTransport(getTransportPath(activeTransport), [{ wisp: MERCURY_WISP_URL }]);
+                await connection.setTransport(getTransportPath(activeTransport), getTransportOptions(MERCURY_WISP_URL, activeTransport));
               }
               if (scramjet && typeof scramjet.modifyConfig === 'function') {
                 await scramjet.modifyConfig({ prefix: SCRAM_PREFIX, wisp: MERCURY_WISP_URL });

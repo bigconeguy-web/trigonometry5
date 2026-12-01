@@ -66,6 +66,14 @@ import {
   FONT_LIBRARY_CATALOG,
   LAYOUT_PRESETS,
 } from '../data/studioCatalogs.js';
+import {
+  PROXY_UI_SHELLS,
+  PROXY_UI_SHELL_CATEGORIES,
+} from '../data/proxyUiShells.js';
+import {
+  APPS_CATALOG,
+  APP_CATEGORIES,
+} from '../data/appsCatalog.js';
 
 const VUX_CREST_SVG = `<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:76%;height:76%;display:block;" aria-hidden="true"><defs><linearGradient id="vuxPrismG" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ff6b8b"/><stop offset="55%" stop-color="#ff3b6b"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M18 2.5L31.5 10.2V25.8L18 33.5L4.5 25.8V10.2L18 2.5Z" fill="url(#vuxPrismG)" fill-opacity="0.22" stroke="url(#vuxPrismG)" stroke-width="1.8"/><path d="M9.8 11.8L18 27L26.2 11.8H22L18 19.6L14 11.8H9.8Z" fill="#ffffff"/><path d="M18 19.6L22 11.8H26.2L18 27V19.6Z" fill="url(#vuxPrismG)" fill-opacity="0.9"/><circle cx="18" cy="7.8" r="1.4" fill="#ffffff"/></svg>`;
 
@@ -106,6 +114,10 @@ export function buildValBrowseBlobHtml(
     fontLibrary: FONT_LIBRARY_CATALOG,
     fontCategories: FONT_CATEGORIES,
     layoutPresets: LAYOUT_PRESETS,
+    proxyUiShells: PROXY_UI_SHELLS,
+    proxyUiShellCategories: PROXY_UI_SHELL_CATEGORIES,
+    appsCatalog: APPS_CATALOG,
+    appCategories: APP_CATEGORIES,
     gnCoverUrl: GN_COVER_URL,
     gnHtmlUrl: GN_HTML_URL,
     gnScriptUrls: GN_SCRIPT_PORTAL_URLS,
@@ -154,21 +166,21 @@ export function buildValBrowseBlobHtml(
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #000000;
-      --rail: #050505;
-      --surface: #0a0a0a;
-      --surface-2: #121212;
-      --text: #ffffff;
-      --muted: #9ca3af;
-      --accent: #ffffff;
-      --accent-hover: #e5e5e5;
+      --bg: #060913;
+      --rail: #0d1424;
+      --surface: #0d1424;
+      --surface-2: #121b30;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #e2e8f0;
+      --accent-hover: #f8fafc;
       --accent-text: #09090b;
-      --accent-soft: rgba(255, 255, 255, 0.12);
-      --border: #1f1f1f;
+      --accent-soft: rgba(226, 232, 240, 0.14);
+      --border: #2d3b59;
       --border-strong: rgba(255, 255, 255, 0.24);
       --ui-radius: 12px;
       --glow-strength: 1;
-      --glass-blur: 14px;
+      --glass-blur: 24px;
       --font-scale: 1;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
       --ease-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
@@ -201,6 +213,166 @@ export function buildValBrowseBlobHtml(
     body[data-reduced-motion="1"] *::after {
       transition-duration: 0.01ms !important;
       animation-duration: 0.01ms !important;
+    }
+
+    body[data-lite-mode="1"] *,
+    body[data-lite-mode="1"] *::before,
+    body[data-lite-mode="1"] *::after {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+    body[data-lite-mode="1"] .rail,
+    body[data-lite-mode="1"] .panel-box,
+    body[data-lite-mode="1"] .card,
+    body[data-lite-mode="1"] .modal-card,
+    body[data-lite-mode="1"] .overlay-bar,
+    body[data-lite-mode="1"] .vux-workspace-bar,
+    body[data-lite-mode="1"] .vux-tools-drawer,
+    body[data-lite-mode="1"] .vux-notes-drawer,
+    body[data-lite-mode="1"] .vux-pip-widget {
+      background: var(--surface, #0a0a0a) !important;
+    }
+    body[data-lite-mode="1"] .rail {
+      background: var(--rail, #050505) !important;
+    }
+    body[data-lite-mode="1"] .vux-cursor-canvas {
+      display: none !important;
+    }
+    body[data-bg-busy="1"] .vb-bg-canvas,
+    body[data-bg-busy="1"] .vb-dynamic-bg {
+      opacity: 0 !important;
+    }
+
+    /* Extra Low-End / Potato Mode: maximum FPS, zero animations/blur/shadows, flat #000000 backdrop */
+    .ultra-low-end,
+    .ultra-low-end body,
+    body.ultra-low-end {
+      background: #000000 !important;
+      background-image: none !important;
+      --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+      --font-display: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+    }
+    .ultra-low-end *,
+    .ultra-low-end *::before,
+    .ultra-low-end *::after {
+      animation: none !important;
+      transition: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      box-shadow: none !important;
+      text-shadow: none !important;
+    }
+    .ultra-low-end .rail,
+    .ultra-low-end .panel-box,
+    .ultra-low-end .card,
+    .ultra-low-end .modal-card,
+    .ultra-low-end .overlay-bar,
+    .ultra-low-end .vux-workspace-bar,
+    .ultra-low-end .vux-tools-drawer,
+    .ultra-low-end .vux-notes-drawer,
+    .ultra-low-end .vux-pip-widget,
+    .ultra-low-end .btn:not(.btn-primary):not(.active),
+    .ultra-low-end .pill-btn:not(.active),
+    .ultra-low-end .rail-btn:not(.active),
+    .ultra-low-end .rail-cta:not(.active),
+    .ultra-low-end .vux-online-badge,
+    .ultra-low-end .vux-shell-dock,
+    .ultra-low-end .vux-shell-corner-pills,
+    .ultra-low-end .vux-arc-workspace-panel,
+    .ultra-low-end .uihub-card {
+      background: #0a0a0a !important;
+      background-image: none !important;
+    }
+    .ultra-low-end .pill-btn.active,
+    .ultra-low-end .btn.btn-primary:not(#vux-inc-accept),
+    .ultra-low-end .btn.active {
+      background: var(--accent, #ffffff) !important;
+      border-color: var(--accent, #ffffff) !important;
+      color: var(--accent-text, #09090b) !important;
+    }
+    .ultra-low-end .rail-btn.active {
+      background: var(--accent-soft, rgba(255, 255, 255, 0.14)) !important;
+      border-color: var(--accent, #ffffff) !important;
+      color: var(--accent, #ffffff) !important;
+    }
+    .ultra-low-end .vb-bg-canvas,
+    .ultra-low-end .vb-dynamic-bg,
+    .ultra-low-end .vb-live-wallpaper,
+    .ultra-low-end .vux-cursor-canvas,
+    .ultra-low-end #vux-perf-pill {
+      display: none !important;
+    }
+    .ultra-low-end .card .thumb-wrap {
+      display: none !important;
+    }
+    .ultra-low-end .card-text-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px 0;
+    }
+    .ultra-low-end .card-text-provider {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .ultra-low-end .card-text-fav {
+      position: static !important;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #050505;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .ultra-low-end .card-text-fav.is-fav {
+      color: #facc15;
+      border-color: #facc15;
+    }
+    .ultra-low-end .card .card-body {
+      padding: 6px 12px 11px !important;
+    }
+    .game-scroll-sentinel {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px 12px;
+      margin-top: 4px;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .vux-lite-pill {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 95;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 12px;
+      background: #0a0a0a;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      max-width: calc(100vw - 24px);
+    }
+    .vux-lite-pill.open {
+      display: inline-flex;
     }
 
     .app-shell {
@@ -1290,6 +1462,34 @@ export function buildValBrowseBlobHtml(
       .rail.mobile-open .rail-group-label { opacity: 0.78; height: auto; }
       .rail.mobile-open .rail-badge { display: inline-block; }
       .mobile-bar { display: flex; }
+      .overlay-bar {
+        height: auto;
+        min-height: 48px;
+        padding: 8px 10px;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .overlay-bar .pill-row {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+    }
+    @media (max-width: 480px) {
+      .apps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .app-tile {
+        padding: 14px 10px 12px;
+      }
+      .app-squircle {
+        width: 58px;
+        height: 58px;
+      }
+      .app-squircle svg {
+        width: 32px;
+        height: 32px;
+      }
     }
 
     /* ---------------- ANIMATED CANVAS & DYNAMIC COLOR BACKGROUND LAYERS ---------------- */
@@ -1565,6 +1765,134 @@ export function buildValBrowseBlobHtml(
       border: 0;
       display: block;
       background: #000000;
+    }
+
+    /* ---------------- LIQUID GLASS DEFAULT & TRUFFLED-STYLE APPS HUB ---------------- */
+    html[data-theme-preset="liquid-glass"] {
+      background:
+        radial-gradient(circle at 18% 14%, rgba(56, 189, 248, 0.18), transparent 44%),
+        radial-gradient(circle at 84% 82%, rgba(168, 85, 247, 0.16), transparent 48%),
+        radial-gradient(circle at 52% 48%, rgba(226, 232, 240, 0.06), transparent 56%),
+        #050811;
+    }
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .view-scroll {
+      background-color: transparent;
+      background-image: none;
+    }
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .rail,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-workspace-bar,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .panel-box,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .card,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .app-tile,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .modal-card,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .overlay-bar,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-tools-drawer,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-notes-drawer,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-pip-widget,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-shell-dock,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-shell-corner-pills,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .vux-arc-workspace-panel,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .uihub-card,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .preset-item,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .setting-row,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .pill-btn:not(.active),
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .btn:not(.btn-primary):not(.active),
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .input,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .select,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .chat-sidebar,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .chat-topbar {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 8px 32px rgba(0, 0, 0, 0.45);
+    }
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .card:hover,
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .app-tile:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.3);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 14px 36px rgba(0, 0, 0, 0.5);
+    }
+    body[data-theme-preset="liquid-glass"]:not([data-lite-mode="1"]):not(.ultra-low-end) .rail-btn.active {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.42);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 4px 16px rgba(0, 0, 0, 0.28);
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+      gap: 14px;
+    }
+    .app-tile {
+      appearance: none;
+      font-family: var(--font-ui);
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: calc(var(--ui-radius) + 4px);
+      padding: 16px 12px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.18s var(--ease), border-color 0.18s var(--ease), background 0.18s var(--ease), box-shadow 0.18s var(--ease);
+    }
+    .app-tile:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--surface-2);
+    }
+    .app-squircle {
+      width: 68px;
+      height: 68px;
+      border-radius: 22%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.36), 0 10px 24px rgba(0, 0, 0, 0.38);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .app-squircle svg {
+      width: 38px;
+      height: 38px;
+      display: block;
+    }
+    .app-tile-name {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .app-tile-meta {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.25;
+    }
+    .app-tile-badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--muted);
     }
 
     /* ---------------- ANIMATED LOADING SCREEN & WELCOME OVERLAY ---------------- */
@@ -2705,6 +3033,430 @@ export function buildValBrowseBlobHtml(
       border-color: #22c55e;
       box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.35), 0 0 12px rgba(34, 197, 94, 0.7);
     }
+
+    /* ---------------- PROXY UI HUB (15 SHELLS) & FLOATING NAVIGATION SURFACES ---------------- */
+    .uihub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
+      gap: 12px;
+      max-height: 410px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .uihub-card {
+      appearance: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 10px;
+      border-radius: calc(var(--ui-radius) + 2px);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-ui);
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.16s var(--ease), transform 0.14s var(--ease), box-shadow 0.16s var(--ease);
+    }
+    .uihub-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42);
+    }
+    .uihub-card.active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+    .uihub-preview {
+      width: 100%;
+      height: 112px;
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+    .uihub-wf-topbar {
+      height: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 4px;
+    }
+    .uihub-wf-dots {
+      display: inline-flex;
+      gap: 3px;
+    }
+    .uihub-wf-dots span {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.45;
+    }
+    .uihub-wf-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      position: relative;
+    }
+    .uihub-wf-rail {
+      width: 24px;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 5px 3px;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .uihub-wf-rail.compact { width: 15px; }
+    .uihub-wf-rail.right { order: 2; border-right: none; border-left: 1px solid rgba(255, 255, 255, 0.08); }
+    .uihub-wf-dot {
+      width: 8px;
+      height: 3px;
+      border-radius: 2px;
+      opacity: 0.65;
+    }
+    .uihub-wf-stage {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      gap: 5px;
+      position: relative;
+    }
+    .uihub-wf-search {
+      width: 72%;
+      height: 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+    .uihub-wf-grid {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .uihub-wf-tile {
+      width: 14px;
+      height: 10px;
+      border-radius: 3px;
+      opacity: 0.72;
+    }
+    .uihub-wf-tile.circle {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+    }
+    .uihub-wf-dock {
+      position: absolute;
+      bottom: 5px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 11px;
+      padding: 0 6px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .uihub-wf-dock span {
+      width: 5px;
+      height: 5px;
+      border-radius: 2px;
+    }
+    .uihub-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    /* Arc Vertical Sidebar Workspace Stack */
+    .vux-arc-workspace-panel {
+      display: none;
+      flex-direction: column;
+      gap: 7px;
+      padding: 6px 2px 4px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 4px;
+    }
+    body[data-ui-shell="arc-vertical"] .vux-arc-workspace-panel {
+      display: flex;
+    }
+    body[data-ui-shell="arc-vertical"] .rail.compact .vux-arc-workspace-panel {
+      display: none;
+    }
+    .vux-arc-pinned-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+    }
+    .vux-arc-pin-btn {
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.14s var(--ease), background 0.14s var(--ease);
+    }
+    .vux-arc-pin-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .vux-arc-tabs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      max-height: 148px;
+      overflow-y: auto;
+    }
+    .vux-arc-tab-row {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 7px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+    }
+    .vux-arc-tab-row:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .vux-arc-tab-row.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    /* macOS Bottom Glass Dock (Nebula Glass Dock & Utopia Pill Switcher) */
+    .vux-shell-dock {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 68;
+      display: none;
+      align-items: flex-end;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      backdrop-filter: blur(var(--glass-blur));
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.58);
+      max-width: calc(100vw - 24px);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .vux-shell-dock::-webkit-scrollbar { display: none; }
+    body[data-ui-shell="nebula-glass-dock"] .vux-shell-dock,
+    body[data-ui-shell="utopia-futuristic"] .vux-shell-dock {
+      display: flex;
+    }
+    body[data-ui-shell="nebula-glass-dock"] .rail,
+    body[data-ui-shell="utopia-futuristic"] .rail {
+      display: none !important;
+    }
+    body[data-ui-shell="nebula-glass-dock"] .rail-reopen-btn,
+    body[data-ui-shell="utopia-futuristic"] .rail-reopen-btn {
+      display: none !important;
+    }
+    .vux-dock-btn {
+      appearance: none;
+      height: 36px;
+      padding: 0 11px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.16s var(--ease-spring), border-color 0.14s ease, background 0.14s ease;
+    }
+    body[data-ui-shell="nebula-glass-dock"] .vux-dock-btn:hover {
+      transform: scale(1.18) translateY(-5px);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    body[data-ui-shell="utopia-futuristic"] .vux-shell-dock {
+      border-radius: 999px;
+      padding: 5px 10px;
+    }
+    body[data-ui-shell="utopia-futuristic"] .vux-dock-btn {
+      border-radius: 999px;
+      height: 30px;
+      padding: 0 12px;
+    }
+    .vux-dock-btn.active {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: transparent;
+    }
+
+    /* Corner Mini-Icon Pills & Stealth 9-Dot App Launcher (Emerald, Shuttle, Google Stealth) */
+    .vux-shell-corner-pills {
+      position: fixed;
+      top: 44px;
+      right: 12px;
+      z-index: 66;
+      display: none;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 6px;
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      backdrop-filter: blur(var(--glass-blur));
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
+    }
+    body[data-ui-shell="emerald-minimalist"] .vux-shell-corner-pills,
+    body[data-ui-shell="shuttle-space"] .vux-shell-corner-pills,
+    body[data-ui-shell="google-stealth"] .vux-shell-corner-pills {
+      display: flex;
+    }
+    body[data-ui-shell="google-stealth"] .vux-shell-corner-pills {
+      top: 10px;
+      right: 14px;
+    }
+    .vux-corner-btn {
+      appearance: none;
+      height: 26px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-ui);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+    .vux-corner-btn:hover,
+    .vux-corner-btn.active {
+      background: var(--accent-soft);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .vux-stealth-launcher {
+      position: fixed;
+      top: 44px;
+      right: 14px;
+      z-index: 95;
+      width: 264px;
+      padding: 12px;
+      border-radius: 16px;
+      background: color-mix(in srgb, var(--surface) 95%, transparent);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 22px 52px rgba(0, 0, 0, 0.65);
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .vux-stealth-launcher.open { display: flex; }
+    .vux-stealth-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .vux-stealth-app {
+      appearance: none;
+      padding: 9px 6px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-ui);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .vux-stealth-app:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Shell-Specific Outer Chrome Transformations */
+    .vux-cloak-front-btn { display: none; }
+    body[data-ui-shell="shadow-stealth"] .vux-cloak-front-btn {
+      display: inline-flex;
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    body[data-ui-shell="rammerhead-classic"] .rail,
+    body[data-ui-shell="rammerhead-classic"] .vux-workspace-bar,
+    body[data-ui-shell="rammerhead-classic"] .card,
+    body[data-ui-shell="rammerhead-classic"] .panel-box {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border-radius: 4px !important;
+    }
+    body[data-ui-shell="pyrus-neon-cyber"] .vux-workspace-bar,
+    body[data-ui-shell="pyrus-neon-cyber"] .rail {
+      border-color: rgba(244, 63, 94, 0.35);
+      box-shadow: 0 0 22px rgba(244, 63, 94, 0.12);
+    }
+    body[data-ui-shell="google-stealth"] .vux-workspace-bar {
+      height: 30px;
+      opacity: 0.85;
+      background: var(--bgSec, #171717);
+    }
+    body[data-ui-shell="google-stealth"] .rail,
+    body[data-ui-shell="google-stealth"] .rail-reopen-btn {
+      display: none !important;
+    }
+    body[data-ui-shell="google-stealth"] .vux-ws-left .eyebrow {
+      display: none;
+    }
+    body[data-ui-shell="studyhub-academic"] .vux-workspace-bar {
+      background: #151b23;
+      border-bottom-color: #30363d;
+    }
   </style>
   <style id="vux-user-custom-css"></style>
 </head>
@@ -2767,6 +3519,21 @@ export function buildValBrowseBlobHtml(
           <span class="rail-badge">AI</span>
         </button>
 
+        <div class="vux-arc-workspace-panel" id="vux-arc-workspace-panel" aria-label="Arc Vertical Workspace">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+            <span class="rail-group-label" style="margin:0;">Pinned Spaces</span>
+            <button type="button" class="btn" id="btn-arc-new-tab" style="height:22px;padding:0 7px;font-size:10px;">+ Tab</button>
+          </div>
+          <div class="vux-arc-pinned-row" id="vux-arc-pinned-row">
+            <button type="button" class="vux-arc-pin-btn" data-arc-go="https://discord.com/app" title="Discord">DC</button>
+            <button type="button" class="vux-arc-pin-btn" data-arc-go="https://www.youtube.com" title="YouTube">YT</button>
+            <button type="button" class="vux-arc-pin-btn" data-arc-go="https://github.com" title="GitHub">GH</button>
+            <button type="button" class="vux-arc-pin-btn" data-arc-go="https://www.desmos.com/calculator" title="Desmos">DS</button>
+          </div>
+          <span class="rail-group-label" style="margin:2px 0 0;">Open Browser Tabs</span>
+          <div class="vux-arc-tabs-list" id="vux-arc-tabs-list"></div>
+        </div>
+
         <div class="rail-group-label">Arcade Hub</div>
 
         <button type="button" class="rail-btn" data-view="modules" aria-label="All Games Hub" title="All Games">
@@ -2791,6 +3558,12 @@ export function buildValBrowseBlobHtml(
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 6.5 19 17.5 12 22 5 17.5 5 6.5 12 2"/><path d="M9.5 12l2 2 3.5-4"/></svg>
           <span class="rail-label">CKV Games</span>
           <span class="rail-badge" id="badge-ckv">0</span>
+        </button>
+
+        <button type="button" class="rail-btn" data-view="apps" aria-label="Web Apps Hub (${APPS_CATALOG.length} Apps)" title="Apps Hub (${APPS_CATALOG.length} Web Apps)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span class="rail-label">Apps</span>
+          <span class="rail-badge" id="badge-apps">${APPS_CATALOG.length}</span>
         </button>
 
         <div class="rail-divider"></div>
@@ -2908,6 +3681,8 @@ export function buildValBrowseBlobHtml(
             <button type="button" class="btn" id="btn-split-swap" style="height:26px;padding:0 8px;font-size:11px;" title="Swap Split Panes">Swap</button>
             <select class="select" id="split-right-select" aria-label="Right Split Pane View"></select>
           </div>
+          <button type="button" class="pill-btn" id="btn-ws-ui-hub" style="height:26px;padding:0 10px;font-size:11px;" title="Open Proxy UI Hub (15 Complete Interface Shells)">UI Hub (${PROXY_UI_SHELLS.length} Shells)</button>
+          <button type="button" class="pill-btn vux-cloak-front-btn" id="btn-ws-cloak-instant" style="height:26px;padding:0 10px;font-size:11px;" title="Instantly cloak tab title &amp; favicon">Instant Cloak</button>
           <button type="button" class="pill-btn" id="btn-ws-tools" style="height:26px;padding:0 10px;font-size:11px;">Tools</button>
           <button type="button" class="pill-btn" id="btn-ws-boss" style="height:26px;padding:0 10px;font-size:11px;" title="Double-tap Shift anywhere to toggle Boss Screen">Boss Doc (Shift×2)</button>
           <button type="button" class="pill-btn" id="btn-split-view-toggle" style="height:26px;padding:0 10px;font-size:11px;">Split View: Off</button>
@@ -3065,6 +3840,30 @@ export function buildValBrowseBlobHtml(
             </div>
 
             <div class="modules-grid" id="modules-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2A-Apps. Dedicated Web Apps Hub (${APPS_CATALOG.length} Truffled-Style + Creative/Dev Apps) -->
+      <section class="view-panel" id="view-apps" aria-label="Web Apps Hub">
+        <div class="view-scroll">
+          <div class="container">
+            <div class="section-head">
+              <div>
+                <div class="eyebrow">Vux App Launcher · Creative, Emulators, Dev &amp; Social</div>
+                <h1 class="h1">Apps (<span id="apps-total-count">${APPS_CATALOG.length}</span>)</h1>
+              </div>
+              <span class="sub" id="apps-status">Click any app to launch in Vux Overlay or Scramjet Browser</span>
+            </div>
+
+            <div class="toolbar">
+              <div class="pill-row" id="apps-cat-pills">
+                ${APP_CATEGORIES.map((cat, idx) => `<button type="button" class="pill-btn${idx === 0 ? ' active' : ''}" data-appcat="${cat.replace(/&/g, '&amp;')}">${cat.replace(/&/g, '&amp;')}</button>`).join('\n                ')}
+              </div>
+              <input type="text" class="input" id="apps-search" placeholder="Search ${APPS_CATALOG.length} web apps..." style="width:240px;" />
+            </div>
+
+            <div class="apps-grid" id="apps-grid"></div>
           </div>
         </div>
       </section>
@@ -3260,8 +4059,7 @@ export function buildValBrowseBlobHtml(
               <iframe
                 id="retro-player-frame"
                 title="Retro Console Emulator"
-                sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-forms"
-                allow="autoplay; gamepad; fullscreen"
+                allow="autoplay; gamepad; fullscreen; clipboard-read; clipboard-write"
                 style="display:none;width:100%;height:70vh;min-height:460px;border:0;background:#000;"
               ></iframe>
             </div>
@@ -3470,6 +4268,7 @@ export function buildValBrowseBlobHtml(
         <strong id="module-ov-title" style="font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Loading...</strong>
       </div>
       <div class="pill-row">
+        <button type="button" class="btn" id="module-ov-mode" title="Toggle between Direct and Scramjet proxy mode">Mode: Direct</button>
         <button type="button" class="btn" id="module-ov-pip">PiP Window</button>
         <button type="button" class="btn" id="module-ov-proxy">Open in Vux</button>
         <button type="button" class="btn" id="module-ov-reload">Reload</button>
@@ -3478,7 +4277,7 @@ export function buildValBrowseBlobHtml(
       </div>
     </div>
     <div class="overlay-stage" id="module-ov-stage">
-      <iframe id="module-ov-frame" allow="autoplay; fullscreen; gamepad" sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock"></iframe>
+      <iframe id="module-ov-frame" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write; accelerometer; gyroscope; microphone; camera"></iframe>
       <div class="overlay-status open" id="module-ov-status">
         <div class="spinner" id="module-ov-spinner"></div>
         <div id="module-ov-msg" style="font-size:13px;">Loading ad-blocked game package...</div>
@@ -3786,12 +4585,29 @@ export function buildValBrowseBlobHtml(
 
       <div class="settings-nav" id="settings-tabs">
         <button type="button" class="pill-btn active" data-stab="appearance">${THEMES_CATALOG.length} Themes</button>
+        <button type="button" class="pill-btn" data-stab="uihub">UI Hub (${PROXY_UI_SHELLS.length} Shells)</button>
         <button type="button" class="pill-btn" data-stab="animbg">${ANIMATED_BG_PRESETS.length} Animated BGs</button>
         <button type="button" class="pill-btn" data-stab="dynbg">${DYNAMIC_COLOR_BG_PRESETS.length} Color Shifts</button>
         <button type="button" class="pill-btn" data-stab="fonts">${FONT_LIBRARY_CATALOG.length}+ Fonts</button>
         <button type="button" class="pill-btn" data-stab="layout">${LAYOUT_PRESETS.length}+ Layouts</button>
         <button type="button" class="pill-btn" data-stab="scripts">Adblock &amp; Scripts</button>
         <button type="button" class="pill-btn" data-stab="cloak">Cloak &amp; Share</button>
+      </div>
+
+      <!-- Pane 0: Proxy UI Hub (${PROXY_UI_SHELLS.length} Complete Interface Shells) -->
+      <div class="settings-pane" id="spane-uihub">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <span class="eyebrow">Proxy UI Shells (<span id="studio-uihub-count">${PROXY_UI_SHELLS.length}</span> / ${PROXY_UI_SHELLS.length})</span>
+          <div class="pill-row">
+            <input type="text" class="input" id="studio-uihub-search" placeholder="Search ${PROXY_UI_SHELLS.length} UI shells..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
+            <button type="button" class="pill-btn" id="btn-studio-random-shell">Randomize on Launch: Off</button>
+          </div>
+        </div>
+        <div class="pill-row" id="studio-uihub-cats">
+          <button type="button" class="pill-btn active" data-shcat="All">All (${PROXY_UI_SHELLS.length})</button>
+          ${PROXY_UI_SHELL_CATEGORIES.map((cat) => `<button type="button" class="pill-btn" data-shcat="${cat}">${cat.replace(/&/g, '&amp;')}</button>`).join('\n          ')}
+        </div>
+        <div class="uihub-grid" id="studio-uihub-grid"></div>
       </div>
 
       <!-- Pane 1: ${THEMES_CATALOG.length} UI Color Themes -->
@@ -3802,7 +4618,8 @@ export function buildValBrowseBlobHtml(
             <div class="pill-row">
               <input type="text" class="input" id="preset-search" placeholder="Search ${THEMES_CATALOG.length} themes..." aria-label="Search color presets" style="height:28px;width:165px;font-size:11px;padding:0 9px;" />
               <button type="button" class="btn" id="btn-preset-random" style="height:28px;font-size:11px;padding:0 10px;">Random Theme</button>
-              <button type="button" class="btn" id="btn-preset-reset-coral" style="height:28px;font-size:11px;padding:0 10px;">Default AMOLED</button>
+              <button type="button" class="btn" id="btn-preset-amoled" style="height:28px;font-size:11px;padding:0 10px;">AMOLED Black</button>
+              <button type="button" class="btn" id="btn-preset-reset-coral" style="height:28px;font-size:11px;padding:0 10px;">Default Liquid Glass</button>
             </div>
           </div>
           <div class="pill-row" id="preset-cat-pills">
@@ -3970,9 +4787,19 @@ export function buildValBrowseBlobHtml(
         </div>
 
         <div class="setting-row">
+          <div class="setting-row-meta">
+            <span class="setting-row-title">Performance Mode (Normal / Lite / Extra Low-End)</span>
+            <span class="setting-row-desc">Potato Mode unmounts the background canvas, disables custom fonts, animations &amp; shadows, pauses idle chat polling, and renders text-only game cards</span>
+          </div>
+          <div class="pill-row" id="perf-tier-pills">
+            <button type="button" class="pill-btn active" id="btn-perf-normal" data-perftier="normal">Normal</button>
+            <button type="button" class="pill-btn" id="btn-toggle-lite-mode" data-perftier="lite" title="Disable glass blur, cursor trails &amp; heavy effects for low-end Chromebooks">Lite Mode</button>
+            <button type="button" class="pill-btn" id="btn-ultra-low-end" data-perftier="ultra-low-end" title="Potato Mode: strips all effects, unmounts canvas, disables Google Fonts &amp; image thumbnails">Extra Low-End (Potato)</button>
+          </div>
           <div class="pill-row">
             <button type="button" class="pill-btn active" id="btn-toggle-clock">Live Clock: On</button>
             <button type="button" class="pill-btn active" id="btn-toggle-shortcuts">Launchpad: On</button>
+            <button type="button" class="pill-btn" id="btn-toggle-autosleep" title="Unload inactive background proxy tabs after 5 minutes to save RAM">Auto-Sleep Tabs: Off</button>
           </div>
           <div class="pill-row" id="font-scale-pills">
             <button type="button" class="pill-btn" data-fscale="0.92">Compact</button>
@@ -4200,6 +5027,77 @@ export function buildValBrowseBlobHtml(
     </div>
   </div>
 
+  <div class="vux-lite-pill" id="vux-lite-pill" role="status" aria-live="polite">
+    <span id="vux-lite-pill-text">Lite Mode Auto-Enabled for Smooth Performance (Change in Settings)</span>
+    <button type="button" class="btn" id="btn-lite-pill-settings" style="height:24px;padding:0 8px;font-size:11px;">Settings</button>
+    <button type="button" class="btn" id="btn-lite-pill-dismiss" style="height:24px;padding:0 8px;font-size:11px;" aria-label="Dismiss Lite Mode notice">&times;</button>
+  </div>
+
+  <!-- Floating Proxy UI Hub Modal (15 Shells Gallery) -->
+  <div class="modal-backdrop" id="vux-ui-hub-modal" role="dialog" aria-modal="true" aria-label="Proxy UI Hub (15 Shells)">
+    <div class="modal-card" style="max-width:980px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+        <div>
+          <strong style="font-size:18px;font-family:var(--font-display);">Proxy UI Hub (${PROXY_UI_SHELLS.length} Interface Shells)</strong>
+          <div class="sub">Switch layout, navigation chrome, and homepage style instantaneously with zero reload — active tabs, music &amp; calls stay live.</div>
+        </div>
+        <button type="button" class="btn" id="btn-close-ui-hub">Close</button>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <div class="pill-row" id="modal-uihub-cats">
+          <button type="button" class="pill-btn active" data-shcat="All">All (${PROXY_UI_SHELLS.length})</button>
+          ${PROXY_UI_SHELL_CATEGORIES.map((cat) => `<button type="button" class="pill-btn" data-shcat="${cat}">${cat.replace(/&/g, '&amp;')}</button>`).join('\n          ')}
+        </div>
+        <div class="pill-row">
+          <input type="text" class="input" id="modal-uihub-search" placeholder="Search ${PROXY_UI_SHELLS.length} proxy UIs..." aria-label="Search Proxy UI Shells" style="height:30px;width:190px;font-size:12px;" />
+          <button type="button" class="pill-btn" id="btn-toggle-random-shell">Randomize on Launch: Off</button>
+        </div>
+      </div>
+      <div class="uihub-grid" id="modal-uihub-grid" style="max-height:460px;"></div>
+    </div>
+  </div>
+
+  <!-- Shell Floating Dock (Nebula Glass Dock & Utopia Futuristic Switcher) -->
+  <nav class="vux-shell-dock" id="vux-shell-dock" aria-label="Quick Dock Navigation">
+    <button type="button" class="vux-dock-btn active" data-dock-view="browser">Browser</button>
+    <button type="button" class="vux-dock-btn" data-dock-view="chat">Vux Chat</button>
+    <button type="button" class="vux-dock-btn" data-dock-view="ai">Vux.ai</button>
+    <button type="button" class="vux-dock-btn" data-dock-view="modules">Games</button>
+    <button type="button" class="vux-dock-btn" data-dock-view="movies">Movies</button>
+    <button type="button" class="vux-dock-btn" data-dock-view="music">Music</button>
+    <button type="button" class="vux-dock-btn" data-dock-action="uihub">UI Hub</button>
+    <button type="button" class="vux-dock-btn" data-dock-action="settings">Settings</button>
+  </nav>
+
+  <!-- Corner Mini-Icon Pills & Stealth 9-Dot App Launcher -->
+  <div class="vux-shell-corner-pills" id="vux-shell-corner-pills" aria-label="Quick Shell Navigation">
+    <button type="button" class="vux-corner-btn" data-corner-view="browser">Browser</button>
+    <button type="button" class="vux-corner-btn" data-corner-view="modules">Games</button>
+    <button type="button" class="vux-corner-btn" data-corner-view="movies">Movies</button>
+    <button type="button" class="vux-corner-btn" data-corner-view="music">Music</button>
+    <button type="button" class="vux-corner-btn" data-corner-view="ai">Vux.ai</button>
+    <button type="button" class="vux-corner-btn" data-corner-view="chat">Chat</button>
+    <button type="button" class="vux-corner-btn" id="btn-corner-apps" title="All Vux Apps, UI Hub &amp; Settings">Apps ⋮⋮⋮</button>
+  </div>
+
+  <div class="vux-stealth-launcher" id="vux-stealth-launcher" role="dialog" aria-label="Vux Quick Apps">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span class="eyebrow">Vux Portal Apps</span>
+      <button type="button" class="btn" id="btn-stealth-close" style="height:22px;padding:0 7px;font-size:10px;">Close</button>
+    </div>
+    <div class="vux-stealth-grid">
+      <button type="button" class="vux-stealth-app" data-stealth-view="browser">Browser</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="modules">Games</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="movies">Movies</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="music">Music</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="ai">Vux.ai</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="chat">Vux Chat</button>
+      <button type="button" class="vux-stealth-app" data-stealth-view="retro">Retro</button>
+      <button type="button" class="vux-stealth-app" data-stealth-action="uihub">UI Hub</button>
+      <button type="button" class="vux-stealth-app" data-stealth-action="settings">Settings</button>
+    </div>
+  </div>
+
   <!-- Floating Popup-Blocked Toast -->
   <div class="vb-toast" id="vb-toast" role="status" aria-live="polite">
     <span id="vb-toast-msg">Popup blocked — allow popups for this site in Chrome&apos;s address bar, then click Open Standalone :blob again.</span>
@@ -4215,6 +5113,12 @@ export function buildValBrowseBlobHtml(
       }
       function safeLSSet(key, val) {
         try { if (window.localStorage) window.localStorage.setItem(key, val); } catch (_e) {}
+      }
+      function safeSSGet(key) {
+        try { return window.sessionStorage ? window.sessionStorage.getItem(key) : null; } catch (_e) { return null; }
+      }
+      function safeSSSet(key, val) {
+        try { if (window.sessionStorage) window.sessionStorage.setItem(key, val); } catch (_e) {}
       }
 
       function showToast(msg) {
@@ -4337,6 +5241,7 @@ export function buildValBrowseBlobHtml(
         { id: 'seraph', label: 'Seraph Games' },
         { id: 'gmshelf', label: 'GMShelf' },
         { id: 'ckv', label: 'CKV Games' },
+        { id: 'apps', label: 'Apps Hub' },
         { id: 'gnmath', label: 'gn-math Script' },
         { id: 'retro', label: 'Retro Consoles' },
         { id: 'movies', label: 'Movies & TV' },
@@ -4383,6 +5288,37 @@ export function buildValBrowseBlobHtml(
         return splitMode ? (splitLeftView === viewId || splitRightView === viewId) : (currentView === viewId);
       }
 
+      var moviesViewRenderedOnce = false;
+      var musicViewInitialized = false;
+      var chatViewRenderedOnce = false;
+      var activeProxyTabInBrowser = false;
+      var retroGameRunning = false;
+
+      function ensureProviderCatalogReady(provider) {
+        if (provider === 'gn' || provider === 'gnmath') {
+          if (!gnZonesHydrated) hydrateCachedCatalogsFromStorage('gn');
+          if (!gnZonesLoadedOnce) fetchGnZones();
+        } else if (provider === 'seraph') {
+          if (!seraphHydrated) hydrateCachedCatalogsFromStorage('seraph');
+          if (!seraphFetchedOnce) fetchSeraphCatalog();
+        } else if (provider === 'gmshelf') {
+          if (!gmshelfHydrated) hydrateCachedCatalogsFromStorage('gmshelf');
+          if (!gmshelfFetchedOnce) fetchGmshelfCatalog();
+        } else if (provider === 'ckv') {
+          if (!ckvHydrated) hydrateCachedCatalogsFromStorage('ckv');
+          if (!ckvFetchedOnce) fetchCkvCatalog();
+        }
+      }
+
+      function ensureAllCachedCatalogsHydrated() {
+        var changed = false;
+        if (!gnZonesHydrated) { hydrateCachedCatalogsFromStorage('gn'); changed = true; }
+        if (!seraphHydrated) { hydrateCachedCatalogsFromStorage('seraph'); changed = true; }
+        if (!gmshelfHydrated) { hydrateCachedCatalogsFromStorage('gmshelf'); changed = true; }
+        if (!ckvHydrated) { hydrateCachedCatalogsFromStorage('ckv'); changed = true; }
+        if (changed && typeof rebuildMergedModules === 'function') rebuildMergedModules();
+      }
+
       function ensureViewLoaded(viewId) {
         if (viewId === 'ai' && typeof loadVuxAi === 'function') {
           var aiF = document.getElementById('ai-panel-frame');
@@ -4390,36 +5326,55 @@ export function buildValBrowseBlobHtml(
           else if (typeof injectAiFrameSkin === 'function') injectAiFrameSkin();
         }
         if (viewId === 'modules') {
+          ensureAllCachedCatalogsHydrated();
           if (dirtyViews.modules) { dirtyViews.modules = false; renderModulesGrid(); }
           if (!gnZonesLoadedOnce) fetchGnZones();
         }
         if (viewId === 'gnmath') {
+          ensureProviderCatalogReady('gn');
           if (dirtyViews.gnmath) { dirtyViews.gnmath = false; renderGnGrid(); }
-          if (!gnZonesLoadedOnce) fetchGnZones();
         }
         if (viewId === 'seraph') {
+          ensureProviderCatalogReady('seraph');
           if (dirtyViews.seraph) { dirtyViews.seraph = false; renderSeraphGrid(); }
-          if (!seraphFetchedOnce) fetchSeraphCatalog();
         }
         if (viewId === 'gmshelf') {
+          ensureProviderCatalogReady('gmshelf');
           if (dirtyViews.gmshelf) { dirtyViews.gmshelf = false; renderGmshelfGrid(); }
-          if (!gmshelfFetchedOnce) fetchGmshelfCatalog();
         }
         if (viewId === 'ckv') {
+          ensureProviderCatalogReady('ckv');
           if (dirtyViews.ckv) { dirtyViews.ckv = false; renderCkvGrid(); }
-          if (!ckvFetchedOnce) fetchCkvCatalog();
         }
-        if (viewId === 'movies' && !cinemaLiveFetched && typeof loadCinemaLiveCatalog === 'function') {
-          loadCinemaLiveCatalog();
+        if (viewId === 'apps' && typeof renderAppsGrid === 'function') {
+          renderAppsGrid();
+        }
+        if (viewId === 'movies') {
+          if (!moviesViewRenderedOnce && typeof renderMoviesFiltered === 'function') {
+            moviesViewRenderedOnce = true;
+            renderMoviesFiltered();
+          }
+          if (!cinemaLiveFetched && typeof loadCinemaLiveCatalog === 'function') {
+            loadCinemaLiveCatalog();
+          }
         }
         if (viewId === 'books' && !booksLoadedOnce) {
           booksLoadedOnce = true;
           searchBooks('classic');
         }
         if (viewId === 'chat' && typeof renderChatView === 'function') {
+          if (typeof ensureLiveMqttStarted === 'function') ensureLiveMqttStarted();
+          if (!chatViewRenderedOnce) chatViewRenderedOnce = true;
           renderChatView();
         }
         if (viewId === 'music') {
+          if (!musicViewInitialized) {
+            musicViewInitialized = true;
+            if (typeof renderMusicPlaylistsBar === 'function') renderMusicPlaylistsBar();
+            if (typeof renderMusicLibraryTracks === 'function') renderMusicLibraryTracks();
+            if (typeof selectStation === 'function') selectStation(0, false);
+            if (typeof renderAmbientMixer === 'function') renderAmbientMixer();
+          }
           if (typeof loadMusicTrendingIfNeeded === 'function') loadMusicTrendingIfNeeded();
           if (typeof drawAudioViz === 'function') syncAudioVizLoop();
         }
@@ -4468,6 +5423,8 @@ export function buildValBrowseBlobHtml(
         } else {
           ensureViewLoaded(currentView);
         }
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
+        if (typeof syncShellNavStates === 'function') syncShellNavStates();
       }
 
       function switchView(viewId) {
@@ -4641,6 +5598,21 @@ export function buildValBrowseBlobHtml(
           if (typeof syncAdblockStateFromBrowser === 'function') {
             syncAdblockStateFromBrowser(ev.data.enabled);
           }
+        } else if (ev.data.type === 'vux-proxy-tab-state' && typeof ev.data.hasActiveProxyTab === 'boolean') {
+          activeProxyTabInBrowser = Boolean(ev.data.hasActiveProxyTab);
+          if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
+        } else if (ev.data.type === 'vux-autosleep-sync' && typeof ev.data.enabled === 'boolean') {
+          if (customSettings) {
+            customSettings.autoSleepTabs = Boolean(ev.data.enabled);
+            safeLSSet('valem_custom_settings', JSON.stringify(customSettings));
+            if (typeof syncAutoSleepToggleUi === 'function') syncAutoSleepToggleUi();
+          }
+        } else if (ev.data.type === 'vux-open-ui-hub') {
+          if (typeof openUiHubModal === 'function') openUiHubModal();
+        } else if (ev.data.type === 'vux-cloak-instant') {
+          if (typeof triggerInstantStealthCloak === 'function') triggerInstantStealthCloak();
+        } else if (ev.data.type === 'vux-tabs-snapshot' && Array.isArray(ev.data.tabs)) {
+          if (typeof renderArcTabsStack === 'function') renderArcTabsStack(ev.data.tabs, ev.data.activeTabId || '');
         }
       });
 
@@ -4706,31 +5678,97 @@ export function buildValBrowseBlobHtml(
       var seraphFetchedOnce = false;
       var gmshelfFetchedOnce = false;
       var ckvFetchedOnce = false;
+      var gnZonesHydrated = false;
+      var seraphHydrated = false;
+      var gmshelfHydrated = false;
+      var ckvHydrated = false;
 
-      function hydrateCachedCatalogsFromStorage() {
+      function applyCatalogBadgeCounts(countsObj) {
+        var c = countsObj || {};
+        var total = Number(c.merged || 0) || mergedModules.length;
+        var gnC = Number(c.gn || 0) || gnZones.length;
+        var seC = Number(c.seraph || 0) || seraphModules.length;
+        var gmC = Number(c.gmshelf || 0) || gmshelfModules.length;
+        var ckC = Number(c.ckv || 0) || ckvModules.length;
+        var mTotal = document.getElementById('modules-total-count');
+        var bMod = document.getElementById('badge-modules');
+        var bGn = document.getElementById('badge-gn');
+        if (mTotal) mTotal.textContent = String(total);
+        if (bMod) bMod.textContent = String(total);
+        if (bGn) bGn.textContent = String(gnC);
+        var seraphBadge = document.getElementById('badge-seraph');
+        var seraphTotal = document.getElementById('seraph-total-count');
+        if (seraphBadge) seraphBadge.textContent = String(seC);
+        if (seraphTotal) seraphTotal.textContent = String(seC);
+        var gmshelfBadge = document.getElementById('badge-gmshelf');
+        var gmshelfTotal = document.getElementById('gmshelf-total-count');
+        if (gmshelfBadge) gmshelfBadge.textContent = String(gmC);
+        if (gmshelfTotal) gmshelfTotal.textContent = String(gmC);
+        var ckvBadge = document.getElementById('badge-ckv');
+        var ckvTotal = document.getElementById('ckv-total-count');
+        if (ckvBadge) ckvBadge.textContent = String(ckC);
+        if (ckvTotal) ckvTotal.textContent = String(ckC);
+      }
+
+      function hydrateCachedCatalogsFromStorage(providerOnly) {
         function readArr(key) {
           try {
-            var raw = safeLSGet(key);
+            var raw = safeSSGet(key) || safeLSGet(key);
             if (!raw) return null;
             var arr = JSON.parse(raw);
-            return Array.isArray(arr) && arr.length > 0 ? arr : null;
+            if (Array.isArray(arr) && arr.length > 0) {
+              if (!safeSSGet(key)) safeSSSet(key, raw);
+              return arr;
+            }
+            return null;
           } catch (_e) { return null; }
         }
-        var cGn = readArr('vux_gn_cache_v1');
-        if (cGn) { gnZones = cGn; gnZonesLoadedOnce = true; }
-        var cSeraph = readArr('vux_seraph_cache_v1');
-        if (cSeraph) { seraphModules = cSeraph; seraphFetchedOnce = true; }
-        var cGm = readArr('vux_gmshelf_cache_v1');
-        if (cGm) { gmshelfModules = cGm; gmshelfFetchedOnce = true; }
-        var cCkv = readArr('vux_ckv_cache_v1');
-        if (cCkv) { ckvModules = cCkv; ckvFetchedOnce = true; }
+        if (!providerOnly) {
+          try {
+            var countsRaw = safeSSGet('vux_catalog_counts_v1') || safeLSGet('vux_catalog_counts_v1');
+            if (countsRaw) {
+              applyCatalogBadgeCounts(JSON.parse(countsRaw));
+              return;
+            }
+          } catch (_e) {}
+          applyCatalogBadgeCounts({
+            merged: ugsModules.length + ckvModules.length + seraphModules.length + gmshelfModules.length + CFG.staticModules.length,
+            gn: gnZones.length,
+            seraph: seraphModules.length,
+            gmshelf: gmshelfModules.length,
+            ckv: ckvModules.length
+          });
+          return;
+        }
+        if ((providerOnly === 'gn' || providerOnly === 'all') && !gnZonesHydrated) {
+          gnZonesHydrated = true;
+          var cGn = readArr('vux_gn_cache_v1');
+          if (cGn) { gnZones = cGn; gnZonesLoadedOnce = true; dirtyViews.gnmath = true; dirtyViews.modules = true; }
+        }
+        if ((providerOnly === 'seraph' || providerOnly === 'all') && !seraphHydrated) {
+          seraphHydrated = true;
+          var cSeraph = readArr('vux_seraph_cache_v1');
+          if (cSeraph) { seraphModules = cSeraph; seraphFetchedOnce = true; dirtyViews.seraph = true; dirtyViews.modules = true; }
+        }
+        if ((providerOnly === 'gmshelf' || providerOnly === 'all') && !gmshelfHydrated) {
+          gmshelfHydrated = true;
+          var cGm = readArr('vux_gmshelf_cache_v1');
+          if (cGm) { gmshelfModules = cGm; gmshelfFetchedOnce = true; dirtyViews.gmshelf = true; dirtyViews.modules = true; }
+        }
+        if ((providerOnly === 'ckv' || providerOnly === 'all') && !ckvHydrated) {
+          ckvHydrated = true;
+          var cCkv = readArr('vux_ckv_cache_v1');
+          if (cCkv) { ckvModules = cCkv; ckvFetchedOnce = true; dirtyViews.ckv = true; dirtyViews.modules = true; }
+        }
+        if (typeof rebuildMergedModules === 'function') rebuildMergedModules();
       }
 
       function saveCatalogCacheSafe(key, arr) {
         try {
           if (!Array.isArray(arr) || !arr.length) return;
           var json = JSON.stringify(arr);
-          if (json.length <= 420000) safeLSSet(key, json);
+          safeSSSet(key, json);
+          if (json.length <= 750000) safeLSSet(key, json);
         } catch (_e) {}
       }
 
@@ -4758,21 +5796,19 @@ export function buildValBrowseBlobHtml(
         addList(ckvModules);
         addList(CFG.staticModules);
         mergedModules = out;
-        document.getElementById('modules-total-count').textContent = String(mergedModules.length);
-        document.getElementById('badge-modules').textContent = String(mergedModules.length);
-        document.getElementById('badge-gn').textContent = String(gnZones.length);
-        var seraphBadge = document.getElementById('badge-seraph');
-        var seraphTotal = document.getElementById('seraph-total-count');
-        if (seraphBadge) seraphBadge.textContent = String(seraphModules.length);
-        if (seraphTotal) seraphTotal.textContent = String(seraphModules.length);
-        var gmshelfBadge = document.getElementById('badge-gmshelf');
-        var gmshelfTotal = document.getElementById('gmshelf-total-count');
-        if (gmshelfBadge) gmshelfBadge.textContent = String(gmshelfModules.length);
-        if (gmshelfTotal) gmshelfTotal.textContent = String(gmshelfModules.length);
-        var ckvBadge = document.getElementById('badge-ckv');
-        var ckvTotal = document.getElementById('ckv-total-count');
-        if (ckvBadge) ckvBadge.textContent = String(ckvModules.length);
-        if (ckvTotal) ckvTotal.textContent = String(ckvModules.length);
+        var countsSnapshot = {
+          merged: mergedModules.length,
+          gn: gnZones.length,
+          seraph: seraphModules.length,
+          gmshelf: gmshelfModules.length,
+          ckv: ckvModules.length
+        };
+        applyCatalogBadgeCounts(countsSnapshot);
+        try {
+          var countsJson = JSON.stringify(countsSnapshot);
+          safeSSSet('vux_catalog_counts_v1', countsJson);
+          safeLSSet('vux_catalog_counts_v1', countsJson);
+        } catch (_e) {}
         dirtyViews.modules = true;
         dirtyViews.gnmath = true;
         dirtyViews.seraph = true;
@@ -5133,6 +6169,43 @@ export function buildValBrowseBlobHtml(
           if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); launchStudyModule(mod); }
         };
 
+        var prov = String(mod.provider || 'module');
+        var provLabel = prov === 'gn' ? 'gn-math' : prov.toUpperCase();
+
+        if (customSettings && customSettings.ultraLowEnd) {
+          var textHead = document.createElement('div');
+          textHead.className = 'card-text-head';
+          var provSpan = document.createElement('span');
+          provSpan.className = 'card-text-provider';
+          provSpan.textContent = provLabel;
+          var textFavBtn = document.createElement('button');
+          textFavBtn.type = 'button';
+          textFavBtn.className = 'card-text-fav' + (isFav ? ' is-fav' : '');
+          textFavBtn.setAttribute('aria-label', 'Favorite ' + mod.name);
+          textFavBtn.innerHTML = isFav ? '&#9733;' : '&#9734;';
+          textFavBtn.onclick = function (e) {
+            e.stopPropagation();
+            toggleFavorite(mod.id);
+          };
+          textHead.appendChild(provSpan);
+          textHead.appendChild(textFavBtn);
+
+          var textBody = document.createElement('div');
+          textBody.className = 'card-body';
+          var textTitle = document.createElement('div');
+          textTitle.className = 'card-title';
+          textTitle.textContent = mod.name;
+          var textMeta = document.createElement('div');
+          textMeta.className = 'card-meta';
+          textMeta.textContent = (mod.category || (mod.numericId ? '#' + mod.numericId : provLabel)) + (hits ? ' · ' + hits.toLocaleString() + ' plays' : '');
+          textBody.appendChild(textTitle);
+          textBody.appendChild(textMeta);
+
+          card.appendChild(textHead);
+          card.appendChild(textBody);
+          return card;
+        }
+
         var thumb = document.createElement('div');
         thumb.className = 'thumb-wrap';
 
@@ -5157,10 +6230,9 @@ export function buildValBrowseBlobHtml(
           thumb.appendChild(img);
         }
 
-        var prov = String(mod.provider || 'module');
         var chip = document.createElement('span');
         chip.className = 'provider-chip';
-        chip.textContent = prov === 'gn' ? 'gn-math' : prov.toUpperCase();
+        chip.textContent = provLabel;
         thumb.appendChild(chip);
 
         var favBtn = document.createElement('button');
@@ -5194,6 +6266,10 @@ export function buildValBrowseBlobHtml(
         if (!grid) return;
         var token = (grid._renderToken || 0) + 1;
         grid._renderToken = token;
+        if (grid._scrollObserver) {
+          try { grid._scrollObserver.disconnect(); } catch (_e) {}
+          grid._scrollObserver = null;
+        }
         if (grid._renderRaf) {
           cancelAnimationFrame(grid._renderRaf);
           grid._renderRaf = 0;
@@ -5207,28 +6283,76 @@ export function buildValBrowseBlobHtml(
           return;
         }
         var cursor = 0;
-        var firstBatch = 60;
-        var stepBatch = 120;
-        function flush(limit) {
-          if (grid._renderToken !== token) return;
-          var end = Math.min(list.length, cursor + limit);
+        var batchSize = 48;
+        var sentinel = null;
+
+        function updateSentinelText() {
+          if (!sentinel) return;
+          var label = sentinel.querySelector('.game-sentinel-label');
+          if (label) {
+            label.textContent = 'Showing ' + cursor + ' of ' + list.length + ' games';
+          }
+        }
+
+        function appendNextBatch() {
+          if (grid._renderToken !== token || cursor >= list.length) return;
+          var end = Math.min(list.length, cursor + batchSize);
           var frag = document.createDocumentFragment();
           for (var i = cursor; i < end; i++) {
             var item = list[i];
             var hits = typeof item.numericId === 'number' ? (popularityMap[item.numericId] || 0) : 0;
             frag.appendChild(createStudyCard(item, hits));
           }
-          grid.appendChild(frag);
-          cursor = end;
-          if (cursor < list.length) {
-            grid._renderRaf = requestAnimationFrame(function () {
-              flush(stepBatch);
-            });
+          if (sentinel && sentinel.parentNode === grid) {
+            grid.insertBefore(frag, sentinel);
           } else {
-            grid._renderRaf = 0;
+            grid.appendChild(frag);
+          }
+          cursor = end;
+          if (cursor >= list.length) {
+            if (grid._scrollObserver) {
+              try { grid._scrollObserver.disconnect(); } catch (_e) {}
+              grid._scrollObserver = null;
+            }
+            if (sentinel && sentinel.parentNode === grid) {
+              sentinel.remove();
+            }
+            sentinel = null;
+          } else {
+            updateSentinelText();
           }
         }
-        flush(firstBatch);
+
+        appendNextBatch();
+
+        if (cursor < list.length) {
+          sentinel = document.createElement('div');
+          sentinel.className = 'game-scroll-sentinel';
+          var lbl = document.createElement('span');
+          lbl.className = 'game-sentinel-label';
+          var moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'btn';
+          moreBtn.style.cssText = 'height:28px;font-size:11px;padding:0 10px;';
+          moreBtn.textContent = 'Load 48 More';
+          moreBtn.onclick = appendNextBatch;
+          sentinel.appendChild(lbl);
+          sentinel.appendChild(moreBtn);
+          grid.appendChild(sentinel);
+          updateSentinelText();
+
+          if (typeof IntersectionObserver === 'function') {
+            grid._scrollObserver = new IntersectionObserver(function (entries) {
+              for (var k = 0; k < entries.length; k++) {
+                if (entries[k].isIntersecting) {
+                  appendNextBatch();
+                  break;
+                }
+              }
+            }, { rootMargin: '260px' });
+            grid._scrollObserver.observe(sentinel);
+          }
+        }
       }
 
       function renderModulesGrid() {
@@ -5375,6 +6499,11 @@ export function buildValBrowseBlobHtml(
           document.querySelectorAll('#modules-filter-pills .pill-btn').forEach(function (b) {
             b.classList.toggle('active', b === btn);
           });
+          if (activeModuleFilter === 'gn' || activeModuleFilter === 'seraph' || activeModuleFilter === 'gmshelf' || activeModuleFilter === 'ckv') {
+            ensureProviderCatalogReady(activeModuleFilter);
+          } else if (activeModuleFilter === 'all') {
+            ensureAllCachedCatalogsHydrated();
+          }
           renderModulesGrid();
         });
       });
@@ -5399,17 +6528,122 @@ export function buildValBrowseBlobHtml(
         });
       });
 
-      /* ---------------- STUDY MODULE OVERLAY PLAYER (AD-BLOCKED + ESC PANIC) ---------------- */
+      /* ---------------- DEDICATED WEB APPS HUB (31 APPS) ---------------- */
+      var activeAppCategory = 'All';
+
+      function launchWebApp(app) {
+        if (!app || !app.url) return;
+        if (typeof setCurrentUserActivity === 'function') {
+          setCurrentUserActivity('app', 'Using ' + app.name, app.category || 'Apps', {
+            id: 'app:' + app.id,
+            name: app.name,
+            provider: 'app',
+            url: app.url
+          });
+        }
+        launchStudyModule({
+          id: 'app:' + app.id,
+          provider: 'app',
+          name: app.name,
+          category: app.category,
+          url: app.url,
+          baseUrl: normalizeBaseHref(app.url),
+          proxyMode: app.proxyMode || 'scramjet',
+          isWebApp: true
+        }, app.proxyMode === 'direct' ? 'direct' : 'scramjet');
+      }
+
+      function renderAppsGrid() {
+        var grid = document.getElementById('apps-grid');
+        if (!grid) return;
+        var list = Array.isArray(CFG.appsCatalog) ? CFG.appsCatalog : [];
+        var searchEl = document.getElementById('apps-search');
+        var q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+        var filtered = list.filter(function (a) {
+          var matchCat = activeAppCategory === 'All' || a.category === activeAppCategory;
+          var matchQ = !q || a.name.toLowerCase().indexOf(q) !== -1 || String(a.description || '').toLowerCase().indexOf(q) !== -1 || String(a.category || '').toLowerCase().indexOf(q) !== -1;
+          return matchCat && matchQ;
+        });
+        var countEl = document.getElementById('apps-total-count');
+        if (countEl) countEl.textContent = String(filtered.length);
+        grid.innerHTML = '';
+        if (!filtered.length) {
+          var emptyDiv = document.createElement('div');
+          emptyDiv.className = 'sub';
+          emptyDiv.style.gridColumn = '1 / -1';
+          emptyDiv.textContent = 'No web apps matched "' + q + '".';
+          grid.appendChild(emptyDiv);
+          return;
+        }
+        var frag = document.createDocumentFragment();
+        filtered.forEach(function (app) {
+          var tile = document.createElement('button');
+          tile.type = 'button';
+          tile.className = 'app-tile';
+          tile.setAttribute('data-app-id', app.id);
+          tile.title = app.name + ' — ' + app.description;
+
+          var badge = document.createElement('span');
+          badge.className = 'app-tile-badge';
+          badge.textContent = app.proxyMode === 'direct' ? 'Direct' : 'Proxy';
+          tile.appendChild(badge);
+
+          var sq = document.createElement('span');
+          sq.className = 'app-squircle';
+          sq.style.background = app.gradient || 'linear-gradient(135deg, #334155, #0f172a)';
+          sq.innerHTML = app.iconSvg || '';
+          tile.appendChild(sq);
+
+          var nm = document.createElement('span');
+          nm.className = 'app-tile-name';
+          nm.textContent = app.name;
+          tile.appendChild(nm);
+
+          var meta = document.createElement('span');
+          meta.className = 'app-tile-meta';
+          meta.textContent = app.category;
+          tile.appendChild(meta);
+
+          tile.addEventListener('click', function () {
+            launchWebApp(app);
+          });
+          frag.appendChild(tile);
+        });
+        grid.appendChild(frag);
+      }
+
+      document.querySelectorAll('#apps-cat-pills .pill-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeAppCategory = btn.getAttribute('data-appcat') || 'All';
+          document.querySelectorAll('#apps-cat-pills .pill-btn').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderAppsGrid();
+        });
+      });
+      var appsSearchEl = document.getElementById('apps-search');
+      if (appsSearchEl) appsSearchEl.addEventListener('input', renderAppsGrid);
+
+      /* ---------------- STUDY MODULE OVERLAY PLAYER (AD-BLOCKED + ESC PANIC + FALLBACKS) ---------------- */
       var SRC_RES = CFG.srcBlocklist.map(function (p) { return new RegExp(p.source, p.flags); });
       var INLINE_RES = CFG.inlineBlocklist.map(function (p) { return new RegExp(p.source, p.flags); });
       var ESCAPE_INJECT = '<script data-vb-panic="1">(function(){if(window.__vbEsc)return;window.__vbEsc=true;var sDown=false,sLast=0;window.addEventListener("keydown",function(e){if(e&&e.key==="Escape"){try{window.parent.postMessage({type:"valbrowse-panic"},"*");}catch(_e){}try{if(window.top)window.top.location.replace(' + JSON.stringify(CFG.panicUrl) + ');}catch(_e){}}else if(e&&e.key==="Shift"&&!e.repeat&&!e.ctrlKey&&!e.altKey&&!e.metaKey){sDown=true;}else{sDown=false;}},true);window.addEventListener("keyup",function(e){if(e&&e.key==="Shift"&&sDown){sDown=false;var n=Date.now();if(n-sLast<=420){sLast=0;try{window.parent.postMessage({type:"vux-boss-toggle"},"*");}catch(_e){}}else{sLast=n;}}},true);})();<\\/script>';
 
       var activeModuleObj = null;
+      var activeModuleMode = 'direct';
       var moduleOverlay = document.getElementById('module-overlay');
       var moduleFrame = document.getElementById('module-ov-frame');
       var moduleStatus = document.getElementById('module-ov-status');
       var moduleMsg = document.getElementById('module-ov-msg');
       var moduleSpinner = document.getElementById('module-ov-spinner');
+      var moduleModeBtn = document.getElementById('module-ov-mode');
+
+      function updateModuleModeButton(mode) {
+        activeModuleMode = mode === 'scramjet' ? 'scramjet' : 'direct';
+        if (moduleModeBtn) {
+          moduleModeBtn.textContent = 'Mode: ' + (activeModuleMode === 'scramjet' ? 'Scramjet' : 'Direct');
+        }
+      }
 
       function getBaseDir(url) {
         var c = String(url || '').split('#')[0].split('?')[0];
@@ -5417,8 +6651,54 @@ export function buildValBrowseBlobHtml(
         return idx === -1 ? c + '/' : c.slice(0, idx + 1);
       }
 
+      function normalizeBaseHref(urlOrBase) {
+        var c = String(urlOrBase || '').split('#')[0].split('?')[0];
+        if (!c) return '';
+        if (/\\/$/.test(c)) return c;
+        if (/\\.[a-z0-9]{1,8}$/i.test(c)) return getBaseDir(c);
+        return c + '/';
+      }
+
+      function decodeHtmlEntitiesIfNeeded(raw) {
+        var s = String(raw || '').trim();
+        if (/^&lt;(?:!doctype|html|head|body|script|div)/i.test(s) || (/&lt;html\\b/i.test(s) && !/<html\\b/i.test(s))) {
+          return s
+            .replace(/&lt;/g, '<')
+            .replace(/&gt;/g, '>')
+            .replace(/&quot;/g, '"')
+            .replace(/&#39;/g, "'")
+            .replace(/&amp;/g, '&');
+        }
+        return String(raw || '');
+      }
+
+      function isValidGameHtml(raw) {
+        var txt = String(raw || '').trim();
+        if (!txt || txt.length < 40) return false;
+        // Reject Vux / EulerPath SPA fallback HTML
+        if (
+          txt.indexOf('EulerPath - Interactive Mathematics') !== -1 ||
+          txt.indexOf('/src/main.tsx') !== -1 ||
+          txt.indexOf('id="vux-loader"') !== -1 ||
+          txt.indexOf('vux-boss-screen') !== -1 ||
+          txt.indexOf('/@vite/client') !== -1
+        ) {
+          return false;
+        }
+        // Reject CDN / GitHub error payloads
+        if (
+          /^(?:Couldn't find the requested file|Package size exceeded the configured limit|404: Not Found|Failed to fetch)/i.test(txt) ||
+          /<Error>\\s*<Code>(?:NoSuchKey|AccessDenied)<\\/Code>/i.test(txt)
+        ) {
+          return false;
+        }
+        // Reject raw JSON / non-HTML blobs
+        if (/^[\\{\\[]/.test(txt) && txt.indexOf('<') === -1) return false;
+        return /<(?:!doctype|html|head|body|canvas|script|div|iframe|svg)[\\s>]/i.test(txt);
+      }
+
       function sanitizeAndInjectHtml(rawHtml, sourceUrl) {
-        var html = rawHtml || '';
+        var html = decodeHtmlEntitiesIfNeeded(rawHtml || '');
         html = html.replace(/<template\\b[^>]*data-ad-rail-template[^>]*>[\\s\\S]*?<\\/template>/gi, '');
         html = html.replace(/<ins\\b[^>]*class=["'][^"']*adsbygoogle[^"']*["'][^>]*>[\\s\\S]*?<\\/ins>/gi, '');
         html = html.replace(/<iframe\\b[^>]*src=["']([^"']+)["'][^>]*>[\\s\\S]*?<\\/iframe>/gi, function (m, s) {
@@ -5430,10 +6710,14 @@ export function buildValBrowseBlobHtml(
           if (body && INLINE_RES.some(function (re) { return re.test(body); })) return '';
           return full;
         });
-        var baseTag = /<base\\b[^>]*href=/i.test(html) ? '' : ('<base href="' + getBaseDir(sourceUrl) + '">');
+        var baseHref = normalizeBaseHref(sourceUrl);
+        var baseTag = /<base\\b[^>]*href=/i.test(html) ? '' : ('<base href="' + baseHref + '">');
         var inj = baseTag + '\\n' + CFG.adPrelude + '\\n' + ESCAPE_INJECT + '\\n';
         if (/<head\\b[^>]*>/i.test(html)) {
           return html.replace(/(<head\\b[^>]*>)/i, '$1\\n' + inj);
+        }
+        if (/<html\\b[^>]*>/i.test(html)) {
+          return html.replace(/(<html\\b[^>]*>)/i, '$1\\n<head>' + inj + '</head>');
         }
         return '<!DOCTYPE html><html><head>' + inj + '</head><body>' + html + '</body></html>';
       }
@@ -5443,16 +6727,42 @@ export function buildValBrowseBlobHtml(
         var m = String(url || '').match(/^https?:\\/\\/(?:cdn|fastly|gcore)\\.jsdelivr\\.net\\/gh\\/([^/]+)\\/([^/@]+)(?:@([^/]+))?\\/(.+)$/i);
         if (m) {
           out.push('https://fastly.jsdelivr.net/gh/' + m[1] + '/' + m[2] + '@' + (m[3] || 'main') + '/' + m[4]);
-          out.push('https://raw.githubusercontent.com/' + m[1] + '/' + m[2] + '/' + (m[3] || 'main') + '/' + m[4]);
           out.push('https://rawcdn.githack.com/' + m[1] + '/' + m[2] + '/' + (m[3] || 'main') + '/' + m[4]);
+          out.push('https://raw.githubusercontent.com/' + m[1] + '/' + m[2] + '/' + (m[3] || 'main') + '/' + m[4]);
         }
         return out;
       }
 
-      async function launchStudyModule(moduleItem) {
+      async function launchViaScramjetFrame(moduleItem, statusText) {
+        updateModuleModeButton('scramjet');
+        moduleStatus.classList.add('open');
+        moduleSpinner.style.display = 'block';
+        moduleMsg.textContent = statusText || ('Routing ' + moduleItem.name + ' through Vux Scramjet proxy...');
+        try {
+          var scramRes = await resolveScramUrlViaBridge(moduleItem.url);
+          if (activeModuleObj !== moduleItem) return true;
+          if (scramRes && scramRes.encodedUrl) {
+            moduleFrame.onload = function () { moduleStatus.classList.remove('open'); };
+            moduleFrame.onerror = function () {
+              moduleSpinner.style.display = 'none';
+              moduleMsg.textContent = 'Frame load interrupted — click Open in Vux to launch in a full browser tab.';
+            };
+            moduleFrame.src = scramRes.encodedUrl;
+            setTimeout(function () {
+              if (activeModuleObj === moduleItem) moduleStatus.classList.remove('open');
+            }, 3500);
+            return true;
+          }
+        } catch (_pe) {}
+        return false;
+      }
+
+      async function launchStudyModule(moduleItem, forceMode) {
         activeModuleObj = moduleItem;
-        if (typeof recordVuxStat === 'function') recordVuxStat('gamesLaunched', 1);
-        if (typeof setCurrentUserActivity === 'function') {
+        var mode = forceMode || (moduleItem.proxyMode === 'scramjet' ? 'scramjet' : 'direct');
+        updateModuleModeButton(mode);
+        if (typeof recordVuxStat === 'function' && !moduleItem.isWebApp) recordVuxStat('gamesLaunched', 1);
+        if (typeof setCurrentUserActivity === 'function' && !moduleItem.isWebApp) {
           setCurrentUserActivity('game', 'Playing ' + moduleItem.name, String(moduleItem.provider || 'arcade').toUpperCase(), {
             id: moduleItem.id,
             name: moduleItem.name,
@@ -5462,49 +6772,85 @@ export function buildValBrowseBlobHtml(
           });
         }
         moduleOverlay.classList.add('open');
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
         document.getElementById('module-ov-provider').textContent = String(moduleItem.provider || 'module').toUpperCase();
         document.getElementById('module-ov-title').textContent = moduleItem.name;
         moduleStatus.classList.add('open');
         moduleSpinner.style.display = 'block';
-        moduleMsg.textContent = 'Loading ' + moduleItem.name + ' (ads blocked)...';
+        moduleMsg.textContent = (mode === 'scramjet' ? 'Proxying ' : 'Loading ') + moduleItem.name + '...';
+        moduleFrame.onload = null;
+        moduleFrame.onerror = null;
         moduleFrame.removeAttribute('src');
         moduleFrame.removeAttribute('srcdoc');
+
+        if (mode === 'scramjet') {
+          var proxiedOk = await launchViaScramjetFrame(moduleItem, 'Routing ' + moduleItem.name + ' through Vux Scramjet proxy...');
+          if (proxiedOk || activeModuleObj !== moduleItem) return;
+          moduleSpinner.style.display = 'none';
+          moduleMsg.textContent = 'Scramjet proxy could not initialize — click Open in Vux to launch in a browser tab.';
+          return;
+        }
+
+        if (moduleItem.isWebApp) {
+          moduleFrame.onload = function () { moduleStatus.classList.remove('open'); };
+          moduleFrame.onerror = function () {
+            if (activeModuleObj === moduleItem) {
+              launchViaScramjetFrame(moduleItem, 'Direct embed blocked — switching ' + moduleItem.name + ' to Scramjet proxy...');
+            }
+          };
+          moduleFrame.src = moduleItem.url;
+          setTimeout(function () {
+            if (activeModuleObj === moduleItem) moduleStatus.classList.remove('open');
+          }, 3000);
+          return;
+        }
 
         var mirrors = buildMirrorUrls(moduleItem.url);
         for (var i = 0; i < mirrors.length; i++) {
           try {
             var res = await fetch(mirrors[i]);
             if (!res.ok) continue;
+            var ct = String(res.headers.get('content-type') || '').toLowerCase();
+            if (ct.indexOf('application/json') !== -1 || ct.indexOf('image/') !== -1) continue;
             var txt = await res.text();
-            if (!txt || txt.length < 40) continue;
+            var unescaped = decodeHtmlEntitiesIfNeeded(txt);
+            if (!isValidGameHtml(unescaped)) continue;
             if (activeModuleObj !== moduleItem) return;
+            var preferredBase = moduleItem.baseUrl && moduleItem.baseUrl.length > getBaseDir(mirrors[i]).length
+              ? moduleItem.baseUrl
+              : (moduleItem.baseUrl || mirrors[i]);
             moduleFrame.onload = function () { moduleStatus.classList.remove('open'); };
-            moduleFrame.srcdoc = sanitizeAndInjectHtml(txt, moduleItem.baseUrl || moduleItem.url);
+            moduleFrame.srcdoc = sanitizeAndInjectHtml(unescaped, preferredBase);
+            setTimeout(function () {
+              if (activeModuleObj === moduleItem) moduleStatus.classList.remove('open');
+            }, 2500);
             return;
           } catch (_e) {}
         }
-        try {
-          moduleMsg.textContent = 'Routing ' + moduleItem.name + ' through Vux Scramjet proxy...';
-          var scramRes = await resolveScramUrlViaBridge(moduleItem.url);
-          if (activeModuleObj !== moduleItem) return;
-          if (scramRes && scramRes.encodedUrl) {
-            moduleFrame.onload = function () { moduleStatus.classList.remove('open'); };
-            moduleFrame.src = scramRes.encodedUrl;
-            setTimeout(function () { moduleStatus.classList.remove('open'); }, 3500);
-            return;
-          }
-        } catch (_pe) {}
+
+        var fallbackOk = await launchViaScramjetFrame(moduleItem, 'Direct mirror unavailable — routing ' + moduleItem.name + ' via Scramjet proxy...');
+        if (fallbackOk || activeModuleObj !== moduleItem) return;
         moduleSpinner.style.display = 'none';
         moduleMsg.textContent = 'Unable to load module directly — click Open in Vux to launch in a proxied tab.';
       }
 
       document.getElementById('module-ov-close').addEventListener('click', function () {
         activeModuleObj = null;
+        moduleFrame.onload = null;
+        moduleFrame.onerror = null;
         moduleFrame.removeAttribute('srcdoc');
         moduleFrame.removeAttribute('src');
         moduleOverlay.classList.remove('open');
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
         if (typeof refreshFallbackActivity === 'function') refreshFallbackActivity();
       });
+      if (moduleModeBtn) {
+        moduleModeBtn.addEventListener('click', function () {
+          if (!activeModuleObj) return;
+          var nextMode = activeModuleMode === 'scramjet' ? 'direct' : 'scramjet';
+          launchStudyModule(activeModuleObj, nextMode);
+        });
+      }
       var modPipBtn = document.getElementById('module-ov-pip');
       if (modPipBtn) {
         modPipBtn.addEventListener('click', function () {
@@ -5520,7 +6866,7 @@ export function buildValBrowseBlobHtml(
         });
       }
       document.getElementById('module-ov-reload').addEventListener('click', function () {
-        if (activeModuleObj) launchStudyModule(activeModuleObj);
+        if (activeModuleObj) launchStudyModule(activeModuleObj, activeModuleMode);
       });
       document.getElementById('module-ov-proxy').addEventListener('click', function () {
         if (activeModuleObj) {
@@ -6038,6 +7384,7 @@ export function buildValBrowseBlobHtml(
         fb.classList.remove('open');
         ifr.removeAttribute('sandbox');
         document.getElementById('movie-overlay').classList.add('open');
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
 
         try {
           var res = await resolveScramUrlViaBridge('https://cineruv.website');
@@ -6291,6 +7638,7 @@ export function buildValBrowseBlobHtml(
         var epPanel = document.getElementById('cinema-episodes-panel');
         epPanel.style.display = 'none';
         document.getElementById('movie-overlay').classList.add('open');
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
 
         if (m.source === 'archive') {
           await selectPlayerSource('archive');
@@ -6430,6 +7778,7 @@ export function buildValBrowseBlobHtml(
         document.getElementById('movie-overlay').classList.remove('open');
         document.getElementById('movie-overlay').classList.remove('theater-wide');
         document.getElementById('movie-ov-theater').textContent = 'Theater Mode';
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
         if (typeof refreshFallbackActivity === 'function') refreshFallbackActivity();
       });
 
@@ -6533,7 +7882,7 @@ export function buildValBrowseBlobHtml(
         });
       }
 
-      renderMoviesFiltered();
+      /* Deferred until Movies view opens for faster startup */
 
       /* ---------------- BOOKS & MANGA (GUTENDEX) ---------------- */
       var booksLoadedOnce = false;
@@ -7201,8 +8550,7 @@ export function buildValBrowseBlobHtml(
         });
       }
 
-      renderMusicPlaylistsBar();
-      renderMusicLibraryTracks();
+      /* Deferred until Music view opens for faster startup */
 
       function formatTrackTime(sec) {
         var s = Math.max(0, Math.floor(Number.isFinite(sec) ? sec : 0));
@@ -7710,8 +9058,7 @@ export function buildValBrowseBlobHtml(
         });
       }
 
-      selectStation(0, false);
-      renderAmbientMixer();
+      /* Deferred until Music view opens for faster startup */
 
       /* ---------------- VUX.AI (CUSTOM-SKINNED DUCK.AI OVER SCRAMJET EMBED + WISP) ---------------- */
       var aiFrameEl = document.getElementById('ai-panel-frame');
@@ -7893,7 +9240,7 @@ export function buildValBrowseBlobHtml(
       var settingsModal = document.getElementById('settings-modal');
       var activePresetCat = 'All';
       var presetSearchQuery = '';
-      var activePresetId = safeLSGet('valbrowse_color_preset') || 'amoled-black';
+      var activePresetId = safeLSGet('valbrowse_color_preset') || 'liquid-glass';
 
       var activeAnimCat = 'All';
       var animSearchQuery = '';
@@ -7904,7 +9251,7 @@ export function buildValBrowseBlobHtml(
       var fontPreviewSample = 'The quick brown fox jumps — 12345';
       var layoutSearchQuery = '';
 
-      var loadedGoogleFonts = Object.create(null);
+      var activeGoogleFontKey = '';
 
       function buildGoogleFontHref(fontFamily) {
         var clean = String(fontFamily || '').replace(/['"]/g, '').trim();
@@ -7913,13 +9260,22 @@ export function buildValBrowseBlobHtml(
 
       function ensureGoogleFontLoaded(fontFamily) {
         var clean = String(fontFamily || '').replace(/['"]/g, '').trim();
-        if (!clean || loadedGoogleFonts[clean]) return;
-        loadedGoogleFonts[clean] = true;
+        var link = document.getElementById('vux-active-google-font');
+        if (!clean) {
+          activeGoogleFontKey = '';
+          if (link && link.parentNode) link.parentNode.removeChild(link);
+          return;
+        }
+        if (activeGoogleFontKey === clean && link) return;
+        activeGoogleFontKey = clean;
         try {
-          var link = document.createElement('link');
-          link.rel = 'stylesheet';
+          if (!link) {
+            link = document.createElement('link');
+            link.id = 'vux-active-google-font';
+            link.rel = 'stylesheet';
+            document.head.appendChild(link);
+          }
           link.href = buildGoogleFontHref(clean);
-          document.head.appendChild(link);
         } catch (_e) {}
       }
 
@@ -7938,10 +9294,13 @@ export function buildValBrowseBlobHtml(
       }
 
       function applyColorPreset(presetId) {
-        activePresetId = presetId || 'amoled-black';
+        activePresetId = presetId || 'liquid-glass';
         safeLSSet('valbrowse_color_preset', activePresetId);
 
         var root = document.documentElement;
+        root.setAttribute('data-theme-preset', activePresetId);
+        if (document.body) document.body.setAttribute('data-theme-preset', activePresetId);
+
         var p = null;
         for (var i = 0; i < CFG.themePresets.length; i++) {
           if (CFG.themePresets[i].id === activePresetId) { p = CFG.themePresets[i]; break; }
@@ -7950,14 +9309,14 @@ export function buildValBrowseBlobHtml(
         var tokens;
         if (!p) {
           tokens = {
-            bg: '#000000',
-            bgSec: '#050505',
-            surface: '#0a0a0a',
-            surface2: '#121212',
-            text: '#ffffff',
-            muted: '#9ca3af',
-            accent: '#ffffff',
-            border: '#1f1f1f',
+            bg: '#060913',
+            bgSec: '#0d1424',
+            surface: '#0d1424',
+            surface2: '#121b30',
+            text: '#f8fafc',
+            muted: '#94a3b8',
+            accent: '#e2e8f0',
+            border: '#2d3b59',
             isLight: false
           };
         } else {
@@ -7992,6 +9351,7 @@ export function buildValBrowseBlobHtml(
           try {
             frame.contentWindow.postMessage({
               type: 'scramjet-theme',
+              presetId: activePresetId,
               bg: tokens.bg,
               bgSec: tokens.bgSec,
               surface: tokens.surface,
@@ -8004,7 +9364,9 @@ export function buildValBrowseBlobHtml(
           } catch (_e) {}
         }
 
-        renderColorPresetsGrid();
+        if (settingsModal && settingsModal.classList.contains('open')) {
+          renderColorPresetsGrid();
+        }
         if (typeof injectAiFrameSkin === 'function') injectAiFrameSkin();
       }
 
@@ -8095,8 +9457,14 @@ export function buildValBrowseBlobHtml(
       }
 
       document.getElementById('btn-preset-reset-coral').addEventListener('click', function () {
-        applyColorPreset('amoled-black');
+        applyColorPreset('liquid-glass');
       });
+      var amoledPresetBtn = document.getElementById('btn-preset-amoled');
+      if (amoledPresetBtn) {
+        amoledPresetBtn.addEventListener('click', function () {
+          applyColorPreset('amoled-black');
+        });
+      }
 
       document.getElementById('valbrowse-proxy-frame').addEventListener('load', function () {
         applyColorPreset(activePresetId);
@@ -8107,6 +9475,8 @@ export function buildValBrowseBlobHtml(
 
       /* ---------------- CUSTOM SETTINGS STATE (BG FX, COLOR SHIFTS, FONTS, LAYOUTS) ---------------- */
       var DEFAULT_CUSTOM_SETTINGS = {
+        uiShell: 'vux-amoled',
+        randomizeShellOnLaunch: false,
         homeLayout: 'split',
         navPosition: 'left',
         density: 'cozy',
@@ -8122,11 +9492,15 @@ export function buildValBrowseBlobHtml(
         fontFamily: '',
         uiRadius: 12,
         glowStrength: 1,
-        glassBlur: 14,
+        glassBlur: 24,
         fontScale: 1,
         showClock: true,
         showShortcuts: true,
         reducedMotion: false,
+        perfMode: 'normal',
+        ultraLowEnd: false,
+        liteMode: false,
+        autoSleepTabs: false,
         cursorTrail: 'glow',
         customCss: '',
         autoCloakOnSwitch: false,
@@ -8140,7 +9514,154 @@ export function buildValBrowseBlobHtml(
         if (rawCustomSaved) {
           customSettings = Object.assign({}, DEFAULT_CUSTOM_SETTINGS, JSON.parse(rawCustomSaved));
         }
+        var savedUiShell = safeLSGet('vux_ui_shell_id');
+        if (savedUiShell) customSettings.uiShell = savedUiShell;
+        if (safeLSGet('vux_random_shell_on_launch') === '1') customSettings.randomizeShellOnLaunch = true;
+        var savedPerfOverride = safeLSGet('vux_lite_mode_override');
+        if (savedPerfOverride === 'ultra-low-end') {
+          customSettings.perfMode = 'ultra-low-end';
+          customSettings.ultraLowEnd = true;
+          customSettings.liteMode = true;
+        } else if (savedPerfOverride === '1' || savedPerfOverride === 'lite') {
+          customSettings.perfMode = 'lite';
+          customSettings.ultraLowEnd = false;
+          customSettings.liteMode = true;
+        } else if (savedPerfOverride === '0' || savedPerfOverride === 'normal') {
+          customSettings.perfMode = 'normal';
+          customSettings.ultraLowEnd = false;
+          customSettings.liteMode = false;
+        } else if (customSettings.ultraLowEnd || customSettings.perfMode === 'ultra-low-end') {
+          customSettings.perfMode = 'ultra-low-end';
+          customSettings.ultraLowEnd = true;
+          customSettings.liteMode = true;
+        } else if (customSettings.liteMode) {
+          customSettings.perfMode = 'lite';
+          customSettings.ultraLowEnd = false;
+        }
       } catch (_e) {}
+
+      function detectLowEndDeviceSignals() {
+        var reasons = [];
+        var ultra = false;
+        try {
+          if (typeof navigator.hardwareConcurrency === 'number' && navigator.hardwareConcurrency > 0) {
+            if (navigator.hardwareConcurrency <= 2) {
+              ultra = true;
+              reasons.push('ultra-cpu-cores<=' + navigator.hardwareConcurrency);
+            } else if (navigator.hardwareConcurrency <= 4) {
+              reasons.push('cpu-cores<=' + navigator.hardwareConcurrency);
+            }
+          }
+          if (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory > 0) {
+            if (navigator.deviceMemory <= 2) {
+              ultra = true;
+              reasons.push('ultra-ram<=' + navigator.deviceMemory + 'gb');
+            } else if (navigator.deviceMemory <= 4) {
+              reasons.push('ram<=' + navigator.deviceMemory + 'gb');
+            }
+          }
+          if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            reasons.push('reduced-motion');
+          }
+          if (/CrOS/i.test(navigator.userAgent || '')) {
+            reasons.push('chromeos');
+          }
+        } catch (_e) {}
+        return {
+          tier: ultra ? 'ultra-low-end' : (reasons.length > 0 ? 'lite' : 'normal'),
+          reasons: reasons
+        };
+      }
+
+      var liteNoticePill = document.getElementById('vux-lite-pill');
+      var liteNoticeText = document.getElementById('vux-lite-pill-text');
+      function showLiteNoticePill(show, tierMode) {
+        if (!liteNoticePill) return;
+        if (liteNoticeText) {
+          liteNoticeText.textContent = tierMode === 'ultra-low-end'
+            ? 'Extra Low-End / Potato Mode Auto-Enabled for Maximum Speed (Change in Settings)'
+            : 'Lite Mode Auto-Enabled for Smooth Performance (Change in Settings)';
+        }
+        liteNoticePill.classList.toggle('open', Boolean(show));
+      }
+      var litePillSettingsBtn = document.getElementById('btn-lite-pill-settings');
+      var litePillDismissBtn = document.getElementById('btn-lite-pill-dismiss');
+      if (litePillSettingsBtn) {
+        litePillSettingsBtn.addEventListener('click', function () {
+          showLiteNoticePill(false);
+          openStudioModal('layout');
+        });
+      }
+      if (litePillDismissBtn) {
+        litePillDismissBtn.addEventListener('click', function () {
+          showLiteNoticePill(false);
+          safeSSSet('vux_lite_notice_dismissed', '1');
+        });
+      }
+
+      function enableAutoLiteMode(reasonTag, tierMode) {
+        if (safeLSGet('vux_lite_mode_override') !== null) return;
+        var nextTier = tierMode === 'ultra-low-end' ? 'ultra-low-end' : 'lite';
+        customSettings.perfMode = nextTier;
+        customSettings.ultraLowEnd = nextTier === 'ultra-low-end';
+        customSettings.liteMode = true;
+        customSettings.glassBlur = 0;
+        customSettings.cursorTrail = 'off';
+        customSettings.animatedBgId = 'off';
+        customSettings.dynamicBgId = 'off';
+        customSettings.autoSleepTabs = true;
+        if (nextTier === 'ultra-low-end') {
+          customSettings.reducedMotion = true;
+          customSettings.fontFamily = '';
+        }
+        if (typeof applyCustomSettings === 'function') applyCustomSettings(customSettings);
+        if (safeSSGet('vux_lite_notice_dismissed') !== '1') {
+          showLiteNoticePill(true, nextTier);
+        }
+        try { document.body.setAttribute('data-lite-reason', String(reasonTag || 'auto')); } catch (_e) {}
+      }
+
+      if (safeLSGet('vux_lite_mode_override') === null) {
+        var hwDetect = detectLowEndDeviceSignals();
+        if (hwDetect.tier !== 'normal') {
+          var isAutoUltra = hwDetect.tier === 'ultra-low-end';
+          customSettings.perfMode = hwDetect.tier;
+          customSettings.ultraLowEnd = isAutoUltra;
+          customSettings.liteMode = true;
+          customSettings.glassBlur = 0;
+          customSettings.cursorTrail = 'off';
+          customSettings.animatedBgId = 'off';
+          customSettings.dynamicBgId = 'off';
+          customSettings.autoSleepTabs = true;
+          if (isAutoUltra) {
+            customSettings.reducedMotion = true;
+            customSettings.fontFamily = '';
+          }
+          if (safeSSGet('vux_lite_notice_dismissed') !== '1') {
+            setTimeout(function () { showLiteNoticePill(true, hwDetect.tier); }, 350);
+          }
+        } else if (typeof requestAnimationFrame === 'function') {
+          setTimeout(function runStartupFpsBenchmark() {
+            if (safeLSGet('vux_lite_mode_override') !== null || customSettings.liteMode || document.hidden) return;
+            var benchStart = performance.now();
+            var benchFrames = 0;
+            function step(now) {
+              if (safeLSGet('vux_lite_mode_override') !== null || customSettings.liteMode || document.hidden) return;
+              benchFrames += 1;
+              var elapsed = now - benchStart;
+              if (elapsed >= 2000) {
+                var avgFps = (benchFrames * 1000) / Math.max(1, elapsed);
+                if (benchFrames >= 5 && avgFps < 35) {
+                  enableAutoLiteMode('fps<35', 'lite');
+                }
+                return;
+              }
+              requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+          }, 1700);
+        }
+      }
 
       /* ---------------- ANIMATED CANVAS BACKGROUND ENGINE (100 PRESETS) ---------------- */
       var bgCanvasEl = document.getElementById('vb-bg-canvas');
@@ -8149,6 +9670,39 @@ export function buildValBrowseBlobHtml(
       var animLastTs = 0;
       var animPhase = 0;
       var animParticles = [];
+
+      function unmountBgCanvas() {
+        var existing = document.getElementById('vb-bg-canvas');
+        if (existing && existing.parentNode) {
+          existing.parentNode.removeChild(existing);
+        }
+        bgCanvasEl = null;
+        bgCtx = null;
+      }
+
+      function ensureBgCanvasMounted() {
+        var existing = document.getElementById('vb-bg-canvas');
+        if (existing) {
+          bgCanvasEl = existing;
+          if (!bgCtx && typeof existing.getContext === 'function') bgCtx = existing.getContext('2d');
+          return;
+        }
+        if (customSettings && customSettings.ultraLowEnd) return;
+        var created = document.createElement('canvas');
+        created.className = 'vb-bg-canvas';
+        created.id = 'vb-bg-canvas';
+        created.setAttribute('aria-hidden', 'true');
+        var cursorRef = document.getElementById('vux-cursor-canvas');
+        if (cursorRef && cursorRef.parentNode) {
+          cursorRef.parentNode.insertBefore(created, cursorRef);
+        } else if (document.body.firstChild) {
+          document.body.insertBefore(created, document.body.firstChild);
+        } else {
+          document.body.appendChild(created);
+        }
+        bgCanvasEl = created;
+        bgCtx = created.getContext('2d');
+      }
       for (var pi = 0; pi < 56; pi++) {
         animParticles.push({
           x: Math.random(),
@@ -8181,10 +9735,22 @@ export function buildValBrowseBlobHtml(
       }
       window.addEventListener('resize', resizeBgCanvas);
 
+      function isBackgroundCanvasBusy() {
+        if (document.hidden || document.visibilityState === 'hidden') return true;
+        var modOv = document.getElementById('module-overlay');
+        if (modOv && modOv.classList.contains('open')) return true;
+        var movOv = document.getElementById('movie-overlay');
+        if (movOv && movOv.classList.contains('open')) return true;
+        if (retroGameRunning && isViewVisible('retro')) return true;
+        if (isViewVisible('ai')) return true;
+        if (isViewVisible('browser') && activeProxyTabInBrowser) return true;
+        return false;
+      }
+
       function drawAnimatedBgFrame(ts) {
         animBgRafId = 0;
         var preset = findAnimPreset(customSettings.animatedBgId);
-        if (!preset || document.hidden || customSettings.reducedMotion || !bgCtx || !bgCanvasEl) {
+        if (!preset || customSettings.reducedMotion || isBackgroundCanvasBusy() || !bgCtx || !bgCanvasEl) {
           return;
         }
         resizeBgCanvas();
@@ -8319,7 +9885,7 @@ export function buildValBrowseBlobHtml(
               bgCtx.fill();
             }
           }
-          var nCount = Math.min(animParticles.length, Math.max(24, count));
+          var nCount = Math.min(animParticles.length, customSettings.liteMode ? 18 : Math.max(24, count));
           for (var i1 = 0; i1 < nCount; i1++) {
             var p1 = animParticles[i1];
             p1.x = (p1.x + p1.vx * speed + 1) % 1;
@@ -8366,15 +9932,24 @@ export function buildValBrowseBlobHtml(
       }
 
       function syncAnimatedBgEngine() {
-        var preset = findAnimPreset(customSettings.animatedBgId);
-        var active = Boolean(preset && !customSettings.reducedMotion);
-        document.body.setAttribute('data-anim-bg-on', active ? '1' : '0');
-        document.documentElement.style.setProperty('--anim-bg-opacity', String(customSettings.animBgOpacity || 0.72));
         if (animBgRafId) {
           cancelAnimationFrame(animBgRafId);
           animBgRafId = 0;
         }
-        if (active && !document.hidden) {
+        if (customSettings && customSettings.ultraLowEnd) {
+          document.body.setAttribute('data-bg-busy', '1');
+          document.body.setAttribute('data-anim-bg-on', '0');
+          unmountBgCanvas();
+          return;
+        }
+        ensureBgCanvasMounted();
+        var preset = findAnimPreset(customSettings.animatedBgId);
+        var busyNow = isBackgroundCanvasBusy();
+        var active = Boolean(preset && !customSettings.reducedMotion && !busyNow);
+        document.body.setAttribute('data-bg-busy', busyNow ? '1' : '0');
+        document.body.setAttribute('data-anim-bg-on', active ? '1' : '0');
+        document.documentElement.style.setProperty('--anim-bg-opacity', String(customSettings.animBgOpacity || 0.72));
+        if (active) {
           animLastTs = 0;
           animBgRafId = requestAnimationFrame(drawAnimatedBgFrame);
         } else if (bgCtx && bgCanvasEl) {
@@ -8397,7 +9972,7 @@ export function buildValBrowseBlobHtml(
 
       function renderDynBgStep() {
         var preset = findDynPreset(customSettings.dynamicBgId);
-        if (!preset || !dynBgEl || document.hidden || customSettings.reducedMotion) return;
+        if (!preset || !dynBgEl || customSettings.reducedMotion || isBackgroundCanvasBusy()) return;
         dynPhase += 0.04 * (customSettings.dynBgSpeed || 1);
         var ang = Math.round((preset.angle + dynPhase * 28) % 360);
         var shiftPct = Math.round(50 + Math.sin(dynPhase) * 28);
@@ -8411,14 +9986,21 @@ export function buildValBrowseBlobHtml(
       }
 
       function syncDynamicColorEngine() {
-        var preset = findDynPreset(customSettings.dynamicBgId);
-        var active = Boolean(preset);
-        document.body.setAttribute('data-dyn-bg-on', active ? '1' : '0');
-        document.documentElement.style.setProperty('--dyn-bg-opacity', String(customSettings.dynBgOpacity || 0.72));
         if (dynBgTimer) {
           clearInterval(dynBgTimer);
           dynBgTimer = null;
         }
+        if (customSettings && customSettings.ultraLowEnd) {
+          document.body.setAttribute('data-dyn-bg-on', '0');
+          if (dynBgEl) dynBgEl.style.background = '#000000';
+          return;
+        }
+        var preset = findDynPreset(customSettings.dynamicBgId);
+        var busyNow = isBackgroundCanvasBusy();
+        var active = Boolean(preset && !busyNow);
+        document.body.setAttribute('data-bg-busy', busyNow ? '1' : '0');
+        document.body.setAttribute('data-dyn-bg-on', active ? '1' : '0');
+        document.documentElement.style.setProperty('--dyn-bg-opacity', String(customSettings.dynBgOpacity || 0.72));
         if (active && dynBgEl) {
           renderDynBgStep();
           if (!customSettings.reducedMotion) {
@@ -8427,6 +10009,11 @@ export function buildValBrowseBlobHtml(
         } else if (dynBgEl) {
           dynBgEl.style.background = 'none';
         }
+      }
+
+      function syncBackgroundActivityState() {
+        syncAnimatedBgEngine();
+        syncDynamicColorEngine();
       }
 
       var vuxFaviconEl = document.getElementById('vux-favicon');
@@ -8463,11 +10050,7 @@ export function buildValBrowseBlobHtml(
       }
 
       document.addEventListener('visibilitychange', function () {
-        if (document.hidden) {
-          if (animBgRafId) { cancelAnimationFrame(animBgRafId); animBgRafId = 0; }
-        } else {
-          syncAnimatedBgEngine();
-        }
+        syncBackgroundActivityState();
         applyAutoCloakState(Boolean(document.hidden));
       });
 
@@ -8540,19 +10123,6 @@ export function buildValBrowseBlobHtml(
         });
       }
 
-      var fontCardObserver = null;
-      if (typeof IntersectionObserver === 'function') {
-        fontCardObserver = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              var fam = entry.target.getAttribute('data-font-family');
-              if (fam) ensureGoogleFontLoaded(fam);
-              fontCardObserver.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.1 });
-      }
-
       function renderFontsGrid() {
         var grid = document.getElementById('fonts-grid');
         var countEl = document.getElementById('fonts-count-shown');
@@ -8591,7 +10161,6 @@ export function buildValBrowseBlobHtml(
             renderFontsGrid();
           };
           grid.appendChild(b);
-          if (fontCardObserver) fontCardObserver.observe(b);
         });
       }
 
@@ -8654,22 +10223,39 @@ export function buildValBrowseBlobHtml(
           customSettings.navPosition = 'left';
         }
         safeLSSet('valem_custom_settings', JSON.stringify(customSettings));
+        safeLSSet('vux_ui_shell_id', customSettings.uiShell || 'vux-amoled');
+        safeLSSet('vux_random_shell_on_launch', customSettings.randomizeShellOnLaunch ? '1' : '0');
         safeLSSet('valem_panic_url', customSettings.panicUrl || CFG.panicUrl);
         CFG.panicUrl = customSettings.panicUrl || 'https://classroom.google.com';
 
         var root = document.documentElement;
+        var perfTier = customSettings.ultraLowEnd ? 'ultra-low-end' : (customSettings.liteMode ? 'lite' : 'normal');
+        customSettings.perfMode = perfTier;
+        customSettings.ultraLowEnd = perfTier === 'ultra-low-end';
+        if (customSettings.ultraLowEnd) customSettings.liteMode = true;
+
+        root.classList.toggle('ultra-low-end', Boolean(customSettings.ultraLowEnd));
+        document.body.classList.toggle('ultra-low-end', Boolean(customSettings.ultraLowEnd));
+        document.body.setAttribute('data-perf-mode', perfTier);
+        document.body.setAttribute('data-ui-shell', customSettings.uiShell || 'vux-amoled');
         document.body.setAttribute('data-bg-style', customSettings.bgStyle || 'aurora');
         document.body.setAttribute('data-home-layout', customSettings.homeLayout || 'split');
         document.body.setAttribute('data-nav-pos', customSettings.navPosition || 'left');
         document.body.setAttribute('data-density', customSettings.density || 'cozy');
-        document.body.setAttribute('data-reduced-motion', customSettings.reducedMotion ? '1' : '0');
+        document.body.setAttribute('data-reduced-motion', (customSettings.reducedMotion || customSettings.liteMode) ? '1' : '0');
+        document.body.setAttribute('data-lite-mode', customSettings.liteMode ? '1' : '0');
         root.style.setProperty('--ui-radius', (customSettings.uiRadius || 12) + 'px');
-        root.style.setProperty('--glow-strength', String(typeof customSettings.glowStrength === 'number' ? customSettings.glowStrength : 1));
-        root.style.setProperty('--glass-blur', (typeof customSettings.glassBlur === 'number' ? customSettings.glassBlur : 14) + 'px');
+        root.style.setProperty('--glow-strength', customSettings.ultraLowEnd ? '0' : String(typeof customSettings.glowStrength === 'number' ? customSettings.glowStrength : 1));
+        root.style.setProperty('--glass-blur', (customSettings.liteMode ? 0 : (typeof customSettings.glassBlur === 'number' ? customSettings.glassBlur : 14)) + 'px');
         root.style.setProperty('--font-scale', String(customSettings.fontScale || 1));
 
         var fontSpec = '';
-        if (customSettings.fontFamily) {
+        if (customSettings.ultraLowEnd) {
+          ensureGoogleFontLoaded('');
+          var sysStack = "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+          root.style.setProperty('--font-ui', sysStack);
+          root.style.setProperty('--font-display', sysStack);
+        } else if (customSettings.fontFamily) {
           ensureGoogleFontLoaded(customSettings.fontFamily);
           var cleanFam = String(customSettings.fontFamily).replace(/['"]/g, '');
           fontSpec = encodeURIComponent(cleanFam).replace(/%20/g, '+') + ':wght@400;600;700';
@@ -8677,12 +10263,16 @@ export function buildValBrowseBlobHtml(
           root.style.setProperty('--font-ui', fontStack);
           root.style.setProperty('--font-display', fontStack);
         } else {
+          ensureGoogleFontLoaded('');
           root.style.setProperty('--font-ui', "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif");
           root.style.setProperty('--font-display', "'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif");
         }
 
         document.querySelectorAll('#home-layout-pills .pill-btn').forEach(function (b) {
           b.classList.toggle('active', b.getAttribute('data-homelayout') === customSettings.homeLayout);
+        });
+        document.querySelectorAll('#perf-tier-pills .pill-btn').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-perftier') === perfTier);
         });
         document.querySelectorAll('#bg-style-pills .pill-btn').forEach(function (b) {
           b.classList.toggle('active', b.getAttribute('data-bgstyle') === customSettings.bgStyle);
@@ -8739,6 +10329,7 @@ export function buildValBrowseBlobHtml(
           motionBtn.classList.toggle('active', Boolean(customSettings.reducedMotion));
           motionBtn.textContent = 'Motion: ' + (customSettings.reducedMotion ? 'Reduced' : 'Smooth');
         }
+        syncAutoSleepToggleUi();
         var panicSel = document.getElementById('panic-url-select');
         if (panicSel && customSettings.panicUrl) {
           panicSel.value = customSettings.panicUrl;
@@ -8755,9 +10346,10 @@ export function buildValBrowseBlobHtml(
         }
 
         var hasGlobalFx = Boolean(
-          hasWallpaperActive ||
+          !customSettings.ultraLowEnd &&
+          (hasWallpaperActive ||
           ((customSettings.animatedBgId !== 'off' || customSettings.dynamicBgId !== 'off') &&
-          !customSettings.reducedMotion)
+          !customSettings.reducedMotion))
         );
         document.body.setAttribute('data-has-fx', hasGlobalFx ? '1' : '0');
         document.documentElement.style.setProperty('--wallpaper-opacity', String(Math.max(0.15, Math.min(1, Number(customSettings.wallpaperOpacity || 0.55)))));
@@ -8803,6 +10395,7 @@ export function buildValBrowseBlobHtml(
           pane.classList.toggle('active', pane.id === 'spane-' + target);
         });
         if (target === 'appearance') renderColorPresetsGrid();
+        else if (target === 'uihub' && typeof renderUiHubGalleries === 'function') renderUiHubGalleries();
         else if (target === 'animbg') renderAnimBgGrid();
         else if (target === 'dynbg') renderDynBgGrid();
         else if (target === 'fonts') renderFontsGrid();
@@ -8823,6 +10416,439 @@ export function buildValBrowseBlobHtml(
           activateSettingsTab(tabBtn.getAttribute('data-stab'));
         });
       });
+
+      /* ---------------- PROXY UI HUB (15 SHELLS GALLERY & ZERO-RELOAD SWITCHER) ---------------- */
+      var uiHubModalEl = document.getElementById('vux-ui-hub-modal');
+      var uiHubCloseBtn = document.getElementById('btn-close-ui-hub');
+      var wsUiHubBtn = document.getElementById('btn-ws-ui-hub');
+      var wsCloakInstantBtn = document.getElementById('btn-ws-cloak-instant');
+      var modalUiHubGrid = document.getElementById('modal-uihub-grid');
+      var studioUiHubGrid = document.getElementById('studio-uihub-grid');
+      var modalUiHubSearch = document.getElementById('modal-uihub-search');
+      var studioUiHubSearch = document.getElementById('studio-uihub-search');
+      var studioUiHubCount = document.getElementById('studio-uihub-count');
+      var randomShellModalBtn = document.getElementById('btn-toggle-random-shell');
+      var randomShellStudioBtn = document.getElementById('btn-studio-random-shell');
+      var activeUiHubCat = 'All';
+      var uiHubSearchQuery = '';
+
+      function triggerInstantStealthCloak() {
+        safeLSSet('valem_cloak_title', 'Home - Classroom');
+        document.title = 'Home - Classroom';
+        var fav = document.getElementById('vux-favicon');
+        if (fav) fav.href = CFG.classroomFavicon;
+        showToast('Tab cloaked as Google Classroom.');
+      }
+      if (wsCloakInstantBtn) {
+        wsCloakInstantBtn.addEventListener('click', triggerInstantStealthCloak);
+      }
+
+      function findUiShell(shellId) {
+        var list = Array.isArray(CFG.proxyUiShells) ? CFG.proxyUiShells : [];
+        for (var i = 0; i < list.length; i++) {
+          if (list[i].id === shellId) return list[i];
+        }
+        return list[0] || null;
+      }
+
+      function syncShellPaletteVars(shell) {
+        if (!shell || !shell.palette) return;
+        var p = shell.palette;
+        var root = document.documentElement;
+        root.style.setProperty('--bg', p.bg);
+        root.style.setProperty('--rail', p.bgSec);
+        root.style.setProperty('--surface', p.surface);
+        root.style.setProperty('--surface-2', p.bgSec);
+        root.style.setProperty('--text', p.text);
+        root.style.setProperty('--muted', p.muted);
+        root.style.setProperty('--accent', p.accent);
+        root.style.setProperty('--accent-hover', p.accent);
+        root.style.setProperty('--accent-text', getContrastInk(p.accent));
+        root.style.setProperty('--accent-soft', 'color-mix(in srgb, ' + p.accent + ' 16%, transparent)');
+        root.style.setProperty('--border', p.border);
+        root.style.setProperty('--border-strong', p.accent);
+
+        root.setAttribute('data-theme-preset', shell.id || 'shell');
+        if (document.body) document.body.setAttribute('data-theme-preset', shell.id || 'shell');
+
+        var frame = document.getElementById('valbrowse-proxy-frame');
+        if (frame && frame.contentWindow) {
+          try {
+            frame.contentWindow.postMessage({
+              type: 'scramjet-theme',
+              presetId: shell.id || '',
+              bg: p.bg,
+              bgSec: p.bgSec,
+              surface: p.surface,
+              text: p.text,
+              muted: p.muted,
+              border: p.border,
+              primary: p.accent,
+              light: p.isLight ? '1' : '0'
+            }, '*');
+          } catch (_e) {}
+        }
+        if (typeof injectAiFrameSkin === 'function') injectAiFrameSkin();
+      }
+
+      function syncRandomShellToggleUi() {
+        var on = Boolean(customSettings && customSettings.randomizeShellOnLaunch);
+        [randomShellModalBtn, randomShellStudioBtn].forEach(function (btn) {
+          if (!btn) return;
+          btn.classList.toggle('active', on);
+          btn.textContent = 'Randomize on Launch: ' + (on ? 'On' : 'Off');
+        });
+      }
+
+      function syncShellNavStates() {
+        var activeId = (customSettings && customSettings.uiShell) || 'vux-amoled';
+        var sh = findUiShell(activeId);
+        if (wsUiHubBtn && sh) {
+          wsUiHubBtn.textContent = 'UI Hub: ' + sh.name;
+        }
+        document.querySelectorAll('#vux-shell-dock [data-dock-view]').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-dock-view') === currentView);
+        });
+        document.querySelectorAll('#vux-shell-corner-pills [data-corner-view]').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-corner-view') === currentView);
+        });
+      }
+
+      function applyUiShell(shellId, opts) {
+        var options = opts || {};
+        var sh = findUiShell(shellId);
+        if (!sh) return;
+        customSettings.uiShell = sh.id;
+        safeLSSet('vux_ui_shell_id', sh.id);
+
+        if (sh.navMode === 'right') {
+          customSettings.navPosition = 'right';
+          applyRailMode('expanded');
+        } else if (sh.navMode === 'top') {
+          customSettings.navPosition = 'top';
+          applyRailMode('expanded');
+        } else if (sh.navMode === 'dock') {
+          customSettings.navPosition = 'dock';
+          applyRailMode('compact');
+        } else if (sh.navMode === 'compact-left') {
+          customSettings.navPosition = 'left';
+          applyRailMode('compact');
+        } else if (sh.navMode === 'hidden-min') {
+          customSettings.navPosition = 'zen';
+          applyRailMode('hidden');
+        } else {
+          customSettings.navPosition = 'left';
+          applyRailMode('expanded');
+        }
+
+        customSettings.homeLayout = sh.homeLayout || 'split';
+        customSettings.uiRadius = typeof sh.radius === 'number' ? sh.radius : 12;
+        if (!customSettings.liteMode) {
+          customSettings.glassBlur = typeof sh.glassBlur === 'number' ? sh.glassBlur : 14;
+        }
+
+        if (!options.keepColors) {
+          syncShellPaletteVars(sh);
+        }
+        applyCustomSettings(customSettings);
+        syncShellNavStates();
+        if (typeof syncWorkspaceStageLayout === 'function') syncWorkspaceStageLayout();
+        renderUiHubGalleries();
+        if (!options.silent) {
+          showToast('UI Shell: ' + sh.name + ' applied with zero reload.');
+        }
+      }
+
+      function buildShellWireframeHtml(sh) {
+        var p = sh.palette;
+        var kind = sh.previewKind;
+        var isRight = kind === 'right-organic';
+        var isCompactRail = kind === 'compact-split' || kind === 'shadow-cloak';
+        var showLeftRail = kind === 'amoled-sidebar' || kind === 'compact-split' || kind === 'arc-tabs' || kind === 'shadow-cloak' || isRight;
+        var isDock = kind === 'macos-dock' || kind === 'utopia-clock';
+        var isCircleTiles = kind === 'cosmic-top';
+        var isAngledTabs = kind === 'cyber-angled';
+
+        var railHtml = showLeftRail
+          ? '<div class="uihub-wf-rail' + (isCompactRail ? ' compact' : '') + (isRight ? ' right' : '') + '" style="background:' + p.bgSec + ';">' +
+              '<span class="uihub-wf-dot" style="background:' + p.accent + ';opacity:1;"></span>' +
+              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
+              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
+              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
+            '</div>'
+          : '';
+
+        var barStyle = isAngledTabs
+          ? 'border-bottom:1px solid ' + p.accent + ';box-shadow:0 2px 10px ' + p.accent + '44;'
+          : '';
+        var clockLine = (kind === 'utopia-clock' || kind === 'macos-dock')
+          ? '<div style="font-family:var(--font-mono);font-size:10px;font-weight:800;color:' + p.text + ';letter-spacing:0.06em;">12:48</div>'
+          : '';
+        var brandLine = kind === 'google-search'
+          ? '<div style="font-size:11px;font-weight:800;letter-spacing:-0.03em;"><span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span></div>'
+          : (kind === 'studyhub-portal'
+            ? '<div style="font-size:9px;font-weight:700;color:' + p.accent + ';">StudyHub · 25:00</div>'
+            : '<div style="font-size:9px;font-weight:800;color:' + p.accent + ';letter-spacing:0.02em;">' + (kind === 'shadow-cloak' ? 'Cloak Ready' : sh.name.split(' ')[0]) + '</div>');
+
+        var tilesHtml = '';
+        if (kind === 'google-search') {
+          tilesHtml = '<div style="display:flex;gap:4px;"><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Search</span><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Lucky</span></div>';
+        } else if (kind === 'studyhub-portal') {
+          tilesHtml = '<div class="uihub-wf-grid"><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span></div>';
+        } else {
+          for (var ti = 0; ti < 4; ti++) {
+            tilesHtml += '<span class="uihub-wf-tile' + (isCircleTiles ? ' circle' : '') + '" style="background:' + (ti === 0 ? p.accent : p.surface) + ';border:1px solid ' + p.border + ';"></span>';
+          }
+          tilesHtml = '<div class="uihub-wf-grid">' + tilesHtml + '</div>';
+        }
+
+        var dockHtml = isDock
+          ? '<div class="uihub-wf-dock" style="background:' + p.surface + ';"><span style="background:' + p.accent + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span></div>'
+          : '';
+
+        return '<div class="uihub-preview" style="background:' + p.bg + ';color:' + p.text + ';">' +
+          '<div class="uihub-wf-topbar" style="background:' + p.bgSec + ';' + barStyle + '">' +
+            '<span class="uihub-wf-dots"><span></span><span></span><span></span></span>' +
+            '<span style="width:44%;height:6px;border-radius:99px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span>' +
+            '<span style="width:10px;height:6px;border-radius:3px;background:' + p.accent + ';opacity:0.8;"></span>' +
+          '</div>' +
+          '<div class="uihub-wf-body">' +
+            railHtml +
+            '<div class="uihub-wf-stage">' +
+              brandLine +
+              clockLine +
+              '<div class="uihub-wf-search" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:' + (kind === 'retro-bar' ? '2px' : '999px') + ';">' +
+                '<span style="width:40%;height:3px;border-radius:2px;background:' + p.muted + ';opacity:0.5;"></span>' +
+                '<span style="width:8px;height:5px;border-radius:99px;background:' + p.accent + ';"></span>' +
+              '</div>' +
+              tilesHtml +
+              dockHtml +
+            '</div>' +
+          '</div>' +
+        '</div>';
+      }
+
+      function renderUiHubInto(gridEl, countEl) {
+        if (!gridEl) return;
+        var list = Array.isArray(CFG.proxyUiShells) ? CFG.proxyUiShells : [];
+        var q = String(uiHubSearchQuery || '').trim().toLowerCase();
+        var filtered = list.filter(function (sh) {
+          var matchCat = activeUiHubCat === 'All' || sh.category === activeUiHubCat;
+          var matchQ = !q || sh.name.toLowerCase().indexOf(q) !== -1 || sh.tagline.toLowerCase().indexOf(q) !== -1 || sh.category.toLowerCase().indexOf(q) !== -1;
+          return matchCat && matchQ;
+        });
+        if (countEl) countEl.textContent = String(filtered.length);
+        gridEl.innerHTML = '';
+        if (!filtered.length) {
+          var empty = document.createElement('div');
+          empty.className = 'sub';
+          empty.style.gridColumn = '1 / -1';
+          empty.textContent = 'No UI shells match "' + uiHubSearchQuery + '"';
+          gridEl.appendChild(empty);
+          return;
+        }
+        var activeId = (customSettings && customSettings.uiShell) || 'vux-amoled';
+        filtered.forEach(function (sh) {
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'uihub-card' + (sh.id === activeId ? ' active' : '');
+          card.setAttribute('data-ui-shell-card', sh.id);
+
+          var previewWrap = document.createElement('div');
+          previewWrap.innerHTML = buildShellWireframeHtml(sh);
+          if (previewWrap.firstChild) card.appendChild(previewWrap.firstChild);
+
+          var head = document.createElement('div');
+          head.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:6px;';
+          var nm = document.createElement('strong');
+          nm.style.cssText = 'font-size:13px;font-weight:700;color:var(--text);';
+          nm.textContent = sh.name;
+          var st = document.createElement('span');
+          st.style.cssText = 'font-family:var(--font-mono);font-size:10px;color:' + (sh.id === activeId ? 'var(--accent)' : 'var(--muted)') + ';font-weight:700;';
+          st.textContent = sh.id === activeId ? 'Active' : 'Apply';
+          head.appendChild(nm);
+          head.appendChild(st);
+
+          var desc = document.createElement('div');
+          desc.className = 'sub';
+          desc.style.cssText = 'line-height:1.4;font-size:11px;';
+          desc.textContent = sh.tagline;
+
+          var meta = document.createElement('div');
+          meta.className = 'uihub-meta';
+          meta.textContent = sh.category + ' · ' + (sh.navMode === 'dock' ? 'Bottom Dock' : sh.navMode === 'top' ? 'Top Bar' : sh.navMode === 'right' ? 'Right Rail' : sh.navMode === 'hidden-min' ? 'Minimal Auto-Hide' : 'Left Rail');
+
+          card.appendChild(head);
+          card.appendChild(desc);
+          card.appendChild(meta);
+          card.addEventListener('click', function () {
+            applyUiShell(sh.id);
+          });
+          gridEl.appendChild(card);
+        });
+      }
+
+      function renderUiHubGalleries() {
+        renderUiHubInto(modalUiHubGrid, null);
+        renderUiHubInto(studioUiHubGrid, studioUiHubCount);
+        syncRandomShellToggleUi();
+      }
+
+      function openUiHubModal() {
+        renderUiHubGalleries();
+        if (uiHubModalEl) uiHubModalEl.classList.add('open');
+      }
+      function closeUiHubModal() {
+        if (uiHubModalEl) uiHubModalEl.classList.remove('open');
+      }
+
+      if (wsUiHubBtn) wsUiHubBtn.addEventListener('click', openUiHubModal);
+      if (uiHubCloseBtn) uiHubCloseBtn.addEventListener('click', closeUiHubModal);
+      if (uiHubModalEl) {
+        uiHubModalEl.addEventListener('click', function (ev) {
+          if (ev.target === uiHubModalEl) closeUiHubModal();
+        });
+      }
+
+      function syncUiHubCategoryPills() {
+        document.querySelectorAll('#modal-uihub-cats .pill-btn, #studio-uihub-cats .pill-btn').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-shcat') === activeUiHubCat);
+        });
+      }
+      document.querySelectorAll('#modal-uihub-cats .pill-btn, #studio-uihub-cats .pill-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeUiHubCat = btn.getAttribute('data-shcat') || 'All';
+          syncUiHubCategoryPills();
+          renderUiHubGalleries();
+        });
+      });
+
+      [modalUiHubSearch, studioUiHubSearch].forEach(function (inp) {
+        if (!inp) return;
+        inp.addEventListener('input', function () {
+          uiHubSearchQuery = inp.value || '';
+          if (modalUiHubSearch && modalUiHubSearch !== inp) modalUiHubSearch.value = uiHubSearchQuery;
+          if (studioUiHubSearch && studioUiHubSearch !== inp) studioUiHubSearch.value = uiHubSearchQuery;
+          renderUiHubGalleries();
+        });
+      });
+
+      function toggleRandomizeShellOnLaunch() {
+        customSettings.randomizeShellOnLaunch = !customSettings.randomizeShellOnLaunch;
+        safeLSSet('vux_random_shell_on_launch', customSettings.randomizeShellOnLaunch ? '1' : '0');
+        applyCustomSettings(customSettings);
+        syncRandomShellToggleUi();
+        showToast('Randomize UI Shell on Launch: ' + (customSettings.randomizeShellOnLaunch ? 'Enabled' : 'Disabled'));
+      }
+      if (randomShellModalBtn) randomShellModalBtn.addEventListener('click', toggleRandomizeShellOnLaunch);
+      if (randomShellStudioBtn) randomShellStudioBtn.addEventListener('click', toggleRandomizeShellOnLaunch);
+
+      // Dock, Corner Pills, Stealth 9-dot App Launcher & Arc Vertical Tab Stack listeners
+      document.querySelectorAll('#vux-shell-dock [data-dock-view]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var v = b.getAttribute('data-dock-view');
+          if (v) switchView(v);
+          syncShellNavStates();
+        });
+      });
+      document.querySelectorAll('#vux-shell-dock [data-dock-action]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var act = b.getAttribute('data-dock-action');
+          if (act === 'uihub') openUiHubModal();
+          else if (act === 'settings') openStudioModal('appearance');
+        });
+      });
+      document.querySelectorAll('#vux-shell-corner-pills [data-corner-view]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var v = b.getAttribute('data-corner-view');
+          if (v) switchView(v);
+          syncShellNavStates();
+        });
+      });
+      var stealthLauncherEl = document.getElementById('vux-stealth-launcher');
+      var cornerAppsBtn = document.getElementById('btn-corner-apps');
+      var stealthCloseBtn = document.getElementById('btn-stealth-close');
+      if (cornerAppsBtn && stealthLauncherEl) {
+        cornerAppsBtn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          stealthLauncherEl.classList.toggle('open');
+        });
+      }
+      if (stealthCloseBtn && stealthLauncherEl) {
+        stealthCloseBtn.addEventListener('click', function () {
+          stealthLauncherEl.classList.remove('open');
+        });
+      }
+      document.addEventListener('click', function (ev) {
+        if (!stealthLauncherEl || !stealthLauncherEl.classList.contains('open')) return;
+        if (!stealthLauncherEl.contains(ev.target) && ev.target !== cornerAppsBtn) {
+          stealthLauncherEl.classList.remove('open');
+        }
+      });
+      document.querySelectorAll('#vux-stealth-launcher [data-stealth-view]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var v = b.getAttribute('data-stealth-view');
+          if (stealthLauncherEl) stealthLauncherEl.classList.remove('open');
+          if (v) switchView(v);
+          syncShellNavStates();
+        });
+      });
+      document.querySelectorAll('#vux-stealth-launcher [data-stealth-action]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var act = b.getAttribute('data-stealth-action');
+          if (stealthLauncherEl) stealthLauncherEl.classList.remove('open');
+          if (act === 'uihub') openUiHubModal();
+          else if (act === 'settings') openStudioModal('appearance');
+        });
+      });
+
+      function postArcTabAction(payload) {
+        var frame = document.getElementById('valbrowse-proxy-frame');
+        if (frame && frame.contentWindow) {
+          try { frame.contentWindow.postMessage(Object.assign({ type: 'vux-tab-action' }, payload), '*'); } catch (_e) {}
+        }
+      }
+      var arcNewTabBtn = document.getElementById('btn-arc-new-tab');
+      if (arcNewTabBtn) {
+        arcNewTabBtn.addEventListener('click', function () {
+          switchView('browser');
+          postArcTabAction({ action: 'newTab' });
+        });
+      }
+      document.querySelectorAll('#vux-arc-pinned-row [data-arc-go]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var url = b.getAttribute('data-arc-go');
+          if (url) openInValBrowse(url);
+        });
+      });
+      function renderArcTabsStack(tabList, activeTabIdVal) {
+        var host = document.getElementById('vux-arc-tabs-list');
+        if (!host) return;
+        host.innerHTML = '';
+        tabList.forEach(function (t) {
+          var row = document.createElement('div');
+          row.className = 'vux-arc-tab-row' + (t.id === activeTabIdVal ? ' active' : '');
+          var lbl = document.createElement('span');
+          lbl.style.cssText = 'flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
+          lbl.textContent = t.title || 'New Tab';
+          var xBtn = document.createElement('button');
+          xBtn.type = 'button';
+          xBtn.className = 'btn';
+          xBtn.style.cssText = 'height:18px;padding:0 5px;font-size:10px;border:none;background:transparent;';
+          xBtn.innerHTML = '&times;';
+          xBtn.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            postArcTabAction({ action: 'close', tabId: t.id });
+          });
+          row.addEventListener('click', function () {
+            switchView('browser');
+            postArcTabAction({ action: 'activate', tabId: t.id });
+          });
+          row.appendChild(lbl);
+          row.appendChild(xBtn);
+          host.appendChild(row);
+        });
+      }
 
       document.querySelectorAll('#animbg-cat-pills .pill-btn').forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -9076,11 +11102,75 @@ export function buildValBrowseBlobHtml(
         });
       }
 
+      function syncAutoSleepToggleUi() {
+        var autoSleepBtn = document.getElementById('btn-toggle-autosleep');
+        if (autoSleepBtn) {
+          var asOn = Boolean(customSettings.autoSleepTabs);
+          autoSleepBtn.classList.toggle('active', asOn);
+          autoSleepBtn.textContent = 'Auto-Sleep Tabs: ' + (asOn ? 'On' : 'Off');
+        }
+      }
+
       var motionToggleBtn = document.getElementById('btn-toggle-motion');
       if (motionToggleBtn) {
         motionToggleBtn.addEventListener('click', function () {
           customSettings.reducedMotion = !customSettings.reducedMotion;
           applyCustomSettings(customSettings);
+        });
+      }
+
+      function applyPerformanceTier(nextTier) {
+        var tier = nextTier === 'ultra-low-end' ? 'ultra-low-end' : (nextTier === 'lite' ? 'lite' : 'normal');
+        safeLSSet('vux_lite_mode_override', tier);
+        customSettings.perfMode = tier;
+        customSettings.ultraLowEnd = tier === 'ultra-low-end';
+        customSettings.liteMode = tier !== 'normal';
+        showLiteNoticePill(false);
+        if (tier === 'ultra-low-end') {
+          customSettings.glassBlur = 0;
+          customSettings.cursorTrail = 'off';
+          customSettings.autoSleepTabs = true;
+          customSettings.reducedMotion = true;
+          customSettings.animatedBgId = 'off';
+          customSettings.dynamicBgId = 'off';
+        } else if (tier === 'lite') {
+          customSettings.glassBlur = 0;
+          customSettings.cursorTrail = 'off';
+          customSettings.autoSleepTabs = true;
+          customSettings.reducedMotion = false;
+          if (typeof ensureLiveMqttStarted === 'function') ensureLiveMqttStarted();
+        } else {
+          customSettings.glassBlur = 14;
+          customSettings.reducedMotion = false;
+          if (customSettings.cursorTrail === 'off') customSettings.cursorTrail = 'glow';
+          if (typeof ensureLiveMqttStarted === 'function') ensureLiveMqttStarted();
+        }
+        dirtyViews.modules = true;
+        dirtyViews.gnmath = true;
+        dirtyViews.seraph = true;
+        dirtyViews.gmshelf = true;
+        dirtyViews.ckv = true;
+        applyCustomSettings(customSettings);
+        flushVisibleCatalogView();
+        showToast(
+          tier === 'ultra-low-end'
+            ? 'Extra Low-End / Potato Mode active — canvas unmounted & zero-effect text cards enabled.'
+            : (tier === 'lite' ? 'Lite Mode enabled for smooth performance.' : 'Normal visual mode restored.')
+        );
+      }
+
+      document.querySelectorAll('#perf-tier-pills .pill-btn').forEach(function (tierBtn) {
+        tierBtn.addEventListener('click', function () {
+          applyPerformanceTier(tierBtn.getAttribute('data-perftier'));
+        });
+      });
+
+      var autoSleepToggleBtn = document.getElementById('btn-toggle-autosleep');
+      if (autoSleepToggleBtn) {
+        autoSleepToggleBtn.addEventListener('click', function () {
+          customSettings.autoSleepTabs = !customSettings.autoSleepTabs;
+          applyCustomSettings(customSettings);
+          showToast(customSettings.autoSleepTabs ? 'Auto-Sleep Inactive Tabs enabled (5m idle).' : 'Auto-Sleep Inactive Tabs disabled.');
         });
       }
 
@@ -9157,7 +11247,7 @@ export function buildValBrowseBlobHtml(
       var resetAllCustomBtn = document.getElementById('btn-reset-all-custom');
       if (resetAllCustomBtn) {
         resetAllCustomBtn.addEventListener('click', function () {
-          applyColorPreset('amoled-black');
+          applyColorPreset('liquid-glass');
           applyRailMode('expanded');
           applyCustomSettings(DEFAULT_CUSTOM_SETTINGS);
           document.title = 'Vux — Isolated Workspace';
@@ -9652,6 +11742,9 @@ export function buildValBrowseBlobHtml(
       }
 
       setInterval(function () {
+        if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat' && !activeCallPeerId) {
+          return;
+        }
         if (presenceChan) {
           try {
             presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
@@ -9687,6 +11780,7 @@ export function buildValBrowseBlobHtml(
       var fpsLastSample = performance.now();
 
       function tickFpsMonitor(now) {
+        if (customSettings && customSettings.ultraLowEnd) return;
         fpsFrames += 1;
         if (now - fpsLastSample >= 950) {
           var fps = Math.round((fpsFrames * 1000) / Math.max(1, now - fpsLastSample));
@@ -9696,9 +11790,11 @@ export function buildValBrowseBlobHtml(
         }
         if (!document.hidden) requestAnimationFrame(tickFpsMonitor);
       }
-      requestAnimationFrame(tickFpsMonitor);
+      if (!(customSettings && customSettings.ultraLowEnd)) {
+        requestAnimationFrame(tickFpsMonitor);
+      }
       document.addEventListener('visibilitychange', function () {
-        if (!document.hidden) {
+        if (!document.hidden && !(customSettings && customSettings.ultraLowEnd)) {
           fpsFrames = 0;
           fpsLastSample = performance.now();
           requestAnimationFrame(tickFpsMonitor);
@@ -10922,10 +13018,22 @@ export function buildValBrowseBlobHtml(
         });
       }
 
+      var chatMqttStarted = false;
+      function ensureLiveMqttStarted() {
+        if (chatMqttStarted) return;
+        chatMqttStarted = true;
+        connectLiveMqtt();
+      }
+
       updateOnlineBadgeCount();
       renderChatProfileControls();
-      renderChatView();
-      setTimeout(connectLiveMqtt, 400);
+      setTimeout(function () {
+        if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat') {
+          setChatSyncStatusLabel('Paused (Potato Mode)');
+          return;
+        }
+        ensureLiveMqttStarted();
+      }, 450);
 
       /* ---------------- PICTURE-IN-PICTURE FLOATING BROWSER WIDGET ---------------- */
       var pipEl = document.getElementById('vux-pip-widget');
@@ -11027,9 +13135,18 @@ export function buildValBrowseBlobHtml(
         add('Pomodoro Study Timer', 'Utility', function () { if (typeof toggleToolsDrawer === 'function') { toggleToolsDrawer(true); if (typeof activateToolTab === 'function') activateToolTab('timer'); } });
         add('Adblocker & Custom Userscripts', 'Proxy', function () { openStudioModal('scripts'); });
         add('Toggle Boss Screen (Fake Google Doc)', 'Stealth', function () { if (typeof toggleBossScreen === 'function') toggleBossScreen(); });
+        add('Proxy UI Hub (15 Interface Shells)', 'Studio', function () { openUiHubModal(); });
         add('Customization Studio Settings', 'Studio', function () { openStudioModal('appearance'); });
         add('Cursive & Calligraphy Fonts', 'Studio', function () { activeFontCat = 'Cursive & Calligraphy'; openStudioModal('fonts'); });
         add('Streak & Achievement Badges', 'Profile', function () { openBadgesModal(); });
+
+        if (Array.isArray(CFG.proxyUiShells) && q) {
+          CFG.proxyUiShells.filter(function (sh) {
+            return sh.name.toLowerCase().indexOf(q) !== -1 || sh.category.toLowerCase().indexOf(q) !== -1 || sh.tagline.toLowerCase().indexOf(q) !== -1;
+          }).slice(0, 5).forEach(function (sh) {
+            add('UI Shell: ' + sh.name, 'UI Hub', function () { applyUiShell(sh.id); });
+          });
+        }
 
         if (q) {
           if (q.indexOf('.') !== -1 || q.indexOf('http') === 0) {
@@ -11102,6 +13219,7 @@ export function buildValBrowseBlobHtml(
 
       function openCmdPalette() {
         if (!cmdBackdrop || !cmdInput) return;
+        ensureAllCachedCatalogsHydrated();
         cmdBackdrop.classList.add('open');
         cmdInput.value = '';
         cmdSelIdx = 0;
@@ -11168,7 +13286,7 @@ export function buildValBrowseBlobHtml(
 
       function tickCursorCanvas() {
         cursorRaf = 0;
-        if (!cursorCtx || !cursorCanvas || document.hidden || customSettings.reducedMotion || (customSettings.cursorTrail || 'glow') === 'off') {
+        if (!cursorCtx || !cursorCanvas || document.hidden || customSettings.reducedMotion || customSettings.liteMode || (customSettings.cursorTrail || 'glow') === 'off') {
           if (cursorCtx && cursorCanvas) cursorCtx.clearRect(0, 0, cursorCanvas.width, cursorCanvas.height);
           cursorPuffs = [];
           cursorRipples = [];
@@ -11215,7 +13333,7 @@ export function buildValBrowseBlobHtml(
       }
 
       window.addEventListener('pointermove', function (e) {
-        if (customSettings.reducedMotion || (customSettings.cursorTrail || 'glow') === 'off') return;
+        if (customSettings.reducedMotion || customSettings.liteMode || (customSettings.cursorTrail || 'glow') === 'off') return;
         var kind = customSettings.cursorTrail || 'glow';
         cursorPuffs.push({
           x: e.clientX,
@@ -11230,7 +13348,7 @@ export function buildValBrowseBlobHtml(
         if (!cursorRaf) cursorRaf = requestAnimationFrame(tickCursorCanvas);
       });
       window.addEventListener('pointerdown', function (e) {
-        if (customSettings.reducedMotion || (customSettings.cursorTrail || 'glow') === 'off') return;
+        if (customSettings.reducedMotion || customSettings.liteMode || (customSettings.cursorTrail || 'glow') === 'off') return;
         cursorRipples.push({ x: e.clientX, y: e.clientY, r: 4, life: 1 });
         if (!cursorRaf) cursorRaf = requestAnimationFrame(tickCursorCanvas);
       });
@@ -11543,6 +13661,7 @@ export function buildValBrowseBlobHtml(
       }
 
       function ejectRetroRom() {
+        retroGameRunning = false;
         if (retroFrameEl) {
           retroFrameEl.style.display = 'none';
           retroFrameEl.removeAttribute('src');
@@ -11551,11 +13670,13 @@ export function buildValBrowseBlobHtml(
         if (retroRomBlobUrl) { try { URL.revokeObjectURL(retroRomBlobUrl); } catch (_e) {} retroRomBlobUrl = ''; }
         if (retroRunnerBlobUrl) { try { URL.revokeObjectURL(retroRunnerBlobUrl); } catch (_e) {} retroRunnerBlobUrl = ''; }
         if (retroStatusEl) retroStatusEl.textContent = 'Ready — drop or upload any ROM file';
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
       }
 
       function launchRetroRom(file) {
         if (!file || !retroFrameEl) return;
         ejectRetroRom();
+        retroGameRunning = true;
         var core = detectRetroCoreFromFilename(file.name);
         retroRomBlobUrl = URL.createObjectURL(file);
         var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#ffffff';
@@ -11576,6 +13697,7 @@ export function buildValBrowseBlobHtml(
         retroFrameEl.src = retroRunnerBlobUrl;
         var mb = (file.size / (1024 * 1024)).toFixed(2);
         if (retroStatusEl) retroStatusEl.textContent = 'Running ' + file.name + ' (' + core.toUpperCase() + ' · ' + mb + ' MB)';
+        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
         if (typeof recordVuxStat === 'function') recordVuxStat('gamesLaunched', 1);
       }
 
@@ -12207,11 +14329,20 @@ export function buildValBrowseBlobHtml(
       if (savedCloak) document.title = savedCloak;
       applyRailMode(railMode);
       applyColorPreset(activePresetId);
-      applyCustomSettings(customSettings);
+      if (customSettings.randomizeShellOnLaunch && Array.isArray(CFG.proxyUiShells) && CFG.proxyUiShells.length > 0) {
+        var rndPool = CFG.proxyUiShells.filter(function (s) { return s.id !== customSettings.uiShell; });
+        var pickShell = (rndPool.length ? rndPool : CFG.proxyUiShells)[Math.floor(Math.random() * (rndPool.length ? rndPool.length : CFG.proxyUiShells.length))];
+        if (pickShell) applyUiShell(pickShell.id, { silent: true });
+      } else if (customSettings.uiShell && customSettings.uiShell !== 'vux-amoled') {
+        applyUiShell(customSettings.uiShell, { silent: true });
+      } else {
+        applyCustomSettings(customSettings);
+        syncShellNavStates();
+      }
+      syncRandomShellToggleUi();
       hydrateWallpaperFromIDB();
-      syncWorkspaceStageLayout();
       hydrateCachedCatalogsFromStorage();
-      rebuildMergedModules();
+      syncWorkspaceStageLayout();
       runLoaderAnimation();
     })();
   </script>

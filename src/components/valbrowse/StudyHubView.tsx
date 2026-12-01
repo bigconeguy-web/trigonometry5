@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { Search, Star, RefreshCw, Play } from 'lucide-react';
 import {
@@ -46,7 +46,8 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
   const [query, setQuery] = useState('');
   const [provider, setProvider] = useState<StudyFilterProvider>('all');
   const [sort, setSort] = useState<StudySortOrder>('featured');
-  const [visibleCount, setVisibleCount] = useState(72);
+  const [visibleCount, setVisibleCount] = useState(48);
+  const sentinelRef = useRef<HTMLDivElement | null>(null);
 
   const favSet = useMemo(() => new Set(favorites), [favorites]);
 
@@ -63,6 +64,21 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
   );
 
   const displayed = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount]);
+
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || visibleCount >= filtered.length || typeof IntersectionObserver !== 'function') return;
+    const obs = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVisibleCount((c) => Math.min(filtered.length, c + 48));
+        }
+      },
+      { rootMargin: '240px' }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [visibleCount, filtered.length]);
 
   return (
     <motion.div
@@ -110,7 +126,7 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
                   type="button"
                   onClick={() => {
                     setProvider(tab.id);
-                    setVisibleCount(72);
+                    setVisibleCount(48);
                   }}
                   className={`h-8 px-3 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                     active
@@ -132,7 +148,7 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
                 value={query}
                 onChange={(e) => {
                   setQuery(e.target.value);
-                  setVisibleCount(72);
+                  setVisibleCount(48);
                 }}
                 placeholder="Search unified games catalog..."
                 className="w-full h-9 pl-9 pr-3 rounded-lg bg-[#0d121c] border border-white/[0.08] text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-indigo-500"
@@ -220,6 +236,7 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
                           src={modItem.cover}
                           alt={modItem.name}
                           loading="lazy"
+                          decoding="async"
                           referrerPolicy="no-referrer"
                           onError={(e) => {
                             e.currentTarget.style.display = 'none';
@@ -272,10 +289,10 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
             </div>
 
             {visibleCount < filtered.length && (
-              <div className="flex justify-center pt-2 pb-6">
+              <div ref={sentinelRef} className="flex justify-center pt-2 pb-6">
                 <button
                   type="button"
-                  onClick={() => setVisibleCount((c) => c + 72)}
+                  onClick={() => setVisibleCount((c) => c + 48)}
                   className="h-9 px-5 rounded-lg bg-[#121826] hover:bg-[#192235] border border-white/[0.08] text-xs font-semibold text-slate-200 cursor-pointer"
                 >
                   Load More ({filtered.length - visibleCount} remaining)

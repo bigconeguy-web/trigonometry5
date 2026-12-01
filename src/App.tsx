@@ -1,59 +1,69 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { AlertTriangle, X } from 'lucide-react';
-import { EULER_STUDY_CATALOG } from './data/studyCatalog';
-import { buildValBrowseBlobHtml } from './utils/valbrowseBlobHtml';
+import React, { Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { ExternalLink } from 'lucide-react';
 import {
-  buildStandaloneBlobWrapperHtml,
-  buildValBrowseOriginUrl,
   isInsideStandaloneBlobFrame,
   isStandaloneControlKeyTrigger,
-  STANDALONE_WINDOW_FEATURES,
-  STANDALONE_WINDOW_NAME,
   triggerPanicRedirect,
 } from './utils/valbrowseConfig';
-import { EulerPathPortal } from './components/EulerPathPortal';
+import {
+  launchStandaloneBlobWindow,
+  shouldAutoLaunchStandaloneBlob,
+} from './utils/blobLauncher';
+
+const EulerPathPortal = React.lazy(() =>
+  import('./components/EulerPathPortal').then((m) => ({ default: m.EulerPathPortal }))
+);
+const VuxWorkspaceFrame = React.lazy(() => import('./components/valbrowse/VuxWorkspaceFrame'));
 
 export default function App() {
   const isInsideBlob = useMemo(() => {
     try {
-      return typeof window !== 'undefined' && isInsideStandaloneBlobFrame(window.location.search, window.name);
+      return (
+        typeof window !== 'undefined' &&
+        isInsideStandaloneBlobFrame(window.location.search, window.name)
+      );
     } catch {
       return false;
     }
   }, []);
 
-  const [popupBlockedToast, setPopupBlockedToast] = useState(false);
-
-  const valbrowseDocHtml = useMemo(() => {
-    if (!isInsideBlob) return '';
-    const origin = typeof window !== 'undefined' ? window.location.origin : '';
-    return buildValBrowseBlobHtml(origin, EULER_STUDY_CATALOG);
+  const shouldAutoLaunch = useMemo(() => {
+    try {
+      return typeof window !== 'undefined' && !isInsideBlob && shouldAutoLaunchStandaloneBlob(window);
+    } catch {
+      return false;
+    }
   }, [isInsideBlob]);
 
+  const [popupBlockedOverlay, setPopupBlockedOverlay] = useState(false);
+  const autoLaunchAttemptedRef = useRef(false);
+
   const handleOpenStandaloneBlob = useCallback(() => {
-    setPopupBlockedToast(false);
-    const targetUrl = buildValBrowseOriginUrl(window.location.href);
-    const html = buildStandaloneBlobWrapperHtml(targetUrl);
-    const blob = new Blob([html], { type: 'text/html' });
-    const url = URL.createObjectURL(blob);
-    const win = window.open(url, STANDALONE_WINDOW_NAME, STANDALONE_WINDOW_FEATURES);
-    if (!win) {
-      setPopupBlockedToast(true);
+    const res = launchStandaloneBlobWindow({
+      currentHref: window.location.href,
+      redirectParentOnOpen: true,
+    });
+    if (res.blocked) {
+      setPopupBlockedOverlay(true);
+    } else {
+      setPopupBlockedOverlay(false);
     }
-    setTimeout(() => {
-      URL.revokeObjectURL(url);
-    }, 10000);
   }, []);
 
-  useEffect(() => {
-    if (!popupBlockedToast) return;
-    const timer = window.setTimeout(() => setPopupBlockedToast(false), 7000);
-    return () => window.clearTimeout(timer);
-  }, [popupBlockedToast]);
+  // Automatically open the standalone :blob popup immediately on startup before paint
+  useLayoutEffect(() => {
+    if (!shouldAutoLaunch || autoLaunchAttemptedRef.current) return;
+    autoLaunchAttemptedRef.current = true;
+    handleOpenStandaloneBlob();
+  }, [shouldAutoLaunch, handleOpenStandaloneBlob]);
 
-  // Press Control on the main math site to open the standalone :blob popup; Escape inside blob triggers panic redirect
+  // Any keypress when popup-blocked (or Control key on ?noblob=1) opens the standalone :blob popup; Escape inside blob triggers panic redirect
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (!isInsideBlob && popupBlockedOverlay && !e.repeat && e.key !== 'Escape') {
+        handleOpenStandaloneBlob();
+        return;
+      }
       if (!isInsideBlob && isStandaloneControlKeyTrigger(e)) {
         handleOpenStandaloneBlob();
         return;
@@ -76,52 +86,58 @@ export default function App() {
       window.removeEventListener('keydown', onKeyDown, true);
       window.removeEventListener('message', onMessage);
     };
-  }, [isInsideBlob, handleOpenStandaloneBlob]);
+  }, [isInsideBlob, popupBlockedOverlay, handleOpenStandaloneBlob]);
 
-  if (isInsideBlob && valbrowseDocHtml) {
+  if (isInsideBlob) {
     return (
-      <div
-        className="fixed inset-0 z-50 bg-[#000000] flex flex-col"
-        role="dialog"
-        aria-modal="true"
-        aria-label="Vux Workspace"
+      <Suspense
+        fallback={
+          <div className="fixed inset-0 z-50 bg-[#000000] text-zinc-200 flex items-center justify-center text-xs font-mono">
+            Starting Vux Workspace...
+          </div>
+        }
       >
-        <iframe
-          data-testid="valbrowse-blob-iframe"
-          srcDoc={valbrowseDocHtml}
-          title="Vux Workspace"
-          allow="autoplay; gamepad; fullscreen; clipboard-read; clipboard-write"
-          className="w-full h-full border-0 bg-[#000000]"
-        />
-      </div>
+        <VuxWorkspaceFrame />
+      </Suspense>
     );
+  }
+
+  if (shouldAutoLaunch && !popupBlockedOverlay) {
+    return <div className="fixed inset-0 bg-[#000000]" aria-hidden="true" />;
   }
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      <EulerPathPortal />
-
-      {/* Popup-Blocked Floating Toast (no inline non-blob fallback) */}
-      {popupBlockedToast && (
-        <div
-          role="status"
-          data-testid="popup-blocked-toast"
-          className="fixed bottom-4 right-4 z-[70] max-w-sm rounded-xl bg-zinc-900 border border-amber-500/40 shadow-2xl px-4 py-3 text-xs text-zinc-100 flex items-start gap-2.5"
-        >
-          <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
-          <div className="flex-1 leading-relaxed">
-            Popup blocked — allow popups for this site in your browser&apos;s address bar, then press{' '}
-            <strong>Control</strong> again.
+      <Suspense
+        fallback={
+          <div className="min-h-screen flex items-center justify-center text-sm text-slate-500">
+            Loading EulerPath...
           </div>
-          <button
-            type="button"
-            onClick={() => setPopupBlockedToast(false)}
-            className="text-zinc-400 hover:text-white cursor-pointer"
-            aria-label="Dismiss popup notice"
-          >
-            <X className="w-4 h-4" />
-          </button>
-        </div>
+        }
+      >
+        <EulerPathPortal />
+      </Suspense>
+
+      {popupBlockedOverlay && (
+        <button
+          type="button"
+          data-testid="click-to-launch-overlay"
+          aria-label="Click Anywhere to Open Standalone :blob"
+          onClick={handleOpenStandaloneBlob}
+          className="fixed inset-0 z-[100] w-screen h-screen bg-[#000000] text-white flex flex-col items-center justify-center p-6 cursor-pointer select-none border-0 outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+        >
+          <span className="max-w-md w-full rounded-xl bg-[#0a0a0a] border border-[#1f1f1f] px-8 py-7 flex flex-col items-center text-center gap-3 shadow-2xl">
+            <span className="w-11 h-11 rounded-lg bg-[#141414] border border-[#262626] flex items-center justify-center text-zinc-100">
+              <ExternalLink className="w-5 h-5" />
+            </span>
+            <span className="text-base font-semibold tracking-tight text-white">
+              Click Anywhere to Open Standalone :blob
+            </span>
+            <span className="text-xs text-zinc-400 leading-relaxed">
+              Your browser paused the automatic popup window. Click anywhere or press any key to open the standalone Classroom-cloaked :blob window.
+            </span>
+          </span>
+        </button>
       )}
     </div>
   );

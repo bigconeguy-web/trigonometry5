@@ -11,7 +11,14 @@ import {
   FONT_LIBRARY_CATALOG,
   LAYOUT_PRESETS,
 } from '../data/studioCatalogs';
+import {
+  PROXY_UI_SHELLS,
+  PROXY_UI_SHELL_CATEGORIES,
+  pickRandomProxyUiShell,
+  resolveProxyUiShellById,
+} from '../data/proxyUiShells';
 import { THEMES_CATALOG } from './themeCatalog';
+import { APPS_CATALOG, APP_CATEGORIES } from '../data/appsCatalog';
 import { buildValBrowseBlobHtml } from './valbrowseBlobHtml';
 import { patchScramjetBundle } from './scramjetPatch.mjs';
 import {
@@ -31,8 +38,11 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.match(html, /<title>Vux — Isolated Workspace<\/title>/);
   assert.ok(html.includes('https://example.org/scramjet-browser.html'));
   assert.ok(html.includes('#000000'));
+  assert.ok(html.includes('liquid-glass'));
+  assert.ok(html.includes('Liquid Glass'));
+  assert.ok(html.includes('Default Liquid Glass'));
   assert.ok(html.includes('amoled-black'));
-  assert.ok(html.includes('Default AMOLED'));
+  assert.ok(html.includes('AMOLED Black'));
   assert.ok(html.includes(DEFAULT_WISP_URL));
   assert.ok(html.includes(PANIC_REDIRECT_URL));
   assert.ok(html.includes(STANDALONE_WINDOW_NAME));
@@ -53,11 +63,30 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('id="custom-cloak-title"'));
   assert.ok(html.includes('id="panic-url-select"'));
 
-  // Customization Studio (200 themes, 100 animated BGs, 100 dynamic color BGs, 280+ fonts w/ Cursive, 25+ layouts)
-  assert.equal(THEMES_CATALOG.length, 200);
+  // Customization Studio (201 themes incl. Liquid Glass, 100 animated BGs, 100 dynamic color BGs, 280+ fonts w/ Cursive, 25+ layouts)
+  assert.equal(THEMES_CATALOG.length, 201);
   for (const preset of THEMES_CATALOG) {
     assert.ok(html.includes(preset.id), `Expected color preset ${preset.id}`);
   }
+  assert.ok(html.includes('backdrop-filter: blur(24px) saturate(180%)'));
+  assert.ok(html.includes('data-theme-preset="liquid-glass"'));
+
+  // Dedicated Apps Hub (31 web apps) + Fixed Game Loading Overlay
+  assert.equal(APPS_CATALOG.length, 31);
+  assert.ok(APP_CATEGORIES.length >= 5);
+  assert.ok(html.includes('data-view="apps"'));
+  assert.ok(html.includes('id="view-apps"'));
+  assert.ok(html.includes('id="apps-cat-pills"'));
+  assert.ok(html.includes('id="apps-search"'));
+  assert.ok(html.includes('id="apps-grid"'));
+  assert.ok(html.includes('renderAppsGrid'));
+  assert.ok(html.includes('launchWebApp'));
+  assert.ok(html.includes('id="module-ov-mode"'));
+  assert.ok(html.includes('isValidGameHtml'));
+  assert.ok(html.includes('decodeHtmlEntitiesIfNeeded'));
+  assert.ok(html.includes('normalizeBaseHref'));
+  assert.ok(!html.includes('id="module-ov-frame" allow="autoplay; fullscreen; gamepad" sandbox='));
+  assert.ok(!html.includes('id="retro-player-frame"\n                title="Retro Console Emulator"\n                sandbox='));
   assert.ok(ANIMATED_BG_PRESETS.length >= 100);
   assert.ok(DYNAMIC_COLOR_BG_PRESETS.length >= 100);
   assert.ok(FONT_LIBRARY_CATALOG.length >= 280);
@@ -262,6 +291,92 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('toggleBossScreen'));
   assert.ok(html.includes('AP Biology Unit 4 Study Guide'));
 
+  // Performance Optimization: Low-End/Lite Mode Detection, Auto-Pause Canvas, Lazy Provider Caching, 48-card Pagination, Single Font, Auto-Sleep Tabs
+  assert.ok(html.includes('id="vux-lite-pill"'));
+  assert.ok(html.includes('Lite Mode Auto-Enabled for Smooth Performance (Change in Settings)'));
+  assert.ok(html.includes('id="btn-toggle-lite-mode"'));
+  assert.ok(html.includes('id="btn-toggle-autosleep"'));
+  assert.ok(html.includes('vux_lite_mode_override'));
+  assert.ok(html.includes('detectLowEndDeviceSignals'));
+  assert.ok(html.includes('runStartupFpsBenchmark'));
+  assert.ok(html.includes('data-lite-mode="1"'));
+  assert.ok(html.includes('data-bg-busy="1"'));
+  assert.ok(html.includes('isBackgroundCanvasBusy'));
+  assert.ok(html.includes('vux-proxy-tab-state'));
+  assert.ok(html.includes('ensureProviderCatalogReady'));
+  assert.ok(html.includes('vux_catalog_counts_v1'));
+  assert.ok(html.includes('safeSSGet'));
+  assert.ok(html.includes('game-scroll-sentinel'));
+  assert.ok(html.includes('var batchSize = 48;'));
+  assert.ok(html.includes('vux-active-google-font'));
+  assert.ok(!html.includes('fontCardObserver'), 'Must only load active Google Font on demand');
+
+  // Extra Low-End / Potato Mode
+  assert.ok(html.includes('.ultra-low-end *'));
+  assert.ok(html.includes('id="perf-tier-pills"'));
+  assert.ok(html.includes('id="btn-perf-normal"'));
+  assert.ok(html.includes('id="btn-ultra-low-end"'));
+  assert.ok(html.includes('Extra Low-End (Potato)'));
+  assert.ok(html.includes('unmountBgCanvas'));
+  assert.ok(html.includes('ensureBgCanvasMounted'));
+  assert.ok(html.includes('ensureLiveMqttStarted'));
+  assert.ok(html.includes('Paused (Potato Mode)'));
+  assert.ok(html.includes('card-text-head'));
+  assert.ok(html.includes('applyPerformanceTier'));
+  assert.ok(html.includes('.ultra-low-end .pill-btn:not(.active)'));
+  assert.ok(html.includes('.ultra-low-end .pill-btn.active'));
+
+  // Proxy UI Hub (15 Complete Proxy Interface & Shell Presets)
+  assert.equal(PROXY_UI_SHELLS.length, 15);
+  assert.ok(PROXY_UI_SHELL_CATEGORIES.length >= 4);
+  const expectedShellIds = [
+    'vux-amoled',
+    'emerald-minimalist',
+    'interstellar-cosmic',
+    'nebula-glass-dock',
+    'doge-browser-first',
+    'lucide-sleek-split',
+    'fern-nature-glass',
+    'pyrus-neon-cyber',
+    'rammerhead-classic',
+    'utopia-futuristic',
+    'shuttle-space',
+    'shadow-stealth',
+    'arc-vertical',
+    'studyhub-academic',
+    'google-stealth',
+  ];
+  for (const shellId of expectedShellIds) {
+    assert.ok(
+      PROXY_UI_SHELLS.some((s) => s.id === shellId),
+      `Expected PROXY_UI_SHELLS entry for ${shellId}`
+    );
+    assert.equal(resolveProxyUiShellById(shellId).id, shellId);
+    assert.ok(html.includes(shellId), `Expected outer :blob HTML to embed shell ID ${shellId}`);
+  }
+  assert.equal(resolveProxyUiShellById('nonexistent-shell').id, 'vux-amoled');
+  assert.ok(expectedShellIds.includes(pickRandomProxyUiShell('vux-amoled').id));
+  assert.ok(html.includes('id="btn-ws-ui-hub"'));
+  assert.ok(html.includes('id="btn-ws-cloak-instant"'));
+  assert.ok(html.includes('id="vux-ui-hub-modal"'));
+  assert.ok(html.includes('id="modal-uihub-grid"'));
+  assert.ok(html.includes('id="btn-toggle-random-shell"'));
+  assert.ok(html.includes('data-stab="uihub"'));
+  assert.ok(html.includes('id="spane-uihub"'));
+  assert.ok(html.includes('id="studio-uihub-grid"'));
+  assert.ok(html.includes('id="btn-studio-random-shell"'));
+  assert.ok(html.includes('id="vux-shell-dock"'));
+  assert.ok(html.includes('id="vux-shell-corner-pills"'));
+  assert.ok(html.includes('id="vux-stealth-launcher"'));
+  assert.ok(html.includes('id="vux-arc-workspace-panel"'));
+  assert.ok(html.includes('id="vux-arc-tabs-list"'));
+  assert.ok(html.includes('applyUiShell'));
+  assert.ok(html.includes('vux_ui_shell_id'));
+  assert.ok(html.includes('vux_random_shell_on_launch'));
+  assert.ok(html.includes('vux-open-ui-hub'));
+  assert.ok(html.includes('vux-cloak-instant'));
+  assert.ok(html.includes('vux-tabs-snapshot'));
+
   for (const mod of EULER_STUDY_CATALOG.slice(0, 15)) {
     assert.ok(html.includes(mod.slug), `Expected built-in module slug ${mod.slug}`);
   }
@@ -309,6 +424,12 @@ test('index.html loads clean EulerPath math site without auto-launching :blob or
   assert.ok(!appSrc.includes('Open in Current Window Instead'), 'Must not provide inline non-blob fallback');
   assert.ok(!appSrc.includes('Return to Math'), 'Main math site must not render inline non-blob workspace header');
   assert.ok(!appSrc.includes('Ctrl+E'), 'Control key alone replaces Ctrl+E');
+  assert.ok(appSrc.includes('React.lazy'), 'Heavy workspace views must be code-split via React.lazy');
+  assert.ok(appSrc.includes('Suspense'), 'Lazy views must be wrapped in Suspense');
+  assert.ok(appSrc.includes('launchStandaloneBlobWindow'), 'App must auto-launch standalone :blob via isolated blobLauncher');
+  assert.ok(appSrc.includes('shouldAutoLaunchStandaloneBlob'));
+  assert.ok(appSrc.includes('Click Anywhere to Open Standalone :blob'), 'App must render popup-blocked click-anywhere standalone launch screen');
+  assert.ok(!appSrc.includes('bg-[#000000]/96'), 'Popup fallback overlay must use solid opaque #000000 backdrop');
 });
 
 test('public/scramjet-browser.html inline script parses cleanly with Vux theme, translucent FX homepage, workspaces, bookmarks, PiP, Libcurl transport, and panic handler', () => {
@@ -384,6 +505,31 @@ test('public/scramjet-browser.html inline script parses cleanly with Vux theme, 
   assert.ok(html.includes('injectUserscriptsIntoTab'));
   assert.ok(html.includes('vux-proxy-extensions'));
   assert.ok(html.includes('vux-boss-toggle'));
+  assert.ok(html.includes('data-lite-mode="1"'));
+  assert.ok(html.includes('id="btn-autosleep-toggle"'));
+  assert.ok(html.includes('suspendIdleTabs'));
+  assert.ok(html.includes('vux-proxy-tab-state'));
+  assert.ok(html.includes('vux-scram-active-font'));
+  assert.ok(html.includes('id="btn-ui-hub-toolbar"'));
+  assert.ok(html.includes('id="doge-bookmark-bar"'));
+  assert.ok(html.includes('id="pyrus-telemetry-strip"'));
+  assert.ok(html.includes('id="google-stealth-brand"'));
+  assert.ok(html.includes('id="btn-google-search"'));
+  assert.ok(html.includes('id="btn-google-lucky"'));
+  assert.ok(html.includes('id="studyhub-home-widgets"'));
+  assert.ok(html.includes('id="sh-pomo-time"'));
+  assert.ok(html.includes('id="sh-notes-input"'));
+  assert.ok(html.includes('id="btn-shadow-cloak-hero"'));
+  assert.ok(html.includes('id="btn-shadow-boss-hero"'));
+  assert.ok(html.includes('id="btn-shadow-uihub-hero"'));
+  assert.ok(html.includes('vux-tabs-snapshot'));
+  assert.ok(html.includes('vux-tab-action'));
+  assert.ok(html.includes('vux_ui_shell_id'));
+  assert.ok(html.includes('.ultra-low-end *'));
+  assert.ok(html.includes('.ultra-low-end .sj-tab.active'));
+  assert.ok(html.includes('cfg.ultraLowEnd'));
+  assert.ok(html.includes('data-theme-preset="liquid-glass"'));
+  assert.ok(html.includes('connections: [64, 48, 12]'));
   assert.ok(!html.includes('Use Local /wisp/'), 'Must strictly use Mercury Wisp without local /wisp/ fallback');
 });
 
@@ -405,6 +551,9 @@ test('public/sw.js bridges Scramjet traffic via BareMux with transport switching
   assert.ok(swSrc.includes('content-security-policy'));
   assert.ok(swSrc.includes('http2-settings'));
   assert.ok(swSrc.includes('tiktok.com'));
+  assert.ok(swSrc.includes('.ttwstatic.com'));
+  assert.ok(swSrc.includes('permissions-policy'));
+  assert.ok(swSrc.includes('isNullBodyStatus'));
   assert.ok(swSrc.includes('sec-ch-ua'));
   assert.ok(!swSrc.includes('await scramjet.initEpoxy();\n            epoxyOk = true;'));
   assert.doesNotThrow(() => new vm.Script(swSrc, { filename: 'public-sw.js' }));
