@@ -27,6 +27,10 @@ import {
 import {
   ARCHIVE_FEATURE_FILMS_URL,
   CINEMA_TRENDING_CATALOG,
+  QUICK_WATCH_IN_PAGE_CATALOG,
+  STREAMING_CHANNEL_GUIDE,
+  STREAMING_HUB_CATEGORIES,
+  STREAMING_HUB_PLATFORMS,
   TVMAZE_SEARCH_URL,
   TVMAZE_SHOWS_URL,
   buildArchiveMovieFallbackList,
@@ -150,6 +154,10 @@ export function buildValBrowseBlobHtml(
     cinemaFallbackShows: buildTvFallbackCatalog(),
     cinemaFallbackMovies: buildArchiveMovieFallbackList(),
     cinemaTrendingCatalog: CINEMA_TRENDING_CATALOG,
+    streamingHubPlatforms: STREAMING_HUB_PLATFORMS,
+    streamingHubCategories: STREAMING_HUB_CATEGORIES,
+    streamingChannelGuide: STREAMING_CHANNEL_GUIDE,
+    quickWatchCatalog: QUICK_WATCH_IN_PAGE_CATALOG,
     userStatuses: USER_STATUS_OPTIONS,
     avatarBorders: AVATAR_BORDER_STYLES,
     avatarPresets: AVATAR_PRESETS,
@@ -3394,6 +3402,122 @@ export function buildValBrowseBlobHtml(
       border-color: var(--accent);
       transform: translateY(-2px);
     }
+    .cinema-hub-platforms {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 820px) {
+      .cinema-hub-platforms {
+        grid-template-columns: 1fr;
+      }
+    }
+    .cinema-platform-card {
+      position: relative;
+      padding: 18px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 12px 32px rgba(0, 0, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .cinema-platform-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cinema-platform-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .cinema-platform-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16px;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .cinema-drm-tip {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cinema-channels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .cinema-channel-card {
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.16s var(--ease), transform 0.16s var(--ease), background 0.16s var(--ease);
+    }
+    .cinema-channel-card:hover {
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+    .cinema-quick-watch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 12px;
+    }
+    .cinema-quick-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      padding: 0;
+      transition: border-color 0.16s var(--ease), transform 0.16s var(--ease);
+    }
+    .cinema-quick-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .cinema-quick-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+    .cinema-quick-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
     /* ---------------- PROXY UI HUB (${PROXY_UI_SHELLS.length} SHELLS) & SCALED LIVE PREVIEWS ---------------- */
     .uihub-grid {
@@ -4627,29 +4751,125 @@ export function buildValBrowseBlobHtml(
         </div>
       </section>
 
-      <!-- 4. Native Vux Cinema (Movies & TV Player · VidSrc / Embed.su / AutoEmbed / Trailers) -->
-      <section class="view-panel" id="view-movies" aria-label="Vux Cinema Movies and TV">
+      <!-- 4. Vux Cinema (Pluto TV & Tubi Streaming Hub + Ad-Free Quick Watch) -->
+      <section class="view-panel" id="view-movies" aria-label="Vux Cinema Pluto TV and Tubi Streaming Hub">
         <div class="view-scroll">
           <div class="container">
             <div class="section-head">
               <div>
-                <div class="eyebrow">Vux Cinema · Native Multi-Server Player · Episode Guides · Ad Shield</div>
+                <div class="eyebrow">Vux Cinema · Pluto TV &amp; Tubi Streaming Hub · Ad-Free Quick Watch</div>
                 <h1 class="h1">Vux Cinema</h1>
               </div>
               <div class="pill-row">
-                <span class="sub" id="movies-status">Ready to stream trending movies &amp; series...</span>
+                <span class="sub" id="movies-status">Pluto TV, Tubi &amp; Ad-Free Quick Watch ready</span>
                 <button type="button" class="btn" id="btn-movies-tmdb-shortcut" style="height:28px;font-size:11px;">TMDB Key</button>
               </div>
+            </div>
+
+            <!-- Pluto TV & Tubi Platform Launcher -->
+            <div class="cinema-hub-platforms" id="cinema-streaming-hub">
+              <div class="cinema-platform-card" data-platform-card="pluto">
+                <div class="cinema-platform-head">
+                  <div class="cinema-platform-brand">
+                    <div class="cinema-platform-logo" style="background:linear-gradient(135deg,#fff200,#f59e0b);color:#09090b;" aria-hidden="true">P</div>
+                    <div>
+                      <strong style="font-size:16px;font-family:var(--font-display);display:block;">Pluto TV</strong>
+                      <span class="sub">pluto.tv · 250+ Free Live Channels &amp; Movies</span>
+                    </div>
+                  </div>
+                  <span class="eyebrow" style="color:#fde047;">Free Live TV</span>
+                </div>
+                <p class="sub" style="line-height:1.5;">
+                  Drop in for 24/7 live broadcast channels, anime marathons, action cinema, sci-fi, and retro cartoons with zero sign-up.
+                </p>
+                <div class="pill-row">
+                  <button type="button" class="btn btn-primary" id="btn-pluto-proxy" data-hub-proxy="https://pluto.tv">Open in Proxy Tab</button>
+                  <button type="button" class="btn" id="btn-pluto-blob" data-hub-blob="https://pluto.tv">Open in :blob Window</button>
+                </div>
+              </div>
+
+              <div class="cinema-platform-card" data-platform-card="tubi">
+                <div class="cinema-platform-head">
+                  <div class="cinema-platform-brand">
+                    <div class="cinema-platform-logo" style="background:linear-gradient(135deg,#ff4d4d,#a855f7);color:#ffffff;" aria-hidden="true">T</div>
+                    <div>
+                      <strong style="font-size:16px;font-family:var(--font-display);display:block;">Tubi</strong>
+                      <span class="sub">tubitv.com · Free HD Movies, Anime &amp; Live TV</span>
+                    </div>
+                  </div>
+                  <span class="eyebrow" style="color:#fb7185;">Free On-Demand</span>
+                </div>
+                <p class="sub" style="line-height:1.5;">
+                  Stream thousands of licensed HD action hits, anime series, comedies, sci-fi features, and retro cartoons legally with zero pop-up ads.
+                </p>
+                <div class="pill-row">
+                  <button type="button" class="btn btn-primary" id="btn-tubi-proxy" data-hub-proxy="https://tubitv.com">Open in Proxy Tab</button>
+                  <button type="button" class="btn" id="btn-tubi-blob" data-hub-blob="https://tubitv.com">Open in :blob Window</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Helpful DRM / X-Frame-Options Tip Banner -->
+            <div class="cinema-drm-tip" id="cinema-drm-tip" role="note" aria-label="Streaming Compatibility Tip">
+              <div style="min-width:0;flex:1;">
+                <strong style="font-size:12px;display:block;color:var(--text);">Why Pluto TV &amp; Tubi open in a Proxy Tab or :blob Window</strong>
+                <span class="sub" style="line-height:1.45;display:block;margin-top:2px;">
+                  Pluto TV and Tubi protect streams with Widevine DRM and <code style="color:var(--text);">X-Frame-Options</code> headers that block standard iframes. Use Proxy Tab (Scramjet + Wisp) or :blob Window below, or watch ad-free Quick Watch films directly in-page.
+                </span>
+              </div>
+              <button type="button" class="btn" id="btn-cinema-drm-help" style="height:30px;font-size:11px;white-space:nowrap;">Iframe Blocked Help</button>
+            </div>
+
+            <!-- Channel Guide & Category Shortcuts -->
+            <div style="display:flex;flex-direction:column;gap:12px;" id="cinema-channel-guide">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <div class="eyebrow">Pluto TV &amp; Tubi Channel Guide</div>
+                  <strong style="font-size:16px;font-family:var(--font-display);">Quick Category Shortcuts</strong>
+                </div>
+                <div class="pill-row" id="cinema-hub-platform-filter" role="tablist" aria-label="Filter streaming platforms">
+                  <button type="button" class="pill-btn active" data-hub-platform="all">All Platforms</button>
+                  <button type="button" class="pill-btn" data-hub-platform="pluto">Pluto TV</button>
+                  <button type="button" class="pill-btn" data-hub-platform="tubi">Tubi</button>
+                </div>
+              </div>
+
+              <div class="pill-row" id="cinema-hub-categories" role="tablist" aria-label="Streaming categories">
+                <button type="button" class="pill-btn active" data-hub-cat="all">All Categories</button>
+                <button type="button" class="pill-btn" data-hub-cat="live-tv">Live TV</button>
+                <button type="button" class="pill-btn" data-hub-cat="action">Action Movies</button>
+                <button type="button" class="pill-btn" data-hub-cat="anime">Anime</button>
+                <button type="button" class="pill-btn" data-hub-cat="comedy">Comedy</button>
+                <button type="button" class="pill-btn" data-hub-cat="sci-fi">Sci-Fi</button>
+                <button type="button" class="pill-btn" data-hub-cat="retro-cartoons">Retro Cartoons</button>
+              </div>
+
+              <div class="cinema-channels-grid" id="cinema-channels-grid"></div>
+            </div>
+
+            <!-- Quick Watch (In-Page) Row -->
+            <div style="display:flex;flex-direction:column;gap:10px;" id="cinema-quick-watch-wrap">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+                <div>
+                  <div class="eyebrow">Instant In-Page Playback · Zero Pop-Up Ads</div>
+                  <strong style="font-size:16px;font-family:var(--font-display);">Quick Watch (In-Page)</strong>
+                </div>
+                <div class="pill-row">
+                  <span class="sub">Internet Archive &amp; YouTube Free Movies</span>
+                  <button type="button" class="btn" id="btn-yt-free-movies-proxy" style="height:28px;font-size:11px;">Browse YouTube Free Movies</button>
+                </div>
+              </div>
+              <div class="cinema-quick-watch-grid" id="cinema-quick-watch-grid"></div>
             </div>
 
             <div class="cinema-hero-banner" id="cinema-hero-banner">
               <div class="cinema-hero-overlay"></div>
               <div class="cinema-hero-content">
-                <span class="eyebrow" id="cinema-hero-eyebrow">FEATURED TRENDING</span>
+                <span class="eyebrow" id="cinema-hero-eyebrow">FEATURED DISCOVERY</span>
                 <h2 id="cinema-hero-title" style="font-family:var(--font-display);font-size:26px;font-weight:900;color:#ffffff;margin:0;">Interstellar</h2>
                 <p id="cinema-hero-summary" class="sub" style="color:#e2e8f0;line-height:1.5;max-width:520px;">A team of explorers travels through a newly discovered wormhole in space to secure humanity&apos;s survival.</p>
                 <div class="pill-row" style="margin-top:4px;">
-                  <button type="button" class="btn btn-primary" id="cinema-hero-play">Watch Now</button>
+                  <button type="button" class="btn btn-primary" id="cinema-hero-play">Watch Trailer / Find Stream</button>
                   <button type="button" class="btn" id="cinema-hero-next">Next Featured</button>
                 </div>
               </div>
@@ -4865,7 +5085,7 @@ export function buildValBrowseBlobHtml(
     </div>
   </div>
 
-  <!-- Embedded Theater View Overlay -->
+  <!-- Embedded Theater View Overlay (Ad-Free In-Page + Pluto/Tubi Proxy Launcher) -->
   <div class="overlay" id="movie-overlay" aria-label="Embedded Theater View">
     <div class="overlay-bar">
       <div style="display:flex;align-items:center;gap:10px;min-width:0;">
@@ -4876,31 +5096,29 @@ export function buildValBrowseBlobHtml(
         <button type="button" class="btn" id="movie-ov-pip">PiP Window</button>
         <button type="button" class="btn" id="movie-ov-theater">Theater Mode</button>
         <button type="button" class="btn" id="movie-ov-fs">Fullscreen</button>
-        <button type="button" class="btn" id="movie-ov-proxy">Open in Vux</button>
+        <button type="button" class="btn" id="movie-ov-proxy">Open in Proxy Tab</button>
         <button type="button" class="btn btn-primary" id="movie-ov-close">Close</button>
       </div>
     </div>
     <div class="theater-body">
       <div class="theater-inner">
         <div class="theater-source-bar" id="cinema-source-bar">
-          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Cinema Server Switcher">
-            <span class="eyebrow" style="margin-right:4px;">Servers</span>
-            <button type="button" class="pill-btn active" data-player-source="server1" id="src-btn-server1">Server 1 (Embed.su)</button>
-            <button type="button" class="pill-btn" data-player-source="server2" id="src-btn-server2">Server 2 (VidSrc.cc)</button>
-            <button type="button" class="pill-btn" data-player-source="server3" id="src-btn-server3">Server 3 (VidSrc.in)</button>
-            <button type="button" class="pill-btn" data-player-source="server4" id="src-btn-server4">Server 4 (SuperEmbed)</button>
-            <button type="button" class="pill-btn" data-player-source="server5" id="src-btn-server5">Server 5 (Official Trailer)</button>
-            <button type="button" class="pill-btn" data-player-source="custom" id="src-btn-custom">Custom URL</button>
+          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Cinema Playback Sources">
+            <span class="eyebrow" style="margin-right:4px;">Playback</span>
+            <button type="button" class="pill-btn active" data-player-source="inpage" id="src-btn-inpage">Quick Watch (In-Page)</button>
+            <button type="button" class="pill-btn" data-player-source="trailer" id="src-btn-trailer">Official Trailer</button>
+            <button type="button" class="pill-btn" id="btn-ov-pluto-proxy">Find on Pluto TV</button>
+            <button type="button" class="pill-btn" id="btn-ov-tubi-proxy">Find on Tubi</button>
+            <button type="button" class="pill-btn" id="btn-ov-blob-window">Open in :blob</button>
           </div>
           <div class="pill-row">
-            <button type="button" class="pill-btn" id="cinema-ad-shield-btn" title="Optional strict sandbox mode (Off by default so SuperEmbed, Embed.su &amp; VidSrc play cleanly)">Strict Sandbox Shield: Off</button>
             <a
               id="cinema-open-new-tab"
               class="btn"
-              href="https://embed.su"
+              href="https://tubitv.com"
               target="_blank"
               rel="noopener noreferrer"
-              title="Open current player directly in a new tab"
+              title="Open current stream directly in a new browser tab"
             >Open in New Tab</a>
           </div>
         </div>
@@ -4914,36 +5132,25 @@ export function buildValBrowseBlobHtml(
             referrerpolicy="origin"
           ></iframe>
           <div class="theater-fallback" id="cinema-player-fallback">
-            <span class="eyebrow">Vux Cinema Player</span>
-            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">Select a server or load a stream</strong>
-            <p class="sub" id="cinema-fallback-msg" style="max-width:520px;line-height:1.5;">
-              Switch between Server 1 (Embed.su), Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer), or toggle Strict Sandbox Shield above.
+            <span class="eyebrow">Iframe Blocked / DRM Guidance</span>
+            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">Pluto TV &amp; Tubi require a Proxy Tab or :blob Window</strong>
+            <p class="sub" id="cinema-fallback-msg" style="max-width:540px;line-height:1.55;">
+              Services like Pluto TV and Tubi use DRM and X-Frame-Options headers that block standard iframes. Launch in a Vux Proxy Browser tab (Scramjet + Wisp) or a standalone :blob window to watch cleanly without blocks.
             </p>
-            <div class="pill-row" style="justify-content:center;">
-              <button type="button" class="btn btn-primary" id="cinema-fallback-retry">Reload Embed</button>
+            <div class="pill-row" style="justify-content:center;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="cinema-fallback-proxy">Open in Proxy Tab</button>
+              <button type="button" class="btn" id="cinema-fallback-blob">Open in :blob Window</button>
+              <button type="button" class="btn" id="cinema-fallback-retry">Reload In-Page</button>
               <a
                 id="cinema-fallback-new-tab"
                 class="btn"
-                href="https://embed.su"
+                href="https://tubitv.com"
                 target="_blank"
                 rel="noopener noreferrer"
               >Open in New Tab</a>
-              <button type="button" class="btn" id="cinema-fallback-proxy">Search in Vux Browser</button>
             </div>
           </div>
         </div>
-
-        <form class="panel-box" id="cinema-embed-form" style="padding:12px 14px;gap:8px;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-            <span class="eyebrow">Custom Stream / Template URL</span>
-            <span class="sub" id="cinema-embed-hint">Supports Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed, YouTube embeds, or {id}/{season}/{episode} templates</span>
-          </div>
-          <div class="pill-row" style="width:100%;">
-            <input type="text" class="input" id="cinema-embed-input" placeholder="https://embed.su/embed/movie/... or custom embed URL..." style="flex:1;min-width:220px;" />
-            <button type="submit" class="btn btn-primary">Load Embed</button>
-            <button type="button" class="btn" id="cinema-embed-auto">Server 1</button>
-          </div>
-        </form>
 
         <div class="panel-box" id="cinema-episodes-panel" style="display:none;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
@@ -5883,6 +6090,39 @@ export function buildValBrowseBlobHtml(
           showToast('Popup blocked — click the popup icon in Chrome\\u2019s address bar to allow popups, then try again.');
         }
         setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+      }
+
+      function openUrlInStandaloneBlob(targetUrl, label) {
+        var cleanTarget = String(targetUrl || '').trim();
+        if (!cleanTarget || !/^https?:/i.test(cleanTarget)) return;
+        var proxiedBrowserUrl = CFG.origin + '/scramjet-browser.html?q=' + encodeURIComponent(cleanTarget);
+        var safeTitle = String(label || 'Home - Classroom').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        var wrapperHtml = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" />' +
+          '<meta name="viewport" content="width=device-width,initial-scale=1.0" />' +
+          '<title>Home - Classroom</title>' +
+          '<link rel="icon" type="image/png" href="' + CFG.classroomFavicon + '" />' +
+          '<style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000000;}' +
+          'iframe{width:100vw;height:100vh;border:none;display:block;}</style></head>' +
+          '<body><iframe name="VALemStandaloneFrame" src="' + proxiedBrowserUrl.replace(/"/g, '&quot;') + '" title="' + safeTitle + '" ' +
+          'allow="autoplay; gamepad; fullscreen; encrypted-media; picture-in-picture; clipboard-read; clipboard-write"></iframe>' +
+          '<script>(function(){var p=' + JSON.stringify(CFG.panicUrl) + ';' +
+          'function go(){try{if(document.documentElement)document.documentElement.style.display="none";}catch(_e){}' +
+          'try{if(window.top&&window.top.opener&&typeof window.top.close==="function")window.top.close();}catch(_e){}' +
+          'try{(window.top||window).location.replace(p);}catch(_e){}}' +
+          'window.addEventListener("keydown",function(e){if(e&&e.key==="Escape"){e.preventDefault();go();}},true);' +
+          'window.addEventListener("message",function(ev){if(ev&&ev.data&&ev.data.type==="valbrowse-panic")go();});' +
+          '})();<\\/script></body></html>';
+
+        var blob = new Blob([wrapperHtml], { type: 'text/html' });
+        var blobUrl = URL.createObjectURL(blob);
+        var win = window.open(blobUrl, 'VuxStreamStandalone', CFG.standaloneWindowFeatures);
+        setTimeout(function () { try { URL.revokeObjectURL(blobUrl); } catch (_e) {} }, 10000);
+        if (!win) {
+          showToast('Popup blocked for :blob window — opening inside Vux Proxy Browser tab instead.');
+          openInValBrowse(cleanTarget);
+        } else {
+          showToast('Opened ' + (label || 'stream') + ' in standalone :blob window (Esc to panic).');
+        }
       }
 
       /* ---------------- PANIC REDIRECT (ESC -> CLOSE / GOOGLE CLASSROOM) ---------------- */
@@ -7668,12 +7908,16 @@ export function buildValBrowseBlobHtml(
         openInValBrowse('https://cdn.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html');
       });
 
-      /* ---------------- NATIVE VUX CINEMA (TRENDING + TVMAZE + TMDB + 3-SERVER PLAYER + AD SHIELD) ---------------- */
+      /* ---------------- VUX CINEMA (PLUTO TV & TUBI HUB + AD-FREE QUICK WATCH) ---------------- */
       var movieGenre = 'all';
+      var hubCategoryFilter = 'all';
+      var hubPlatformFilter = 'all';
       var activeMovieObj = null;
       var activeMovieEpisodes = [];
       var activeSelectedEpisode = null;
       var trendingCatalogCache = Array.isArray(CFG.cinemaTrendingCatalog) ? CFG.cinemaTrendingCatalog.slice() : [];
+      var quickWatchCatalogCache = Array.isArray(CFG.quickWatchCatalog) ? CFG.quickWatchCatalog.slice() : [];
+      var streamingChannelGuideCache = Array.isArray(CFG.streamingChannelGuide) ? CFG.streamingChannelGuide.slice() : [];
       var tvMazeShowsCache = (Array.isArray(CFG.cinemaFallbackShows) ? CFG.cinemaFallbackShows.slice() : []).map(function (s) {
         if (s && Array.isArray(s.categoryTags) && s.categoryTags.indexOf('series') === -1) s.categoryTags.push('series');
         return s;
@@ -7682,7 +7926,6 @@ export function buildValBrowseBlobHtml(
       var cinemaSearchResults = null;
       var cinemaLiveFetched = false;
       var cinemaHeroIdx = 0;
-      var cinemaAdShieldOn = safeLSGet('vux_cinema_strict_sandbox') === '1';
 
       function stripHtmlClient(raw) {
         return String(raw || '')
@@ -7734,7 +7977,7 @@ export function buildValBrowseBlobHtml(
           networkOrStudio: net,
           cast: [],
           embedUrl: '',
-          watchPageUrl: (show.officialSite && String(show.officialSite).trim()) || ('https://www.tvmaze.com/shows/' + show.id),
+          watchPageUrl: 'https://tubitv.com/search/' + encodeURIComponent(String(show.name).trim()),
           isFullMovie: false,
           imdbId: show.externals && show.externals.imdb ? String(show.externals.imdb).trim() : null
         };
@@ -7746,52 +7989,143 @@ export function buildValBrowseBlobHtml(
         var rating = typeof m.vote_average === 'number' && m.vote_average > 0 ? Number(m.vote_average.toFixed(1)) : null;
         var mType = mediaTypeHint || (m.media_type === 'tv' || m.first_air_date ? 'tv' : 'movie');
         var baseTags = ['all', 'trending', mType === 'tv' ? 'series' : 'movies'];
+        var titleStr = String(m.title || m.name).trim();
         return {
           id: 'tmdb:' + m.id,
           externalId: String(m.id),
           source: 'tmdb',
           mediaType: mType,
-          title: String(m.title || m.name).trim(),
+          title: titleStr,
           year: rel ? rel.slice(0, 4) : '',
           rating: rating,
           genres: [mType === 'tv' ? 'Series' : 'Movie'],
           categoryTags: baseTags,
-          summary: String(m.overview || '').trim() || 'Trending title ready to stream.',
+          summary: String(m.overview || '').trim() || 'Discovery title ready to preview.',
           poster: m.poster_path ? ('https://image.tmdb.org/t/p/w500' + m.poster_path) : null,
           backdrop: m.backdrop_path ? ('https://image.tmdb.org/t/p/w1280' + m.backdrop_path) : (m.poster_path ? ('https://image.tmdb.org/t/p/w780' + m.poster_path) : null),
-          networkOrStudio: 'Vux Cinema · TMDB',
+          networkOrStudio: 'Vux Cinema · Discovery',
           cast: [],
           embedUrl: '',
-          watchPageUrl: 'https://www.themoviedb.org/' + mType + '/' + m.id,
+          watchPageUrl: 'https://tubitv.com/search/' + encodeURIComponent(titleStr),
           isFullMovie: mType === 'movie'
         };
       }
 
-      function buildCinemaServerUrlsClient(m, season, episode, tmdbOverrideId) {
-        var s = Math.max(1, Number(season || 1));
-        var e = Math.max(1, Number(episode || 1));
-        var kind = (tmdbOverrideId && m && m.source === 'tvmaze') ? 'tv' : ((m && m.mediaType) || (m && m.isFullMovie ? 'movie' : 'tv'));
-        var rawId = String(tmdbOverrideId || (m && (m.imdbId || m.externalId)) || '').trim();
-        if (m && m.source === 'tmdb' && m.externalId) rawId = String(m.externalId).trim();
-        if (m && m.source === 'tvmaze' && !tmdbOverrideId && m.imdbId) rawId = String(m.imdbId).trim();
-        var safeId = encodeURIComponent(rawId);
-        var isImdb = /^tt\\d+/i.test(rawId);
-        var server1 = rawId ? (kind === 'movie' ? ('https://embed.su/embed/movie/' + safeId) : ('https://embed.su/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
-        var server2 = rawId ? (kind === 'movie' ? ('https://vidsrc.cc/v2/embed/movie/' + safeId) : ('https://vidsrc.cc/v2/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
-        var server3 = rawId ? (kind === 'movie' ? ('https://vidsrc.in/embed/movie/' + safeId) : ('https://vidsrc.in/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
-        var server4 = rawId
-          ? (kind === 'movie'
-            ? ('https://multiembed.mov/?video_id=' + safeId + (isImdb ? '' : '&tmdb=1'))
-            : ('https://multiembed.mov/?video_id=' + safeId + (isImdb ? '' : '&tmdb=1') + '&s=' + s + '&e=' + e))
-          : '';
-        var server5 = m && m.youtubeKey ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0') : '';
-        return {
-          server1: server1,
-          server2: server2,
-          server3: server3,
-          server4: server4,
-          server5: server5
-        };
+      function renderStreamingChannels() {
+        var grid = document.getElementById('cinema-channels-grid');
+        if (!grid) return;
+        var items = streamingChannelGuideCache.filter(function (ch) {
+          if (hubCategoryFilter !== 'all' && ch.category !== hubCategoryFilter) return false;
+          if (hubPlatformFilter !== 'all' && ch.platform !== hubPlatformFilter) return false;
+          return true;
+        });
+        grid.innerHTML = '';
+        items.forEach(function (ch) {
+          var card = document.createElement('div');
+          card.className = 'cinema-channel-card';
+          card.setAttribute('data-channel-id', ch.id);
+
+          var top = document.createElement('div');
+          top.style.cssText = 'display:flex;flex-direction:column;gap:6px;';
+
+          var metaRow = document.createElement('div');
+          metaRow.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:8px;';
+          var platSpan = document.createElement('span');
+          platSpan.className = 'eyebrow';
+          platSpan.style.color = ch.platform === 'pluto' ? '#fde047' : '#fb7185';
+          platSpan.textContent = ch.platformName + ' · ' + ch.categoryLabel;
+          metaRow.appendChild(platSpan);
+          top.appendChild(metaRow);
+
+          var titleEl = document.createElement('strong');
+          titleEl.style.cssText = 'font-size:14px;font-family:var(--font-display);color:var(--text);';
+          titleEl.textContent = ch.title;
+          top.appendChild(titleEl);
+
+          var subEl = document.createElement('p');
+          subEl.className = 'sub';
+          subEl.style.cssText = 'line-height:1.45;margin:0;';
+          subEl.textContent = ch.subtitle;
+          top.appendChild(subEl);
+
+          var actions = document.createElement('div');
+          actions.className = 'pill-row';
+
+          var proxyBtn = document.createElement('button');
+          proxyBtn.type = 'button';
+          proxyBtn.className = 'btn btn-primary';
+          proxyBtn.style.cssText = 'height:30px;font-size:11px;';
+          proxyBtn.textContent = 'Proxy Tab';
+          proxyBtn.onclick = function () {
+            openInValBrowse(ch.url);
+            showToast('Opening ' + ch.title + ' inside Vux Proxy Browser.');
+          };
+
+          var blobBtn = document.createElement('button');
+          blobBtn.type = 'button';
+          blobBtn.className = 'btn';
+          blobBtn.style.cssText = 'height:30px;font-size:11px;';
+          blobBtn.textContent = ':blob Window';
+          blobBtn.onclick = function () {
+            openUrlInStandaloneBlob(ch.url, ch.title);
+          };
+
+          actions.appendChild(proxyBtn);
+          actions.appendChild(blobBtn);
+          card.appendChild(top);
+          card.appendChild(actions);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderQuickWatchGrid() {
+        var grid = document.getElementById('cinema-quick-watch-grid');
+        if (!grid) return;
+        grid.innerHTML = '';
+        quickWatchCatalogCache.forEach(function (item) {
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'cinema-quick-card';
+          card.setAttribute('data-quick-watch-id', item.id);
+          card.onclick = function () { openMovie(item); };
+
+          var thumb = document.createElement('div');
+          thumb.className = 'cinema-quick-thumb';
+          var fb = document.createElement('div');
+          fb.className = 'thumb-fallback';
+          fb.textContent = item.title;
+          thumb.appendChild(fb);
+
+          if (item.poster) {
+            var img = document.createElement('img');
+            img.src = item.poster;
+            img.alt = item.title;
+            img.loading = 'lazy';
+            img.referrerPolicy = 'no-referrer';
+            img.style.cssText = 'position:relative;z-index:2;';
+            img.onerror = function () { img.style.display = 'none'; };
+            thumb.appendChild(img);
+          }
+
+          var body = document.createElement('div');
+          body.className = 'card-body';
+          var prov = document.createElement('div');
+          prov.className = 'eyebrow';
+          prov.textContent = item.providerLabel || 'Quick Watch';
+          var t = document.createElement('div');
+          t.className = 'card-title';
+          t.textContent = item.title + (item.year ? ' (' + item.year + ')' : '');
+          var d = document.createElement('div');
+          d.className = 'card-meta';
+          d.textContent = (item.genres || []).slice(0, 2).join(' · ') + ' · Plays In-Page';
+          body.appendChild(prov);
+          body.appendChild(t);
+          body.appendChild(d);
+
+          card.appendChild(thumb);
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
       }
 
       function loadCinemaContinueWatching() {
@@ -7810,12 +8144,14 @@ export function buildValBrowseBlobHtml(
         list.unshift({
           id: m.id,
           externalId: m.externalId || '',
-          source: m.source || 'tmdb',
+          source: m.source || 'archive',
           mediaType: m.mediaType || (m.isFullMovie ? 'movie' : 'tv'),
           title: m.title,
           year: m.year || '',
           poster: m.poster || null,
           backdrop: m.backdrop || null,
+          embedUrl: m.embedUrl || '',
+          watchPageUrl: m.watchPageUrl || '',
           summary: m.summary || '',
           rating: m.rating || null,
           genres: m.genres || [],
@@ -7904,6 +8240,76 @@ export function buildValBrowseBlobHtml(
         });
       }
 
+      document.querySelectorAll('[data-hub-proxy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-hub-proxy');
+          if (target) openInValBrowse(target);
+        });
+      });
+
+      document.querySelectorAll('[data-hub-blob]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-hub-blob');
+          var label = target && target.indexOf('pluto.tv') !== -1 ? 'Pluto TV' : 'Tubi';
+          if (target) openUrlInStandaloneBlob(target, label);
+        });
+      });
+
+      var ytFreeBtn = document.getElementById('btn-yt-free-movies-proxy');
+      if (ytFreeBtn) {
+        ytFreeBtn.addEventListener('click', function () {
+          openInValBrowse('https://www.youtube.com/feed/storefront?bp=ogUCKAU%3D');
+        });
+      }
+
+      var drmHelpBtn = document.getElementById('btn-cinema-drm-help');
+      if (drmHelpBtn) {
+        drmHelpBtn.addEventListener('click', function () {
+          activeMovieObj = {
+            id: 'hub:pluto-tubi-help',
+            externalId: 'pluto-tubi',
+            source: 'archive',
+            mediaType: 'movie',
+            title: 'Pluto TV & Tubi Streaming Guide',
+            year: '2026',
+            genres: ['Live TV', 'Free Streaming'],
+            networkOrStudio: 'Pluto TV & Tubi Hub',
+            summary: 'Pluto TV and Tubi require Widevine DRM and send X-Frame-Options headers, so standard iframes cannot render them directly. Click Open in Proxy Tab or Open in :blob Window above to watch cleanly.',
+            watchPageUrl: 'https://tubitv.com'
+          };
+          document.getElementById('movie-ov-title').textContent = 'Pluto TV & Tubi — Iframe Compatibility Guide';
+          document.getElementById('movie-ov-source').textContent = 'STREAMING HUB';
+          document.getElementById('cinema-ov-network').textContent = 'Pluto TV & Tubi';
+          document.getElementById('cinema-ov-rating').textContent = '';
+          document.getElementById('cinema-ov-genres').textContent = 'Live TV · Movies · Anime · Retro Cartoons';
+          document.getElementById('cinema-ov-synopsis').textContent = activeMovieObj.summary;
+          document.getElementById('cinema-ov-cast').textContent = '';
+          document.getElementById('cinema-episodes-panel').style.display = 'none';
+          document.getElementById('movie-overlay').classList.add('open');
+          setTheaterIframeUrl('', 'Blocked by DRM & X-Frame-Options Headers', 'Pluto TV and Tubi block standard iframe embeds for copyright/DRM protection. Choose Open in Proxy Tab (Scramjet + Wisp) or Open in :blob Window to launch cleanly.');
+        });
+      }
+
+      document.querySelectorAll('#cinema-hub-categories [data-hub-cat]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          hubCategoryFilter = btn.getAttribute('data-hub-cat') || 'all';
+          document.querySelectorAll('#cinema-hub-categories [data-hub-cat]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderStreamingChannels();
+        });
+      });
+
+      document.querySelectorAll('#cinema-hub-platform-filter [data-hub-platform]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          hubPlatformFilter = btn.getAttribute('data-hub-platform') || 'all';
+          document.querySelectorAll('#cinema-hub-platform-filter [data-hub-platform]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderStreamingChannels();
+        });
+      });
+
       function getActiveCinemaPool() {
         if (Array.isArray(cinemaSearchResults)) return cinemaSearchResults;
         var combined = [];
@@ -7915,6 +8321,7 @@ export function buildValBrowseBlobHtml(
             combined.push(item);
           });
         }
+        pushUnique(quickWatchCatalogCache);
         pushUnique(trendingCatalogCache);
         pushUnique(tmdbMoviesCache);
         pushUnique(tvMazeShowsCache);
@@ -7922,6 +8329,8 @@ export function buildValBrowseBlobHtml(
       }
 
       function renderMoviesFiltered() {
+        renderStreamingChannels();
+        renderQuickWatchGrid();
         var grid = document.getElementById('movies-grid');
         if (!grid) return;
         renderCinemaHero();
@@ -7942,7 +8351,7 @@ export function buildValBrowseBlobHtml(
         if (list.length === 0) {
           var empty = document.createElement('div');
           empty.className = 'sub';
-          empty.textContent = 'No titles matched this filter. Try searching or switching to All / Trending.';
+          empty.textContent = 'No titles matched this filter. Try searching or switching to All.';
           grid.appendChild(empty);
           return;
         }
@@ -7958,7 +8367,7 @@ export function buildValBrowseBlobHtml(
 
           var srcChip = document.createElement('span');
           srcChip.className = 'provider-chip';
-          srcChip.textContent = m.mediaType === 'tv' ? 'SERIES' : 'MOVIE';
+          srcChip.textContent = m.providerLabel || (m.mediaType === 'tv' ? 'SERIES' : 'MOVIE');
           thumb.appendChild(srcChip);
 
           if (typeof m.rating === 'number') {
@@ -8003,7 +8412,7 @@ export function buildValBrowseBlobHtml(
 
         var statusEl = document.getElementById('movies-status');
         if (statusEl) {
-          statusEl.textContent = 'Showing ' + Math.min(list.length, 64) + ' of ' + list.length + ' titles';
+          statusEl.textContent = 'Showing ' + Math.min(list.length, 64) + ' of ' + list.length + ' titles · Pluto TV & Tubi Ready';
         }
       }
 
@@ -8032,21 +8441,11 @@ export function buildValBrowseBlobHtml(
         renderMoviesFiltered();
       }
 
-      var activePlayerSource = 'server1';
-      var activePlayerSources = { server1: '', server2: '', server3: '', server4: '', server5: '', custom: '' };
+      var activePlayerSource = 'inpage';
+      var activePlayerSources = { inpage: '', trailer: '' };
 
-      function normalizeDirectEmbedUrlClient(rawUrl) {
+      function normalizeSafeInPageUrlClient(rawUrl) {
         var trimmed = String(rawUrl || '').trim();
-        var scramIdx = trimmed.indexOf('/scram/');
-        if (scramIdx !== -1) {
-          var after = trimmed.slice(scramIdx + 7);
-          try {
-            var dec = decodeURIComponent(after);
-            if (/^https?:\\/\\//i.test(dec)) trimmed = dec;
-          } catch (_e) {
-            if (/^https?:\\/\\//i.test(after)) trimmed = after;
-          }
-        }
         if (!trimmed || /^(javascript|data|vbscript|file):/i.test(trimmed)) return '';
         var withProto = /^https?:\\/\\//i.test(trimmed) ? trimmed : ('https://' + trimmed);
         try {
@@ -8067,46 +8466,15 @@ export function buildValBrowseBlobHtml(
           if (ytId) {
             return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
           }
-          if (host === 'vimeo.com') {
-            var vm = parsed.pathname.match(/^\\/(\\d+)/);
-            if (vm && vm[1]) {
-              return 'https://player.vimeo.com/video/' + vm[1];
-            }
+          if (host === 'archive.org') {
+            var det = parsed.pathname.match(/^\\/details\\/([^\\/?#]+)/);
+            if (det && det[1]) return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(det[1]));
+            var emb = parsed.pathname.match(/^\\/embed\\/([^\\/?#]+)/);
+            if (emb && emb[1]) return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(emb[1]));
           }
-          return parsed.toString();
+          return '';
         } catch (_e) {
           return '';
-        }
-      }
-
-      function isSuperEmbedUrlOrServer(urlHint) {
-        var u = String(urlHint || '');
-        if (!u) {
-          var ifrEl = document.getElementById('cinema-player-frame');
-          u = ifrEl ? (ifrEl.getAttribute('src') || '') : '';
-        }
-        return activePlayerSource === 'server4' || /multiembed\.mov|streamingnow\.mov/i.test(u);
-      }
-
-      function syncAdShieldUi(urlHint) {
-        var shieldBtn = document.getElementById('cinema-ad-shield-btn');
-        var ifr = document.getElementById('cinema-player-frame');
-        var forceUnsandboxed = isSuperEmbedUrlOrServer(urlHint);
-        if (forceUnsandboxed && cinemaAdShieldOn) {
-          cinemaAdShieldOn = false;
-          safeLSSet('vux_cinema_strict_sandbox', '0');
-        }
-        var activeShield = Boolean(cinemaAdShieldOn && !forceUnsandboxed);
-        if (shieldBtn) {
-          shieldBtn.classList.toggle('active', activeShield);
-          shieldBtn.textContent = 'Strict Sandbox Shield: ' + (activeShield ? 'On' : 'Off');
-        }
-        if (ifr) {
-          if (activeShield) {
-            ifr.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-presentation');
-          } else {
-            ifr.removeAttribute('sandbox');
-          }
         }
       }
 
@@ -8119,8 +8487,8 @@ export function buildValBrowseBlobHtml(
 
       function syncNewTabPlayerLinks(candidateUrl) {
         var fallbackSearch = activeMovieObj
-          ? (activeMovieObj.watchPageUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(activeMovieObj.title + ' trailer')))
-          : 'https://embed.su';
+          ? (activeMovieObj.watchPageUrl || ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title || '')))
+          : 'https://tubitv.com';
         var href = String(candidateUrl || '').trim() || fallbackSearch;
         var topLink = document.getElementById('cinema-open-new-tab');
         var fbLink = document.getElementById('cinema-fallback-new-tab');
@@ -8131,40 +8499,28 @@ export function buildValBrowseBlobHtml(
       function setTheaterIframeUrl(url, fallbackTitle, fallbackMsg) {
         var ifr = document.getElementById('cinema-player-frame');
         var fb = document.getElementById('cinema-player-fallback');
-        var embedIn = document.getElementById('cinema-embed-input');
-        var cleanUrl = normalizeDirectEmbedUrlClient(url);
-        if (embedIn && cleanUrl) embedIn.value = cleanUrl;
+        var cleanUrl = normalizeSafeInPageUrlClient(url);
         syncNewTabPlayerLinks(cleanUrl);
-        syncAdShieldUi(cleanUrl);
         if (!cleanUrl) {
           ifr.removeAttribute('src');
-          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'No stream selected for this server';
-          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Switch between Server 1 (Embed.su), Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer).';
+          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'Blocked by DRM or No In-Page Stream';
+          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Pluto TV and Tubi require Widevine DRM and block standard iframes with X-Frame-Options. Open in a Vux Proxy Browser tab or standalone :blob window to watch cleanly.';
           fb.classList.add('open');
           return;
         }
         fb.classList.remove('open');
+        ifr.removeAttribute('sandbox');
         ifr.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
         ifr.setAttribute('allowfullscreen', '');
         ifr.allowFullscreen = true;
         ifr.setAttribute('referrerpolicy', 'origin');
         ifr.referrerPolicy = 'origin';
         ifr.onerror = function () {
-          document.getElementById('cinema-fallback-title').textContent = 'Stream blocked or unavailable';
-          document.getElementById('cinema-fallback-msg').textContent = 'Try switching servers above, turning Strict Sandbox Shield Off, or clicking Open in New Tab.';
+          document.getElementById('cinema-fallback-title').textContent = 'Iframe blocked by security headers';
+          document.getElementById('cinema-fallback-msg').textContent = 'This stream refused standard iframe embedding (X-Frame-Options / DRM). Click Open in Proxy Tab or Open in :blob Window below.';
           fb.classList.add('open');
         };
         ifr.src = cleanUrl;
-      }
-
-      function refreshCinemaServerUrls(m, season, episode, tmdbOverrideId) {
-        if (!m) return;
-        var built = buildCinemaServerUrlsClient(m, season, episode, tmdbOverrideId);
-        activePlayerSources.server1 = built.server1;
-        activePlayerSources.server2 = built.server2;
-        activePlayerSources.server3 = built.server3;
-        activePlayerSources.server4 = built.server4;
-        if (built.server5) activePlayerSources.server5 = built.server5;
       }
 
       async function selectPlayerSource(mode) {
@@ -8172,65 +8528,17 @@ export function buildValBrowseBlobHtml(
         if (!activeMovieObj) return;
         var m = activeMovieObj;
 
-        if (mode === 'custom') {
-          var embedIn = document.getElementById('cinema-embed-input');
-          var rawIn = (embedIn && embedIn.value ? embedIn.value : '').trim();
-          var candidate = activePlayerSources.custom || normalizeDirectEmbedUrlClient(rawIn);
-          if (candidate) {
-            activePlayerSources.custom = candidate;
-            setTheaterIframeUrl(candidate);
-          } else {
-            setTheaterIframeUrl('', 'Paste a Custom Stream URL below', 'Supports Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed, YouTube embeds, or {id}/{season}/{episode} templates.');
-            if (embedIn) embedIn.focus();
-          }
+        if (mode === 'inpage' && activePlayerSources.inpage) {
+          setTheaterIframeUrl(activePlayerSources.inpage);
           return;
         }
 
-        if (mode === 'server1') {
-          if (activePlayerSources.server1) {
-            setTheaterIframeUrl(activePlayerSources.server1);
-          } else {
-            setTheaterIframeUrl('', 'Server 1 (Embed.su) stream unavailable', 'Try Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer).');
-          }
+        if (activePlayerSources.trailer) {
+          setTheaterIframeUrl(activePlayerSources.trailer);
           return;
         }
 
-        if (mode === 'server2') {
-          if (activePlayerSources.server2) {
-            setTheaterIframeUrl(activePlayerSources.server2);
-          } else {
-            setTheaterIframeUrl('', 'Server 2 (VidSrc.cc) unavailable', 'Try Server 1 (Embed.su), Server 3 (VidSrc.in), or Server 4 (SuperEmbed).');
-          }
-          return;
-        }
-
-        if (mode === 'server3') {
-          if (activePlayerSources.server3) {
-            setTheaterIframeUrl(activePlayerSources.server3);
-          } else {
-            setTheaterIframeUrl('', 'Server 3 (VidSrc.in) unavailable', 'Try Server 1 (Embed.su), Server 2 (VidSrc.cc), or Server 4 (SuperEmbed).');
-          }
-          return;
-        }
-
-        if (mode === 'server4') {
-          cinemaAdShieldOn = false;
-          safeLSSet('vux_cinema_strict_sandbox', '0');
-          syncAdShieldUi(activePlayerSources.server4);
-          if (activePlayerSources.server4) {
-            setTheaterIframeUrl(activePlayerSources.server4);
-          } else {
-            setTheaterIframeUrl('', 'Server 4 (SuperEmbed) unavailable', 'Try Server 1 (Embed.su), Server 2 (VidSrc.cc), or Server 5 (Official Trailer).');
-          }
-          return;
-        }
-
-        // Server 5 (Official Trailer)
-        if (activePlayerSources.server5) {
-          setTheaterIframeUrl(activePlayerSources.server5);
-          return;
-        }
-        setTheaterIframeUrl('', 'Loading Official Trailer for "' + m.title + '"...', 'Looking up trailer stream...');
+        setTheaterIframeUrl('', 'Loading Official Trailer for "' + m.title + '"...', 'Searching YouTube Free / Official Trailer...');
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
         if (tmdbKey) {
           try {
@@ -8253,8 +8561,9 @@ export function buildValBrowseBlobHtml(
                 var tr = vids.find(function (v) { return v.site === 'YouTube' && v.type === 'Trailer' && v.key; }) ||
                          vids.find(function (v) { return v.site === 'YouTube' && v.key; });
                 if (tr) {
-                  activePlayerSources.server5 = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
-                  if (activePlayerSource === 'server5') setTheaterIframeUrl(activePlayerSources.server5);
+                  activePlayerSources.trailer = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
+                  if (!activePlayerSources.inpage) activePlayerSources.inpage = activePlayerSources.trailer;
+                  setTheaterIframeUrl(activePlayerSources.trailer);
                   return;
                 }
               }
@@ -8267,21 +8576,23 @@ export function buildValBrowseBlobHtml(
             if (srvRes.ok && activeMovieObj === m) {
               var srvJson = await srvRes.json();
               if (srvJson && srvJson.embedUrl) {
-                activePlayerSources.server5 = srvJson.embedUrl;
-                if (activePlayerSource === 'server5') {
-                  setTheaterIframeUrl(srvJson.embedUrl);
+                var safeTrailer = normalizeSafeInPageUrlClient(srvJson.embedUrl);
+                if (safeTrailer) {
+                  activePlayerSources.trailer = safeTrailer;
+                  if (!activePlayerSources.inpage) activePlayerSources.inpage = safeTrailer;
+                  setTheaterIframeUrl(safeTrailer);
                   if (srvJson.watchUrl) syncNewTabPlayerLinks(srvJson.watchUrl);
+                  return;
                 }
-                return;
               }
             }
           }
         } catch (_e) {}
 
-        if (activeMovieObj === m && activePlayerSource === 'server5') {
-          var ytSearchUrl = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(m.title + (m.year ? ' ' + m.year : '') + ' trailer');
-          syncNewTabPlayerLinks(ytSearchUrl);
-          setTheaterIframeUrl('', m.title + ' — Trailer Ready in New Tab', 'Click Open in New Tab to watch "' + m.title + '" trailer, or switch back to Servers 1–4.');
+        if (activeMovieObj === m) {
+          var tubiUrl = 'https://tubitv.com/search/' + encodeURIComponent(m.title);
+          syncNewTabPlayerLinks(tubiUrl);
+          setTheaterIframeUrl('', m.title + ' — Stream via Tubi or Pluto TV', 'No direct in-page stream found for "' + m.title + '". Open it cleanly on Tubi or Pluto TV inside a Vux Proxy Tab or standalone :blob window.');
         }
       }
 
@@ -8313,19 +8624,6 @@ export function buildValBrowseBlobHtml(
             detailEl.textContent = 'S' + ep.season + 'E' + ep.number + ' — ' + ep.name + ': ' + ep.summary;
             if (activeMovieObj) {
               saveCinemaContinueWatching(activeMovieObj, ep.season, ep.number);
-              refreshCinemaServerUrls(activeMovieObj, ep.season, ep.number);
-              var tmpl = (safeLSGet('valem_embed_template') || '').trim();
-              if (tmpl && activePlayerSource === 'custom') {
-                var resolved = tmpl
-                  .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj.externalId))
-                  .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj.imdbId || activeMovieObj.externalId))
-                  .replace(/\\{season\\}/gi, String(ep.season))
-                  .replace(/\\{episode\\}/gi, String(ep.number));
-                activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
-                setTheaterIframeUrl(activePlayerSources.custom);
-              } else if (activePlayerSource === 'server1' || activePlayerSource === 'server2' || activePlayerSource === 'server3' || activePlayerSource === 'server4') {
-                selectPlayerSource(activePlayerSource);
-              }
             }
           };
           listWrap.appendChild(b);
@@ -8357,34 +8655,31 @@ export function buildValBrowseBlobHtml(
           });
         }
 
-        var tmpl = (safeLSGet('valem_embed_template') || '').trim();
-        var templateUrl = tmpl
-          ? normalizeDirectEmbedUrlClient(
-              tmpl
-                .replace(/\\{id\\}/gi, encodeURIComponent(m.externalId || ''))
-                .replace(/\\{imdb\\}/gi, encodeURIComponent(m.imdbId || m.externalId || ''))
-                .replace(/\\{season\\}/gi, String(initSeason))
-                .replace(/\\{episode\\}/gi, String(initEp))
-            )
+        var archiveDirect = m.source === 'archive' && m.externalId && !String(m.id || '').startsWith('ytfree:')
+          ? ('https://archive.org/embed/' + encodeURIComponent(m.externalId))
+          : normalizeSafeInPageUrlClient(m.embedUrl);
+        var trailerDirect = m.youtubeKey
+          ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0')
           : '';
-        activePlayerSources = { server1: '', server2: '', server3: '', server4: '', server5: '', custom: templateUrl };
-        refreshCinemaServerUrls(m, initSeason, initEp);
+        activePlayerSources = {
+          inpage: archiveDirect || trailerDirect || '',
+          trailer: trailerDirect || ''
+        };
 
         document.getElementById('movie-ov-title').textContent = m.title + (m.year ? ' (' + m.year + ')' : '');
-        document.getElementById('movie-ov-source').textContent = m.mediaType === 'tv' ? 'SERIES STREAM' : 'MOVIE STREAM';
+        document.getElementById('movie-ov-source').textContent = m.providerLabel ? m.providerLabel.toUpperCase() : (m.mediaType === 'tv' ? 'SERIES GUIDE' : 'CINEMA');
         document.getElementById('cinema-ov-network').textContent = m.networkOrStudio || 'Vux Cinema';
         document.getElementById('cinema-ov-rating').textContent = typeof m.rating === 'number' ? ('Rating: ★ ' + m.rating.toFixed(1) + ' / 10') : '';
         document.getElementById('cinema-ov-genres').textContent = (m.genres || []).join(' · ');
         document.getElementById('cinema-ov-synopsis').textContent = m.summary || 'No synopsis available.';
         document.getElementById('cinema-ov-cast').textContent = (m.cast && m.cast.length) ? ('Cast: ' + m.cast.join(', ')) : '';
-        syncAdShieldUi();
 
         var epPanel = document.getElementById('cinema-episodes-panel');
         epPanel.style.display = 'none';
         document.getElementById('movie-overlay').classList.add('open');
         if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
 
-        var playTask = selectPlayerSource(activePlayerSources.custom ? 'custom' : 'server1');
+        var playTask = selectPlayerSource(activePlayerSources.inpage ? 'inpage' : 'trailer');
 
         if (m.source === 'tvmaze' && m.externalId) {
           try {
@@ -8474,30 +8769,40 @@ export function buildValBrowseBlobHtml(
 
       document.querySelectorAll('#cinema-source-switcher [data-player-source]').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          var mode = btn.getAttribute('data-player-source') || 'server1';
+          var mode = btn.getAttribute('data-player-source') || 'inpage';
           selectPlayerSource(mode);
         });
       });
 
-      var adShieldBtn = document.getElementById('cinema-ad-shield-btn');
-      if (adShieldBtn) {
-        adShieldBtn.addEventListener('click', function () {
-          if (isSuperEmbedUrlOrServer()) {
-            cinemaAdShieldOn = false;
-            safeLSSet('vux_cinema_strict_sandbox', '0');
-            syncAdShieldUi();
-            showToast('Strict Sandbox Shield is disabled for SuperEmbed ("no sandboxing" compatibility).');
-            return;
-          }
-          cinemaAdShieldOn = !cinemaAdShieldOn;
-          safeLSSet('vux_cinema_strict_sandbox', cinemaAdShieldOn ? '1' : '0');
-          syncAdShieldUi();
-          var ifr = document.getElementById('cinema-player-frame');
-          if (ifr && ifr.getAttribute('src')) {
-            var curSrc = ifr.getAttribute('src');
-            ifr.src = curSrc;
-          }
-          showToast('Strict Sandbox Shield: ' + (cinemaAdShieldOn ? 'On' : 'Off'));
+      var ovPlutoBtn = document.getElementById('btn-ov-pluto-proxy');
+      if (ovPlutoBtn) {
+        ovPlutoBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.title && activeMovieObj.id !== 'hub:pluto-tubi-help'
+            ? ('https://pluto.tv/us/search/details/channels/' + encodeURIComponent(activeMovieObj.title))
+            : 'https://pluto.tv';
+          document.getElementById('movie-ov-close').click();
+          openInValBrowse(target);
+        });
+      }
+
+      var ovTubiBtn = document.getElementById('btn-ov-tubi-proxy');
+      if (ovTubiBtn) {
+        ovTubiBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.title && activeMovieObj.id !== 'hub:pluto-tubi-help'
+            ? ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title))
+            : 'https://tubitv.com';
+          document.getElementById('movie-ov-close').click();
+          openInValBrowse(target);
+        });
+      }
+
+      var ovBlobBtn = document.getElementById('btn-ov-blob-window');
+      if (ovBlobBtn) {
+        ovBlobBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+            ? activeMovieObj.watchPageUrl
+            : 'https://tubitv.com';
+          openUrlInStandaloneBlob(target, activeMovieObj ? activeMovieObj.title : 'Tubi');
         });
       }
 
@@ -8505,50 +8810,29 @@ export function buildValBrowseBlobHtml(
         renderEpisodesForSeason(Number(this.value) || 1);
       });
 
-      document.getElementById('cinema-embed-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var raw = (document.getElementById('cinema-embed-input').value || '').trim();
-        if (!raw) return;
-        if (raw.indexOf('{id}') !== -1 || raw.indexOf('{imdb}') !== -1 || raw.indexOf('{season}') !== -1) {
-          safeLSSet('valem_embed_template', raw);
-          var ep = activeSelectedEpisode || { season: 1, number: 1 };
-          var resolved = raw
-            .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj ? activeMovieObj.externalId : ''))
-            .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj ? (activeMovieObj.imdbId || activeMovieObj.externalId) : ''))
-            .replace(/\\{season\\}/gi, String(ep.season))
-            .replace(/\\{episode\\}/gi, String(ep.number));
-          activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
-          syncSourceSwitcherUi('custom');
-          setTheaterIframeUrl(activePlayerSources.custom);
-          showToast('Saved configurable embed URL template.');
-        } else {
-          var directUrl = normalizeDirectEmbedUrlClient(raw);
-          activePlayerSources.custom = directUrl;
-          syncSourceSwitcherUi('custom');
-          setTheaterIframeUrl(directUrl);
-        }
-      });
-
-      document.getElementById('cinema-embed-auto').addEventListener('click', function () {
-        if (!activeMovieObj) return;
-        selectPlayerSource('server1');
-      });
-
       document.getElementById('cinema-fallback-retry').addEventListener('click', function () {
-        var cur = (document.getElementById('cinema-embed-input').value || '').trim();
-        if (cur) {
-          setTheaterIframeUrl(cur);
-        } else if (activeMovieObj) {
+        if (activeMovieObj) {
           selectPlayerSource(activePlayerSource);
         }
       });
 
       document.getElementById('cinema-fallback-proxy').addEventListener('click', function () {
-        if (!activeMovieObj) return;
-        var target = activeMovieObj.watchPageUrl || ('https://search.brave.com/search?q=' + encodeURIComponent(activeMovieObj.title + ' watch'));
+        var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+          ? activeMovieObj.watchPageUrl
+          : 'https://tubitv.com';
         document.getElementById('movie-ov-close').click();
         openInValBrowse(target);
       });
+
+      var fbBlobBtn = document.getElementById('cinema-fallback-blob');
+      if (fbBlobBtn) {
+        fbBlobBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+            ? activeMovieObj.watchPageUrl
+            : 'https://tubitv.com';
+          openUrlInStandaloneBlob(target, activeMovieObj ? activeMovieObj.title : 'Streaming Hub');
+        });
+      }
 
       document.getElementById('movie-ov-theater').addEventListener('click', function () {
         var ov = document.getElementById('movie-overlay');
@@ -8586,11 +8870,11 @@ export function buildValBrowseBlobHtml(
       }
 
       document.getElementById('movie-ov-proxy').addEventListener('click', function () {
-        if (activeMovieObj) {
-          var u = activeMovieObj.watchPageUrl || ('https://search.brave.com/search?q=' + encodeURIComponent(activeMovieObj.title));
-          document.getElementById('movie-ov-close').click();
-          openInValBrowse(u);
-        }
+        var u = activeMovieObj && activeMovieObj.watchPageUrl
+          ? activeMovieObj.watchPageUrl
+          : (activeMovieObj && activeMovieObj.title ? ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title)) : 'https://tubitv.com');
+        document.getElementById('movie-ov-close').click();
+        openInValBrowse(u);
       });
 
       document.getElementById('btn-movies-tmdb-shortcut').addEventListener('click', function () {
@@ -8645,7 +8929,7 @@ export function buildValBrowseBlobHtml(
           var mappedTmdb = (resArr[1] && Array.isArray(resArr[1].results))
             ? resArr[1].results.slice(0, 14).map(function (it) { return normalizeTmdbClient(it); }).filter(Boolean)
             : [];
-          var localHits = trendingCatalogCache.filter(function (c) {
+          var localHits = quickWatchCatalogCache.concat(trendingCatalogCache).filter(function (c) {
             return (c.title + ' ' + c.summary).toLowerCase().indexOf(q.toLowerCase()) !== -1;
           });
           var mergedSearch = localHits.concat(mappedTmdb).concat(mappedTv);
@@ -8664,7 +8948,8 @@ export function buildValBrowseBlobHtml(
         }
       });
 
-      syncAdShieldUi();
+      renderStreamingChannels();
+      renderQuickWatchGrid();
 
       /* Deferred until Movies view opens for faster startup */
 

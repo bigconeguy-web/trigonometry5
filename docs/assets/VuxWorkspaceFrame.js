@@ -148,7 +148,7 @@ ins.adsbygoogle,
     };
   }
 })();
-<\/script>`,h=[`Dark Sleek`,`Neon Cyberpunk`,`Glassmorphism`,`Monochrome`,`Retro`,`Nature`,`Royal`],g=[{id:`amoled-black`,name:`All-Black AMOLED`,category:`Dark & Neon`,studioCategory:`Monochrome`,bgPrimary:`#000000`,bgSecondary:`#050505`,bgCard:`#0a0a0a`,textPrimary:`#ffffff`,textMuted:`#9ca3af`,accent:`#ffffff`,border:`#1f1f1f`},{id:`liquid-glass`,name:`Liquid Glass`,category:`Dark & Neon`,studioCategory:`Glassmorphism`,bgPrimary:`#060913`,bgSecondary:`#0d1424`,bgCard:`#121b30`,textPrimary:`#f8fafc`,textMuted:`#94a3b8`,accent:`#e2e8f0`,border:`#2d3b59`},{id:`midnight-oled`,name:`Midnight OLED`,category:`Dark & Neon`,bgPrimary:`#05070b`,bgSecondary:`#0b0f17`,bgCard:`#121824`,textPrimary:`#f1f5f9`,textMuted:`#8a9bb0`,accent:`#34d399`,border:`#1f2937`},{id:`cyber-neon-green`,name:`Cyber Neon Green`,category:`Dark & Neon`,bgPrimary:`#060c09`,bgSecondary:`#0a140f`,bgCard:`#101f17`,textPrimary:`#ecfdf5`,textMuted:`#78b392`,accent:`#00ff88`,border:`#1c3b2a`},{id:`dracula-purple`,name:`Dracula Purple`,category:`Dark & Neon`,bgPrimary:`#191a24`,bgSecondary:`#21222c`,bgCard:`#282a36`,textPrimary:`#f8f8f2`,textMuted:`#9aa2c4`,accent:`#bd93f9`,border:`#3e4157`},{id:`synthwave-sunset`,name:`Synthwave Sunset`,category:`Dark & Neon`,bgPrimary:`#160b24`,bgSecondary:`#1f1033`,bgCard:`#291542`,textPrimary:`#fdf2f8`,textMuted:`#c084fc`,accent:`#ff4ecd`,border:`#47216b`},{id:`crimson-red`,name:`Crimson Red`,category:`Dark & Neon`,bgPrimary:`#12080a`,bgSecondary:`#1b0c10`,bgCard:`#261116`,textPrimary:`#fef2f2`,textMuted:`#c4868e`,accent:`#f43f5e`,border:`#421c24`},{id:`electric-cobalt`,name:`Electric Cobalt`,category:`Dark & Neon`,bgPrimary:`#070d1b`,bgSecondary:`#0c152b`,bgCard:`#121f3d`,textPrimary:`#eff6ff`,textMuted:`#89a7d6`,accent:`#3b82f6`,border:`#1e3666`},{id:`emerald-matrix`,name:`Emerald Matrix`,category:`Dark & Neon`,bgPrimary:`#040e08`,bgSecondary:`#08170e`,bgCard:`#0d2215`,textPrimary:`#dcfce7`,textMuted:`#6da882`,accent:`#22c55e`,border:`#173d25`},{id:`amber-terminal`,name:`Amber Terminal`,category:`Dark & Neon`,bgPrimary:`#100c05`,bgSecondary:`#181208`,bgCard:`#221a0b`,textPrimary:`#fef3c7`,textMuted:`#b89456`,accent:`#f59e0b`,border:`#3d2e14`},{id:`neon-coral`,name:`Neon Coral`,category:`Dark & Neon`,bgPrimary:`#0b0608`,bgSecondary:`#080406`,bgCard:`#150c10`,textPrimary:`#fdf2f4`,textMuted:`#a68b94`,accent:`#ff5c7c`,border:`#2d1921`},{id:`hyper-cyan`,name:`Hyper Cyan`,category:`Dark & Neon`,bgPrimary:`#040d12`,bgSecondary:`#07151d`,bgCard:`#0c202c`,textPrimary:`#ecfeff`,textMuted:`#72a8b8`,accent:`#06b6d4`,border:`#153a4d`},{id:`plasma-magenta`,name:`Plasma Magenta`,category:`Dark & Neon`,bgPrimary:`#120514`,bgSecondary:`#1a081e`,bgCard:`#260d2c`,textPrimary:`#fdf4ff`,textMuted:`#b982c7`,accent:`#e879f9`,border:`#44184f`},{id:`obsidian-gold`,name:`Obsidian Gold`,category:`Dark & Neon`,bgPrimary:`#09090b`,bgSecondary:`#111114`,bgCard:`#19191f`,textPrimary:`#fafafa`,textMuted:`#9f9fa8`,accent:`#facc15`,border:`#2b2b35`},{id:`laser-lime`,name:`Laser Lime`,category:`Dark & Neon`,bgPrimary:`#090d04`,bgSecondary:`#0f1607`,bgCard:`#17220b`,textPrimary:`#f7fee7`,textMuted:`#8ca868`,accent:`#a3e635`,border:`#2c4014`},{id:`velvet-indigo`,name:`Velvet Indigo`,category:`Dark & Neon`,bgPrimary:`#0b0a1a`,bgSecondary:`#121029`,bgCard:`#1a1738`,textPrimary:`#eef2ff`,textMuted:`#8b8fc9`,accent:`#818cf8`,border:`#2d285e`},{id:`volcanic-ember`,name:`Volcanic Ember`,category:`Dark & Neon`,bgPrimary:`#130806`,bgSecondary:`#1c0c09`,bgCard:`#28120e`,textPrimary:`#fff7ed`,textMuted:`#bf8c7c`,accent:`#fb923c`,border:`#472019`},{id:`vaporwave-grid`,name:`Vaporwave Grid`,category:`Dark & Neon`,bgPrimary:`#100921`,bgSecondary:`#170d30`,bgCard:`#211442`,textPrimary:`#f5f3ff`,textMuted:`#9e88d4`,accent:`#22d3ee`,border:`#37236b`},{id:`euler-ruby`,name:`Arcade Ruby`,category:`Dark & Neon`,bgPrimary:`#14060b`,bgSecondary:`#1d0910`,bgCard:`#290e17`,textPrimary:`#fff1f2`,textMuted:`#c28090`,accent:`#fb7185`,border:`#471828`},{id:`ultraviolet-core`,name:`Ultraviolet Core`,category:`Dark & Neon`,bgPrimary:`#0e071a`,bgSecondary:`#150b26`,bgCard:`#1f1038`,textPrimary:`#f5f3ff`,textMuted:`#9b82cc`,accent:`#a855f7`,border:`#361c61`},{id:`arctic-neon`,name:`Arctic Neon`,category:`Dark & Neon`,bgPrimary:`#050e17`,bgSecondary:`#091624`,bgCard:`#0e2236`,textPrimary:`#f0f9ff`,textMuted:`#78a0c2`,accent:`#38bdf8`,border:`#193b5c`},{id:`phosphor-teal`,name:`Phosphor Teal`,category:`Dark & Neon`,bgPrimary:`#04100f`,bgSecondary:`#071a18`,bgCard:`#0c2624`,textPrimary:`#f0fdfa`,textMuted:`#6fa8a2`,accent:`#2dd4bf`,border:`#15423e`},{id:`solar-flare`,name:`Solar Flare`,category:`Dark & Neon`,bgPrimary:`#140b04`,bgSecondary:`#1e1006`,bgCard:`#2b1809`,textPrimary:`#fffbeb`,textMuted:`#bd9268`,accent:`#fbbf24`,border:`#4a2a10`},{id:`outrun-sky`,name:`Outrun Sky`,category:`Dark & Neon`,bgPrimary:`#0c081c`,bgSecondary:`#130c2b`,bgCard:`#1c123d`,textPrimary:`#fdf4ff`,textMuted:`#9e88c9`,accent:`#f472b6`,border:`#312066`},{id:`toxic-acid`,name:`Toxic Acid`,category:`Dark & Neon`,bgPrimary:`#080e06`,bgSecondary:`#0d170a`,bgCard:`#142410`,textPrimary:`#ecfccb`,textMuted:`#80a86e`,accent:`#84cc16`,border:`#25421d`},{id:`monokai-night`,name:`Monokai Night`,category:`Dark & Neon`,bgPrimary:`#171814`,bgSecondary:`#20211b`,bgCard:`#2a2b24`,textPrimary:`#f8f8f2`,textMuted:`#a2a392`,accent:`#a6e22e`,border:`#414338`},{id:`gruvbox-dark`,name:`Gruvbox Dark`,category:`Dark & Neon`,bgPrimary:`#1d2021`,bgSecondary:`#282828`,bgCard:`#32302f`,textPrimary:`#ebdbb2`,textMuted:`#a89984`,accent:`#fe8019`,border:`#504945`},{id:`ayu-mirage`,name:`Ayu Mirage`,category:`Dark & Neon`,bgPrimary:`#171c26`,bgSecondary:`#1f2430`,bgCard:`#272e3d`,textPrimary:`#cbccc6`,textMuted:`#8a94a6`,accent:`#ffcc66`,border:`#394359`},{id:`ayu-dark`,name:`Ayu Dark`,category:`Dark & Neon`,bgPrimary:`#0a0e14`,bgSecondary:`#10151e`,bgCard:`#171e2b`,textPrimary:`#bfbdb6`,textMuted:`#7f8999`,accent:`#ffb454`,border:`#253042`},{id:`onedark-pro`,name:`One Dark Pro`,category:`Dark & Neon`,bgPrimary:`#181a1f`,bgSecondary:`#21252b`,bgCard:`#282c34`,textPrimary:`#abb2bf`,textMuted:`#828997`,accent:`#61afef`,border:`#3b404d`},{id:`github-dark`,name:`GitHub Dimmed`,category:`Dark & Neon`,bgPrimary:`#0d1117`,bgSecondary:`#161b22`,bgCard:`#1c2128`,textPrimary:`#e6edf3`,textMuted:`#8b949e`,accent:`#58a6ff`,border:`#30363d`},{id:`night-owl`,name:`Night Owl`,category:`Dark & Neon`,bgPrimary:`#011627`,bgSecondary:`#051d33`,bgCard:`#0b2942`,textPrimary:`#d6deeb`,textMuted:`#7e97b8`,accent:`#82aaff`,border:`#1d3b53`},{id:`shades-purple`,name:`Shades of Purple`,category:`Dark & Neon`,bgPrimary:`#1a1830`,bgSecondary:`#221f3d`,bgCard:`#2d2b55`,textPrimary:`#ffffff`,textMuted:`#a599e9`,accent:`#fad000`,border:`#433f75`},{id:`cobalt-two`,name:`Cobalt Classic`,category:`Dark & Neon`,bgPrimary:`#0d2238`,bgSecondary:`#132d4a`,bgCard:`#193549`,textPrimary:`#ffffff`,textMuted:`#8fb4d4`,accent:`#ffc600`,border:`#274d69`},{id:`horizon-dark`,name:`Horizon Dusk`,category:`Dark & Neon`,bgPrimary:`#16161c`,bgSecondary:`#1c1e26`,bgCard:`#232530`,textPrimary:`#d5d8da`,textMuted:`#8f93a2`,accent:`#e95678`,border:`#343847`},{id:`kanagawa-wave`,name:`Kanagawa Wave`,category:`Dark & Neon`,bgPrimary:`#16161d`,bgSecondary:`#1f1f28`,bgCard:`#2a2a37`,textPrimary:`#dcd7ba`,textMuted:`#98937c`,accent:`#7e9cd8`,border:`#3d3d4f`},{id:`kanagawa-dragon`,name:`Kanagawa Dragon`,category:`Dark & Neon`,bgPrimary:`#12120f`,bgSecondary:`#181616`,bgCard:`#22201e`,textPrimary:`#c5c9c5`,textMuted:`#8a8980`,accent:`#c4746e`,border:`#383430`},{id:`everforest-dark`,name:`Everforest Dark`,category:`Dark & Neon`,bgPrimary:`#232a2e`,bgSecondary:`#2d353b`,bgCard:`#343f44`,textPrimary:`#d3c6aa`,textMuted:`#9da9a0`,accent:`#a7c080`,border:`#475258`},{id:`material-ocean`,name:`Material Ocean`,category:`Dark & Neon`,bgPrimary:`#090b10`,bgSecondary:`#0f111a`,bgCard:`#181b28`,textPrimary:`#eeffff`,textMuted:`#848bb0`,accent:`#82aaff`,border:`#292d42`},{id:`laser-berry`,name:`Laser Berry`,category:`Dark & Neon`,bgPrimary:`#140610`,bgSecondary:`#1e0918`,bgCard:`#290d21`,textPrimary:`#fdf2f8`,textMuted:`#bd80aa`,accent:`#f43f8e`,border:`#47183a`},{id:`quantum-blue`,name:`Quantum Blue`,category:`Dark & Neon`,bgPrimary:`#050914`,bgSecondary:`#091024`,bgCard:`#0e1936`,textPrimary:`#e0f2fe`,textMuted:`#7898c4`,accent:`#60a5fa`,border:`#192b59`},{id:`carbon-copper`,name:`Carbon Copper`,category:`Dark & Neon`,bgPrimary:`#120d0a`,bgSecondary:`#1a130f`,bgCard:`#241b15`,textPrimary:`#faf5f0`,textMuted:`#b09686`,accent:`#e07a3f`,border:`#3d2e24`},{id:`titanium-slate`,name:`Titanium Slate`,category:`Dark & Neon`,bgPrimary:`#0f1115`,bgSecondary:`#171a21`,bgCard:`#20242e`,textPrimary:`#f1f5f9`,textMuted:`#94a3b8`,accent:`#38bdf8`,border:`#313746`},{id:`midnight-orchid`,name:`Midnight Orchid`,category:`Dark & Neon`,bgPrimary:`#120a17`,bgSecondary:`#1b0f24`,bgCard:`#261633`,textPrimary:`#fae8ff`,textMuted:`#ae89c4`,accent:`#d946ef`,border:`#422657`},{id:`catppuccin-mocha`,name:`Catppuccin Mocha`,category:`Cozy & Pastel`,bgPrimary:`#1e1e2e`,bgSecondary:`#181825`,bgCard:`#28283d`,textPrimary:`#cdd6f4`,textMuted:`#9399b2`,accent:`#cba6f7`,border:`#3b3b58`},{id:`nord-frost`,name:`Nord Frost`,category:`Cozy & Pastel`,bgPrimary:`#242933`,bgSecondary:`#2e3440`,bgCard:`#3b4252`,textPrimary:`#eceff4`,textMuted:`#a6b3c7`,accent:`#88c0d0`,border:`#4c566a`},{id:`tokyo-night`,name:`Tokyo Night`,category:`Cozy & Pastel`,bgPrimary:`#16161e`,bgSecondary:`#1a1b26`,bgCard:`#24283b`,textPrimary:`#c0caf5`,textMuted:`#7882ad`,accent:`#7aa2f7`,border:`#343b58`},{id:`lavender-dusk`,name:`Lavender Dusk`,category:`Cozy & Pastel`,bgPrimary:`#1b1826`,bgSecondary:`#231f31`,bgCard:`#2d2840`,textPrimary:`#f3efff`,textMuted:`#a79cc9`,accent:`#a78bfa`,border:`#443d5e`},{id:`matcha-latte`,name:`Matcha Latte`,category:`Cozy & Pastel`,bgPrimary:`#f2f5eb`,bgSecondary:`#e7ecdc`,bgCard:`#fbfcf7`,textPrimary:`#1f2d1b`,textMuted:`#586e51`,accent:`#5b8c51`,border:`#cfd8be`,isLight:!0},{id:`peach-blossom`,name:`Peach Blossom`,category:`Cozy & Pastel`,bgPrimary:`#fcf2ed`,bgSecondary:`#f6e4db`,bgCard:`#fffaf7`,textPrimary:`#361f18`,textMuted:`#825d52`,accent:`#e07a5f`,border:`#e8cbc0`,isLight:!0},{id:`rose-pine`,name:`Rose Pine`,category:`Cozy & Pastel`,bgPrimary:`#191724`,bgSecondary:`#1f1d2e`,bgCard:`#26233a`,textPrimary:`#e0def4`,textMuted:`#908caa`,accent:`#ebbcba`,border:`#403d52`},{id:`mint-breeze`,name:`Mint Breeze`,category:`Cozy & Pastel`,bgPrimary:`#ebf7f3`,bgSecondary:`#dcf0e9`,bgCard:`#f7fcfa`,textPrimary:`#102a23`,textMuted:`#477064`,accent:`#14b8a6`,border:`#bfe2d6`,isLight:!0},{id:`catppuccin-macchiato`,name:`Catppuccin Macchiato`,category:`Cozy & Pastel`,bgPrimary:`#24273a`,bgSecondary:`#1e2030`,bgCard:`#363a4f`,textPrimary:`#cad3f5`,textMuted:`#939ab7`,accent:`#f5bde6`,border:`#494d64`},{id:`catppuccin-frappe`,name:`Catppuccin Frappe`,category:`Cozy & Pastel`,bgPrimary:`#303446`,bgSecondary:`#292c3c`,bgCard:`#414559`,textPrimary:`#c6d0f5`,textMuted:`#949cbb`,accent:`#ca9ee6`,border:`#51576d`},{id:`catppuccin-latte`,name:`Catppuccin Latte`,category:`Cozy & Pastel`,bgPrimary:`#eff1f5`,bgSecondary:`#e6e9ef`,bgCard:`#ffffff`,textPrimary:`#4c4f69`,textMuted:`#6c6f85`,accent:`#8839ef`,border:`#ccd0da`,isLight:!0},{id:`rose-pine-moon`,name:`Rose Pine Moon`,category:`Cozy & Pastel`,bgPrimary:`#232136`,bgSecondary:`#2a273f`,bgCard:`#393552`,textPrimary:`#e0def4`,textMuted:`#908caa`,accent:`#ea9a97`,border:`#44415a`},{id:`rose-pine-dawn`,name:`Rose Pine Dawn`,category:`Cozy & Pastel`,bgPrimary:`#faf4ed`,bgSecondary:`#f2e9e1`,bgCard:`#fffaf3`,textPrimary:`#575279`,textMuted:`#797593`,accent:`#d7827e`,border:`#dfdad9`,isLight:!0},{id:`sakura-petal`,name:`Sakura Petal`,category:`Cozy & Pastel`,bgPrimary:`#fdf2f6`,bgSecondary:`#fae5ee`,bgCard:`#ffffff`,textPrimary:`#3b1526`,textMuted:`#7a4b60`,accent:`#ec4899`,border:`#f3cadc`,isLight:!0},{id:`warm-cocoa`,name:`Warm Cocoa`,category:`Cozy & Pastel`,bgPrimary:`#231915`,bgSecondary:`#2c201b`,bgCard:`#382923`,textPrimary:`#f7ece6`,textMuted:`#b59c91`,accent:`#e3a078`,border:`#4f3b33`},{id:`honey-oat`,name:`Honey Oat`,category:`Cozy & Pastel`,bgPrimary:`#fbf7eb`,bgSecondary:`#f3ebd4`,bgCard:`#fffdf7`,textPrimary:`#362b12`,textMuted:`#73613c`,accent:`#d97706`,border:`#e5d8b8`,isLight:!0},{id:`sage-garden`,name:`Sage Garden`,category:`Cozy & Pastel`,bgPrimary:`#1a211c`,bgSecondary:`#222b25`,bgCard:`#2c3830`,textPrimary:`#ecf2ed`,textMuted:`#95ab9b`,accent:`#86efac`,border:`#3e4f43`},{id:`lilac-mist`,name:`Lilac Mist`,category:`Cozy & Pastel`,bgPrimary:`#f5f2fc`,bgSecondary:`#ebe5fa`,bgCard:`#ffffff`,textPrimary:`#271c45`,textMuted:`#63548a`,accent:`#7c3aed`,border:`#d6cbf2`,isLight:!0},{id:`sky-cloud`,name:`Sky Cloud`,category:`Cozy & Pastel`,bgPrimary:`#f0f7fd`,bgSecondary:`#e1effa`,bgCard:`#ffffff`,textPrimary:`#112a42`,textMuted:`#4e6f8f`,accent:`#0ea5e9`,border:`#c7dff2`,isLight:!0},{id:`chai-latte`,name:`Chai Latte`,category:`Cozy & Pastel`,bgPrimary:`#f5efe6`,bgSecondary:`#ebe0d1`,bgCard:`#fcf9f5`,textPrimary:`#332518`,textMuted:`#735e4a`,accent:`#b45309`,border:`#d9cab6`,isLight:!0},{id:`plum-velvet`,name:`Plum Velvet`,category:`Cozy & Pastel`,bgPrimary:`#211524`,bgSecondary:`#2b1b2f`,bgCard:`#38243d`,textPrimary:`#faeffc`,textMuted:`#b594bd`,accent:`#e8a8df`,border:`#503457`},{id:`periwinkle-haze`,name:`Periwinkle Haze`,category:`Cozy & Pastel`,bgPrimary:`#eef1fc`,bgSecondary:`#e0e6f7`,bgCard:`#ffffff`,textPrimary:`#1a2347`,textMuted:`#535f8a`,accent:`#4f46e5`,border:`#c9d2ed`,isLight:!0},{id:`soft-terracotta`,name:`Soft Terracotta`,category:`Cozy & Pastel`,bgPrimary:`#261816`,bgSecondary:`#301f1c`,bgCard:`#3d2824`,textPrimary:`#fbeee9`,textMuted:`#bd9a91`,accent:`#f29f85`,border:`#573a34`},{id:`buttercream-cream`,name:`Buttercream Silk`,category:`Cozy & Pastel`,bgPrimary:`#fcf9ec`,bgSecondary:`#f5efcf`,bgCard:`#ffffff`,textPrimary:`#362e10`,textMuted:`#756839`,accent:`#ca8a04`,border:`#e5dcaf`,isLight:!0},{id:`seafoam-cove`,name:`Seafoam Cove`,category:`Cozy & Pastel`,bgPrimary:`#142224`,bgSecondary:`#1a2c2e`,bgCard:`#223a3d`,textPrimary:`#eaf7f8`,textMuted:`#8db3b6`,accent:`#6ee7b7`,border:`#325256`},{id:`pistachio-frost`,name:`Pistachio Frost`,category:`Cozy & Pastel`,bgPrimary:`#eff7ec`,bgSecondary:`#e0eedb`,bgCard:`#fafdf9`,textPrimary:`#1a2e16`,textMuted:`#4e6e48`,accent:`#4d7c0f`,border:`#c4dbb9`,isLight:!0},{id:`blush-linen`,name:`Blush Linen`,category:`Cozy & Pastel`,bgPrimary:`#faf0f0`,bgSecondary:`#f2e1e1`,bgCard:`#ffffff`,textPrimary:`#381a1b`,textMuted:`#7d5253`,accent:`#e11d48`,border:`#e3c8c8`,isLight:!0},{id:`mocha-espresso`,name:`Mocha Espresso`,category:`Cozy & Pastel`,bgPrimary:`#1c1614`,bgSecondary:`#241c19`,bgCard:`#302521`,textPrimary:`#f2eae6`,textMuted:`#a8968f`,accent:`#d6a481`,border:`#473731`},{id:`twilight-fig`,name:`Twilight Fig`,category:`Cozy & Pastel`,bgPrimary:`#1c1421`,bgSecondary:`#251a2b`,bgCard:`#312338`,textPrimary:`#f5edf9`,textMuted:`#a891b5`,accent:`#d49ce8`,border:`#4a3554`},{id:`misty-fjord`,name:`Misty Fjord`,category:`Cozy & Pastel`,bgPrimary:`#1c242b`,bgSecondary:`#232e36`,bgCard:`#2d3b45`,textPrimary:`#edf2f7`,textMuted:`#98aab8`,accent:`#7dd3fc`,border:`#415463`},{id:`apricot-sorbet`,name:`Apricot Sorbet`,category:`Cozy & Pastel`,bgPrimary:`#fdf4eb`,bgSecondary:`#fae7d4`,bgCard:`#ffffff`,textPrimary:`#3b210e`,textMuted:`#805739`,accent:`#ea580c`,border:`#ebd0b7`,isLight:!0},{id:`bluebell-meadow`,name:`Bluebell Meadow`,category:`Cozy & Pastel`,bgPrimary:`#edf3fc`,bgSecondary:`#dde7f7`,bgCard:`#ffffff`,textPrimary:`#152545`,textMuted:`#4e638a`,accent:`#2563eb`,border:`#c2d2ed`,isLight:!0},{id:`everforest-light`,name:`Everforest Cream`,category:`Cozy & Pastel`,bgPrimary:`#fdf6e3`,bgSecondary:`#f4f0d9`,bgCard:`#fffbef`,textPrimary:`#3c474d`,textMuted:`#6b777d`,accent:`#6a994e`,border:`#ddd8be`,isLight:!0},{id:`gruvbox-soft`,name:`Gruvbox Cream`,category:`Cozy & Pastel`,bgPrimary:`#fbf1c7`,bgSecondary:`#f2e5bc`,bgCard:`#fff9e0`,textPrimary:`#3c3836`,textMuted:`#665c54`,accent:`#d65d0e`,border:`#d5c4a1`,isLight:!0},{id:`nord-aurora`,name:`Nord Aurora`,category:`Cozy & Pastel`,bgPrimary:`#222630`,bgSecondary:`#2a303d`,bgCard:`#353d4d`,textPrimary:`#eceff4`,textMuted:`#9eabbf`,accent:`#a3be8c`,border:`#475266`},{id:`wisteria-garden`,name:`Wisteria Garden`,category:`Cozy & Pastel`,bgPrimary:`#201b2e`,bgSecondary:`#29223b`,bgCard:`#342c4a`,textPrimary:`#f4f0ff`,textMuted:`#a699c9`,accent:`#c4b5fd`,border:`#4c406b`},{id:`eucalyptus-calm`,name:`Eucalyptus Calm`,category:`Cozy & Pastel`,bgPrimary:`#ebf4f0`,bgSecondary:`#dcebe4`,bgCard:`#f9fcfb`,textPrimary:`#162b22`,textMuted:`#4c6e5f`,accent:`#059669`,border:`#bed8cc`,isLight:!0},{id:`pistachio-mocha`,name:`Pistachio Dusk`,category:`Cozy & Pastel`,bgPrimary:`#19211b`,bgSecondary:`#212b24`,bgCard:`#2b382f`,textPrimary:`#ecf5ee`,textMuted:`#94ad9b`,accent:`#bef264`,border:`#3e5244`},{id:`coral-cream`,name:`Coral Cream`,category:`Cozy & Pastel`,bgPrimary:`#fff2f4`,bgSecondary:`#fde2e8`,bgCard:`#ffffff`,textPrimary:`#38101a`,textMuted:`#7d4754`,accent:`#f43f5e`,border:`#f5c6d0`,isLight:!0},{id:`lavender-fog`,name:`Lavender Fog`,category:`Cozy & Pastel`,bgPrimary:`#201e2b`,bgSecondary:`#282636`,bgCard:`#333045`,textPrimary:`#f1effa`,textMuted:`#a29cc2`,accent:`#b794f4`,border:`#494563`},{id:`vanilla-sky`,name:`Vanilla Sky`,category:`Cozy & Pastel`,bgPrimary:`#f6f8fb`,bgSecondary:`#eaeff5`,bgCard:`#ffffff`,textPrimary:`#172336`,textMuted:`#54647d`,accent:`#3b82f6`,border:`#cfd8e6`,isLight:!0},{id:`pure-paper-light`,name:`Pure Paper Light`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#ffffff`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#059669`,border:`#cbd5e1`,isLight:!0},{id:`solarized-light`,name:`Solarized Light`,category:`High-Contrast & Light`,bgPrimary:`#fdf6e3`,bgSecondary:`#eee8d5`,bgCard:`#fffdf7`,textPrimary:`#073642`,textMuted:`#586e75`,accent:`#268bd2`,border:`#d8cfb8`,isLight:!0},{id:`solarized-dark`,name:`Solarized Dark`,category:`High-Contrast & Light`,bgPrimary:`#002b36`,bgSecondary:`#073642`,bgCard:`#0c4352`,textPrimary:`#fdf6e3`,textMuted:`#93a1a1`,accent:`#2aa198`,border:`#195463`},{id:`arctic-ice`,name:`Arctic Ice`,category:`High-Contrast & Light`,bgPrimary:`#eef6fc`,bgSecondary:`#e1effa`,bgCard:`#ffffff`,textPrimary:`#0a2540`,textMuted:`#476a8a`,accent:`#0284c7`,border:`#c2dbf0`,isLight:!0},{id:`desert-sand`,name:`Desert Sand`,category:`High-Contrast & Light`,bgPrimary:`#f7f1e3`,bgSecondary:`#ece2cd`,bgCard:`#fcf9f2`,textPrimary:`#2c2214`,textMuted:`#6e5c43`,accent:`#c26d1f`,border:`#d9cbb0`,isLight:!0},{id:`slate-graphite`,name:`Slate Graphite`,category:`High-Contrast & Light`,bgPrimary:`#111318`,bgSecondary:`#191c24`,bgCard:`#222631`,textPrimary:`#f8fafc`,textMuted:`#9ca3af`,accent:`#e2e8f0`,border:`#374151`},{id:`royal-gold`,name:`Royal Gold`,category:`High-Contrast & Light`,bgPrimary:`#0d0b14`,bgSecondary:`#151121`,bgCard:`#1e1930`,textPrimary:`#fefce8`,textMuted:`#a69dc2`,accent:`#eab308`,border:`#3b325c`},{id:`deep-ocean`,name:`Deep Ocean`,category:`High-Contrast & Light`,bgPrimary:`#06101c`,bgSecondary:`#0a1829`,bgCard:`#10233a`,textPrimary:`#f0f9ff`,textMuted:`#7ea6cc`,accent:`#38bdf8`,border:`#1c3b5c`},{id:`swiss-ivory`,name:`Swiss Ivory`,category:`High-Contrast & Light`,bgPrimary:`#fafaf9`,bgSecondary:`#f5f5f4`,bgCard:`#ffffff`,textPrimary:`#1c1917`,textMuted:`#57534e`,accent:`#dc2626`,border:`#d6d3d1`,isLight:!0},{id:`cobalt-paper`,name:`Cobalt Paper`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#f1f5f9`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#1d4ed8`,border:`#cbd5e1`,isLight:!0},{id:`stark-monochrome`,name:`Stark Monochrome`,category:`High-Contrast & Light`,bgPrimary:`#000000`,bgSecondary:`#0a0a0a`,bgCard:`#141414`,textPrimary:`#ffffff`,textMuted:`#a3a3a3`,accent:`#ffffff`,border:`#333333`},{id:`ink-white`,name:`Ink & White`,category:`High-Contrast & Light`,bgPrimary:`#ffffff`,bgSecondary:`#f4f4f5`,bgCard:`#ffffff`,textPrimary:`#09090b`,textMuted:`#52525b`,accent:`#18181b`,border:`#d4d4d8`,isLight:!0},{id:`amber-contrast`,name:`Amber Contrast`,category:`High-Contrast & Light`,bgPrimary:`#000000`,bgSecondary:`#0d0b06`,bgCard:`#17130a`,textPrimary:`#fef08a`,textMuted:`#d4b855`,accent:`#facc15`,border:`#423614`},{id:`glacial-silver`,name:`Glacial Silver`,category:`High-Contrast & Light`,bgPrimary:`#f1f5f9`,bgSecondary:`#e2e8f0`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#0f766e`,border:`#cbd5e1`,isLight:!0},{id:`newsprint-press`,name:`Newsprint Press`,category:`High-Contrast & Light`,bgPrimary:`#f4f1ea`,bgSecondary:`#e9e4d9`,bgCard:`#fbf9f5`,textPrimary:`#1a1815`,textMuted:`#595349`,accent:`#b91c1c`,border:`#cfc8ba`,isLight:!0},{id:`oxford-navy`,name:`Oxford Navy`,category:`High-Contrast & Light`,bgPrimary:`#081226`,bgSecondary:`#0d1b38`,bgCard:`#13264d`,textPrimary:`#f8fafc`,textMuted:`#94a8cf`,accent:`#fbbf24`,border:`#253f75`},{id:`blueprint-light`,name:`Blueprint Crisp`,category:`High-Contrast & Light`,bgPrimary:`#eff6ff`,bgSecondary:`#dbeafe`,bgCard:`#ffffff`,textPrimary:`#172554`,textMuted:`#3b528c`,accent:`#1d4ed8`,border:`#bfdbfe`,isLight:!0},{id:`emerald-ledger`,name:`Emerald Ledger`,category:`High-Contrast & Light`,bgPrimary:`#f0fdf4`,bgSecondary:`#dcfce7`,bgCard:`#ffffff`,textPrimary:`#052e16`,textMuted:`#2e6645`,accent:`#15803d`,border:`#bbf7d0`,isLight:!0},{id:`studio-grey`,name:`Studio Grey`,category:`High-Contrast & Light`,bgPrimary:`#f3f4f6`,bgSecondary:`#e5e7eb`,bgCard:`#ffffff`,textPrimary:`#111827`,textMuted:`#4b5563`,accent:`#4f46e5`,border:`#d1d5db`,isLight:!0},{id:`crimson-editorial`,name:`Crimson Editorial`,category:`High-Contrast & Light`,bgPrimary:`#fef2f2`,bgSecondary:`#fee2e2`,bgCard:`#ffffff`,textPrimary:`#450a0a`,textMuted:`#7f3333`,accent:`#dc2626`,border:`#fecaca`,isLight:!0},{id:`obsidian-sharp`,name:`Obsidian Sharp`,category:`High-Contrast & Light`,bgPrimary:`#090b0f`,bgSecondary:`#11151d`,bgCard:`#191f2b`,textPrimary:`#ffffff`,textMuted:`#9aa5ba`,accent:`#22d3ee`,border:`#2d3748`},{id:`github-paper`,name:`GitHub Light`,category:`High-Contrast & Light`,bgPrimary:`#ffffff`,bgSecondary:`#f6f8fa`,bgCard:`#ffffff`,textPrimary:`#1f2328`,textMuted:`#59636e`,accent:`#0969da`,border:`#d0d7de`,isLight:!0},{id:`ayu-daylight`,name:`Ayu Daylight`,category:`High-Contrast & Light`,bgPrimary:`#fafafa`,bgSecondary:`#f0f0f0`,bgCard:`#ffffff`,textPrimary:`#363b42`,textMuted:`#6a727d`,accent:`#f29718`,border:`#dcdcdc`,isLight:!0},{id:`tokyo-daylight`,name:`Tokyo Daylight`,category:`High-Contrast & Light`,bgPrimary:`#e1e2e7`,bgSecondary:`#d5d6db`,bgCard:`#f4f5f8`,textPrimary:`#232842`,textMuted:`#565a73`,accent:`#2e7de9`,border:`#c2c4cf`,isLight:!0},{id:`nord-snow`,name:`Nord Snow`,category:`High-Contrast & Light`,bgPrimary:`#eceff4`,bgSecondary:`#e5e9f0`,bgCard:`#ffffff`,textPrimary:`#2e3440`,textMuted:`#4c566a`,accent:`#5e81ac`,border:`#d8dee9`,isLight:!0},{id:`cobalt-night`,name:`Cobalt Contrast`,category:`High-Contrast & Light`,bgPrimary:`#030b1a`,bgSecondary:`#07142b`,bgCard:`#0c1f40`,textPrimary:`#ffffff`,textMuted:`#93b0e0`,accent:`#60a5fa`,border:`#1d3a6e`},{id:`forest-chalk`,name:`Forest Chalk`,category:`High-Contrast & Light`,bgPrimary:`#081712`,bgSecondary:`#0d241c`,bgCard:`#133328`,textPrimary:`#f0fdf4`,textMuted:`#8ec4ad`,accent:`#34d399`,border:`#215442`},{id:`plum-ink`,name:`Plum Contrast`,category:`High-Contrast & Light`,bgPrimary:`#faf5ff`,bgSecondary:`#f3e8ff`,bgCard:`#ffffff`,textPrimary:`#2e1065`,textMuted:`#5b3994`,accent:`#7e22ce`,border:`#e9d5ff`,isLight:!0},{id:`bronze-parchment`,name:`Bronze Parchment`,category:`High-Contrast & Light`,bgPrimary:`#fefce8`,bgSecondary:`#fef9c3`,bgCard:`#ffffff`,textPrimary:`#422006`,textMuted:`#714b21`,accent:`#a16207`,border:`#fde68a`,isLight:!0},{id:`slate-alpine`,name:`Alpine Slate`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#eef2f6`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#e11d48`,border:`#cbd5e1`,isLight:!0},{id:`indigo-slate`,name:`Indigo Sharp`,category:`High-Contrast & Light`,bgPrimary:`#0b0e1c`,bgSecondary:`#11162b`,bgCard:`#19203d`,textPrimary:`#f8fafc`,textMuted:`#9aa7d4`,accent:`#818cf8`,border:`#2c3866`},{id:`turquoise-day`,name:`Turquoise Day`,category:`High-Contrast & Light`,bgPrimary:`#ecfeff`,bgSecondary:`#cffafe`,bgCard:`#ffffff`,textPrimary:`#083344`,textMuted:`#2b6175`,accent:`#0891b2`,border:`#a5f3fc`,isLight:!0},{id:`graphite-amber`,name:`Graphite Amber`,category:`High-Contrast & Light`,bgPrimary:`#141416`,bgSecondary:`#1c1c1f`,bgCard:`#26262b`,textPrimary:`#fafafa`,textMuted:`#a1a1aa`,accent:`#fbbf24`,border:`#3f3f46`},{id:`cherry-chalk`,name:`Cherry Chalk`,category:`High-Contrast & Light`,bgPrimary:`#fff1f2`,bgSecondary:`#ffe4e6`,bgCard:`#ffffff`,textPrimary:`#4c0519`,textMuted:`#882b44`,accent:`#be123c`,border:`#fecdd3`,isLight:!0},{id:`midnight-azure`,name:`Midnight Azure`,category:`High-Contrast & Light`,bgPrimary:`#070f1c`,bgSecondary:`#0c182b`,bgCard:`#132440`,textPrimary:`#f0f9ff`,textMuted:`#8aa8cf`,accent:`#38bdf8`,border:`#213c66`},{id:`chalkboard-classic`,name:`Chalkboard Classic`,category:`High-Contrast & Light`,bgPrimary:`#141e19`,bgSecondary:`#1b2922`,bgCard:`#24362d`,textPrimary:`#f3f7f4`,textMuted:`#9eb8aa`,accent:`#fde047`,border:`#385245`},{id:`marble-stone`,name:`Marble Stone`,category:`High-Contrast & Light`,bgPrimary:`#f5f5f4`,bgSecondary:`#e7e5e4`,bgCard:`#ffffff`,textPrimary:`#1c1917`,textMuted:`#57534e`,accent:`#0d9488`,border:`#d6d3d1`,isLight:!0},{id:`velvet-burgundy`,name:`Velvet Burgundy`,category:`High-Contrast & Light`,bgPrimary:`#1a090e`,bgSecondary:`#260d14`,bgCard:`#33121b`,textPrimary:`#fff1f2`,textMuted:`#c78999`,accent:`#fda4af`,border:`#521e2c`},{id:`polar-day`,name:`Polar Day`,category:`High-Contrast & Light`,bgPrimary:`#f4f9ff`,bgSecondary:`#e5f0ff`,bgCard:`#ffffff`,textPrimary:`#0a1f3d`,textMuted:`#415c82`,accent:`#2563eb`,border:`#c4dbfa`,isLight:!0},{id:`steel-contrast`,name:`Steel Contrast`,category:`High-Contrast & Light`,bgPrimary:`#101418`,bgSecondary:`#181e24`,bgCard:`#222a33`,textPrimary:`#f8fafc`,textMuted:`#9ca8b5`,accent:`#a5f3fc`,border:`#36424f`},{id:`ivory-sage`,name:`Ivory Sage`,category:`High-Contrast & Light`,bgPrimary:`#f7f9f5`,bgSecondary:`#ebf0e6`,bgCard:`#ffffff`,textPrimary:`#1b2618`,textMuted:`#51634c`,accent:`#15803d`,border:`#ccd9c3`,isLight:!0},...[[`obsidian-cyan`,`Obsidian Cyan`,`Dark & Neon`,`Dark Sleek`,`#06090f`,`#0b1019`,`#121926`,`#f1f5f9`,`#8fa3bd`,`#22d3ee`,`#1e293b`,!1],[`carbon-coral`,`Carbon Coral`,`Dark & Neon`,`Dark Sleek`,`#0b0a0c`,`#131115`,`#1c181f`,`#faf5f6`,`#a899a1`,`#fb7185`,`#2d2630`,!1],[`onyx-cobalt`,`Onyx Cobalt`,`Dark & Neon`,`Dark Sleek`,`#07090f`,`#0d111c`,`#141a2b`,`#eff6ff`,`#8ea3c7`,`#3b82f6`,`#212b45`,!1],[`slate-teal`,`Slate Teal`,`Dark & Neon`,`Dark Sleek`,`#090e12`,`#10181f`,`#18242e`,`#f0fdfa`,`#88a6ab`,`#14b8a6`,`#263847`,!1],[`graphite-mint`,`Graphite Mint`,`Dark & Neon`,`Dark Sleek`,`#0a0d0c`,`#111715`,`#19221f`,`#ecfdf5`,`#8aa69c`,`#34d399`,`#25332e`,!1],[`basalt-gold`,`Basalt Gold`,`Dark & Neon`,`Dark Sleek`,`#0d0c0a`,`#161410`,`#211d17`,`#fefce8`,`#ada28d`,`#eab308`,`#332d23`,!1],[`ink-indigo`,`Ink Indigo`,`Dark & Neon`,`Dark Sleek`,`#080914`,`#0f1124`,`#171a36`,`#eef2ff`,`#9299c7`,`#6366f1`,`#262b54`,!1],[`charcoal-rose`,`Charcoal Rose`,`Dark & Neon`,`Dark Sleek`,`#100c0e`,`#1a1317`,`#241b20`,`#fff1f2`,`#b3949d`,`#f43f5e`,`#382931`,!1],[`eclipse-sky`,`Eclipse Sky`,`Dark & Neon`,`Dark Sleek`,`#070b12`,`#0d1421`,`#152033`,`#f0f9ff`,`#8ea8c7`,`#38bdf8`,`#22334f`,!1],[`anthracite-lime`,`Anthracite Lime`,`Dark & Neon`,`Dark Sleek`,`#0b0d09`,`#13170f`,`#1d2217`,`#f7fee7`,`#99a888`,`#84cc16`,`#2c3323`,!1],[`velvet-noir`,`Velvet Noir`,`Dark & Neon`,`Dark Sleek`,`#09070d`,`#110d1a`,`#1a1426`,`#f5f3ff`,`#9f91bd`,`#a78bfa`,`#2a213d`,!1],[`cyber-orchid`,`Cyber Orchid`,`Dark & Neon`,`Neon Cyberpunk`,`#110617`,`#1a0a24`,`#261036`,`#fdf4ff`,`#c28ed4`,`#e879f9`,`#451d5e`,!1],[`neon-volt`,`Neon Volt`,`Dark & Neon`,`Neon Cyberpunk`,`#080e04`,`#101a08`,`#18290c`,`#f7fee7`,`#93b874`,`#a3e635`,`#2c4717`,!1],[`arcade-magenta`,`Arcade Magenta`,`Dark & Neon`,`Neon Cyberpunk`,`#140510`,`#1f0819`,`#2e0d25`,`#fdf2f8`,`#cc8ab6`,`#ec4899`,`#521842`,!1],[`tokyo-circuit`,`Tokyo Circuit`,`Dark & Neon`,`Neon Cyberpunk`,`#050b14`,`#0a1424`,`#102038`,`#ecfeff`,`#7eb0c9`,`#00f5d4`,`#1b3559`,!1],[`laser-tangerine`,`Laser Tangerine`,`Dark & Neon`,`Neon Cyberpunk`,`#140804`,`#1f0d07`,`#2e140b`,`#fff7ed`,`#c7927d`,`#ff6b35`,`#522414`,!1],[`hyper-violet`,`Hyper Violet`,`Dark & Neon`,`Neon Cyberpunk`,`#0c051c`,`#140a2e`,`#1f1045`,`#f5f3ff`,`#9c8ad4`,`#a855f7`,`#351c73`,!1],[`plasma-ice`,`Plasma Ice`,`Dark & Neon`,`Neon Cyberpunk`,`#040d14`,`#081724`,`#0e2438`,`#ecfeff`,`#7ab0cc`,`#06b6d4`,`#193e5e`,!1],[`acid-emerald`,`Acid Emerald`,`Dark & Neon`,`Neon Cyberpunk`,`#030e08`,`#061a10`,`#0b2919`,`#ecfdf5`,`#6eb893`,`#10b981`,`#15472d`,!1],[`chrome-pulse`,`Chrome Pulse`,`Dark & Neon`,`Neon Cyberpunk`,`#090814`,`#110f26`,`#1a173b`,`#eef2ff`,`#9295cf`,`#38bdf8`,`#2c2761`,!1],[`neural-crimson`,`Neural Crimson`,`Dark & Neon`,`Neon Cyberpunk`,`#140408`,`#21070d`,`#300b14`,`#fff1f2`,`#cc7e8e`,`#ff2e63`,`#541424`,!1],[`glitch-cyan`,`Glitch Cyan`,`Dark & Neon`,`Neon Cyberpunk`,`#051014`,`#091b21`,`#0f2b33`,`#f0fdfa`,`#76b5bd`,`#22d3ee`,`#194652`,!1],[`frost-pane`,`Frost Pane`,`Cozy & Pastel`,`Glassmorphism`,`#101824`,`#172233`,`#202e45`,`#f0f7ff`,`#94abc7`,`#60a5fa`,`#2f4363`,!1],[`smoked-quartz`,`Smoked Quartz`,`Cozy & Pastel`,`Glassmorphism`,`#161419`,`#201d24`,`#2c2830`,`#f7f5fa`,`#a89eb3`,`#c084fc`,`#403b47`,!1],[`mist-aurora`,`Mist Aurora`,`Cozy & Pastel`,`Glassmorphism`,`#0d1a1a`,`#132626`,`#1b3636`,`#ecfeff`,`#8ab8b8`,`#2dd4bf`,`#2b5252`,!1],[`crystal-lilac`,`Crystal Lilac`,`Cozy & Pastel`,`Glassmorphism`,`#f5f3ff`,`#ebe6ff`,`#ffffff`,`#221445`,`#584785`,`#7c3aed`,`#d8cffc`,!0],[`glacier-sheen`,`Glacier Sheen`,`Cozy & Pastel`,`Glassmorphism`,`#eef6fb`,`#e0eef7`,`#ffffff`,`#0c2338`,`#42607d`,`#0284c7`,`#c5dff2`,!0],[`rose-veil`,`Rose Veil`,`Cozy & Pastel`,`Glassmorphism`,`#fff4f6`,`#ffe8ec`,`#ffffff`,`#3d0b19`,`#7d4051`,`#e11d48`,`#fecdd6`,!0],[`pearl-mist`,`Pearl Mist`,`Cozy & Pastel`,`Glassmorphism`,`#f7f7fb`,`#ededf5`,`#ffffff`,`#191929`,`#575773`,`#4f46e5`,`#dad9eb`,!0],[`amber-glass`,`Amber Glass`,`Cozy & Pastel`,`Glassmorphism`,`#1a140d`,`#261d14`,`#33271b`,`#fffbeb`,`#bda68a`,`#fbbf24`,`#4d3b29`,!1],[`opal-lagoon`,`Opal Lagoon`,`Cozy & Pastel`,`Glassmorphism`,`#0c171c`,`#122229`,`#1a303b`,`#ecfeff`,`#89aebd`,`#38bdf8`,`#2a4c5c`,!1],[`linen-glass`,`Linen Glass`,`High-Contrast & Light`,`Glassmorphism`,`#f9f8f6`,`#efede8`,`#ffffff`,`#1c1b18`,`#5c584f`,`#0d9488`,`#dbd6cc`,!0],[`pure-obsidian-mono`,`Pure Obsidian Mono`,`High-Contrast & Light`,`Monochrome`,`#080808`,`#111111`,`#1a1a1a`,`#fafafa`,`#a3a3a3`,`#e5e5e5`,`#2e2e2e`,!1],[`zinc-studio`,`Zinc Studio`,`Dark & Neon`,`Monochrome`,`#09090b`,`#121216`,`#1b1b21`,`#f4f4f5`,`#a1a1aa`,`#d4d4d8`,`#2e2e36`,!1],[`graphite-ink`,`Graphite Ink`,`Dark & Neon`,`Monochrome`,`#121316`,`#1a1c20`,`#24272c`,`#f3f4f6`,`#9ca3af`,`#e5e7eb`,`#373b42`,!1],[`silver-print`,`Silver Print`,`High-Contrast & Light`,`Monochrome`,`#f4f4f5`,`#e4e4e7`,`#ffffff`,`#09090b`,`#52525b`,`#18181b`,`#d4d4d8`,!0],[`newsprint-bw`,`Newsprint Mono`,`High-Contrast & Light`,`Monochrome`,`#f7f6f2`,`#ebe9e1`,`#ffffff`,`#141413`,`#57564f`,`#262624`,`#d4d1c5`,!0],[`ash-slate`,`Ash Slate`,`Dark & Neon`,`Monochrome`,`#141619`,`#1d2024`,`#272b30`,`#f8fafc`,`#9aa1ab`,`#cbd5e1`,`#3b414a`,!1],[`platinum-day`,`Platinum Day`,`High-Contrast & Light`,`Monochrome`,`#f8fafc`,`#eef1f5`,`#ffffff`,`#0f172a`,`#475569`,`#334155`,`#cbd5e1`,!0],[`carbon-wire`,`Carbon Wire`,`High-Contrast & Light`,`Monochrome`,`#050505`,`#0d0d0d`,`#171717`,`#ffffff`,`#a1a1aa`,`#f4f4f5`,`#2b2b2b`,!1],[`chalk-minimal`,`Chalk Minimal`,`High-Contrast & Light`,`Monochrome`,`#ffffff`,`#f3f4f6`,`#fafafa`,`#111827`,`#4b5563`,`#1f2937`,`#e5e7eb`,!0],[`retro-atari`,`Retro Atari`,`Dark & Neon`,`Retro`,`#170f0a`,`#24170f`,`#332116`,`#fff7ed`,`#c49d80`,`#f97316`,`#523422`,!1],[`crt-phosphor`,`CRT Phosphor`,`Dark & Neon`,`Retro`,`#051208`,`#091f0e`,`#0e2e16`,`#dcfce7`,`#74b887`,`#4ade80`,`#184a25`,!1],[`commodore-64`,`Commodore Slate`,`Dark & Neon`,`Retro`,`#10142e`,`#171d42`,`#202859`,`#eef2ff`,`#929cd4`,`#60a5fa`,`#33408a`,!1],[`cassette-cream`,`Cassette Cream`,`Cozy & Pastel`,`Retro`,`#fbf6eb`,`#f2e9d5`,`#ffffff`,`#291f14`,`#6b5742`,`#d97706`,`#e0d0b0`,!0],[`polaroid-77`,`Polaroid 77`,`Cozy & Pastel`,`Retro`,`#faf5ee`,`#f0e6d8`,`#ffffff`,`#241912`,`#6b5344`,`#dc2626`,`#dfd0bc`,!0],[`arcade-cabinet`,`Arcade Cabinet`,`Dark & Neon`,`Retro`,`#140b1c`,`#1e102b`,`#2b173d`,`#fdf2f8`,`#b98fd1`,`#facc15`,`#472763`,!1],[`nes-cartridge`,`8-Bit Cartridge`,`Dark & Neon`,`Retro`,`#17171a`,`#212126`,`#2d2d33`,`#f8fafc`,`#a4a4b0`,`#ef4444`,`#46464f`,!1],[`gameboy-olive`,`Handheld Olive`,`High-Contrast & Light`,`Retro`,`#eef2e2`,`#e0e8cb`,`#f7faef`,`#1a2410`,`#4a5c35`,`#3f6212`,`#c4d1a3`,!0],[`miami-1984`,`Miami 1984`,`Dark & Neon`,`Retro`,`#16091f`,`#220e30`,`#301445`,`#fdf4ff`,`#c28cd9`,`#22d3ee`,`#4f2270`,!1],[`kodachrome-gold`,`Kodachrome Gold`,`Cozy & Pastel`,`Retro`,`#1c150c`,`#291e12`,`#382918`,`#fefce8`,`#c4ab87`,`#f59e0b`,`#574026`,!1],[`vinyl-espresso`,`Vinyl Espresso`,`Cozy & Pastel`,`Retro`,`#17110d`,`#241b14`,`#33261d`,`#faf5f0`,`#bfa593`,`#fb923c`,`#4f3b2d`,!1],[`moss-canopy`,`Moss Canopy`,`Cozy & Pastel`,`Nature`,`#0b1710`,`#122419`,`#1a3324`,`#ecfdf5`,`#87b59a`,`#4ade80`,`#2b523b`,!1],[`redwood-bark`,`Redwood Bark`,`Cozy & Pastel`,`Nature`,`#170f0b`,`#241712`,`#332019`,`#fff7ed`,`#bfa091`,`#fb923c`,`#523428`,!1],[`alpine-meadow`,`Alpine Meadow`,`High-Contrast & Light`,`Nature`,`#f2f9f5`,`#e2f2e8`,`#ffffff`,`#0c2618`,`#3c6950`,`#16a34a`,`#bee0cb`,!0],[`kelp-forest`,`Kelp Forest`,`Dark & Neon`,`Nature`,`#081412`,`#0e211e`,`#14302c`,`#f0fdfa`,`#80b0a8`,`#2dd4bf`,`#214d46`,!1],[`canyon-terracotta`,`Canyon Dusk`,`Cozy & Pastel`,`Nature`,`#1c0f0c`,`#2b1713`,`#3b201a`,`#fff7ed`,`#c9988c`,`#f97316`,`#5e332a`,!1],[`glacier-stream`,`Glacier Stream`,`Cozy & Pastel`,`Nature`,`#eff8fc`,`#deeff7`,`#ffffff`,`#0b2533`,`#3d6378`,`#0ea5e9`,`#bee0f0`,!0],[`bamboo-zen`,`Bamboo Zen`,`High-Contrast & Light`,`Nature`,`#f6f8f0`,`#eaf0dc`,`#ffffff`,`#1b2410`,`#515e3d`,`#65a30d`,`#cfdbb6`,!0],[`autumn-maple`,`Autumn Maple`,`Cozy & Pastel`,`Nature`,`#1a0c09`,`#29130e`,`#381a13`,`#fff7ed`,`#c79385`,`#ef4444`,`#59291e`,!1],[`tidal-pool`,`Tidal Pool`,`Dark & Neon`,`Nature`,`#07141a`,`#0c2029`,`#122f3b`,`#ecfeff`,`#7daec2`,`#06b6d4`,`#1f4c5e`,!1],[`pine-needle`,`Pine Needle`,`Dark & Neon`,`Nature`,`#08120c`,`#0e1f15`,`#162e20`,`#ecfdf5`,`#82ad93`,`#22c55e`,`#244a34`,!1],[`meadow-buttercup`,`Meadow Light`,`High-Contrast & Light`,`Nature`,`#fcfcf2`,`#f5f5dc`,`#ffffff`,`#26230a`,`#635c2c`,`#ca8a04`,`#e3dfa8`,!0],[`sovereign-plum`,`Sovereign Plum`,`Dark & Neon`,`Royal`,`#13081c`,`#1d0d2b`,`#29133d`,`#faf5ff`,`#b592d1`,`#c084fc`,`#432063`,!1],[`imperial-gold`,`Imperial Gold`,`Dark & Neon`,`Royal`,`#120e07`,`#1c160b`,`#292010`,`#fefce8`,`#bfb084`,`#facc15`,`#47381b`,!1],[`sapphire-crown`,`Sapphire Crown`,`Dark & Neon`,`Royal`,`#070d1f`,`#0d1736`,`#14224f`,`#eff6ff`,`#8ea4db`,`#60a5fa`,`#233a80`,!1],[`velvet-ruby`,`Velvet Ruby`,`Dark & Neon`,`Royal`,`#1a070d`,`#290c15`,`#38101d`,`#fff1f2`,`#c78598`,`#fb7185`,`#5c1c30`,!1],[`emerald-throne`,`Emerald Throne`,`Dark & Neon`,`Royal`,`#06140f`,`#0b2119`,`#113025`,`#ecfdf5`,`#80b5a2`,`#34d399`,`#1d4f3d`,!1],[`ivory-herald`,`Ivory Herald`,`High-Contrast & Light`,`Royal`,`#fcfaf5`,`#f5efe0`,`#ffffff`,`#261a08`,`#695434`,`#b45309`,`#e3d5b3`,!0],[`amethyst-crest`,`Amethyst Crest`,`Cozy & Pastel`,`Royal`,`#160d24`,`#211436`,`#2e1c4a`,`#f5f3ff`,`#b099d6`,`#a78bfa`,`#4a2e75`,!1],[`cobalt-monarch`,`Cobalt Monarch`,`High-Contrast & Light`,`Royal`,`#f4f7ff`,`#e6edff`,`#ffffff`,`#0d1a40`,`#41558f`,`#2563eb`,`#c7d5fa`,!0],[`burgundy-velvet`,`Burgundy Velvet`,`Dark & Neon`,`Royal`,`#17080c`,`#240c13`,`#33121c`,`#fff1f2`,`#c28898`,`#f43f5e`,`#521e2e`,!1],[`obsidian-crown`,`Obsidian Crown`,`Dark & Neon`,`Royal`,`#0b0a10`,`#13111c`,`#1d1a2b`,`#fafafa`,`#9e97b8`,`#fbbf24`,`#312c47`,!1],[`teal-dynasty`,`Teal Dynasty`,`Dark & Neon`,`Royal`,`#061417`,`#0b2126`,`#113038`,`#ecfeff`,`#80b0ba`,`#2dd4bf`,`#1d4e59`,!1],[`champagne-parchment`,`Champagne Crest`,`High-Contrast & Light`,`Royal`,`#fdfbf7`,`#f7f1e3`,`#ffffff`,`#291f10`,`#6e5c40`,`#d97706`,`#e6d8ba`,!0]].map(([e,t,n,r,i,a,o,s,c,l,u,d])=>({id:e,name:t,category:n,studioCategory:r,bgPrimary:i,bgSecondary:a,bgCard:o,textPrimary:s,textMuted:c,accent:l,border:u,...d?{isLight:!0}:{}}))];function re(e){if(e.studioCategory)return e.studioCategory;let t=`${e.id} ${e.name}`.toLowerCase();return/oled|noir|midnight|obsidian|charcoal|carbon|graphite|slate/.test(t)&&!/gold|royal|frost/.test(t)?/mono|zinc|ash|chalk|silver|steel|paper|newsprint/.test(t)?`Monochrome`:`Dark Sleek`:/neon|cyber|synth|laser|plasma|hyper|vapor|matrix|electric|volt|crimson|tokyo/.test(t)?`Neon Cyberpunk`:/glass|frost|ice|mist|crystal|arctic|turquoise|polar|cloud|pearl|quartz/.test(t)?`Glassmorphism`:/mono|zinc|ash|paper|marble|chalk|silver|graphite|slate|ink/.test(t)?`Monochrome`:/retro|amber|terminal|sunset|peach|desert|bronze|espresso|solarized|sepia/.test(t)?`Retro`:/emerald|forest|matcha|mint|sage|ocean|coral|sakura|blossom|lagoon|sky/.test(t)?`Nature`:/royal|gold|velvet|plum|dracula|indigo|lavender|violet|ruby|burgundy|cobalt/.test(t)?`Royal`:e.category===`Dark & Neon`?`Dark Sleek`:e.category===`Cozy & Pastel`?`Glassmorphism`:`Monochrome`}var _=`https://cdn.jsdelivr.net/gh/WanoCapy/ChickenKingsVault@main`,ie=`https://api.github.com/repos/WanoCapy/ChickenKingsVault/git/trees/main?recursive=1`,ae=[`https://cdn.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`,`https://fastly.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`,`https://gcore.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`];function v(e){return String(e||``).replace(/^\/+/,``).split(`/`).map(e=>encodeURIComponent(e)).join(`/`)}function y(e,t=_){return`${t.replace(/\/+$/,``)}/${v(e)}`}function b(e=_){return`${e.replace(/\/+$/,``)}/gamefiles/`}function x(e){let t=String(e||``).trim();return!t||(t=t.replace(/^gamefiles\//i,``).replace(/\.html?$/i,``).replace(/[-_]+/g,` `).replace(/\s+/g,` `).trim(),!t)?`Untitled Module`:t.split(` `).map(e=>e?e.charAt(0).toUpperCase()+e.slice(1):``).join(` `)}var S=[{path:`gamefiles/2048 Merge Run.html`,cover:`gameimages/2048mergerun.png`},{path:`gamefiles/1v1.LoL.html`,cover:`gameimages/1v1.lol.webp`},{path:`gamefiles/Retro Bowl.html`,cover:`gameimages/retrobowl.png`},{path:`gamefiles/Cookie Clicker.html`,cover:`gameimages/cookieclicker.png`},{path:`gamefiles/Basket Random.html`,cover:`gameimages/basketrandom.png`},{path:`gamefiles/Drift Boss.html`,cover:`gameimages/driftboss.jpg`},{path:`gamefiles/Drift Hunters.html`,cover:`gameimages/drifthunters.png`},{path:`gamefiles/Snow Rider 3D.html`,cover:`gameimages/snowrider3d.webp`},{path:`gamefiles/Stickman Hook.html`,cover:`gameimages/stickmanhook.jfif`},{path:`gamefiles/Monkey Mart.html`,cover:`gameimages/monkeymart.jpg`},{path:`gamefiles/Subway Surfers.html`,cover:`gameimages/subwaysurfers.png`},{path:`gamefiles/Run 3.html`,cover:`gameimages/run3.jpg`},{path:`gamefiles/Moto X3M.html`,cover:`gameimages/motox3m.png`},{path:`gamefiles/Geometry Dash.html`,cover:`gameimages/geometrydash.png`},{path:`gamefiles/Chess Classic.html`,cover:`gameimages/chessclassic.png`},{path:`gamefiles/Drive Mad.html`,cover:`gameimages/drivemad.png`},{path:`gamefiles/Crossy Road.html`,cover:`gameimages/crossyroad.jpg`},{path:`gamefiles/Flappy Bird.html`,cover:`gameimages/flappybird.jpg`},{path:`gamefiles/Doodle Jump.html`,cover:`gameimages/doodlejump.jpg`},{path:`gamefiles/Tetris.html`,cover:`gameimages/tetris.png`}];function oe(e=_){let t=b(e);return S.map(n=>{let r=n.path.slice(10).replace(/\.html?$/i,``),i=n.cover||`gameimages/${r}.png`;return{id:`ckv:${n.path}`,provider:`ckv`,name:x(n.path),path:n.path,url:y(n.path,e),baseUrl:t,cover:y(i,e),featured:!0}}).sort((e,t)=>e.name.localeCompare(t.name))}var se=`https://cdn.jsdelivr.net/gh/freebuisness/covers@main`,ce=`https://cdn.jsdelivr.net/gh/freebuisness/html@main`,le=[`https://cdn.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://fastly.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://gcore.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://raw.githubusercontent.com/gn-math/gn-math.github.io/main/index.html`],ue=`https://api.tvmaze.com/shows?page=0`,de=`https://api.tvmaze.com/search/shows?q=`,fe=`https://archive.org/advancedsearch.php?q=collection:(feature_films)+AND+mediatype:(movies)&fl[]=identifier,title,description,year&rows=30&output=json`;function pe(e){return String(e||``).replace(/<\/?(?:b|i|em|strong|span|u)\b[^>]*>/gi,``).replace(/<[^>]+>/g,` `).replace(/&nbsp;/gi,` `).replace(/&amp;/gi,`&`).replace(/&quot;/gi,`"`).replace(/&#39;/gi,`'`).replace(/\s+/g,` `).replace(/\s+([.,!?;:])/g,`$1`).trim()}function me(e){if(!e||!e.identifier)return null;let t=String(e.identifier).trim(),n=Array.isArray(e.title)?String(e.title[0]||t).trim():String(e.title||t).trim(),r=Array.isArray(e.description)?e.description[0]:e.description,i=Array.isArray(e.year)?e.year[0]:e.year,a=i?String(i).slice(0,4):``,o=`${n} ${String(r||``)}`.toLowerCase(),s=[`Public Domain`],c=[`all`,`public-domain`];return/comedy|keaton|chaplin|laurel|hardy/.test(o)&&(s.push(`Comedy`),c.push(`comedy`)),/sci-fi|space|plan 9|living dead|scientist|superman|monster|alien/.test(o)&&(s.push(`Sci-Fi`),c.push(`sci-fi`)),/action|adventure|western|war|general/.test(o)&&(s.push(`Action`),c.push(`action`)),{id:`archive:${t}`,externalId:t,source:`archive`,title:n,year:a,rating:null,genres:s,categoryTags:Array.from(new Set(c)),summary:pe(r)||`Complete legal public-domain feature film on Internet Archive.`,poster:`https://archive.org/services/img/${encodeURIComponent(t)}`,backdrop:`https://archive.org/services/img/${encodeURIComponent(t)}`,networkOrStudio:`Internet Archive Cinema`,cast:[`Public Domain Feature`],embedUrl:`https://archive.org/embed/${encodeURIComponent(t)}`,watchPageUrl:`https://archive.org/details/${encodeURIComponent(t)}`,isFullMovie:!0}}function he(){return[{identifier:`night_of_the_living_dead`,title:`Night of the Living Dead`,year:`1968`,description:`George A. Romero’s landmark sci-fi horror feature following strangers trapped inside a Pennsylvania farmhouse.`},{identifier:`Charade_1963`,title:`Charade`,year:`1963`,description:`Cary Grant and Audrey Hepburn star in Stanley Donen’s acclaimed Parisian mystery thriller.`},{identifier:`The_General_1926`,title:`The General`,year:`1926`,description:`Buster Keaton’s iconic silent action comedy masterpiece centered on a daring locomotive chase.`},{identifier:`House_on_Haunted_Hill_1959`,title:`House on Haunted Hill`,year:`1959`,description:`Vincent Price invites five guests to survive one night in a locked hillside mansion for $10,000.`},{identifier:`GulliversTravels1939`,title:`Gulliver's Travels`,year:`1939`,description:`Fleischer Studios’ full-length Technicolor animated adventure adapting Jonathan Swift’s classic.`},{identifier:`Plan_9_from_Outer_Space_1959`,title:`Plan 9 from Outer Space`,year:`1959`,description:`Cult-classic 1950s retro sci-fi feature involving flying saucers over Southern California.`},{identifier:`HisGirlFriday1940`,title:`His Girl Friday`,year:`1940`,description:`Howard Hawks’ fast-talking screwball comedy starring Cary Grant and Rosalind Russell.`},{identifier:`superman_1941`,title:`Superman: The Mad Scientist`,year:`1941`,description:`Fleischer Studios’ acclaimed 1941 animated sci-fi action theatrical short.`}].map(e=>me(e)).filter(e=>!!e)}function ge(){return[{id:`tvmaze:82`,externalId:`82`,source:`tvmaze`,title:`Game of Thrones`,year:`2011`,rating:8.9,genres:[`Drama`,`Adventure`,`Fantasy`],categoryTags:[`all`,`trending`,`action`,`sci-fi`],summary:`Nine noble families fight for control over the mythical lands of Westeros while an ancient enemy returns.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/498/1245274.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg`,networkOrStudio:`HBO`,cast:[`Emilia Clarke`,`Kit Harington`,`Peter Dinklage`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/82/game-of-thrones`,isFullMovie:!1},{id:`tvmaze:169`,externalId:`169`,source:`tvmaze`,title:`Breaking Bad`,year:`2008`,rating:9.2,genres:[`Drama`,`Crime`,`Thriller`],categoryTags:[`all`,`trending`,`action`],summary:`A high school chemistry teacher diagnosed with terminal cancer turns to manufacturing to secure his family’s future.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg`,networkOrStudio:`AMC`,cast:[`Bryan Cranston`,`Aaron Paul`,`Anna Gunn`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/169/breaking-bad`,isFullMovie:!1},{id:`tvmaze:216`,externalId:`216`,source:`tvmaze`,title:`Rick and Morty`,year:`2013`,rating:8.8,genres:[`Comedy`,`Adventure`,`Science-Fiction`],categoryTags:[`all`,`trending`,`comedy`,`sci-fi`,`action`],summary:`An eccentric scientist drags his anxious grandson on chaotic interdimensional adventures across the multiverse.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/477/1194843.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/477/1194843.jpg`,networkOrStudio:`Adult Swim`,cast:[`Ian Cardoni`,`Harry Belden`,`Chris Parnell`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/216/rick-and-morty`,isFullMovie:!1},{id:`tvmaze:1505`,externalId:`1505`,source:`tvmaze`,title:`One-Punch Man`,year:`2015`,rating:8.5,genres:[`Action`,`Comedy`,`Anime`],categoryTags:[`all`,`trending`,`action`,`comedy`,`anime`],summary:`Saitama is a hero so overwhelmingly strong he defeats every opponent with a single punch and seeks a worthy rival.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/464/1160027.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/464/1160027.jpg`,networkOrStudio:`TV Tokyo`,cast:[`Makoto Furukawa`,`Kaito Ishikawa`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/1505/one-punch-man`,isFullMovie:!1}]}var C=[{id:`lofi-study`,title:`Lofi Study Beats`,artist:`Vux Tape Deck`,genre:`Lo-Fi Chill`,bpm:76,durationSec:210,filterHz:1050,waveform:`triangle`,chords:[[261.63,329.63,392,493.88],[220,261.63,329.63,392],[174.61,220,261.63,329.63],[196,246.94,293.66,349.23]],accentColor:`#ff5c7c`},{id:`synthwave-night`,title:`Synthwave Night`,artist:`Neon Horizon FM`,genre:`Retrowave`,bpm:96,durationSec:240,filterHz:1550,waveform:`sawtooth`,chords:[[146.83,220,261.63,349.23],[130.81,196,246.94,329.63],[116.54,174.61,220,293.66],[130.81,196,261.63,329.63]],accentColor:`#a855f7`},{id:`deep-focus`,title:`Deep Focus Ambient`,artist:`Quiet Drift`,genre:`Ambient`,bpm:60,durationSec:300,filterHz:780,waveform:`sine`,chords:[[246.94,293.66,369.99,440],[220,261.63,329.63,415.3],[196,246.94,293.66,369.99],[164.81,220,246.94,329.63]],accentColor:`#38bdf8`},{id:`chill-piano`,title:`Chill Piano`,artist:`Midnight Felt Keys`,genre:`Acoustic Keys`,bpm:72,durationSec:195,filterHz:1350,waveform:`triangle`,chords:[[293.66,349.23,440,523.25],[261.63,329.63,392,493.88],[220,261.63,329.63,440],[196,246.94,293.66,392]],accentColor:`#34d399`},{id:`gaming-bass`,title:`Gaming Bass`,artist:`Overdrive Radio`,genre:`Electronic`,bpm:118,durationSec:180,filterHz:1750,waveform:`sawtooth`,chords:[[130.81,196,261.63,311.13],[116.54,174.61,233.08,293.66],[103.83,155.56,207.65,261.63],[116.54,174.61,233.08,293.66]],accentColor:`#f59e0b`},{id:`nature-rain`,title:`Nature Rain`,artist:`Rainforest Canopy`,genre:`Nature Soundscape`,bpm:64,durationSec:360,filterHz:680,waveform:`sine`,chords:[[220,293.66,329.63,440],[196,261.63,329.63,392],[174.61,220,293.66,349.23],[196,246.94,293.66,392]],accentColor:`#2dd4bf`}],w=[{id:`rain`,label:`Rain`,description:`Soft steady rainfall`,defaultVolume:0},{id:`fireplace`,label:`Fireplace`,description:`Warm crackling hearth`,defaultVolume:0},{id:`cafe`,label:`Cafe Chatter`,description:`Mellow coffeehouse murmur`,defaultVolume:0},{id:`keyboard`,label:`Keyboard Clicks`,description:`Crisp tactile typing rhythm`,defaultVolume:0}],T=[{id:`general`,name:`general`,topic:`Hangout, chill & share Vux tips`},{id:`games`,name:`games`,topic:`Discuss gn-math, Seraph high scores & co-op links`},{id:`movies`,name:`movies`,topic:`Cinema watchlists, embeds & show recommendations`},{id:`links-and-themes`,name:`links-and-themes`,topic:`Share VUX1 theme codes & proxy bookmarks`}],E=[{id:`first-launch`,name:`First Launch`,description:`Opened the isolated Vux workspace`,check:()=>!0},{id:`tab-explorer`,name:`Tab Explorer`,description:`Opened 5+ proxy tabs`,check:e=>e.tabsOpened>=5},{id:`arcade-regular`,name:`Arcade Regular`,description:`Launched 3+ games`,check:e=>e.gamesLaunched>=3},{id:`style-architect`,name:`Style Architect`,description:`Tried 3+ themes or backgrounds`,check:e=>e.themesTried>=3},{id:`chatterbox`,name:`Chatterbox`,description:`Sent 3+ messages in Vux Chat`,check:e=>e.messagesSent>=3},{id:`audiophile`,name:`Audiophile`,description:`Played music in StudyHub MP3 Player`,check:e=>e.tracksPlayed>=1},{id:`streak-3`,name:`3-Day Streak`,description:`Visited Vux 3 days in a row`,check:e=>e.streakDays>=3},{id:`power-user`,name:`Vux Power User`,description:`10+ combined tabs & games launched`,check:e=>e.tabsOpened+e.gamesLaunched>=10}];function D(e=Date.now()){return[{id:`seed-gen-1`,channelId:`general`,author:`VuxBot`,avatarColor:`#ff5c7c`,text:`Welcome to #general! Messages sync live across your open Vux tabs. Press Ctrl+K anytime for instant search.`,timestamp:e-42e4,reactions:{"👋":4,"🔥":3}},{id:`seed-gen-2`,channelId:`general`,author:`Nova`,avatarColor:`#38bdf8`,text:`Try picking a Cursive & Calligraphy font or turning on Cursor Trails in Studio Settings — looks awesome over the Nebula canvas.`,timestamp:e-18e4,reactions:{"❤️":2}},{id:`seed-games-1`,channelId:`games`,author:`Kai`,avatarColor:`#34d399`,text:`Seraph + gn-math catalogs are both loaded. You can pop any game into the PiP mini-window while chatting here!`,timestamp:e-3e5,reactions:{"🎮":5}},{id:`seed-movies-1`,channelId:`movies`,author:`Elena`,avatarColor:`#a855f7`,text:`Internet Archive full public-domain classics play right inside the Cinema Theater player.`,timestamp:e-24e4,reactions:{"👍":3}},{id:`seed-themes-1`,channelId:`links-and-themes`,author:`Milo`,avatarColor:`#f59e0b`,text:`Drop your exported VUX1:... theme codes or favorite Speed-Dial links here to back them up.`,timestamp:e-12e4,reactions:{"🔥":2}}]}var O=`https://cdn.jsdelivr.net/gh/a456pur/seraph@main`,k=[`https://cdn.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`,`https://fastly.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`,`https://gcore.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`],A=[{slug:`slope`,name:`Slope`,category:`Platformer`,thumb:`images/thumbnails/slope.jpg`},{slug:`subwaysurfers`,name:`Subway Surfers`,category:`Platformer`,thumb:`images/thumbnails/subwaysurfers.jpeg`},{slug:`flappy`,name:`Flappy Bird`,category:`Mobile`,thumb:`images/thumbnails/flappybird.jpg`},{slug:`papaspizzaria`,name:`Papa's Pizzaria`,category:`Simulation`,thumb:`images/thumbnails/papaspizzeria.jpg`},{slug:`papasburgeria`,name:`Papa's Burgeria`,category:`Simulation`,thumb:`images/thumbnails/papasburgeria.jpg`},{slug:`sm64`,name:`Super Mario 64`,category:`Platformer`,thumb:`images/thumbnails/sm64.jpg`},{slug:`run3`,name:`Run 3`,category:`Platformer`,thumb:`images/thumbnails/run3.jpg`},{slug:`1v1lol`,name:`1v1.LOL`,category:`Arcade`,thumb:`images/thumbnails/1v1lol.jpg`},{slug:`2048`,name:`2048`,category:`Puzzle`,thumb:`images/thumbnails/2048.png`},{slug:`bitlife`,name:`BitLife`,category:`Simulation`,thumb:`images/thumbnails/bitlife.jpg`},{slug:`retrobowl`,name:`Retro Bowl`,category:`Arcade`,thumb:`images/thumbnails/retrobowl.jpg`},{slug:`cookieclicker`,name:`Cookie Clicker`,category:`Simulation`,thumb:`images/thumbnails/cookieclicker.png`},{slug:`drifthunters`,name:`Drift Hunters`,category:`Arcade`,thumb:`images/thumbnails/drifthunters.jpg`},{slug:`drivemad`,name:`Drive Mad`,category:`Arcade`,thumb:`images/thumbnails/drivemad.jpg`},{slug:`geometrydash`,name:`Geometry Dash`,category:`Platformer`,thumb:`images/thumbnails/geometrydash.png`},{slug:`motox3m`,name:`Moto X3M`,category:`Arcade`,thumb:`images/thumbnails/motox3m.jpg`},{slug:`amongus`,name:`Among Us`,category:`Adventure`,thumb:`images/thumbnails/amongus.png`},{slug:`basketrandom`,name:`Basket Random`,category:`Arcade`,thumb:`images/thumbnails/basketrandom.jpeg`},{slug:`stickmanhook`,name:`Stickman Hook`,category:`Platformer`,thumb:`images/thumbnails/stickmanhook.jpg`},{slug:`monkeymart`,name:`Monkey Mart`,category:`Simulation`,thumb:`images/thumbnails/monkeymart.png`},{slug:`10minutestilldawn`,name:`10 Minutes Till Dawn`,category:`Arcade`,thumb:`images/thumbnails/10minutestilldawn.png`},{slug:`adofai`,name:`A Dance of Fire and Ice`,category:`Arcade`,thumb:`images/thumbnails/adofai.png`},{slug:`adventurecapitalist`,name:`AdVenture Capitalist`,category:`Simulation`,thumb:`images/thumbnails/adventurecapitalist.jpg`},{slug:`ageofwar`,name:`Age of War`,category:`Adventure`,thumb:`images/thumbnails/ageofwar.jpg`},{slug:`baldisbasics`,name:`Baldi's Basics`,category:`Adventure`,thumb:`images/thumbnails/baldisbasics.jpg`},{slug:`burritobison`,name:`Burrito Bison`,category:`Arcade`,thumb:`images/thumbnails/burritobison.jpg`},{slug:`chess`,name:`Chess`,category:`Puzzle`,thumb:`images/thumbnails/chess.png`},{slug:`crossyroad`,name:`Crossy Road`,category:`Arcade`,thumb:`images/thumbnails/crossyroad.jpg`},{slug:`doodlejump`,name:`Doodle Jump`,category:`Mobile`,thumb:`images/thumbnails/doodlejump.png`},{slug:`ducklife4`,name:`Duck Life 4`,category:`Adventure`,thumb:`images/thumbnails/ducklife4.png`},{slug:`fnaf`,name:`Five Nights at Freddy's`,category:`Adventure`,thumb:`images/thumbnails/fnaf.jpg`},{slug:`fruitninja`,name:`Fruit Ninja`,category:`Mobile`,thumb:`images/thumbnails/fruitninja.png`},{slug:`happywheels`,name:`Happy Wheels`,category:`Platformer`,thumb:`images/thumbnails/happywheels.jpg`},{slug:`jetpackjoyride`,name:`Jetpack Joyride`,category:`Mobile`,thumb:`images/thumbnails/jetpackjoyride.jpg`},{slug:`minesweeper`,name:`Minesweeper`,category:`Puzzle`,thumb:`images/thumbnails/minesweeper.png`},{slug:`ovo`,name:`OvO`,category:`Platformer`,thumb:`images/thumbnails/ovo.png`},{slug:`pacman`,name:`Pac-Man`,category:`Arcade`,thumb:`images/thumbnails/pacman.jpg`},{slug:`rooftopsnipers`,name:`Rooftop Snipers`,category:`Arcade`,thumb:`images/thumbnails/rooftopsnipers.jpg`},{slug:`tetris`,name:`Tetris`,category:`Puzzle`,thumb:`images/thumbnails/tetris.png`},{slug:`tinyfishing`,name:`Tiny Fishing`,category:`Mobile`,thumb:`images/thumbnails/tinyfishing.jpg`}];function j(e=O){let t=e.replace(/\/+$/,``);return A.map(e=>{let n=`${t}/games/${e.slug}/index.html`;return{id:`seraph:${e.slug}`,provider:`seraph`,name:e.name,slug:e.slug,category:e.category,url:n,baseUrl:`${t}/games/${e.slug}/`,cover:`${t}/${e.thumb}`,featured:!0}})}var M=`https://cdn.jsdelivr.net/gh/gmshelf/truffled@main`,N=`https://cdn.jsdelivr.net/gh/gmshelf/ugs@main`,P=[{collection:`truffled`,cdnBase:M,manifestUrls:[`${M}/truffled.json`,`https://fastly.jsdelivr.net/gh/gmshelf/truffled@main/truffled.json`,`https://gcore.jsdelivr.net/gh/gmshelf/truffled@main/truffled.json`]},{collection:`ugs`,cdnBase:N,manifestUrls:[`${N}/ugs.json`,`https://fastly.jsdelivr.net/gh/gmshelf/ugs@main/ugs.json`]}];function F(e,t){let n=`${e} ${t}`.toLowerCase();return/soccer|basket|bowl|football|drift|drive|moto|racing|kart|golf|baseball|hockey|cup|slope/.test(n)?`Sports & Racing`:/2048|chess|sudoku|puzzle|tetris|minesweeper|wordle|portal|unblock|mahjong|cut the rope/.test(n)?`Puzzle`:/mario|celeste|ovo|run 3|run3|geometry|subway|stickman|platform|climbing|happy wheels|antonblast|hollow/.test(n)?`Platformer`:/bitlife|papa|cookie|mart|tycoon|craft|sim|animal crossing|stardew|farming|capitalist|clicker/.test(n)?`Simulation`:/1v1|dawn|doom|fnaf|undertale|deltarune|cuphead|hotline|smash|sniper|shooter|vampire|gun|combat|knight|roguelike/.test(n)?`Action`:`Arcade`}var I=[{slug:`10minutestilldawn`,name:`10 Minutes Till Dawn`,coverFile:`10.webp`},{slug:`1v1lol`,name:`1v1.LOL`,entryFile:`1v1.html`,coverFile:`1v1.webp`},{slug:`2048`,name:`2048`,coverFile:`2048.webp`},{slug:`asmallworldcup`,name:`A Small World Cup`,entryFile:`aswc.html`},{slug:`angrybirdsonline`,name:`Angry Birds Online`,entryFile:`angrybirdsonline.html`},{slug:`animalcrossingwildworld`,name:`Animal Crossing Wild World`,entryFile:`acww.html`},{slug:`antonblast`,name:`Antonblast`,entryFile:`anton.html`},{slug:`balatro`,name:`Balatro`},{slug:`basketballstars`,name:`Basketball Stars`},{slug:`bitlife`,name:`BitLife`},{slug:`celeste`,name:`Celeste`},{slug:`clusterrush`,name:`Cluster Rush`},{slug:`cookieclicker`,name:`Cookie Clicker`},{slug:`crossyroad`,name:`Crossy Road`},{slug:`cuphead`,name:`Cuphead`},{slug:`deltarune`,name:`Deltarune`},{slug:`doom`,name:`DOOM`},{slug:`drifthunters`,name:`Drift Hunters`},{slug:`drivemad`,name:`Drive Mad`},{slug:`ducklife4`,name:`Duck Life 4`},{slug:`fnaf`,name:`Five Nights at Freddy's`},{slug:`fridaynightfunkin`,name:`Friday Night Funkin'`},{slug:`geometrydash`,name:`Geometry Dash`},{slug:`hollowknight`,name:`Hollow Knight`},{slug:`hotlinemiami`,name:`Hotline Miami`},{slug:`minecraft`,name:`Minecraft Classic`},{slug:`monkeymart`,name:`Monkey Mart`},{slug:`motox3m`,name:`Moto X3M`},{slug:`omori`,name:`OMORI`},{slug:`ovo`,name:`OvO`},{slug:`papaspizzaria`,name:`Papa's Pizzeria`},{slug:`retrobowl`,name:`Retro Bowl`},{slug:`run3`,name:`Run 3`},{slug:`slope`,name:`Slope`},{slug:`smashkarts`,name:`Smash Karts`},{slug:`subwaysurfers`,name:`Subway Surfers`},{slug:`sm64`,name:`Super Mario 64`},{slug:`terraria`,name:`Terraria`},{slug:`undertale`,name:`Undertale`},{slug:`vampiresurvivors`,name:`Vampire Survivors`}];function L(e=M){let t=e.replace(/\/+$/,``);return I.map(e=>{let n=e.entryFile||`index.html`,r=`${t}/truffled/${e.slug}/${n}`,i=e.coverFile||`${e.slug}.webp`;return{id:`gmshelf:truffled:${e.slug}`,provider:`gmshelf`,name:e.name,slug:e.slug,collection:`truffled`,category:F(e.name,e.slug),url:r,baseUrl:`${t}/truffled/${e.slug}/`,cover:`${t}/covers/${i}`,featured:!0}})}var _e=[`Octopuses have three hearts: two pump blood to the gills, and one pumps it to the rest of the body.`,`Honey never spoils — archaeologists have tasted 3,000-year-old honey from Egyptian tombs that was still edible.`,`A day on Venus is longer than a year on Venus because it rotates more slowly than it orbits the Sun.`,`Bananas are botanically classified as berries, while strawberries are not.`,`Sharks existed on Earth before trees — shark fossils date back over 400 million years.`,`Wombat droppings are cube-shaped, helping them stay put on rocks to mark territory.`,`The Eiffel Tower grows roughly 15 centimeters taller during hot summer days due to thermal expansion.`,`Sea otters hold hands while sleeping in water so they do not drift apart.`,`Neutron stars are so dense that a single teaspoon of their matter would weigh billions of tons.`,`Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza.`,`Oxford University is older than the Aztec Empire — teaching began in Oxford around 1096.`,`Hot water can sometimes freeze faster than cold water under specific conditions, known as the Mpemba effect.`,`There are more possible iterations of a chess game than there are atoms in the observable universe.`,`A group of flamingos is officially called a flamboyance.`,`Sloths can hold their breath longer than dolphins by slowing their heart rate to a third of normal.`,`The human nose can distinguish more than one trillion distinct scents.`,`Saturn’s moon Titan has thick nitrogen clouds and rivers and lakes made of liquid methane.`,`Koalas have fingerprints nearly indistinguishable from human fingerprints, even under a microscope.`,`Scotland’s national animal is the unicorn, chosen in the 14th century as a symbol of purity and chivalry.`,`A bolt of lightning is roughly five times hotter than the surface of the Sun.`,`Dolphins give each other unique signature whistles that function much like personal names.`,`The first computer bug was an actual moth found stuck inside a Harvard Mark II relay in 1947.`,`Light takes only about 1.28 seconds to travel from the Moon to Earth.`,`Pineapples take nearly two years to grow from planting to harvest.`,`An adult blue whale’s heart weighs roughly as much as a small car and beats only 8–10 times per minute underwater.`,`The shortest war in recorded history lasted between 38 and 45 minutes (Anglo-Zanzibar War, 1896).`,`Crows can recognize individual human faces and even pass warnings about threatening people to their chicks.`,`Glass is neither a true liquid nor a classic crystal — it is an amorphous solid.`,`Nintendo was founded in 1889 in Kyoto as a handmade playing-card company.`,`Water expands by about 9% when it freezes, which is why icebergs float.`,`Mars appears red because its surface dust is rich in iron oxide — essentially rust.`,`A hummingbird’s wings beat up to 80 times per second, allowing it to hover and fly backward.`,`The Great Barrier Reef is the largest living structure on Earth and is visible from orbit.`,`Some bamboo species can grow up to 91 centimeters (35 inches) in a single day.`,`Voyager 1, launched in 1977, is the farthest human-made object from Earth and still transmits radio signals.`,`Humans share roughly 60% of their DNA with bananas.`,`Antarctica is technically Earth’s largest desert because it receives very little annual precipitation.`,`Bees can perceive ultraviolet light patterns on flower petals that are invisible to humans.`,`On Jupiter and Saturn, intense atmospheric pressure can compress carbon into falling diamond rain.`,`The wood frog of North America can survive freezing solid for weeks during winter and thaw alive in spring.`,`Sound travels more than four times faster in water than in air.`,`An apple floats in water because roughly 25% of its volume is air.`,`The Pacific Ocean is wider than the Moon’s diameter at its widest point.`,`A single strand of spider silk is stronger than a steel strand of the exact same thickness.`,`Butterflies taste food using chemoreceptors located on their feet.`,`The letter J was the last letter added to the modern English alphabet in the 1500s.`,`Bubble wrap was originally invented in 1957 as textured 3D plastic wallpaper.`,`Pluto’s surface area is slightly smaller than the land area of Russia.`,`Cats spend roughly 70% of their lives sleeping.`,`A flock of crows is called a murder, while a group of owls is called a parliament.`,`Polar bear fur is actually transparent and hollow — it only looks white because it scatters visible light.`,`Your stomach lining completely replaces itself every few days to avoid digesting itself.`,`In 1969, the Apollo 11 guidance computer had less memory and processing power than a modern USB-C charger.`,`The Sahara Desert transforms into a lush green savannah roughly every 20,000 years due to Earth’s axial tilt cycle.`,`There are more trees on Earth (around 3 trillion) than stars in the Milky Way galaxy.`,`Pigeons can learn to distinguish between paintings by Monet and Picasso in controlled studies.`,`Mantis shrimp can strike with an acceleration comparable to a .22 caliber bullet, boiling water around their claws.`,`Carrots were originally purple and yellow before orange varieties were bred in the Netherlands in the 17th century.`,`The longest musical piece ever composed is John Cage’s ASLSP, currently being played on an organ in Germany for 639 years.`,`Clouds look weightless, yet an average cumulus cloud weighs roughly 500 metric tons.`,`A chameleon’s tongue can accelerate faster than a fighter jet and reach twice its body length.`,`Venus rotates clockwise, opposite to nearly every other planet in our solar system.`,`Squirrels accidentally plant thousands of trees every year simply by forgetting where they buried their acorns.`,`The world’s oldest known wooden wheel is over 5,100 years old, discovered in Slovenia.`,`Tardigrades ("water bears") can survive extreme temperatures, crushing ocean depths, and even the vacuum of space.`,`Earth’s core is roughly as hot as the surface of the Sun — around 5,500 °C.`,`A single Google search uses roughly the energy needed to turn on a 60W lightbulb for 17 seconds, though modern chips cut that sharply.`,`Giraffes and humans both have exactly seven neck vertebrae.`,`The Mona Lisa has no clearly visible eyebrows or eyelashes.`,`An octopus has nine brains: one central brain plus one mini-brain in each of its eight arms.`,`Chocolate was once used as currency by the Aztecs.`,`Mount Everest grows roughly 4 millimeters taller each year due to tectonic plate collision.`,`Peanuts are not true nuts — they are legumes that grow underground.`,`The color orange was named after the fruit, not the other way around; before that, English speakers called it "yellow-red".`,`At the bottom of the Mariana Trench, water pressure exceeds 1,000 atmospheres — over 8 tons per square inch.`,`Elephants are the only mammals that cannot jump.`,`Every planet in our solar system could fit side-by-side in the distance between Earth and the Moon, with room to spare.`,`Dragonflies have a hunting success rate around 95%, making them one of nature’s most efficient predators.`,`The first webcam ever built was pointed at a coffee pot at Cambridge University in 1991 so researchers wouldn’t walk down empty-handed.`,`Your fingernails grow about four times faster than your toenails.`,`A jellyfish known as Turritopsis dohrnii can revert its cells back to an earlier stage, making it biologically immortal.`,`The total weight of all ants on Earth rivals or exceeds the combined weight of all wild birds and mammals.`,`Astronauts grow up to 5 centimeters taller in microgravity because their spinal discs decompress.`,`The word "robot" comes from the Czech word "robota," meaning forced labor, coined in a 1920 play.`,`Raindrops aren’t shaped like teardrops — surface tension flattens them into tiny hamburger-bun domes as they fall.`,`Starfish have no brains and no blood; they circulate filtered seawater through a water vascular system.`,`On Mercury, extreme temperature swings take the surface from 430 °C in daylight down to -180 °C at night.`,`A piano has 88 keys, spanning slightly more than seven octaves.`,`Kangaroos cannot walk backward due to their large muscular tail and hind-limb anatomy.`,`The Library of Congress holds over 170 million items across more than 800 miles of bookshelves.`,`Snakes smell with their tongues by carrying scent particles up to the Jacobson’s organ in the roof of their mouths.`,`Copper surfaces naturally neutralize many bacteria within hours through the oligodynamic effect.`,`Some turtles can absorb oxygen through specialized blood vessels in their rear end while hibernating underwater.`,`The Sun accounts for 99.86% of all mass in the entire solar system.`,`Morse code was invented by Samuel Morse, who was originally a portrait painter.`,`Iceland has no native mosquitoes due to its rapidly fluctuating oceanic freeze-thaw cycles.`,`A single lightning flash carries enough energy to toast roughly 100,000 slices of bread.`,`Platypuses glow blue-green under ultraviolet light, a phenomenon called biofluorescence.`,`The fastest wind speed recorded on Neptune reaches over 2,100 kilometers per hour — supersonic speed.`,`Freshwater lakes hold less than 1% of Earth’s water, yet they support over 40% of all fish species.`,`Cheetahs cannot roar; instead, they chirp, purr, and meow like giant housecats.`,`DNA inside a single human cell would stretch about 2 meters long if uncoiled.`,`In 1903, the Wright brothers’ first powered flight covered 120 feet — shorter than the wingspan of a Boeing 747.`,`Lobsters taste with tiny hairs on their legs and feet.`,`Auroras happen when charged solar wind particles collide with oxygen and nitrogen high in Earth’s magnetic field.`,`A day on Jupiter lasts just under 10 hours, making it the fastest-spinning planet in the solar system.`,`The world’s quietest anechoic chamber is so silent you can hear your own heartbeat and blood flowing.`,`Hippo sweat turns reddish-orange in sunlight and acts as both natural sunscreen and antibiotic.`,`Every time you shuffle a standard 52-card deck thoroughly, the resulting order has likely never existed before in history.`,`Trees in a forest share nutrients and chemical warning signals underground through symbiotic fungal networks.`,`The speed of light in vacuum is exactly 299,792,458 meters per second — defining the meter itself.`,`Axolotls can regenerate entire limbs, spinal cord segments, and even parts of their hearts and brains.`,`The tiny pocket above the main right pocket on jeans was originally designed in the 1870s to hold a pocket watch.`,`Whale songs can travel hundreds of miles through deep ocean sound channels.`,`The golden ratio (approximately 1.618) appears in sunflower seed spirals, pinecones, and nautilus shell geometry.`],R=[`Hypnotic Waves`,`Sacred Geometry`,`Particle Nebula`,`Matrix & Cyber`,`Liquid Gradients`,`Minimalist Flow`],ve={"Hypnotic Waves":[`Sine Harmonics`,`Oceanic Swell`,`Resonant Ribbon`,`Tidal Whisper`,`Acoustic Drift`,`Standing Wave`,`Phase Interference`,`Boreal Currents`,`Silk Undulation`,`Pendulum Echo`,`Chorus Ribbons`,`Subharmonic Flow`,`Prism Oscillations`,`Spectral Crest`,`Zenith Tide`,`Drift Horizon`,`Harmonic Cascade`],"Sacred Geometry":[`Flower of Life`,`Metatron Orbits`,`Golden Mandala`,`Fibonacci Spiral`,`HexaLattice Spin`,`Rosette Bloom`,`Astral Compass`,`Polyhedral Prism`,`Vesica Rings`,`Lissajous Lotus`,`Octagon Kaleido`,`Spirograph Crown`,`Euclidean Orbit`,`Harmonic Mandala`,`Celestial Astrolabe`,`Infinite Knot`,`Solar Spiro`],"Particle Nebula":[`Constellation Mesh`,`Supernova Dust`,`Orion Drift`,`Firefly Canopy`,`Galaxy Core`,`Biolume Spores`,`Comet Shower`,`Gravity Well`,`Pulsar Halo`,`Deep Starfield`,`Stardust Veil`,`Orbital Cluster`,`Photosphere`,`Photon Drift`,`Nebula Filament`,`Ion Cloud`,`Quasar Bloom`],"Matrix & Cyber":[`Emerald Rain`,`Synth Horizon Grid`,`Cyber Tunnel`,`Oscilloscope Trace`,`Hex Stream`,`Radar Telemetry`,`Circuit Pulse`,`Neon Vector Floor`,`Laser Lattice`,`Wireframe Peaks`,`Subroutine Waterfall`,`Sonar Sweep`,`Binary Mist`,`Retro CRT Scan`,`Fiber Matrix`,`Telemetry Orbit`],"Liquid Gradients":[`Mercury Caustics`,`Plasma Veil`,`Velvet Smoke`,`Oil Prism`,`Lava Drift`,`Silk Aurora`,`Thermal Plume`,`Liquid Gold`,`Chroma Tide`,`Glass Refraction`,`Obsidian Ripple`,`Molten Coral`,`Mist Cauldron`,`Ether Flow`,`Fluid Bloom`,`Pearl Current`,`Iridescent Gel`],"Minimalist Flow":[`Whisper Mist`,`Topo Contours`,`Breathable Dots`,`Fine Horizon`,`Calm Vector`,`Zen Ripples`,`Monolith Grid`,`Soft Breath`,`Paper Grain Drift`,`Silent Isobar`,`Nordic Fog`,`Cloud Contour`,`Quiet Meridian`,`Subtle Spark`,`Dusk Horizon`,`Linen Drift`]},ye={"Hypnotic Waves":[`waves`,`flow`,`rings`],"Sacred Geometry":[`sacred`,`rings`,`tunnel`],"Particle Nebula":[`nebula`,`constellation`,`tunnel`],"Matrix & Cyber":[`matrix`,`cybergrid`,`tunnel`],"Liquid Gradients":[`liquid`,`caustics`,`flow`],"Minimalist Flow":[`minimal`,`flow`,`rings`]},z=(()=>{let e=[],t=0;for(let n of R){let r=ve[n],i=ye[n];for(let a=0;a<r.length;a++){let o=r[a];e.push({id:`abg-${n.toLowerCase().replace(/[^a-z0-9]+/g,`-`)}-${a+1}`,name:o,category:n,algo:i[a%i.length],speedMul:Number((.65+t%7*.14).toFixed(2)),density:16+t*7%44,hueOffset:t*23%360,paramA:2+a%7,paramB:1.1+a%5*.35}),t+=1}}return e})(),B=[`Aurora`,`Sunset`,`Cyber Neon`,`Deep Ocean`,`Pastel Calm`,`Midnight`],be={Aurora:[`Borealis Curtain`,`Polar Mint`,`Glacial Emerald`,`Solar Wind Veil`,`Arctic Glow`,`Nordic Ribbon`,`Ionized Sky`,`Tundra Shimmer`,`Magnetosphere`,`Fjord Haze`,`Frostfire Drift`,`Aurora Teal`,`Spectral Zenith`,`Luminous Ice`,`Starlight Veil`,`Subarctic Wave`,`Emerald Solstice`],Sunset:[`Amber Horizon`,`Tangerine Dusk`,`Crimson Sundown`,`Coral Flamingo`,`Desert Mirage`,`Golden Hour`,`Volcanic Dusk`,`Terracotta Fade`,`Peach Mirage`,`Saffron Glow`,`Caldera Ember`,`Canyon Twilight`,`Rosy Alpenglow`,`Honeyed Dusk`,`Apricot Breeze`,`Copper Skyline`,`Velvet Sundown`],"Cyber Neon":[`Synthwave Drive`,`Plasma Arc`,`Laser Grid`,`Hyper Cyan`,`Electric Orchid`,`Neon Tokyo`,`Overdrive Violet`,`Voltage Lime`,`Hologram Pulse`,`Arcade Flash`,`Ion Magenta`,`Circuit Blue`,`Chromic Flux`,`Turbo Ultraviolet`,`Matrix Glow`,`Vector Beam`,`Cybernetic Bloom`],"Deep Ocean":[`Mariana Trench`,`Bioluminescent Bay`,`Cobalt Abyss`,`Coral Reef Drift`,`Pacific Swell`,`Kelp Shadow`,`Pelagic Blue`,`Lagoon Tide`,`Midnight Atoll`,`Sunken Pearl`,`Aegean Depth`,`Tidal Basin`,`Seafoam Mist`,`Nautilus Deep`,`Glacier Current`,`Harbor Dusk`,`Azure Current`],"Pastel Calm":[`Lavender Mist`,`Sakura Breeze`,`Matcha Cloud`,`Cotton Candy`,`Mint Sorbet`,`Peach Milk`,`Cloud Nine`,`Iris Silk`,`Vanilla Sky`,`Periwinkle Soft`,`Powder Rose`,`Pistachio Dream`,`Lilac Dew`,`Morning Blossom`,`Misty Apricot`,`Soft Horizon`],Midnight:[`Obsidian Velvet`,`Nocturne Plum`,`Eclipse Shadow`,`Dark Sapphire`,`Moonlit Slate`,`Starless Void`,`Inkwell Indigo`,`Shadow Onyx`,`Deep Garnet`,`Charcoal Nebula`,`Carbon Frost`,`Twilight Charcoal`,`Dusk Espresso`,`Blackberry Night`,`Umbra Glow`,`Phantom Blue`]},xe={Aurora:[[`#042f2e`,`#059669`,`#22d3ee`],[`#0f172a`,`#10b981`,`#818cf8`],[`#022c22`,`#2dd4bf`,`#a78bfa`],[`#064e3b`,`#34d399`,`#38bdf8`]],Sunset:[[`#431407`,`#ea580c`,`#fb7185`],[`#4c0519`,`#f43f5e`,`#f59e0b`],[`#3b0764`,`#ec4899`,`#fb923c`],[`#27272a`,`#d97706`,`#f43f5e`]],"Cyber Neon":[[`#1e1b4b`,`#e879f9`,`#22d3ee`],[`#052e16`,`#00ff88`,`#06b6d4`],[`#2e1065`,`#ff4ecd`,`#3b82f6`],[`#09090b`,`#f43f5e`,`#8b5cf6`]],"Deep Ocean":[[`#020617`,`#0369a1`,`#06b6d4`],[`#082f49`,`#0284c7`,`#2dd4bf`],[`#0c0a2a`,`#1d4ed8`,`#38bdf8`],[`#042f2e`,`#0e7490`,`#6366f1`]],"Pastel Calm":[[`#1e1b2e`,`#c4b5fd`,`#fbcfe8`],[`#1c1926`,`#99f6e4`,`#a5f3fc`],[`#231b22`,`#fda4af`,`#fed7aa`],[`#19212a`,`#bae6fd`,`#ddd6fe`]],Midnight:[[`#050508`,`#1e1b4b`,`#312e81`],[`#09090b`,`#27272a`,`#3f3f46`],[`#0b0608`,`#3b0764`,`#4c0519`],[`#020617`,`#0f172a`,`#1e3a5f`]]};function V(e,t){let n=e.replace(`#`,``),r=parseInt(n.slice(0,2),16)/255,i=parseInt(n.slice(2,4),16)/255,a=parseInt(n.slice(4,6),16)/255,o=Math.max(r,i,a),s=Math.min(r,i,a),c=0,l=0,u=(o+s)/2;if(o!==s){let e=o-s;l=u>.5?e/(2-o-s):e/(o+s),c=o===r?(i-a)/e+(i<a?6:0):o===i?(a-r)/e+2:(r-i)/e+4,c/=6}let d=((c*360+t)%360+360)%360/360,f=(e,t,n)=>{let r=n;return r<0&&(r+=1),r>1&&--r,r<1/6?e+(t-e)*6*r:r<1/2?t:r<2/3?e+(t-e)*(2/3-r)*6:e},p=u<.5?u*(1+l):u+l-u*l,m=2*u-p;return`#${[Math.round(f(m,p,d+1/3)*255),Math.round(f(m,p,d)*255),Math.round(f(m,p,d-1/3)*255)].map(e=>e.toString(16).padStart(2,`0`)).join(``)}`}var H=(()=>{let e=[],t=[`shift`,`pulse`,`conic`],n=0;for(let r of B){let i=be[r],a=xe[r];for(let o=0;o<i.length;o++){let s=a[o%a.length],c=o*11%36;e.push({id:`dcbg-${r.toLowerCase().replace(/[^a-z0-9]+/g,`-`)}-${o+1}`,name:i[o],category:r,colors:[V(s[0],c),V(s[1],c),V(s[2],c)],angle:(115+n*17)%360,mode:t[n%t.length]}),n+=1}}return e})(),U=[`Modern Sans`,`Geometric`,`Monospace & Code`,`Futuristic & Tech`,`Serif & Editorial`,`Cursive & Calligraphy`,`Handwritten & Display`],Se={"Modern Sans":`Plus Jakarta Sans.DM Sans.Manrope.Public Sans.Work Sans.Rubik.Nunito.Nunito Sans.Mulish.Karla.Barlow.Quicksand.Raleway.Poppins.Figtree.Sora.Albert Sans.Hanken Grotesk.Onest.Red Hat Display.Red Hat Text.Lexend.Lexend Deca.Atkinson Hyperlegible.Lato.Open Sans.Noto Sans.Source Sans 3.IBM Plex Sans.Fira Sans.Cabin.Hind.Heebo.Assistant.Catamaran.Dosis.Exo.Titillium Web.Overpass.Signika.Asap.Varela Round.Chivo.Prompt.Kanit.Sarabun.Instrument Sans.Schibsted Grotesk.Bricolage Grotesque.Golos Text`.split(`.`),Geometric:`Outfit.Urbanist.Jost.Josefin Sans.Montserrat.Questrial.Comfortaa.Syncopate.Syne.Archivo.Epilogue.Kumbh Sans.Readex Pro.Be Vietnam Pro.Sen.Viga.Righteous.Didact Gothic.Monda.Niramit.K2D.Kodchasan.KoHo.Bai Jamjuree.Thasadith.Fahkwang.Palanquin.Alegreya Sans.Oxygen.Cantarell.Gudea.Pontano Sans.Telex.Voltaire.Paytone One.Francois One.Yanone Kaffeesatz.Oswald.Barlow Condensed.Antonio.Big Shoulders Display.Staatliches.Bebas Neue`.split(`.`),"Monospace & Code":`JetBrains Mono.IBM Plex Mono.Fira Code.Source Code Pro.Space Mono.Inconsolata.Roboto Mono.DM Mono.Ubuntu Mono.Azeret Mono.Anonymous Pro.VT323.Share Tech Mono.Victor Mono.Martian Mono.Spline Sans Mono.Courier Prime.Cousine.Nanum Gothic Coding.Overpass Mono.Oxygen Mono.PT Mono.Red Hat Mono.Syne Mono.Xanh Mono.Major Mono Display.Nova Mono.Cutive Mono.B612 Mono.Fira Mono.Chivo Mono.Sono.Fragment Mono.Georama.Lilex`.split(`.`),"Futuristic & Tech":`Orbitron.Exo 2.Rajdhani.Chakra Petch.Michroma.Audiowide.Saira.Saira Condensed.Oxanium.Jura.Electrolize.Quantico.Teko.Iceland.Bruno Ace.Bruno Ace SC.Tektur.Silkscreen.Press Start 2P.Russo One.Black Ops One.Bungee.Bungee Inline.Aldrich.Wallpoet.Keania One.Share Tech.Turret Road.Goldman.Space Grotesk.Nova Square.Geo.Wire One.Megrim.Codystar.Rationale.offside.Krona One.Genos.Tourney.MuseoModerno.Gruppo`.split(`.`),"Serif & Editorial":`Playfair Display.Fraunces.Cormorant Garamond.Bodoni Moda.Cinzel.Lora.Source Serif 4.Merriweather.Libre Baskerville.Crimson Pro.EB Garamond.Spectral.Bitter.Cardo.Vollkorn.DM Serif Display.DM Serif Text.Prata.Marcellus.Yeseva One.Cinzel Decorative.Cormorant.Alegreya.Arvo.Domine.Frank Ruhl Libre.Gelasio.Hepta Slab.Josefin Slab.Literata.Lusitana.Neuton.Noticia Text.Old Standard TT.Philosopher.Podkova.Quattrocento.Rokkitt.Rufina.Sorts Mill Goudy.Tinos.Unna.Vidaloka.Zilla Slab.Newsreader.Instrument Serif`.split(`.`),"Cursive & Calligraphy":`Dancing Script.Great Vibes.Pacifico.Sacramento.Allura.Alex Brush.Caveat.Kaushan Script.Lobster.Satisfy.Parisienne.Tangerine.Marck Script.Pinyon Script.Mr De Haviland.Petit Formal Script.Herr Von Muellerhoff.Italianno.Courgette.Yellowtail.Cookie.Damion.Bad Script.La Belle Aurore.Kristi.Cedarville Cursive.Homemade Apple.Zeyada.Bilbo Swash Caps.Seaweed Script.Niconne.Yesteryear.Rouge Script.Grand Hotel`.split(`.`),"Handwritten & Display":`Shadows Into Light.Indie Flower.Permanent Marker.Kalam.Patrick Hand.Abril Fatface.Anton.Bangers.Alfa Slab One.Unbounded.Fredoka.Amatic SC.Architects Daughter.Berkshire Swash.Boogaloo.Chewy.Covered By Your Grace.Creepster.Gloria Hallelujah.Handlee.Leckerli One.Lilita One.Lobster Two.Luckiest Guy.Merienda.Nothing You Could Do.Orbit.Poiret One.Reenie Beanie.Rock Salt.Titan One.Shrikhand`.split(`.`)};function Ce(e){return e.charAt(0).toUpperCase()+e.slice(1)}var W=(()=>{let e=new Set,t=[];for(let n of U){let r=n===`Monospace & Code`?`monospace`:n===`Serif & Editorial`?`serif`:n===`Handwritten & Display`||n===`Cursive & Calligraphy`?`cursive`:`sans-serif`;for(let i of Se[n]){let a=Ce(i),o=a.toLowerCase().replace(/[^a-z0-9]+/g,`-`);e.has(o)||(e.add(o),t.push({id:o,name:a,category:n,family:a,fallback:r}))}}return t})(),G=[{id:`left-collapsible-default`,name:`Left Collapsible Sidebar`,description:`Classic left glass rail paired with split hero start page.`,navPosition:`left`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`right-sidebar-split`,name:`Right Sidebar`,description:`Moves the primary navigation rail to the right edge.`,navPosition:`right`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`top-horizontal-tabs`,name:`Top Horizontal Tabs`,description:`Full-width top navigation bar with clean horizontal tabs.`,navPosition:`top`,railMode:`expanded`,homeLayout:`normal`,radius:12,density:`cozy`},{id:`floating-dock`,name:`Floating Dock`,description:`Centered bottom glassmorphic dock inspired by macOS.`,navPosition:`dock`,railMode:`compact`,homeLayout:`normal`,radius:16,density:`spacious`},{id:`compact-icon-rail`,name:`Compact Icon Rail`,description:`Slim 58px icon-only left navigation for maximum viewport width.`,navPosition:`left`,railMode:`compact`,homeLayout:`split`,radius:10,density:`compact`},{id:`right-compact-rail`,name:`Right Compact Rail`,description:`Slim icon-only navigation anchored on the right side.`,navPosition:`right`,railMode:`compact`,homeLayout:`side`,radius:10,density:`compact`},{id:`dual-pane-split`,name:`Dual-Pane Split`,description:`Side-by-side command rail with balanced search and launchpad.`,navPosition:`left`,railMode:`expanded`,homeLayout:`side`,radius:12,density:`cozy`},{id:`minimalist-zen`,name:`Minimalist Zen Mode`,description:`Auto-hidden chrome with floating menu button and quiet start page.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`minimal`,radius:14,density:`spacious`},{id:`side-shortcuts-bar`,name:`Side Shortcuts Bar`,description:`Expanded sidebar paired with side-aligned social shortcuts.`,navPosition:`left`,railMode:`expanded`,homeLayout:`side`,radius:12,density:`cozy`},{id:`top-bar-split-hero`,name:`Top Bar + Split Hero`,description:`Horizontal header navigation over the 2-column launchpad.`,navPosition:`top`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`top-bar-minimal`,name:`Top Bar Minimalist`,description:`Sleek top navigation strip with distraction-free minimal search.`,navPosition:`top`,railMode:`compact`,homeLayout:`minimal`,radius:10,density:`compact`},{id:`dock-split-launchpad`,name:`Floating Dock + Launchpad`,description:`Bottom floating dock combined with full app shortcuts grid.`,navPosition:`dock`,railMode:`compact`,homeLayout:`split`,radius:16,density:`cozy`},{id:`dock-zen-focus`,name:`Dock Focus Mode`,description:`Bottom glass dock over minimal center search.`,navPosition:`dock`,railMode:`compact`,homeLayout:`minimal`,radius:18,density:`spacious`},{id:`right-normal-engine`,name:`Right Rail Search Engine`,description:`Right sidebar with classic centered search engine homepage.`,navPosition:`right`,railMode:`expanded`,homeLayout:`normal`,radius:12,density:`cozy`},{id:`right-zen-minimal`,name:`Right Rail Minimal`,description:`Right sidebar paired with minimal omnibar start screen.`,navPosition:`right`,railMode:`compact`,homeLayout:`minimal`,radius:10,density:`compact`},{id:`sharp-command-deck`,name:`Terminal Command Deck`,description:`Crisp 6px corners and compact rail for dense power browsing.`,navPosition:`left`,railMode:`compact`,homeLayout:`normal`,radius:6,density:`compact`},{id:`soft-glass-studio`,name:`Soft Glass Studio`,description:`Rounded 18px containers with roomy top navigation bar.`,navPosition:`top`,railMode:`expanded`,homeLayout:`side`,radius:18,density:`spacious`},{id:`wide-cinema-frame`,name:`Wide Cinema Focus`,description:`Zen auto-hide chrome for full-bleed games, movies, and browsing.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`split`,radius:12,density:`cozy`},{id:`arcade-cabinet`,name:`Arcade Command Frame`,description:`Top navigation bar with high-density shortcut launchpad.`,navPosition:`top`,railMode:`expanded`,homeLayout:`side`,radius:8,density:`compact`},{id:`editorial-left-normal`,name:`Editorial Left + Search`,description:`Full left sidebar paired with centered search engine layout.`,navPosition:`left`,railMode:`expanded`,homeLayout:`normal`,radius:10,density:`spacious`},{id:`floating-side-dock`,name:`Dock + Side Shortcuts`,description:`Bottom floating dock paired with side-column shortcuts.`,navPosition:`dock`,railMode:`compact`,homeLayout:`side`,radius:16,density:`cozy`},{id:`ultra-compact-left`,name:`Ultra-Compact Rail`,description:`Icon-only left rail with minimal center search.`,navPosition:`left`,railMode:`compact`,homeLayout:`minimal`,radius:8,density:`compact`},{id:`zen-normal-search`,name:`Zen Classic Search`,description:`Hidden rail with clean classic search engine view.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`normal`,radius:12,density:`spacious`},{id:`zen-side-panel`,name:`Zen Side Launchpad`,description:`Hidden rail with split side-by-side shortcuts.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`side`,radius:14,density:`cozy`},{id:`top-compact-pill`,name:`Compact Top Ribbon`,description:`Sleek single-row header with sharp 6px controls.`,navPosition:`top`,railMode:`compact`,homeLayout:`split`,radius:6,density:`compact`},{id:`balanced-studio-left`,name:`Balanced Studio Shell`,description:`Soft 16px corners, expanded left rail, and minimal focus.`,navPosition:`left`,railMode:`expanded`,homeLayout:`minimal`,radius:16,density:`spacious`}],K=[{id:`vux-amoled`,name:`Vux AMOLED`,category:`Dark Glass`,tagline:`Pitch-black #000000 glassmorphic OS with collapsible left sidebar and full docks.`,navMode:`left`,homeLayout:`split`,radius:12,glassBlur:14,previewKind:`amoled-sidebar`,palette:{bg:`#000000`,bgSec:`#050505`,surface:`#0a0a0a`,text:`#ffffff`,muted:`#9ca3af`,accent:`#ffffff`,border:`#1f1f1f`}},{id:`emerald-minimalist`,name:`Emerald Minimalist`,category:`Minimal`,tagline:`Centered floating search pill, top-corner mini pills, and auto-hiding rail.`,navMode:`hidden-min`,homeLayout:`normal`,radius:16,glassBlur:16,previewKind:`minimal-corner`,palette:{bg:`#030d09`,bgSec:`#06160f`,surface:`#0a1f16`,text:`#ecfdf5`,muted:`#6ee7b7`,accent:`#10b981`,border:`#133828`}},{id:`interstellar-cosmic`,name:`Interstellar Cosmic`,category:`Cosmic & Cyber`,tagline:`Sleek top horizontal nav bar, glowing cosmic search bar, and circular app grid.`,navMode:`top`,homeLayout:`normal`,radius:16,glassBlur:16,previewKind:`cosmic-top`,palette:{bg:`#060514`,bgSec:`#0c0b24`,surface:`#131233`,text:`#f5f3ff`,muted:`#a5b4fc`,accent:`#818cf8`,border:`#272459`}},{id:`nebula-glass-dock`,name:`Nebula Glass Dock`,category:`Dark Glass`,tagline:`Minimalist centered clock + search paired with a magnifying macOS bottom dock.`,navMode:`dock`,homeLayout:`normal`,radius:18,glassBlur:18,previewKind:`macos-dock`,palette:{bg:`#080512`,bgSec:`#100a21`,surface:`#17102e`,text:`#faf5ff`,muted:`#c4b5fd`,accent:`#c084fc`,border:`#2d2054`}},{id:`doge-browser-first`,name:`Doge Browser-First`,category:`Browser & Workspace`,tagline:`Classic Chrome-style top tab strip, bookmark ribbon beneath chrome, and wide omnibox.`,navMode:`top`,homeLayout:`split`,radius:10,glassBlur:12,previewKind:`chrome-bookmarks`,palette:{bg:`#0c1018`,bgSec:`#131a27`,surface:`#182132`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#60a5fa`,border:`#26344d`}},{id:`lucide-sleek-split`,name:`Lucide Sleek Split`,category:`Minimal`,tagline:`Crisp monochrome dark UI, compact left icon rail, and floating dual card grid.`,navMode:`compact-left`,homeLayout:`side`,radius:12,glassBlur:12,previewKind:`compact-split`,palette:{bg:`#09090b`,bgSec:`#101014`,surface:`#16161b`,text:`#fafafa`,muted:`#a1a1aa`,accent:`#e4e4e7`,border:`#27272a`}},{id:`fern-nature-glass`,name:`Fern Nature Glass`,category:`Dark Glass`,tagline:`Deep emerald dark glass, soft organic corners, and right-side quick-action rail.`,navMode:`right`,homeLayout:`split`,radius:18,glassBlur:16,previewKind:`right-organic`,palette:{bg:`#04100b`,bgSec:`#071b13`,surface:`#0b261b`,text:`#ecfdf5`,muted:`#86efac`,accent:`#34d399`,border:`#17402e`}},{id:`pyrus-neon-cyber`,name:`Pyrus Neon Cyber`,category:`Cosmic & Cyber`,tagline:`High-contrast cyber grid, glowing neon borders, angled sci-fi tabs, and telemetry strip.`,navMode:`top`,homeLayout:`split`,radius:6,glassBlur:12,previewKind:`cyber-angled`,palette:{bg:`#07030a`,bgSec:`#110618`,surface:`#180a22`,text:`#fdf4ff`,muted:`#f0abfc`,accent:`#f43f5e`,border:`#4c1238`}},{id:`rammerhead-classic`,name:`Rammerhead Classic Retro`,category:`Browser & Workspace`,tagline:`Lightweight classic proxy bar with crisp rectangular URL input and fast text shortcuts.`,navMode:`top`,homeLayout:`normal`,radius:4,glassBlur:0,previewKind:`retro-bar`,palette:{bg:`#0f172a`,bgSec:`#172236`,surface:`#1e293b`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#38bdf8`,border:`#334155`}},{id:`utopia-futuristic`,name:`Utopia Futuristic`,category:`Cosmic & Cyber`,tagline:`Wide glassmorphic command bar, giant digital clock hero, and bottom pill switcher.`,navMode:`dock`,homeLayout:`normal`,radius:16,glassBlur:18,previewKind:`utopia-clock`,palette:{bg:`#040914`,bgSec:`#081224`,surface:`#0c1b33`,text:`#f0f9ff`,muted:`#7dd3fc`,accent:`#22d3ee`,border:`#163554`}},{id:`shuttle-space`,name:`Shuttle Space`,category:`Cosmic & Cyber`,tagline:`Deep midnight space theme with dual-pill search bar and top-right utility drawer.`,navMode:`hidden-min`,homeLayout:`normal`,radius:14,glassBlur:16,previewKind:`shuttle-dual`,palette:{bg:`#04050e`,bgSec:`#090c1c`,surface:`#0f142b`,text:`#eef2ff`,muted:`#a5b4fc`,accent:`#a78bfa`,border:`#252952`}},{id:`shadow-stealth`,name:`Shadow Stealth`,category:`Stealth`,tagline:`Ultra-dark matte charcoal chrome with front-and-center Instant Cloak and Boss Doc.`,navMode:`compact-left`,homeLayout:`minimal`,radius:8,glassBlur:6,previewKind:`shadow-cloak`,palette:{bg:`#09090b`,bgSec:`#0f0f12`,surface:`#151519`,text:`#e4e4e7`,muted:`#71717a`,accent:`#d4d4d8`,border:`#24242b`}},{id:`arc-vertical`,name:`Arc Vertical Workspace`,category:`Browser & Workspace`,tagline:`Vertical sidebar stack with pinned favorite tiles, live synced open tabs, and clean frame.`,navMode:`left`,homeLayout:`split`,radius:14,glassBlur:16,previewKind:`arc-tabs`,palette:{bg:`#0b0c14`,bgSec:`#111320`,surface:`#171a2b`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#fb7185`,border:`#262b45`}},{id:`studyhub-academic`,name:`StudyHub Academic Stealth`,category:`Stealth`,tagline:`Clean study-portal layout with built-in Pomodoro timer and quick scratchpad homepage.`,navMode:`top`,homeLayout:`normal`,radius:10,glassBlur:10,previewKind:`studyhub-portal`,palette:{bg:`#0d1117`,bgSec:`#151b23`,surface:`#1b222c`,text:`#f0f6fc`,muted:`#8b949e`,accent:`#f59e0b`,border:`#30363d`}},{id:`google-stealth`,name:`Google Search Stealth`,category:`Stealth`,tagline:`Disguised search-engine homepage with classic search buttons and stealth app menu.`,navMode:`hidden-min`,homeLayout:`normal`,radius:24,glassBlur:10,previewKind:`google-search`,palette:{bg:`#202124`,bgSec:`#171717`,surface:`#303134`,text:`#e8eaed`,muted:`#9aa0a6`,accent:`#8ab4f8`,border:`#3c4043`}}],q=[`Dark Glass`,`Minimal`,`Browser & Workspace`,`Cosmic & Cyber`,`Stealth`],J=[`All`,`Creative & 3D`,`Emulators & Engines`,`Dev & Tools`,`Social & Media`],Y=[{id:`aerogel`,name:`Aerogel`,category:`Dev & Tools`,url:`https://webvm.io/`,proxyMode:`scramjet`,description:`WebAssembly Linux sandbox & airy cloud workspace`,gradient:`linear-gradient(135deg, #38bdf8 0%, #6366f1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 6C11.4 6 6 11.4 6 18s5.4 12 12 12 12-5.4 12-12" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="#fff" fill-opacity="0.9"/><circle cx="27" cy="9" r="3" fill="#e0f2fe"/></svg>`},{id:`auk`,name:`Auk`,category:`Creative & 3D`,url:`https://www.piskelapp.com/p/create/sprite`,proxyMode:`scramjet`,description:`Sprite, pixel art & animated frame studio`,gradient:`linear-gradient(135deg, #1e293b 0%, #475569 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M11 26c0-8 4-15 9-17 2 0 4 2 5 5l4 2-4 2c-1 4-4 8-8 8h-6z" fill="#fff"/><circle cx="20.5" cy="13.5" r="1.4" fill="#0f172a"/><path d="M25 14l4 1.5-4 1.5z" fill="#f59e0b"/></svg>`},{id:`blossom-petal`,name:`Blossom / Petal`,category:`Creative & 3D`,url:`https://weavesilk.com/`,proxyMode:`direct`,description:`Generative ambient silk & luminous petal canvas`,gradient:`linear-gradient(135deg, #ec4899 0%, #f43f5e 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7c3 4 3 8 0 11-3-3-3-7 0-11zM18 29c-3-4-3-8 0-11 3 3 3 7 0 11zM7 18c4-3 8-3 11 0-3 3-7 3-11 0zM29 18c-4 3-8 3-11 0 3-3 7-3 11 0z" fill="#fff" fill-opacity="0.92"/><circle cx="18" cy="18" r="2.6" fill="#fde047"/></svg>`},{id:`blender`,name:`Blender`,category:`Creative & 3D`,url:`https://threejs.org/editor/`,proxyMode:`direct`,description:`3D viewport, mesh modeling & scene graph editor`,gradient:`linear-gradient(135deg, #f97316 0%, #ea580c 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="19" cy="20" r="8.5" stroke="#fff" stroke-width="2.6"/><circle cx="19" cy="20" r="3.4" fill="#38bdf8" stroke="#fff" stroke-width="1.6"/><path d="M15 9l10 7M8 20h4M13 13l3 2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`},{id:`geektyper-matrix`,name:`GeekTyper / Matrix Eye`,category:`Dev & Tools`,url:`https://geektyper.com/`,proxyMode:`scramjet`,description:`Cyber terminal simulator & real-time telemetry HUD`,gradient:`linear-gradient(135deg, #065f46 0%, #10b981 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M5 18s5-8 13-8 13 8 13 8-5 8-13 8-13-8-13-8z" stroke="#ecfdf5" stroke-width="2.2"/><circle cx="18" cy="18" r="4.2" fill="#34d399" stroke="#ecfdf5" stroke-width="1.6"/><circle cx="18" cy="18" r="1.6" fill="#022c22"/></svg>`},{id:`dolphin`,name:`Dolphin`,category:`Emulators & Engines`,url:`https://dolphin-emu.org/`,proxyMode:`scramjet`,description:`GameCube & Wii emulator portal & compatibility hub`,gradient:`linear-gradient(135deg, #0284c7 0%, #2563eb 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M8 22c2-7 8-12 15-11 2 .3 4 1.5 5 3-3 .5-5 1.8-6.5 3.5C19 20.5 16 22 12 22c-1.5 0-2.8 0-4 0z" fill="#fff"/><path d="M16 11l2-4 2.5 4.2" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`},{id:`eden`,name:`Eden`,category:`Emulators & Engines`,url:`https://www.retrogames.cc/`,proxyMode:`scramjet`,description:`Console ROM arcade & multi-system web launcher`,gradient:`linear-gradient(135deg, #16a34a 0%, #0d9488 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7c6 3 10 8 10 14a10 10 0 1 1-20 0c0-6 4-11 10-14z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.16"/><path d="M18 11v15M18 19l5-4M18 22l-5-4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`blob-fluffle`,name:`Blob / Fluffle`,category:`Creative & 3D`,url:`https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw`,proxyMode:`scramjet`,description:`Interactive harmonic voice & squishy synth blobs`,gradient:`linear-gradient(135deg, #f43f5e 0%, #a855f7 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 25c-1-7 2-15 8-15s9 8 8 15c-.8 3-4 4-8 4s-7.2-1-8-4z" fill="#fff"/><circle cx="15" cy="18" r="1.5" fill="#18181b"/><circle cx="21" cy="18" r="1.5" fill="#18181b"/><ellipse cx="18" cy="22.5" rx="2.2" ry="1.8" fill="#18181b"/></svg>`},{id:`retroarch-web`,name:`RetroArch Web`,category:`Emulators & Engines`,url:`https://web.libretro.com/`,proxyMode:`scramjet`,description:`Official Libretro multi-core WebAssembly emulator`,gradient:`linear-gradient(135deg, #334155 0%, #0f172a 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 14h4v-3h2v3h6v-3h2v3h4l2 8h-3l-1-3h-2v3h-2v-3h-6v3h-2v-3H11l-1 3H7l2-8z" fill="#fff"/><rect x="13" y="16" width="2" height="2" fill="#0f172a"/><rect x="21" y="16" width="2" height="2" fill="#0f172a"/></svg>`},{id:`firefox-mini-browser`,name:`Firefox / Mini Browser`,category:`Social & Media`,url:`https://start.duckduckgo.com/`,proxyMode:`scramjet`,description:`Private sandboxed mini browser window inside Vux`,gradient:`linear-gradient(135deg, #f97316 0%, #7c3aed 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="#38bdf8" fill-opacity="0.35" stroke="#fff" stroke-width="2.2"/><path d="M25 11c2.5 2.5 3.5 6.5 2 10.5-1.6 4.2-6 6.8-10.5 6.3-5.2-.5-9-5-8.5-10.2.3-3.2 2-6 4.5-7.6-1 2.2-.8 4.8.7 6.5 1.8 2 5 2 6.8 0 1.3-1.5 1.4-3.8.3-5.4 1.6-.6 3.3-.5 4.7.1z" fill="#fff" fill-opacity="0.92"/></svg>`},{id:`godot-engine`,name:`Godot Engine`,category:`Emulators & Engines`,url:`https://editor.godotengine.org/releases/latest/`,proxyMode:`scramjet`,description:`Full 2D & 3D open-source game engine running in Wasm`,gradient:`linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 13l3-4 3 2 3-2 3 2 3-2 3 4v10c0 4-4 7-9 7s-9-3-9-7V13z" fill="#fff"/><circle cx="14" cy="19" r="2.1" fill="#1d4ed8"/><circle cx="22" cy="19" r="2.1" fill="#1d4ed8"/><path d="M13 24h10" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`kleki-ibispaint`,name:`Kleki / ibisPaint Web`,category:`Creative & 3D`,url:`https://kleki.com/`,proxyMode:`direct`,description:`Layered digital painting, brushes & blend modes`,gradient:`linear-gradient(135deg, #06b6d4 0%, #6366f1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M24.5 8.5l3 3-12 12-4 1 1-4 12-12z" fill="#fff"/><path d="M9 26c2 0 3.5 1 3.5 2.5S11 30 8.5 30c-1.5 0-2.5-.8-2.5-1.5 1.5 0 2-1.2 3-2.5z" fill="#e0f2fe"/></svg>`},{id:`n64-web`,name:`N64 Web`,category:`Emulators & Engines`,url:`https://www.neilb.net/n64wasm/`,proxyMode:`scramjet`,description:`Nintendo 64 WebAssembly emulator with save states`,gradient:`linear-gradient(135deg, #2563eb 0%, #dc2626 55%, #eab308 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 26V10l5 7v9H9zm13 0v-9l5-7v16h-5zm-8-9l4-5 4 5v9l-4-4-4 4v-9z" fill="#fff"/></svg>`},{id:`soundboard`,name:`Soundboard (!)`,category:`Social & Media`,url:`https://www.myinstants.com/en/index/us/`,proxyMode:`scramjet`,description:`Instant SFX, reaction buttons & viral soundboard clips`,gradient:`linear-gradient(135deg, #ef4444 0%, #b91c1c 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="15.5" y="7" width="5" height="14" rx="2.5" fill="#fff"/><circle cx="18" cy="26.5" r="2.7" fill="#fff"/></svg>`},{id:`protozoa`,name:`Protozoa`,category:`Creative & 3D`,url:`https://sandspiel.club/`,proxyMode:`direct`,description:`Cellular falling-sand, elements & physics playground`,gradient:`linear-gradient(135deg, #14b8a6 0%, #84cc16 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M12 10c5-3 12-1 15 4s1 12-5 14-13-1-14-7 0-8 4-11z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.2"/><circle cx="16" cy="17" r="3" fill="#fff"/><circle cx="22" cy="21" r="1.8" fill="#fef08a"/></svg>`},{id:`ruffle`,name:`Ruffle`,category:`Emulators & Engines`,url:`https://ruffle.rs/demo/`,proxyMode:`scramjet`,description:`Rust/Wasm Flash Player emulator for SWF classics`,gradient:`linear-gradient(135deg, #ea580c 0%, #facc15 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" fill="#18181b" fill-opacity="0.35" stroke="#fff" stroke-width="2.2"/><path d="M20 10l-7 9h5l-2 7 7-9h-5l2-7z" fill="#fff"/></svg>`},{id:`nautilus-compass`,name:`Nautilus / Compass`,category:`Dev & Tools`,url:`https://earth.nullschool.net/`,proxyMode:`direct`,description:`Interactive global wind, ocean & weather visualizer`,gradient:`linear-gradient(135deg, #0ea5e9 0%, #1e3a8a 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M22.5 13.5l-3 7-7 3 3-7 7-3z" fill="#fff"/></svg>`},{id:`tiermaker`,name:`TierMaker`,category:`Social & Media`,url:`https://tiermaker.com/`,proxyMode:`scramjet`,description:`Custom S-to-F tier list builder & image ranker`,gradient:`linear-gradient(135deg, #dc2626 0%, #f97316 55%, #facc15 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="9" width="22" height="5" rx="1.5" fill="#fff"/><rect x="7" y="15.5" width="17" height="5" rx="1.5" fill="#fff" fill-opacity="0.82"/><rect x="7" y="22" width="12" height="5" rx="1.5" fill="#fff" fill-opacity="0.65"/></svg>`},{id:`vim-wasm`,name:`Vim.wasm`,category:`Dev & Tools`,url:`https://rhysd.github.io/vim.wasm/`,proxyMode:`scramjet`,description:`Authentic Neovim/Vim modal editor compiled to Wasm`,gradient:`linear-gradient(135deg, #15803d 0%, #22c55e 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 6l12 12-12 12L6 18 18 6z" stroke="#fff" stroke-width="2" fill="#fff" fill-opacity="0.16"/><path d="M12 13l5 12 7-12h-3.5L17 20l-2-7h-3z" fill="#fff"/></svg>`},{id:`vita3k-web`,name:`Vita3K Web`,category:`Emulators & Engines`,url:`https://vita3k.org/`,proxyMode:`scramjet`,description:`PlayStation Vita emulator hub, builds & compatibility`,gradient:`linear-gradient(135deg, #1d4ed8 0%, #312e81 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="12" width="24" height="12" rx="6" stroke="#fff" stroke-width="2.2"/><rect x="12" y="14.5" width="12" height="7" rx="1.5" fill="#fff" fill-opacity="0.3"/><circle cx="9.5" cy="18" r="1.4" fill="#fff"/><circle cx="26.5" cy="18" r="1.4" fill="#fff"/></svg>`},{id:`vox`,name:`VOX`,category:`Creative & 3D`,url:`https://threejs.org/examples/webgl_interactive_voxelpainter.html`,proxyMode:`direct`,description:`3D voxel builder, cube sculpting & block canvas`,gradient:`linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 5.5v11L18 29 8 23.5v-11L18 7z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.18"/><path d="M8 12.5L18 18l10-5.5M18 18v11" stroke="#fff" stroke-width="2"/></svg>`},{id:`photopea`,name:`Photopea`,category:`Creative & 3D`,url:`https://www.photopea.com/`,proxyMode:`direct`,description:`Pro PSD, XCF, Sketch & raster photo editor in browser`,gradient:`linear-gradient(135deg, #0d9488 0%, #065f46 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M12 26V10h7.5a5.5 5.5 0 0 1 0 11H12" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="24" r="3" fill="#5eead4"/></svg>`},{id:`vscode-web`,name:`VS Code Web`,category:`Dev & Tools`,url:`https://vscode.dev/`,proxyMode:`scramjet`,description:`Microsoft Visual Studio Code IDE & GitHub workspace`,gradient:`linear-gradient(135deg, #0284c7 0%, #0369a1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M25 7l4 2v18l-4 2-12-10-4.5 3.5-2.5-1.5 5.5-4L6 13l2.5-1.5L13 15 25 7z" fill="#fff"/></svg>`},{id:`figma-web`,name:`Figma Web`,category:`Creative & 3D`,url:`https://www.figma.com/`,proxyMode:`scramjet`,description:`Collaborative vector UI design & prototyping studio`,gradient:`linear-gradient(135deg, #18181b 0%, #3f3f46 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="11" y="7" width="7" height="7" rx="3.5" fill="#f43f5e"/><rect x="18" y="7" width="7" height="7" rx="3.5" fill="#fb923c"/><rect x="11" y="14" width="7" height="7" rx="3.5" fill="#a855f7"/><circle cx="21.5" cy="17.5" r="3.5" fill="#38bdf8"/><path d="M11 24.5a3.5 3.5 0 0 1 7 0v0a3.5 3.5 0 0 1-7 0z" fill="#22c55e"/></svg>`},{id:`excalidraw`,name:`Excalidraw`,category:`Creative & 3D`,url:`https://excalidraw.com/`,proxyMode:`direct`,description:`Hand-drawn virtual whiteboard & architecture diagrams`,gradient:`linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="8" y="9" width="12" height="10" rx="2" stroke="#fff" stroke-width="2.2"/><circle cx="23" cy="22" r="5.5" stroke="#fde047" stroke-width="2.2"/><path d="M11 26l6-6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`codepen`,name:`CodePen`,category:`Dev & Tools`,url:`https://codepen.io/pen/`,proxyMode:`scramjet`,description:`Live HTML, CSS & JS front-end coding playground`,gradient:`linear-gradient(135deg, #27272a 0%, #09090b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 6.5v9L18 29 8 22.5v-9L18 7z" stroke="#fff" stroke-width="2.2"/><path d="M8 13.5L18 20l10-6.5M8 22.5L18 16l10 6.5M18 7v9M18 20v9" stroke="#fff" stroke-width="1.8"/></svg>`},{id:`bandlab-soundtrap`,name:`Soundtrap / BandLab`,category:`Social & Media`,url:`https://www.bandlab.com/`,proxyMode:`scramjet`,description:`Cloud DAW beatmaker, multitrack & vocal mixer`,gradient:`linear-gradient(135deg, #ef4444 0%, #f97316 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 21v-6M14 25V11M18 27V9M22 24V12M26 20v-4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>`},{id:`discord-web`,name:`Discord Web`,category:`Social & Media`,url:`https://discord.com/app`,proxyMode:`scramjet`,description:`Voice, text servers & DMs routed via Vux Scramjet`,gradient:`linear-gradient(135deg, #5865f2 0%, #4338ca 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M11 12c2.5-1.2 4.5-1.4 7-1.4s4.5.2 7 1.4c1.5 3.5 2 7.5 1.5 12-2 1.5-4 2.2-6 2.5l-1-2c1-.4 1.8-.9 2.5-1.5m-10 0c.7.6 1.5 1.1 2.5 1.5l-1 2c-2-.3-4-1-6-2.5-.5-4.5 0-8.5 1.5-12z" stroke="#fff" stroke-width="2" fill="#fff" fill-opacity="0.16"/><circle cx="14.5" cy="18.5" r="1.8" fill="#fff"/><circle cx="21.5" cy="18.5" r="1.8" fill="#fff"/></svg>`},{id:`spotify-web`,name:`Spotify Web`,category:`Social & Media`,url:`https://open.spotify.com/`,proxyMode:`scramjet`,description:`Music streaming, podcasts & curated playlists`,gradient:`linear-gradient(135deg, #16a34a 0%, #15803d 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="2"/><path d="M12 14.5c4-1 8.5-.7 12 1M13 18.2c3.2-.8 6.8-.6 9.8.8M14 21.8c2.4-.5 5.2-.3 7.5.7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`twitch`,name:`Twitch`,category:`Social & Media`,url:`https://www.twitch.tv/`,proxyMode:`scramjet`,description:`Live gaming streams, esports & creator broadcasts`,gradient:`linear-gradient(135deg, #9146ff 0%, #6d28d9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 8h19v13l-5 5h-4l-3 3v-3h-7V8z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.16"/><path d="M16 13v5M21 13v5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`},{id:`desmos`,name:`Desmos Graphing Calculator`,category:`Dev & Tools`,url:`https://www.desmos.com/calculator`,proxyMode:`direct`,description:`Interactive graphing calculator, sliders & 2D curves`,gradient:`linear-gradient(135deg, #15803d 0%, #0ea5e9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M7 24c4-9 7-13 11-6s7 3 11-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><line x1="7" y1="18" x2="29" y2="18" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/><line x1="18" y1="7" x2="18" y2="29" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/></svg>`}],X=`<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:76%;height:76%;display:block;" aria-hidden="true"><defs><linearGradient id="vuxPrismG" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ff6b8b"/><stop offset="55%" stop-color="#ff3b6b"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M18 2.5L31.5 10.2V25.8L18 33.5L4.5 25.8V10.2L18 2.5Z" fill="url(#vuxPrismG)" fill-opacity="0.22" stroke="url(#vuxPrismG)" stroke-width="1.8"/><path d="M9.8 11.8L18 27L26.2 11.8H22L18 19.6L14 11.8H9.8Z" fill="#ffffff"/><path d="M18 19.6L22 11.8H26.2L18 27V19.6Z" fill="url(#vuxPrismG)" fill-opacity="0.9"/><circle cx="18" cy="7.8" r="1.4" fill="#ffffff"/></svg>`,Z=`<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="vuxAiCoreG" x1="3" y1="3" x2="25" y2="25" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ff5c7c"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient></defs><polygon points="14,2.2 24.5,8.2 24.5,19.8 14,25.8 3.5,19.8 3.5,8.2" stroke="url(#vuxAiCoreG)" stroke-width="1.8" fill="url(#vuxAiCoreG)" fill-opacity="0.16"/><path d="M8.6 9.5L14 19.5L19.4 9.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="8.2" r="1.5" fill="url(#vuxAiCoreG)"/></svg>`;function we(e){return JSON.stringify(e).replace(/<\//g,`<\\/`)}function Te(a,c){let d=String(a||``).replace(/\/+$/,``),p=`${d}/scramjet-browser.html?${i()}`,m=we({origin:d,originUrl:d,scramjetSrc:p,defaultWisp:l,renderWispUrl:e,vuxAiTargetUrl:t,panicUrl:r,classroomFavicon:o,standaloneWindowName:u,standaloneWindowFeatures:s,themePresets:g.map(e=>({...e,studioCategory:re(e)})),studioThemeCategories:h,funFacts:_e,animatedBgPresets:z,animatedBgCategories:R,dynamicColorBgPresets:H,dynamicColorBgCategories:B,fontLibrary:W,fontCategories:U,layoutPresets:G,proxyUiShells:K,proxyUiShellCategories:q,appsCatalog:Y,appCategories:J,gnCoverUrl:se,gnHtmlUrl:ce,gnScriptUrls:le,staticModules:c.map(e=>({id:`builtin:`+e.slug,provider:`builtin`,name:e.title,category:e.category,url:e.url.startsWith(`/`)?`${d}${e.url}`:e.url,featured:!0})),fallbackUgs:n(f).map(e=>({...e,provider:`ugs`})),ckvCdnBase:_,ckvTreeApiUrl:ie,ckvGmshelfMirrors:ae,fallbackCkv:oe(_).map(e=>({...e,provider:`ckv`})),seraphCdnBase:O,seraphIndexMirrors:k,fallbackSeraph:j(O),gmshelfSources:P,fallbackGmshelf:L(),tvmazeShowsUrl:ue,tvmazeSearchUrl:de,archiveFeatureFilmsUrl:fe,cinemaFallbackShows:ge(),cinemaFallbackMovies:he(),audioStations:C,ambientLayers:w,chatChannels:T,badgeDefs:E,initialChatMessages:D(),adPrelude:ne,srcBlocklist:ee.map(e=>({source:e.source,flags:e.flags})),inlineBlocklist:te.map(e=>({source:e.source,flags:e.flags}))});return`<!DOCTYPE html>
+<\/script>`,h=[`Dark Sleek`,`Neon Cyberpunk`,`Glassmorphism`,`Monochrome`,`Retro`,`Nature`,`Royal`],g=[{id:`amoled-black`,name:`All-Black AMOLED`,category:`Dark & Neon`,studioCategory:`Monochrome`,bgPrimary:`#000000`,bgSecondary:`#050505`,bgCard:`#0a0a0a`,textPrimary:`#ffffff`,textMuted:`#9ca3af`,accent:`#ffffff`,border:`#1f1f1f`},{id:`liquid-glass`,name:`Liquid Glass`,category:`Dark & Neon`,studioCategory:`Glassmorphism`,bgPrimary:`#060913`,bgSecondary:`#0d1424`,bgCard:`#121b30`,textPrimary:`#f8fafc`,textMuted:`#94a3b8`,accent:`#e2e8f0`,border:`#2d3b59`},{id:`midnight-oled`,name:`Midnight OLED`,category:`Dark & Neon`,bgPrimary:`#05070b`,bgSecondary:`#0b0f17`,bgCard:`#121824`,textPrimary:`#f1f5f9`,textMuted:`#8a9bb0`,accent:`#34d399`,border:`#1f2937`},{id:`cyber-neon-green`,name:`Cyber Neon Green`,category:`Dark & Neon`,bgPrimary:`#060c09`,bgSecondary:`#0a140f`,bgCard:`#101f17`,textPrimary:`#ecfdf5`,textMuted:`#78b392`,accent:`#00ff88`,border:`#1c3b2a`},{id:`dracula-purple`,name:`Dracula Purple`,category:`Dark & Neon`,bgPrimary:`#191a24`,bgSecondary:`#21222c`,bgCard:`#282a36`,textPrimary:`#f8f8f2`,textMuted:`#9aa2c4`,accent:`#bd93f9`,border:`#3e4157`},{id:`synthwave-sunset`,name:`Synthwave Sunset`,category:`Dark & Neon`,bgPrimary:`#160b24`,bgSecondary:`#1f1033`,bgCard:`#291542`,textPrimary:`#fdf2f8`,textMuted:`#c084fc`,accent:`#ff4ecd`,border:`#47216b`},{id:`crimson-red`,name:`Crimson Red`,category:`Dark & Neon`,bgPrimary:`#12080a`,bgSecondary:`#1b0c10`,bgCard:`#261116`,textPrimary:`#fef2f2`,textMuted:`#c4868e`,accent:`#f43f5e`,border:`#421c24`},{id:`electric-cobalt`,name:`Electric Cobalt`,category:`Dark & Neon`,bgPrimary:`#070d1b`,bgSecondary:`#0c152b`,bgCard:`#121f3d`,textPrimary:`#eff6ff`,textMuted:`#89a7d6`,accent:`#3b82f6`,border:`#1e3666`},{id:`emerald-matrix`,name:`Emerald Matrix`,category:`Dark & Neon`,bgPrimary:`#040e08`,bgSecondary:`#08170e`,bgCard:`#0d2215`,textPrimary:`#dcfce7`,textMuted:`#6da882`,accent:`#22c55e`,border:`#173d25`},{id:`amber-terminal`,name:`Amber Terminal`,category:`Dark & Neon`,bgPrimary:`#100c05`,bgSecondary:`#181208`,bgCard:`#221a0b`,textPrimary:`#fef3c7`,textMuted:`#b89456`,accent:`#f59e0b`,border:`#3d2e14`},{id:`neon-coral`,name:`Neon Coral`,category:`Dark & Neon`,bgPrimary:`#0b0608`,bgSecondary:`#080406`,bgCard:`#150c10`,textPrimary:`#fdf2f4`,textMuted:`#a68b94`,accent:`#ff5c7c`,border:`#2d1921`},{id:`hyper-cyan`,name:`Hyper Cyan`,category:`Dark & Neon`,bgPrimary:`#040d12`,bgSecondary:`#07151d`,bgCard:`#0c202c`,textPrimary:`#ecfeff`,textMuted:`#72a8b8`,accent:`#06b6d4`,border:`#153a4d`},{id:`plasma-magenta`,name:`Plasma Magenta`,category:`Dark & Neon`,bgPrimary:`#120514`,bgSecondary:`#1a081e`,bgCard:`#260d2c`,textPrimary:`#fdf4ff`,textMuted:`#b982c7`,accent:`#e879f9`,border:`#44184f`},{id:`obsidian-gold`,name:`Obsidian Gold`,category:`Dark & Neon`,bgPrimary:`#09090b`,bgSecondary:`#111114`,bgCard:`#19191f`,textPrimary:`#fafafa`,textMuted:`#9f9fa8`,accent:`#facc15`,border:`#2b2b35`},{id:`laser-lime`,name:`Laser Lime`,category:`Dark & Neon`,bgPrimary:`#090d04`,bgSecondary:`#0f1607`,bgCard:`#17220b`,textPrimary:`#f7fee7`,textMuted:`#8ca868`,accent:`#a3e635`,border:`#2c4014`},{id:`velvet-indigo`,name:`Velvet Indigo`,category:`Dark & Neon`,bgPrimary:`#0b0a1a`,bgSecondary:`#121029`,bgCard:`#1a1738`,textPrimary:`#eef2ff`,textMuted:`#8b8fc9`,accent:`#818cf8`,border:`#2d285e`},{id:`volcanic-ember`,name:`Volcanic Ember`,category:`Dark & Neon`,bgPrimary:`#130806`,bgSecondary:`#1c0c09`,bgCard:`#28120e`,textPrimary:`#fff7ed`,textMuted:`#bf8c7c`,accent:`#fb923c`,border:`#472019`},{id:`vaporwave-grid`,name:`Vaporwave Grid`,category:`Dark & Neon`,bgPrimary:`#100921`,bgSecondary:`#170d30`,bgCard:`#211442`,textPrimary:`#f5f3ff`,textMuted:`#9e88d4`,accent:`#22d3ee`,border:`#37236b`},{id:`euler-ruby`,name:`Arcade Ruby`,category:`Dark & Neon`,bgPrimary:`#14060b`,bgSecondary:`#1d0910`,bgCard:`#290e17`,textPrimary:`#fff1f2`,textMuted:`#c28090`,accent:`#fb7185`,border:`#471828`},{id:`ultraviolet-core`,name:`Ultraviolet Core`,category:`Dark & Neon`,bgPrimary:`#0e071a`,bgSecondary:`#150b26`,bgCard:`#1f1038`,textPrimary:`#f5f3ff`,textMuted:`#9b82cc`,accent:`#a855f7`,border:`#361c61`},{id:`arctic-neon`,name:`Arctic Neon`,category:`Dark & Neon`,bgPrimary:`#050e17`,bgSecondary:`#091624`,bgCard:`#0e2236`,textPrimary:`#f0f9ff`,textMuted:`#78a0c2`,accent:`#38bdf8`,border:`#193b5c`},{id:`phosphor-teal`,name:`Phosphor Teal`,category:`Dark & Neon`,bgPrimary:`#04100f`,bgSecondary:`#071a18`,bgCard:`#0c2624`,textPrimary:`#f0fdfa`,textMuted:`#6fa8a2`,accent:`#2dd4bf`,border:`#15423e`},{id:`solar-flare`,name:`Solar Flare`,category:`Dark & Neon`,bgPrimary:`#140b04`,bgSecondary:`#1e1006`,bgCard:`#2b1809`,textPrimary:`#fffbeb`,textMuted:`#bd9268`,accent:`#fbbf24`,border:`#4a2a10`},{id:`outrun-sky`,name:`Outrun Sky`,category:`Dark & Neon`,bgPrimary:`#0c081c`,bgSecondary:`#130c2b`,bgCard:`#1c123d`,textPrimary:`#fdf4ff`,textMuted:`#9e88c9`,accent:`#f472b6`,border:`#312066`},{id:`toxic-acid`,name:`Toxic Acid`,category:`Dark & Neon`,bgPrimary:`#080e06`,bgSecondary:`#0d170a`,bgCard:`#142410`,textPrimary:`#ecfccb`,textMuted:`#80a86e`,accent:`#84cc16`,border:`#25421d`},{id:`monokai-night`,name:`Monokai Night`,category:`Dark & Neon`,bgPrimary:`#171814`,bgSecondary:`#20211b`,bgCard:`#2a2b24`,textPrimary:`#f8f8f2`,textMuted:`#a2a392`,accent:`#a6e22e`,border:`#414338`},{id:`gruvbox-dark`,name:`Gruvbox Dark`,category:`Dark & Neon`,bgPrimary:`#1d2021`,bgSecondary:`#282828`,bgCard:`#32302f`,textPrimary:`#ebdbb2`,textMuted:`#a89984`,accent:`#fe8019`,border:`#504945`},{id:`ayu-mirage`,name:`Ayu Mirage`,category:`Dark & Neon`,bgPrimary:`#171c26`,bgSecondary:`#1f2430`,bgCard:`#272e3d`,textPrimary:`#cbccc6`,textMuted:`#8a94a6`,accent:`#ffcc66`,border:`#394359`},{id:`ayu-dark`,name:`Ayu Dark`,category:`Dark & Neon`,bgPrimary:`#0a0e14`,bgSecondary:`#10151e`,bgCard:`#171e2b`,textPrimary:`#bfbdb6`,textMuted:`#7f8999`,accent:`#ffb454`,border:`#253042`},{id:`onedark-pro`,name:`One Dark Pro`,category:`Dark & Neon`,bgPrimary:`#181a1f`,bgSecondary:`#21252b`,bgCard:`#282c34`,textPrimary:`#abb2bf`,textMuted:`#828997`,accent:`#61afef`,border:`#3b404d`},{id:`github-dark`,name:`GitHub Dimmed`,category:`Dark & Neon`,bgPrimary:`#0d1117`,bgSecondary:`#161b22`,bgCard:`#1c2128`,textPrimary:`#e6edf3`,textMuted:`#8b949e`,accent:`#58a6ff`,border:`#30363d`},{id:`night-owl`,name:`Night Owl`,category:`Dark & Neon`,bgPrimary:`#011627`,bgSecondary:`#051d33`,bgCard:`#0b2942`,textPrimary:`#d6deeb`,textMuted:`#7e97b8`,accent:`#82aaff`,border:`#1d3b53`},{id:`shades-purple`,name:`Shades of Purple`,category:`Dark & Neon`,bgPrimary:`#1a1830`,bgSecondary:`#221f3d`,bgCard:`#2d2b55`,textPrimary:`#ffffff`,textMuted:`#a599e9`,accent:`#fad000`,border:`#433f75`},{id:`cobalt-two`,name:`Cobalt Classic`,category:`Dark & Neon`,bgPrimary:`#0d2238`,bgSecondary:`#132d4a`,bgCard:`#193549`,textPrimary:`#ffffff`,textMuted:`#8fb4d4`,accent:`#ffc600`,border:`#274d69`},{id:`horizon-dark`,name:`Horizon Dusk`,category:`Dark & Neon`,bgPrimary:`#16161c`,bgSecondary:`#1c1e26`,bgCard:`#232530`,textPrimary:`#d5d8da`,textMuted:`#8f93a2`,accent:`#e95678`,border:`#343847`},{id:`kanagawa-wave`,name:`Kanagawa Wave`,category:`Dark & Neon`,bgPrimary:`#16161d`,bgSecondary:`#1f1f28`,bgCard:`#2a2a37`,textPrimary:`#dcd7ba`,textMuted:`#98937c`,accent:`#7e9cd8`,border:`#3d3d4f`},{id:`kanagawa-dragon`,name:`Kanagawa Dragon`,category:`Dark & Neon`,bgPrimary:`#12120f`,bgSecondary:`#181616`,bgCard:`#22201e`,textPrimary:`#c5c9c5`,textMuted:`#8a8980`,accent:`#c4746e`,border:`#383430`},{id:`everforest-dark`,name:`Everforest Dark`,category:`Dark & Neon`,bgPrimary:`#232a2e`,bgSecondary:`#2d353b`,bgCard:`#343f44`,textPrimary:`#d3c6aa`,textMuted:`#9da9a0`,accent:`#a7c080`,border:`#475258`},{id:`material-ocean`,name:`Material Ocean`,category:`Dark & Neon`,bgPrimary:`#090b10`,bgSecondary:`#0f111a`,bgCard:`#181b28`,textPrimary:`#eeffff`,textMuted:`#848bb0`,accent:`#82aaff`,border:`#292d42`},{id:`laser-berry`,name:`Laser Berry`,category:`Dark & Neon`,bgPrimary:`#140610`,bgSecondary:`#1e0918`,bgCard:`#290d21`,textPrimary:`#fdf2f8`,textMuted:`#bd80aa`,accent:`#f43f8e`,border:`#47183a`},{id:`quantum-blue`,name:`Quantum Blue`,category:`Dark & Neon`,bgPrimary:`#050914`,bgSecondary:`#091024`,bgCard:`#0e1936`,textPrimary:`#e0f2fe`,textMuted:`#7898c4`,accent:`#60a5fa`,border:`#192b59`},{id:`carbon-copper`,name:`Carbon Copper`,category:`Dark & Neon`,bgPrimary:`#120d0a`,bgSecondary:`#1a130f`,bgCard:`#241b15`,textPrimary:`#faf5f0`,textMuted:`#b09686`,accent:`#e07a3f`,border:`#3d2e24`},{id:`titanium-slate`,name:`Titanium Slate`,category:`Dark & Neon`,bgPrimary:`#0f1115`,bgSecondary:`#171a21`,bgCard:`#20242e`,textPrimary:`#f1f5f9`,textMuted:`#94a3b8`,accent:`#38bdf8`,border:`#313746`},{id:`midnight-orchid`,name:`Midnight Orchid`,category:`Dark & Neon`,bgPrimary:`#120a17`,bgSecondary:`#1b0f24`,bgCard:`#261633`,textPrimary:`#fae8ff`,textMuted:`#ae89c4`,accent:`#d946ef`,border:`#422657`},{id:`catppuccin-mocha`,name:`Catppuccin Mocha`,category:`Cozy & Pastel`,bgPrimary:`#1e1e2e`,bgSecondary:`#181825`,bgCard:`#28283d`,textPrimary:`#cdd6f4`,textMuted:`#9399b2`,accent:`#cba6f7`,border:`#3b3b58`},{id:`nord-frost`,name:`Nord Frost`,category:`Cozy & Pastel`,bgPrimary:`#242933`,bgSecondary:`#2e3440`,bgCard:`#3b4252`,textPrimary:`#eceff4`,textMuted:`#a6b3c7`,accent:`#88c0d0`,border:`#4c566a`},{id:`tokyo-night`,name:`Tokyo Night`,category:`Cozy & Pastel`,bgPrimary:`#16161e`,bgSecondary:`#1a1b26`,bgCard:`#24283b`,textPrimary:`#c0caf5`,textMuted:`#7882ad`,accent:`#7aa2f7`,border:`#343b58`},{id:`lavender-dusk`,name:`Lavender Dusk`,category:`Cozy & Pastel`,bgPrimary:`#1b1826`,bgSecondary:`#231f31`,bgCard:`#2d2840`,textPrimary:`#f3efff`,textMuted:`#a79cc9`,accent:`#a78bfa`,border:`#443d5e`},{id:`matcha-latte`,name:`Matcha Latte`,category:`Cozy & Pastel`,bgPrimary:`#f2f5eb`,bgSecondary:`#e7ecdc`,bgCard:`#fbfcf7`,textPrimary:`#1f2d1b`,textMuted:`#586e51`,accent:`#5b8c51`,border:`#cfd8be`,isLight:!0},{id:`peach-blossom`,name:`Peach Blossom`,category:`Cozy & Pastel`,bgPrimary:`#fcf2ed`,bgSecondary:`#f6e4db`,bgCard:`#fffaf7`,textPrimary:`#361f18`,textMuted:`#825d52`,accent:`#e07a5f`,border:`#e8cbc0`,isLight:!0},{id:`rose-pine`,name:`Rose Pine`,category:`Cozy & Pastel`,bgPrimary:`#191724`,bgSecondary:`#1f1d2e`,bgCard:`#26233a`,textPrimary:`#e0def4`,textMuted:`#908caa`,accent:`#ebbcba`,border:`#403d52`},{id:`mint-breeze`,name:`Mint Breeze`,category:`Cozy & Pastel`,bgPrimary:`#ebf7f3`,bgSecondary:`#dcf0e9`,bgCard:`#f7fcfa`,textPrimary:`#102a23`,textMuted:`#477064`,accent:`#14b8a6`,border:`#bfe2d6`,isLight:!0},{id:`catppuccin-macchiato`,name:`Catppuccin Macchiato`,category:`Cozy & Pastel`,bgPrimary:`#24273a`,bgSecondary:`#1e2030`,bgCard:`#363a4f`,textPrimary:`#cad3f5`,textMuted:`#939ab7`,accent:`#f5bde6`,border:`#494d64`},{id:`catppuccin-frappe`,name:`Catppuccin Frappe`,category:`Cozy & Pastel`,bgPrimary:`#303446`,bgSecondary:`#292c3c`,bgCard:`#414559`,textPrimary:`#c6d0f5`,textMuted:`#949cbb`,accent:`#ca9ee6`,border:`#51576d`},{id:`catppuccin-latte`,name:`Catppuccin Latte`,category:`Cozy & Pastel`,bgPrimary:`#eff1f5`,bgSecondary:`#e6e9ef`,bgCard:`#ffffff`,textPrimary:`#4c4f69`,textMuted:`#6c6f85`,accent:`#8839ef`,border:`#ccd0da`,isLight:!0},{id:`rose-pine-moon`,name:`Rose Pine Moon`,category:`Cozy & Pastel`,bgPrimary:`#232136`,bgSecondary:`#2a273f`,bgCard:`#393552`,textPrimary:`#e0def4`,textMuted:`#908caa`,accent:`#ea9a97`,border:`#44415a`},{id:`rose-pine-dawn`,name:`Rose Pine Dawn`,category:`Cozy & Pastel`,bgPrimary:`#faf4ed`,bgSecondary:`#f2e9e1`,bgCard:`#fffaf3`,textPrimary:`#575279`,textMuted:`#797593`,accent:`#d7827e`,border:`#dfdad9`,isLight:!0},{id:`sakura-petal`,name:`Sakura Petal`,category:`Cozy & Pastel`,bgPrimary:`#fdf2f6`,bgSecondary:`#fae5ee`,bgCard:`#ffffff`,textPrimary:`#3b1526`,textMuted:`#7a4b60`,accent:`#ec4899`,border:`#f3cadc`,isLight:!0},{id:`warm-cocoa`,name:`Warm Cocoa`,category:`Cozy & Pastel`,bgPrimary:`#231915`,bgSecondary:`#2c201b`,bgCard:`#382923`,textPrimary:`#f7ece6`,textMuted:`#b59c91`,accent:`#e3a078`,border:`#4f3b33`},{id:`honey-oat`,name:`Honey Oat`,category:`Cozy & Pastel`,bgPrimary:`#fbf7eb`,bgSecondary:`#f3ebd4`,bgCard:`#fffdf7`,textPrimary:`#362b12`,textMuted:`#73613c`,accent:`#d97706`,border:`#e5d8b8`,isLight:!0},{id:`sage-garden`,name:`Sage Garden`,category:`Cozy & Pastel`,bgPrimary:`#1a211c`,bgSecondary:`#222b25`,bgCard:`#2c3830`,textPrimary:`#ecf2ed`,textMuted:`#95ab9b`,accent:`#86efac`,border:`#3e4f43`},{id:`lilac-mist`,name:`Lilac Mist`,category:`Cozy & Pastel`,bgPrimary:`#f5f2fc`,bgSecondary:`#ebe5fa`,bgCard:`#ffffff`,textPrimary:`#271c45`,textMuted:`#63548a`,accent:`#7c3aed`,border:`#d6cbf2`,isLight:!0},{id:`sky-cloud`,name:`Sky Cloud`,category:`Cozy & Pastel`,bgPrimary:`#f0f7fd`,bgSecondary:`#e1effa`,bgCard:`#ffffff`,textPrimary:`#112a42`,textMuted:`#4e6f8f`,accent:`#0ea5e9`,border:`#c7dff2`,isLight:!0},{id:`chai-latte`,name:`Chai Latte`,category:`Cozy & Pastel`,bgPrimary:`#f5efe6`,bgSecondary:`#ebe0d1`,bgCard:`#fcf9f5`,textPrimary:`#332518`,textMuted:`#735e4a`,accent:`#b45309`,border:`#d9cab6`,isLight:!0},{id:`plum-velvet`,name:`Plum Velvet`,category:`Cozy & Pastel`,bgPrimary:`#211524`,bgSecondary:`#2b1b2f`,bgCard:`#38243d`,textPrimary:`#faeffc`,textMuted:`#b594bd`,accent:`#e8a8df`,border:`#503457`},{id:`periwinkle-haze`,name:`Periwinkle Haze`,category:`Cozy & Pastel`,bgPrimary:`#eef1fc`,bgSecondary:`#e0e6f7`,bgCard:`#ffffff`,textPrimary:`#1a2347`,textMuted:`#535f8a`,accent:`#4f46e5`,border:`#c9d2ed`,isLight:!0},{id:`soft-terracotta`,name:`Soft Terracotta`,category:`Cozy & Pastel`,bgPrimary:`#261816`,bgSecondary:`#301f1c`,bgCard:`#3d2824`,textPrimary:`#fbeee9`,textMuted:`#bd9a91`,accent:`#f29f85`,border:`#573a34`},{id:`buttercream-cream`,name:`Buttercream Silk`,category:`Cozy & Pastel`,bgPrimary:`#fcf9ec`,bgSecondary:`#f5efcf`,bgCard:`#ffffff`,textPrimary:`#362e10`,textMuted:`#756839`,accent:`#ca8a04`,border:`#e5dcaf`,isLight:!0},{id:`seafoam-cove`,name:`Seafoam Cove`,category:`Cozy & Pastel`,bgPrimary:`#142224`,bgSecondary:`#1a2c2e`,bgCard:`#223a3d`,textPrimary:`#eaf7f8`,textMuted:`#8db3b6`,accent:`#6ee7b7`,border:`#325256`},{id:`pistachio-frost`,name:`Pistachio Frost`,category:`Cozy & Pastel`,bgPrimary:`#eff7ec`,bgSecondary:`#e0eedb`,bgCard:`#fafdf9`,textPrimary:`#1a2e16`,textMuted:`#4e6e48`,accent:`#4d7c0f`,border:`#c4dbb9`,isLight:!0},{id:`blush-linen`,name:`Blush Linen`,category:`Cozy & Pastel`,bgPrimary:`#faf0f0`,bgSecondary:`#f2e1e1`,bgCard:`#ffffff`,textPrimary:`#381a1b`,textMuted:`#7d5253`,accent:`#e11d48`,border:`#e3c8c8`,isLight:!0},{id:`mocha-espresso`,name:`Mocha Espresso`,category:`Cozy & Pastel`,bgPrimary:`#1c1614`,bgSecondary:`#241c19`,bgCard:`#302521`,textPrimary:`#f2eae6`,textMuted:`#a8968f`,accent:`#d6a481`,border:`#473731`},{id:`twilight-fig`,name:`Twilight Fig`,category:`Cozy & Pastel`,bgPrimary:`#1c1421`,bgSecondary:`#251a2b`,bgCard:`#312338`,textPrimary:`#f5edf9`,textMuted:`#a891b5`,accent:`#d49ce8`,border:`#4a3554`},{id:`misty-fjord`,name:`Misty Fjord`,category:`Cozy & Pastel`,bgPrimary:`#1c242b`,bgSecondary:`#232e36`,bgCard:`#2d3b45`,textPrimary:`#edf2f7`,textMuted:`#98aab8`,accent:`#7dd3fc`,border:`#415463`},{id:`apricot-sorbet`,name:`Apricot Sorbet`,category:`Cozy & Pastel`,bgPrimary:`#fdf4eb`,bgSecondary:`#fae7d4`,bgCard:`#ffffff`,textPrimary:`#3b210e`,textMuted:`#805739`,accent:`#ea580c`,border:`#ebd0b7`,isLight:!0},{id:`bluebell-meadow`,name:`Bluebell Meadow`,category:`Cozy & Pastel`,bgPrimary:`#edf3fc`,bgSecondary:`#dde7f7`,bgCard:`#ffffff`,textPrimary:`#152545`,textMuted:`#4e638a`,accent:`#2563eb`,border:`#c2d2ed`,isLight:!0},{id:`everforest-light`,name:`Everforest Cream`,category:`Cozy & Pastel`,bgPrimary:`#fdf6e3`,bgSecondary:`#f4f0d9`,bgCard:`#fffbef`,textPrimary:`#3c474d`,textMuted:`#6b777d`,accent:`#6a994e`,border:`#ddd8be`,isLight:!0},{id:`gruvbox-soft`,name:`Gruvbox Cream`,category:`Cozy & Pastel`,bgPrimary:`#fbf1c7`,bgSecondary:`#f2e5bc`,bgCard:`#fff9e0`,textPrimary:`#3c3836`,textMuted:`#665c54`,accent:`#d65d0e`,border:`#d5c4a1`,isLight:!0},{id:`nord-aurora`,name:`Nord Aurora`,category:`Cozy & Pastel`,bgPrimary:`#222630`,bgSecondary:`#2a303d`,bgCard:`#353d4d`,textPrimary:`#eceff4`,textMuted:`#9eabbf`,accent:`#a3be8c`,border:`#475266`},{id:`wisteria-garden`,name:`Wisteria Garden`,category:`Cozy & Pastel`,bgPrimary:`#201b2e`,bgSecondary:`#29223b`,bgCard:`#342c4a`,textPrimary:`#f4f0ff`,textMuted:`#a699c9`,accent:`#c4b5fd`,border:`#4c406b`},{id:`eucalyptus-calm`,name:`Eucalyptus Calm`,category:`Cozy & Pastel`,bgPrimary:`#ebf4f0`,bgSecondary:`#dcebe4`,bgCard:`#f9fcfb`,textPrimary:`#162b22`,textMuted:`#4c6e5f`,accent:`#059669`,border:`#bed8cc`,isLight:!0},{id:`pistachio-mocha`,name:`Pistachio Dusk`,category:`Cozy & Pastel`,bgPrimary:`#19211b`,bgSecondary:`#212b24`,bgCard:`#2b382f`,textPrimary:`#ecf5ee`,textMuted:`#94ad9b`,accent:`#bef264`,border:`#3e5244`},{id:`coral-cream`,name:`Coral Cream`,category:`Cozy & Pastel`,bgPrimary:`#fff2f4`,bgSecondary:`#fde2e8`,bgCard:`#ffffff`,textPrimary:`#38101a`,textMuted:`#7d4754`,accent:`#f43f5e`,border:`#f5c6d0`,isLight:!0},{id:`lavender-fog`,name:`Lavender Fog`,category:`Cozy & Pastel`,bgPrimary:`#201e2b`,bgSecondary:`#282636`,bgCard:`#333045`,textPrimary:`#f1effa`,textMuted:`#a29cc2`,accent:`#b794f4`,border:`#494563`},{id:`vanilla-sky`,name:`Vanilla Sky`,category:`Cozy & Pastel`,bgPrimary:`#f6f8fb`,bgSecondary:`#eaeff5`,bgCard:`#ffffff`,textPrimary:`#172336`,textMuted:`#54647d`,accent:`#3b82f6`,border:`#cfd8e6`,isLight:!0},{id:`pure-paper-light`,name:`Pure Paper Light`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#ffffff`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#059669`,border:`#cbd5e1`,isLight:!0},{id:`solarized-light`,name:`Solarized Light`,category:`High-Contrast & Light`,bgPrimary:`#fdf6e3`,bgSecondary:`#eee8d5`,bgCard:`#fffdf7`,textPrimary:`#073642`,textMuted:`#586e75`,accent:`#268bd2`,border:`#d8cfb8`,isLight:!0},{id:`solarized-dark`,name:`Solarized Dark`,category:`High-Contrast & Light`,bgPrimary:`#002b36`,bgSecondary:`#073642`,bgCard:`#0c4352`,textPrimary:`#fdf6e3`,textMuted:`#93a1a1`,accent:`#2aa198`,border:`#195463`},{id:`arctic-ice`,name:`Arctic Ice`,category:`High-Contrast & Light`,bgPrimary:`#eef6fc`,bgSecondary:`#e1effa`,bgCard:`#ffffff`,textPrimary:`#0a2540`,textMuted:`#476a8a`,accent:`#0284c7`,border:`#c2dbf0`,isLight:!0},{id:`desert-sand`,name:`Desert Sand`,category:`High-Contrast & Light`,bgPrimary:`#f7f1e3`,bgSecondary:`#ece2cd`,bgCard:`#fcf9f2`,textPrimary:`#2c2214`,textMuted:`#6e5c43`,accent:`#c26d1f`,border:`#d9cbb0`,isLight:!0},{id:`slate-graphite`,name:`Slate Graphite`,category:`High-Contrast & Light`,bgPrimary:`#111318`,bgSecondary:`#191c24`,bgCard:`#222631`,textPrimary:`#f8fafc`,textMuted:`#9ca3af`,accent:`#e2e8f0`,border:`#374151`},{id:`royal-gold`,name:`Royal Gold`,category:`High-Contrast & Light`,bgPrimary:`#0d0b14`,bgSecondary:`#151121`,bgCard:`#1e1930`,textPrimary:`#fefce8`,textMuted:`#a69dc2`,accent:`#eab308`,border:`#3b325c`},{id:`deep-ocean`,name:`Deep Ocean`,category:`High-Contrast & Light`,bgPrimary:`#06101c`,bgSecondary:`#0a1829`,bgCard:`#10233a`,textPrimary:`#f0f9ff`,textMuted:`#7ea6cc`,accent:`#38bdf8`,border:`#1c3b5c`},{id:`swiss-ivory`,name:`Swiss Ivory`,category:`High-Contrast & Light`,bgPrimary:`#fafaf9`,bgSecondary:`#f5f5f4`,bgCard:`#ffffff`,textPrimary:`#1c1917`,textMuted:`#57534e`,accent:`#dc2626`,border:`#d6d3d1`,isLight:!0},{id:`cobalt-paper`,name:`Cobalt Paper`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#f1f5f9`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#1d4ed8`,border:`#cbd5e1`,isLight:!0},{id:`stark-monochrome`,name:`Stark Monochrome`,category:`High-Contrast & Light`,bgPrimary:`#000000`,bgSecondary:`#0a0a0a`,bgCard:`#141414`,textPrimary:`#ffffff`,textMuted:`#a3a3a3`,accent:`#ffffff`,border:`#333333`},{id:`ink-white`,name:`Ink & White`,category:`High-Contrast & Light`,bgPrimary:`#ffffff`,bgSecondary:`#f4f4f5`,bgCard:`#ffffff`,textPrimary:`#09090b`,textMuted:`#52525b`,accent:`#18181b`,border:`#d4d4d8`,isLight:!0},{id:`amber-contrast`,name:`Amber Contrast`,category:`High-Contrast & Light`,bgPrimary:`#000000`,bgSecondary:`#0d0b06`,bgCard:`#17130a`,textPrimary:`#fef08a`,textMuted:`#d4b855`,accent:`#facc15`,border:`#423614`},{id:`glacial-silver`,name:`Glacial Silver`,category:`High-Contrast & Light`,bgPrimary:`#f1f5f9`,bgSecondary:`#e2e8f0`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#0f766e`,border:`#cbd5e1`,isLight:!0},{id:`newsprint-press`,name:`Newsprint Press`,category:`High-Contrast & Light`,bgPrimary:`#f4f1ea`,bgSecondary:`#e9e4d9`,bgCard:`#fbf9f5`,textPrimary:`#1a1815`,textMuted:`#595349`,accent:`#b91c1c`,border:`#cfc8ba`,isLight:!0},{id:`oxford-navy`,name:`Oxford Navy`,category:`High-Contrast & Light`,bgPrimary:`#081226`,bgSecondary:`#0d1b38`,bgCard:`#13264d`,textPrimary:`#f8fafc`,textMuted:`#94a8cf`,accent:`#fbbf24`,border:`#253f75`},{id:`blueprint-light`,name:`Blueprint Crisp`,category:`High-Contrast & Light`,bgPrimary:`#eff6ff`,bgSecondary:`#dbeafe`,bgCard:`#ffffff`,textPrimary:`#172554`,textMuted:`#3b528c`,accent:`#1d4ed8`,border:`#bfdbfe`,isLight:!0},{id:`emerald-ledger`,name:`Emerald Ledger`,category:`High-Contrast & Light`,bgPrimary:`#f0fdf4`,bgSecondary:`#dcfce7`,bgCard:`#ffffff`,textPrimary:`#052e16`,textMuted:`#2e6645`,accent:`#15803d`,border:`#bbf7d0`,isLight:!0},{id:`studio-grey`,name:`Studio Grey`,category:`High-Contrast & Light`,bgPrimary:`#f3f4f6`,bgSecondary:`#e5e7eb`,bgCard:`#ffffff`,textPrimary:`#111827`,textMuted:`#4b5563`,accent:`#4f46e5`,border:`#d1d5db`,isLight:!0},{id:`crimson-editorial`,name:`Crimson Editorial`,category:`High-Contrast & Light`,bgPrimary:`#fef2f2`,bgSecondary:`#fee2e2`,bgCard:`#ffffff`,textPrimary:`#450a0a`,textMuted:`#7f3333`,accent:`#dc2626`,border:`#fecaca`,isLight:!0},{id:`obsidian-sharp`,name:`Obsidian Sharp`,category:`High-Contrast & Light`,bgPrimary:`#090b0f`,bgSecondary:`#11151d`,bgCard:`#191f2b`,textPrimary:`#ffffff`,textMuted:`#9aa5ba`,accent:`#22d3ee`,border:`#2d3748`},{id:`github-paper`,name:`GitHub Light`,category:`High-Contrast & Light`,bgPrimary:`#ffffff`,bgSecondary:`#f6f8fa`,bgCard:`#ffffff`,textPrimary:`#1f2328`,textMuted:`#59636e`,accent:`#0969da`,border:`#d0d7de`,isLight:!0},{id:`ayu-daylight`,name:`Ayu Daylight`,category:`High-Contrast & Light`,bgPrimary:`#fafafa`,bgSecondary:`#f0f0f0`,bgCard:`#ffffff`,textPrimary:`#363b42`,textMuted:`#6a727d`,accent:`#f29718`,border:`#dcdcdc`,isLight:!0},{id:`tokyo-daylight`,name:`Tokyo Daylight`,category:`High-Contrast & Light`,bgPrimary:`#e1e2e7`,bgSecondary:`#d5d6db`,bgCard:`#f4f5f8`,textPrimary:`#232842`,textMuted:`#565a73`,accent:`#2e7de9`,border:`#c2c4cf`,isLight:!0},{id:`nord-snow`,name:`Nord Snow`,category:`High-Contrast & Light`,bgPrimary:`#eceff4`,bgSecondary:`#e5e9f0`,bgCard:`#ffffff`,textPrimary:`#2e3440`,textMuted:`#4c566a`,accent:`#5e81ac`,border:`#d8dee9`,isLight:!0},{id:`cobalt-night`,name:`Cobalt Contrast`,category:`High-Contrast & Light`,bgPrimary:`#030b1a`,bgSecondary:`#07142b`,bgCard:`#0c1f40`,textPrimary:`#ffffff`,textMuted:`#93b0e0`,accent:`#60a5fa`,border:`#1d3a6e`},{id:`forest-chalk`,name:`Forest Chalk`,category:`High-Contrast & Light`,bgPrimary:`#081712`,bgSecondary:`#0d241c`,bgCard:`#133328`,textPrimary:`#f0fdf4`,textMuted:`#8ec4ad`,accent:`#34d399`,border:`#215442`},{id:`plum-ink`,name:`Plum Contrast`,category:`High-Contrast & Light`,bgPrimary:`#faf5ff`,bgSecondary:`#f3e8ff`,bgCard:`#ffffff`,textPrimary:`#2e1065`,textMuted:`#5b3994`,accent:`#7e22ce`,border:`#e9d5ff`,isLight:!0},{id:`bronze-parchment`,name:`Bronze Parchment`,category:`High-Contrast & Light`,bgPrimary:`#fefce8`,bgSecondary:`#fef9c3`,bgCard:`#ffffff`,textPrimary:`#422006`,textMuted:`#714b21`,accent:`#a16207`,border:`#fde68a`,isLight:!0},{id:`slate-alpine`,name:`Alpine Slate`,category:`High-Contrast & Light`,bgPrimary:`#f8fafc`,bgSecondary:`#eef2f6`,bgCard:`#ffffff`,textPrimary:`#0f172a`,textMuted:`#475569`,accent:`#e11d48`,border:`#cbd5e1`,isLight:!0},{id:`indigo-slate`,name:`Indigo Sharp`,category:`High-Contrast & Light`,bgPrimary:`#0b0e1c`,bgSecondary:`#11162b`,bgCard:`#19203d`,textPrimary:`#f8fafc`,textMuted:`#9aa7d4`,accent:`#818cf8`,border:`#2c3866`},{id:`turquoise-day`,name:`Turquoise Day`,category:`High-Contrast & Light`,bgPrimary:`#ecfeff`,bgSecondary:`#cffafe`,bgCard:`#ffffff`,textPrimary:`#083344`,textMuted:`#2b6175`,accent:`#0891b2`,border:`#a5f3fc`,isLight:!0},{id:`graphite-amber`,name:`Graphite Amber`,category:`High-Contrast & Light`,bgPrimary:`#141416`,bgSecondary:`#1c1c1f`,bgCard:`#26262b`,textPrimary:`#fafafa`,textMuted:`#a1a1aa`,accent:`#fbbf24`,border:`#3f3f46`},{id:`cherry-chalk`,name:`Cherry Chalk`,category:`High-Contrast & Light`,bgPrimary:`#fff1f2`,bgSecondary:`#ffe4e6`,bgCard:`#ffffff`,textPrimary:`#4c0519`,textMuted:`#882b44`,accent:`#be123c`,border:`#fecdd3`,isLight:!0},{id:`midnight-azure`,name:`Midnight Azure`,category:`High-Contrast & Light`,bgPrimary:`#070f1c`,bgSecondary:`#0c182b`,bgCard:`#132440`,textPrimary:`#f0f9ff`,textMuted:`#8aa8cf`,accent:`#38bdf8`,border:`#213c66`},{id:`chalkboard-classic`,name:`Chalkboard Classic`,category:`High-Contrast & Light`,bgPrimary:`#141e19`,bgSecondary:`#1b2922`,bgCard:`#24362d`,textPrimary:`#f3f7f4`,textMuted:`#9eb8aa`,accent:`#fde047`,border:`#385245`},{id:`marble-stone`,name:`Marble Stone`,category:`High-Contrast & Light`,bgPrimary:`#f5f5f4`,bgSecondary:`#e7e5e4`,bgCard:`#ffffff`,textPrimary:`#1c1917`,textMuted:`#57534e`,accent:`#0d9488`,border:`#d6d3d1`,isLight:!0},{id:`velvet-burgundy`,name:`Velvet Burgundy`,category:`High-Contrast & Light`,bgPrimary:`#1a090e`,bgSecondary:`#260d14`,bgCard:`#33121b`,textPrimary:`#fff1f2`,textMuted:`#c78999`,accent:`#fda4af`,border:`#521e2c`},{id:`polar-day`,name:`Polar Day`,category:`High-Contrast & Light`,bgPrimary:`#f4f9ff`,bgSecondary:`#e5f0ff`,bgCard:`#ffffff`,textPrimary:`#0a1f3d`,textMuted:`#415c82`,accent:`#2563eb`,border:`#c4dbfa`,isLight:!0},{id:`steel-contrast`,name:`Steel Contrast`,category:`High-Contrast & Light`,bgPrimary:`#101418`,bgSecondary:`#181e24`,bgCard:`#222a33`,textPrimary:`#f8fafc`,textMuted:`#9ca8b5`,accent:`#a5f3fc`,border:`#36424f`},{id:`ivory-sage`,name:`Ivory Sage`,category:`High-Contrast & Light`,bgPrimary:`#f7f9f5`,bgSecondary:`#ebf0e6`,bgCard:`#ffffff`,textPrimary:`#1b2618`,textMuted:`#51634c`,accent:`#15803d`,border:`#ccd9c3`,isLight:!0},...[[`obsidian-cyan`,`Obsidian Cyan`,`Dark & Neon`,`Dark Sleek`,`#06090f`,`#0b1019`,`#121926`,`#f1f5f9`,`#8fa3bd`,`#22d3ee`,`#1e293b`,!1],[`carbon-coral`,`Carbon Coral`,`Dark & Neon`,`Dark Sleek`,`#0b0a0c`,`#131115`,`#1c181f`,`#faf5f6`,`#a899a1`,`#fb7185`,`#2d2630`,!1],[`onyx-cobalt`,`Onyx Cobalt`,`Dark & Neon`,`Dark Sleek`,`#07090f`,`#0d111c`,`#141a2b`,`#eff6ff`,`#8ea3c7`,`#3b82f6`,`#212b45`,!1],[`slate-teal`,`Slate Teal`,`Dark & Neon`,`Dark Sleek`,`#090e12`,`#10181f`,`#18242e`,`#f0fdfa`,`#88a6ab`,`#14b8a6`,`#263847`,!1],[`graphite-mint`,`Graphite Mint`,`Dark & Neon`,`Dark Sleek`,`#0a0d0c`,`#111715`,`#19221f`,`#ecfdf5`,`#8aa69c`,`#34d399`,`#25332e`,!1],[`basalt-gold`,`Basalt Gold`,`Dark & Neon`,`Dark Sleek`,`#0d0c0a`,`#161410`,`#211d17`,`#fefce8`,`#ada28d`,`#eab308`,`#332d23`,!1],[`ink-indigo`,`Ink Indigo`,`Dark & Neon`,`Dark Sleek`,`#080914`,`#0f1124`,`#171a36`,`#eef2ff`,`#9299c7`,`#6366f1`,`#262b54`,!1],[`charcoal-rose`,`Charcoal Rose`,`Dark & Neon`,`Dark Sleek`,`#100c0e`,`#1a1317`,`#241b20`,`#fff1f2`,`#b3949d`,`#f43f5e`,`#382931`,!1],[`eclipse-sky`,`Eclipse Sky`,`Dark & Neon`,`Dark Sleek`,`#070b12`,`#0d1421`,`#152033`,`#f0f9ff`,`#8ea8c7`,`#38bdf8`,`#22334f`,!1],[`anthracite-lime`,`Anthracite Lime`,`Dark & Neon`,`Dark Sleek`,`#0b0d09`,`#13170f`,`#1d2217`,`#f7fee7`,`#99a888`,`#84cc16`,`#2c3323`,!1],[`velvet-noir`,`Velvet Noir`,`Dark & Neon`,`Dark Sleek`,`#09070d`,`#110d1a`,`#1a1426`,`#f5f3ff`,`#9f91bd`,`#a78bfa`,`#2a213d`,!1],[`cyber-orchid`,`Cyber Orchid`,`Dark & Neon`,`Neon Cyberpunk`,`#110617`,`#1a0a24`,`#261036`,`#fdf4ff`,`#c28ed4`,`#e879f9`,`#451d5e`,!1],[`neon-volt`,`Neon Volt`,`Dark & Neon`,`Neon Cyberpunk`,`#080e04`,`#101a08`,`#18290c`,`#f7fee7`,`#93b874`,`#a3e635`,`#2c4717`,!1],[`arcade-magenta`,`Arcade Magenta`,`Dark & Neon`,`Neon Cyberpunk`,`#140510`,`#1f0819`,`#2e0d25`,`#fdf2f8`,`#cc8ab6`,`#ec4899`,`#521842`,!1],[`tokyo-circuit`,`Tokyo Circuit`,`Dark & Neon`,`Neon Cyberpunk`,`#050b14`,`#0a1424`,`#102038`,`#ecfeff`,`#7eb0c9`,`#00f5d4`,`#1b3559`,!1],[`laser-tangerine`,`Laser Tangerine`,`Dark & Neon`,`Neon Cyberpunk`,`#140804`,`#1f0d07`,`#2e140b`,`#fff7ed`,`#c7927d`,`#ff6b35`,`#522414`,!1],[`hyper-violet`,`Hyper Violet`,`Dark & Neon`,`Neon Cyberpunk`,`#0c051c`,`#140a2e`,`#1f1045`,`#f5f3ff`,`#9c8ad4`,`#a855f7`,`#351c73`,!1],[`plasma-ice`,`Plasma Ice`,`Dark & Neon`,`Neon Cyberpunk`,`#040d14`,`#081724`,`#0e2438`,`#ecfeff`,`#7ab0cc`,`#06b6d4`,`#193e5e`,!1],[`acid-emerald`,`Acid Emerald`,`Dark & Neon`,`Neon Cyberpunk`,`#030e08`,`#061a10`,`#0b2919`,`#ecfdf5`,`#6eb893`,`#10b981`,`#15472d`,!1],[`chrome-pulse`,`Chrome Pulse`,`Dark & Neon`,`Neon Cyberpunk`,`#090814`,`#110f26`,`#1a173b`,`#eef2ff`,`#9295cf`,`#38bdf8`,`#2c2761`,!1],[`neural-crimson`,`Neural Crimson`,`Dark & Neon`,`Neon Cyberpunk`,`#140408`,`#21070d`,`#300b14`,`#fff1f2`,`#cc7e8e`,`#ff2e63`,`#541424`,!1],[`glitch-cyan`,`Glitch Cyan`,`Dark & Neon`,`Neon Cyberpunk`,`#051014`,`#091b21`,`#0f2b33`,`#f0fdfa`,`#76b5bd`,`#22d3ee`,`#194652`,!1],[`frost-pane`,`Frost Pane`,`Cozy & Pastel`,`Glassmorphism`,`#101824`,`#172233`,`#202e45`,`#f0f7ff`,`#94abc7`,`#60a5fa`,`#2f4363`,!1],[`smoked-quartz`,`Smoked Quartz`,`Cozy & Pastel`,`Glassmorphism`,`#161419`,`#201d24`,`#2c2830`,`#f7f5fa`,`#a89eb3`,`#c084fc`,`#403b47`,!1],[`mist-aurora`,`Mist Aurora`,`Cozy & Pastel`,`Glassmorphism`,`#0d1a1a`,`#132626`,`#1b3636`,`#ecfeff`,`#8ab8b8`,`#2dd4bf`,`#2b5252`,!1],[`crystal-lilac`,`Crystal Lilac`,`Cozy & Pastel`,`Glassmorphism`,`#f5f3ff`,`#ebe6ff`,`#ffffff`,`#221445`,`#584785`,`#7c3aed`,`#d8cffc`,!0],[`glacier-sheen`,`Glacier Sheen`,`Cozy & Pastel`,`Glassmorphism`,`#eef6fb`,`#e0eef7`,`#ffffff`,`#0c2338`,`#42607d`,`#0284c7`,`#c5dff2`,!0],[`rose-veil`,`Rose Veil`,`Cozy & Pastel`,`Glassmorphism`,`#fff4f6`,`#ffe8ec`,`#ffffff`,`#3d0b19`,`#7d4051`,`#e11d48`,`#fecdd6`,!0],[`pearl-mist`,`Pearl Mist`,`Cozy & Pastel`,`Glassmorphism`,`#f7f7fb`,`#ededf5`,`#ffffff`,`#191929`,`#575773`,`#4f46e5`,`#dad9eb`,!0],[`amber-glass`,`Amber Glass`,`Cozy & Pastel`,`Glassmorphism`,`#1a140d`,`#261d14`,`#33271b`,`#fffbeb`,`#bda68a`,`#fbbf24`,`#4d3b29`,!1],[`opal-lagoon`,`Opal Lagoon`,`Cozy & Pastel`,`Glassmorphism`,`#0c171c`,`#122229`,`#1a303b`,`#ecfeff`,`#89aebd`,`#38bdf8`,`#2a4c5c`,!1],[`linen-glass`,`Linen Glass`,`High-Contrast & Light`,`Glassmorphism`,`#f9f8f6`,`#efede8`,`#ffffff`,`#1c1b18`,`#5c584f`,`#0d9488`,`#dbd6cc`,!0],[`pure-obsidian-mono`,`Pure Obsidian Mono`,`High-Contrast & Light`,`Monochrome`,`#080808`,`#111111`,`#1a1a1a`,`#fafafa`,`#a3a3a3`,`#e5e5e5`,`#2e2e2e`,!1],[`zinc-studio`,`Zinc Studio`,`Dark & Neon`,`Monochrome`,`#09090b`,`#121216`,`#1b1b21`,`#f4f4f5`,`#a1a1aa`,`#d4d4d8`,`#2e2e36`,!1],[`graphite-ink`,`Graphite Ink`,`Dark & Neon`,`Monochrome`,`#121316`,`#1a1c20`,`#24272c`,`#f3f4f6`,`#9ca3af`,`#e5e7eb`,`#373b42`,!1],[`silver-print`,`Silver Print`,`High-Contrast & Light`,`Monochrome`,`#f4f4f5`,`#e4e4e7`,`#ffffff`,`#09090b`,`#52525b`,`#18181b`,`#d4d4d8`,!0],[`newsprint-bw`,`Newsprint Mono`,`High-Contrast & Light`,`Monochrome`,`#f7f6f2`,`#ebe9e1`,`#ffffff`,`#141413`,`#57564f`,`#262624`,`#d4d1c5`,!0],[`ash-slate`,`Ash Slate`,`Dark & Neon`,`Monochrome`,`#141619`,`#1d2024`,`#272b30`,`#f8fafc`,`#9aa1ab`,`#cbd5e1`,`#3b414a`,!1],[`platinum-day`,`Platinum Day`,`High-Contrast & Light`,`Monochrome`,`#f8fafc`,`#eef1f5`,`#ffffff`,`#0f172a`,`#475569`,`#334155`,`#cbd5e1`,!0],[`carbon-wire`,`Carbon Wire`,`High-Contrast & Light`,`Monochrome`,`#050505`,`#0d0d0d`,`#171717`,`#ffffff`,`#a1a1aa`,`#f4f4f5`,`#2b2b2b`,!1],[`chalk-minimal`,`Chalk Minimal`,`High-Contrast & Light`,`Monochrome`,`#ffffff`,`#f3f4f6`,`#fafafa`,`#111827`,`#4b5563`,`#1f2937`,`#e5e7eb`,!0],[`retro-atari`,`Retro Atari`,`Dark & Neon`,`Retro`,`#170f0a`,`#24170f`,`#332116`,`#fff7ed`,`#c49d80`,`#f97316`,`#523422`,!1],[`crt-phosphor`,`CRT Phosphor`,`Dark & Neon`,`Retro`,`#051208`,`#091f0e`,`#0e2e16`,`#dcfce7`,`#74b887`,`#4ade80`,`#184a25`,!1],[`commodore-64`,`Commodore Slate`,`Dark & Neon`,`Retro`,`#10142e`,`#171d42`,`#202859`,`#eef2ff`,`#929cd4`,`#60a5fa`,`#33408a`,!1],[`cassette-cream`,`Cassette Cream`,`Cozy & Pastel`,`Retro`,`#fbf6eb`,`#f2e9d5`,`#ffffff`,`#291f14`,`#6b5742`,`#d97706`,`#e0d0b0`,!0],[`polaroid-77`,`Polaroid 77`,`Cozy & Pastel`,`Retro`,`#faf5ee`,`#f0e6d8`,`#ffffff`,`#241912`,`#6b5344`,`#dc2626`,`#dfd0bc`,!0],[`arcade-cabinet`,`Arcade Cabinet`,`Dark & Neon`,`Retro`,`#140b1c`,`#1e102b`,`#2b173d`,`#fdf2f8`,`#b98fd1`,`#facc15`,`#472763`,!1],[`nes-cartridge`,`8-Bit Cartridge`,`Dark & Neon`,`Retro`,`#17171a`,`#212126`,`#2d2d33`,`#f8fafc`,`#a4a4b0`,`#ef4444`,`#46464f`,!1],[`gameboy-olive`,`Handheld Olive`,`High-Contrast & Light`,`Retro`,`#eef2e2`,`#e0e8cb`,`#f7faef`,`#1a2410`,`#4a5c35`,`#3f6212`,`#c4d1a3`,!0],[`miami-1984`,`Miami 1984`,`Dark & Neon`,`Retro`,`#16091f`,`#220e30`,`#301445`,`#fdf4ff`,`#c28cd9`,`#22d3ee`,`#4f2270`,!1],[`kodachrome-gold`,`Kodachrome Gold`,`Cozy & Pastel`,`Retro`,`#1c150c`,`#291e12`,`#382918`,`#fefce8`,`#c4ab87`,`#f59e0b`,`#574026`,!1],[`vinyl-espresso`,`Vinyl Espresso`,`Cozy & Pastel`,`Retro`,`#17110d`,`#241b14`,`#33261d`,`#faf5f0`,`#bfa593`,`#fb923c`,`#4f3b2d`,!1],[`moss-canopy`,`Moss Canopy`,`Cozy & Pastel`,`Nature`,`#0b1710`,`#122419`,`#1a3324`,`#ecfdf5`,`#87b59a`,`#4ade80`,`#2b523b`,!1],[`redwood-bark`,`Redwood Bark`,`Cozy & Pastel`,`Nature`,`#170f0b`,`#241712`,`#332019`,`#fff7ed`,`#bfa091`,`#fb923c`,`#523428`,!1],[`alpine-meadow`,`Alpine Meadow`,`High-Contrast & Light`,`Nature`,`#f2f9f5`,`#e2f2e8`,`#ffffff`,`#0c2618`,`#3c6950`,`#16a34a`,`#bee0cb`,!0],[`kelp-forest`,`Kelp Forest`,`Dark & Neon`,`Nature`,`#081412`,`#0e211e`,`#14302c`,`#f0fdfa`,`#80b0a8`,`#2dd4bf`,`#214d46`,!1],[`canyon-terracotta`,`Canyon Dusk`,`Cozy & Pastel`,`Nature`,`#1c0f0c`,`#2b1713`,`#3b201a`,`#fff7ed`,`#c9988c`,`#f97316`,`#5e332a`,!1],[`glacier-stream`,`Glacier Stream`,`Cozy & Pastel`,`Nature`,`#eff8fc`,`#deeff7`,`#ffffff`,`#0b2533`,`#3d6378`,`#0ea5e9`,`#bee0f0`,!0],[`bamboo-zen`,`Bamboo Zen`,`High-Contrast & Light`,`Nature`,`#f6f8f0`,`#eaf0dc`,`#ffffff`,`#1b2410`,`#515e3d`,`#65a30d`,`#cfdbb6`,!0],[`autumn-maple`,`Autumn Maple`,`Cozy & Pastel`,`Nature`,`#1a0c09`,`#29130e`,`#381a13`,`#fff7ed`,`#c79385`,`#ef4444`,`#59291e`,!1],[`tidal-pool`,`Tidal Pool`,`Dark & Neon`,`Nature`,`#07141a`,`#0c2029`,`#122f3b`,`#ecfeff`,`#7daec2`,`#06b6d4`,`#1f4c5e`,!1],[`pine-needle`,`Pine Needle`,`Dark & Neon`,`Nature`,`#08120c`,`#0e1f15`,`#162e20`,`#ecfdf5`,`#82ad93`,`#22c55e`,`#244a34`,!1],[`meadow-buttercup`,`Meadow Light`,`High-Contrast & Light`,`Nature`,`#fcfcf2`,`#f5f5dc`,`#ffffff`,`#26230a`,`#635c2c`,`#ca8a04`,`#e3dfa8`,!0],[`sovereign-plum`,`Sovereign Plum`,`Dark & Neon`,`Royal`,`#13081c`,`#1d0d2b`,`#29133d`,`#faf5ff`,`#b592d1`,`#c084fc`,`#432063`,!1],[`imperial-gold`,`Imperial Gold`,`Dark & Neon`,`Royal`,`#120e07`,`#1c160b`,`#292010`,`#fefce8`,`#bfb084`,`#facc15`,`#47381b`,!1],[`sapphire-crown`,`Sapphire Crown`,`Dark & Neon`,`Royal`,`#070d1f`,`#0d1736`,`#14224f`,`#eff6ff`,`#8ea4db`,`#60a5fa`,`#233a80`,!1],[`velvet-ruby`,`Velvet Ruby`,`Dark & Neon`,`Royal`,`#1a070d`,`#290c15`,`#38101d`,`#fff1f2`,`#c78598`,`#fb7185`,`#5c1c30`,!1],[`emerald-throne`,`Emerald Throne`,`Dark & Neon`,`Royal`,`#06140f`,`#0b2119`,`#113025`,`#ecfdf5`,`#80b5a2`,`#34d399`,`#1d4f3d`,!1],[`ivory-herald`,`Ivory Herald`,`High-Contrast & Light`,`Royal`,`#fcfaf5`,`#f5efe0`,`#ffffff`,`#261a08`,`#695434`,`#b45309`,`#e3d5b3`,!0],[`amethyst-crest`,`Amethyst Crest`,`Cozy & Pastel`,`Royal`,`#160d24`,`#211436`,`#2e1c4a`,`#f5f3ff`,`#b099d6`,`#a78bfa`,`#4a2e75`,!1],[`cobalt-monarch`,`Cobalt Monarch`,`High-Contrast & Light`,`Royal`,`#f4f7ff`,`#e6edff`,`#ffffff`,`#0d1a40`,`#41558f`,`#2563eb`,`#c7d5fa`,!0],[`burgundy-velvet`,`Burgundy Velvet`,`Dark & Neon`,`Royal`,`#17080c`,`#240c13`,`#33121c`,`#fff1f2`,`#c28898`,`#f43f5e`,`#521e2e`,!1],[`obsidian-crown`,`Obsidian Crown`,`Dark & Neon`,`Royal`,`#0b0a10`,`#13111c`,`#1d1a2b`,`#fafafa`,`#9e97b8`,`#fbbf24`,`#312c47`,!1],[`teal-dynasty`,`Teal Dynasty`,`Dark & Neon`,`Royal`,`#061417`,`#0b2126`,`#113038`,`#ecfeff`,`#80b0ba`,`#2dd4bf`,`#1d4e59`,!1],[`champagne-parchment`,`Champagne Crest`,`High-Contrast & Light`,`Royal`,`#fdfbf7`,`#f7f1e3`,`#ffffff`,`#291f10`,`#6e5c40`,`#d97706`,`#e6d8ba`,!0]].map(([e,t,n,r,i,a,o,s,c,l,u,d])=>({id:e,name:t,category:n,studioCategory:r,bgPrimary:i,bgSecondary:a,bgCard:o,textPrimary:s,textMuted:c,accent:l,border:u,...d?{isLight:!0}:{}}))];function _(e){if(e.studioCategory)return e.studioCategory;let t=`${e.id} ${e.name}`.toLowerCase();return/oled|noir|midnight|obsidian|charcoal|carbon|graphite|slate/.test(t)&&!/gold|royal|frost/.test(t)?/mono|zinc|ash|chalk|silver|steel|paper|newsprint/.test(t)?`Monochrome`:`Dark Sleek`:/neon|cyber|synth|laser|plasma|hyper|vapor|matrix|electric|volt|crimson|tokyo/.test(t)?`Neon Cyberpunk`:/glass|frost|ice|mist|crystal|arctic|turquoise|polar|cloud|pearl|quartz/.test(t)?`Glassmorphism`:/mono|zinc|ash|paper|marble|chalk|silver|graphite|slate|ink/.test(t)?`Monochrome`:/retro|amber|terminal|sunset|peach|desert|bronze|espresso|solarized|sepia/.test(t)?`Retro`:/emerald|forest|matcha|mint|sage|ocean|coral|sakura|blossom|lagoon|sky/.test(t)?`Nature`:/royal|gold|velvet|plum|dracula|indigo|lavender|violet|ruby|burgundy|cobalt/.test(t)?`Royal`:e.category===`Dark & Neon`?`Dark Sleek`:e.category===`Cozy & Pastel`?`Glassmorphism`:`Monochrome`}var v=`https://cdn.jsdelivr.net/gh/WanoCapy/ChickenKingsVault@main`,y=`https://api.github.com/repos/WanoCapy/ChickenKingsVault/git/trees/main?recursive=1`,b=[`https://cdn.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`,`https://fastly.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`,`https://gcore.jsdelivr.net/gh/gmshelf/ckv@main/ckv.json`];function x(e){return String(e||``).replace(/^\/+/,``).split(`/`).map(e=>encodeURIComponent(e)).join(`/`)}function S(e,t=v){return`${t.replace(/\/+$/,``)}/${x(e)}`}function re(e=v){return`${e.replace(/\/+$/,``)}/gamefiles/`}function ie(e){let t=String(e||``).trim();return!t||(t=t.replace(/^gamefiles\//i,``).replace(/\.html?$/i,``).replace(/[-_]+/g,` `).replace(/\s+/g,` `).trim(),!t)?`Untitled Module`:t.split(` `).map(e=>e?e.charAt(0).toUpperCase()+e.slice(1):``).join(` `)}var ae=[{path:`gamefiles/2048 Merge Run.html`,cover:`gameimages/2048mergerun.png`},{path:`gamefiles/1v1.LoL.html`,cover:`gameimages/1v1.lol.webp`},{path:`gamefiles/Retro Bowl.html`,cover:`gameimages/retrobowl.png`},{path:`gamefiles/Cookie Clicker.html`,cover:`gameimages/cookieclicker.png`},{path:`gamefiles/Basket Random.html`,cover:`gameimages/basketrandom.png`},{path:`gamefiles/Drift Boss.html`,cover:`gameimages/driftboss.jpg`},{path:`gamefiles/Drift Hunters.html`,cover:`gameimages/drifthunters.png`},{path:`gamefiles/Snow Rider 3D.html`,cover:`gameimages/snowrider3d.webp`},{path:`gamefiles/Stickman Hook.html`,cover:`gameimages/stickmanhook.jfif`},{path:`gamefiles/Monkey Mart.html`,cover:`gameimages/monkeymart.jpg`},{path:`gamefiles/Subway Surfers.html`,cover:`gameimages/subwaysurfers.png`},{path:`gamefiles/Run 3.html`,cover:`gameimages/run3.jpg`},{path:`gamefiles/Moto X3M.html`,cover:`gameimages/motox3m.png`},{path:`gamefiles/Geometry Dash.html`,cover:`gameimages/geometrydash.png`},{path:`gamefiles/Chess Classic.html`,cover:`gameimages/chessclassic.png`},{path:`gamefiles/Drive Mad.html`,cover:`gameimages/drivemad.png`},{path:`gamefiles/Crossy Road.html`,cover:`gameimages/crossyroad.jpg`},{path:`gamefiles/Flappy Bird.html`,cover:`gameimages/flappybird.jpg`},{path:`gamefiles/Doodle Jump.html`,cover:`gameimages/doodlejump.jpg`},{path:`gamefiles/Tetris.html`,cover:`gameimages/tetris.png`}];function oe(e=v){let t=re(e);return ae.map(n=>{let r=n.path.slice(10).replace(/\.html?$/i,``),i=n.cover||`gameimages/${r}.png`;return{id:`ckv:${n.path}`,provider:`ckv`,name:ie(n.path),path:n.path,url:S(n.path,e),baseUrl:t,cover:S(i,e),featured:!0}}).sort((e,t)=>e.name.localeCompare(t.name))}var se=`https://cdn.jsdelivr.net/gh/freebuisness/covers@main`,ce=`https://cdn.jsdelivr.net/gh/freebuisness/html@main`,le=[`https://cdn.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://fastly.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://gcore.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html`,`https://raw.githubusercontent.com/gn-math/gn-math.github.io/main/index.html`],ue=`https://api.tvmaze.com/shows?page=0`,de=`https://api.tvmaze.com/search/shows?q=`,fe=`https://archive.org/advancedsearch.php?q=collection:(feature_films)+AND+mediatype:(movies)&fl[]=identifier,title,description,year&rows=30&output=json`;function pe(e){return String(e||``).replace(/<\/?(?:b|i|em|strong|span|u)\b[^>]*>/gi,``).replace(/<[^>]+>/g,` `).replace(/&nbsp;/gi,` `).replace(/&amp;/gi,`&`).replace(/&quot;/gi,`"`).replace(/&#39;/gi,`'`).replace(/\s+/g,` `).replace(/\s+([.,!?;:])/g,`$1`).trim()}function me(e){if(!e||!e.identifier)return null;let t=String(e.identifier).trim(),n=Array.isArray(e.title)?String(e.title[0]||t).trim():String(e.title||t).trim(),r=Array.isArray(e.description)?e.description[0]:e.description,i=Array.isArray(e.year)?e.year[0]:e.year,a=i?String(i).slice(0,4):``,o=`${n} ${String(r||``)}`.toLowerCase(),s=[`Public Domain`],c=[`all`,`public-domain`];return/comedy|keaton|chaplin|laurel|hardy/.test(o)&&(s.push(`Comedy`),c.push(`comedy`)),/sci-fi|space|plan 9|living dead|scientist|superman|monster|alien/.test(o)&&(s.push(`Sci-Fi`),c.push(`sci-fi`)),/action|adventure|western|war|general/.test(o)&&(s.push(`Action`),c.push(`action`)),{id:`archive:${t}`,externalId:t,source:`archive`,title:n,year:a,rating:null,genres:s,categoryTags:Array.from(new Set(c)),summary:pe(r)||`Complete legal public-domain feature film on Internet Archive.`,poster:`https://archive.org/services/img/${encodeURIComponent(t)}`,backdrop:`https://archive.org/services/img/${encodeURIComponent(t)}`,networkOrStudio:`Internet Archive Cinema`,cast:[`Public Domain Feature`],embedUrl:`https://archive.org/embed/${encodeURIComponent(t)}`,watchPageUrl:`https://archive.org/details/${encodeURIComponent(t)}`,isFullMovie:!0}}function he(){return[{identifier:`superman_1941`,title:`Superman: The Mad Scientist`,year:`1941`,description:`Fleischer Studios’ acclaimed 1941 animated sci-fi action theatrical short.`},{identifier:`house_on_haunted_hill_ipod`,title:`House on Haunted Hill`,year:`1959`,description:`Vincent Price invites five guests to survive one night in a locked hillside mansion for $10,000.`},{identifier:`charlie_chaplin_film_fest`,title:`Charlie Chaplin Comedy Festival`,year:`1938`,description:`Classic Charlie Chaplin silent slapstick comedy collection streaming in full.`},{identifier:`HisGirlFriday1940`,title:`His Girl Friday`,year:`1940`,description:`Howard Hawks’ fast-talking screwball comedy starring Cary Grant and Rosalind Russell.`},{identifier:`JungleBook`,title:`The Jungle Book`,year:`1942`,description:`Alexander Korda’s Technicolor adventure adaptation of Rudyard Kipling’s classic.`},{identifier:`Sita_Sings_the_Blues`,title:`Sita Sings the Blues`,year:`2008`,description:`Award-winning animated musical comedy by Nina Paley released free under Creative Commons.`},{identifier:`VoyagetothePlanetofPrehistoricWomen`,title:`Voyage to the Planet of Prehistoric Women`,year:`1967`,description:`Cult-classic retro space sci-fi expedition to Venus directed by Peter Bogdanovich.`},{identifier:`dressed_to_kill`,title:`Sherlock Holmes: Dressed to Kill`,year:`1946`,description:`Basil Rathbone stars as Sherlock Holmes solving a Bank of England counterfeit mystery.`}].map(e=>me(e)).filter(e=>!!e)}function ge(){return[{id:`tvmaze:82`,externalId:`82`,source:`tvmaze`,title:`Game of Thrones`,year:`2011`,rating:8.9,genres:[`Drama`,`Adventure`,`Fantasy`],categoryTags:[`all`,`trending`,`action`,`sci-fi`],summary:`Nine noble families fight for control over the mythical lands of Westeros while an ancient enemy returns.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/498/1245274.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg`,networkOrStudio:`HBO`,cast:[`Emilia Clarke`,`Kit Harington`,`Peter Dinklage`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/82/game-of-thrones`,isFullMovie:!1},{id:`tvmaze:169`,externalId:`169`,source:`tvmaze`,title:`Breaking Bad`,year:`2008`,rating:9.2,genres:[`Drama`,`Crime`,`Thriller`],categoryTags:[`all`,`trending`,`action`],summary:`A high school chemistry teacher diagnosed with terminal cancer turns to manufacturing to secure his family’s future.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg`,networkOrStudio:`AMC`,cast:[`Bryan Cranston`,`Aaron Paul`,`Anna Gunn`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/169/breaking-bad`,isFullMovie:!1},{id:`tvmaze:216`,externalId:`216`,source:`tvmaze`,title:`Rick and Morty`,year:`2013`,rating:8.8,genres:[`Comedy`,`Adventure`,`Science-Fiction`],categoryTags:[`all`,`trending`,`comedy`,`sci-fi`,`action`],summary:`An eccentric scientist drags his anxious grandson on chaotic interdimensional adventures across the multiverse.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/477/1194843.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/477/1194843.jpg`,networkOrStudio:`Adult Swim`,cast:[`Ian Cardoni`,`Harry Belden`,`Chris Parnell`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/216/rick-and-morty`,isFullMovie:!1},{id:`tvmaze:1505`,externalId:`1505`,source:`tvmaze`,title:`One-Punch Man`,year:`2015`,rating:8.5,genres:[`Action`,`Comedy`,`Anime`],categoryTags:[`all`,`trending`,`action`,`comedy`,`anime`],summary:`Saitama is a hero so overwhelmingly strong he defeats every opponent with a single punch and seeks a worthy rival.`,poster:`https://static.tvmaze.com/uploads/images/medium_portrait/464/1160027.jpg`,backdrop:`https://static.tvmaze.com/uploads/images/original_untouched/464/1160027.jpg`,networkOrStudio:`TV Tokyo`,cast:[`Makoto Furukawa`,`Kaito Ishikawa`],embedUrl:``,watchPageUrl:`https://www.tvmaze.com/shows/1505/one-punch-man`,isFullMovie:!1}]}var _e=[{id:`live-tv`,label:`Live TV`,shortDesc:`24/7 broadcast channels & live streams`},{id:`action`,label:`Action Movies`,shortDesc:`Thrillers, martial arts & blockbusters`},{id:`anime`,label:`Anime`,shortDesc:`Subbed & dubbed series & anime marathons`},{id:`comedy`,label:`Comedy`,shortDesc:`Stand-up specials, sitcoms & comedies`},{id:`sci-fi`,label:`Sci-Fi`,shortDesc:`Space epics, cyberpunk & cult sci-fi`},{id:`retro-cartoons`,label:`Retro Cartoons`,shortDesc:`Classic animation & Saturday morning toons`}],ve=[{id:`pluto`,name:`Pluto TV`,homeUrl:`https://pluto.tv`,tagline:`250+ Free Live Channels & On-Demand Movies`,description:`Drop-in live TV guide, 24/7 anime & sci-fi channels, and free blockbuster movies with zero account required.`,accentColor:`#ffe033`,badgeText:`FREE LIVE TV`},{id:`tubi`,name:`Tubi`,homeUrl:`https://tubitv.com`,tagline:`Free HD Movies, Anime & Live Channels`,description:`Massive on-demand catalog across Action, Anime, Comedy, Sci-Fi, Retro Cartoons & 200+ live FAST channels.`,accentColor:`#ff5e4d`,badgeText:`FREE ON-DEMAND`}],ye=[{id:`pluto-live-tv`,platform:`pluto`,platformName:`Pluto TV`,category:`live-tv`,categoryLabel:`Live TV`,title:`Pluto TV Live Channel Guide`,subtitle:`250+ live news, movies, sports & entertainment channels streaming 24/7`,url:`https://pluto.tv/us/live-tv`},{id:`tubi-live-tv`,platform:`tubi`,platformName:`Tubi`,category:`live-tv`,categoryLabel:`Live TV`,title:`Tubi Live TV Channels`,subtitle:`Free live broadcast news, true crime, sports & 24/7 entertainment feeds`,url:`https://tubitv.com/live`},{id:`pluto-action`,platform:`pluto`,platformName:`Pluto TV`,category:`action`,categoryLabel:`Action Movies`,title:`Pluto TV Action Cinema`,subtitle:`Full-length action hits, espionage thrillers & martial arts classics`,url:`https://pluto.tv/us/on-demand/categories/action`},{id:`tubi-action`,platform:`tubi`,platformName:`Tubi`,category:`action`,categoryLabel:`Action Movies`,title:`Tubi Action Vault`,subtitle:`High-octane blockbusters, heist thrillers & non-stop action features`,url:`https://tubitv.com/category/action`},{id:`pluto-anime`,platform:`pluto`,platformName:`Pluto TV`,category:`anime`,categoryLabel:`Anime`,title:`Pluto TV Anime All Day`,subtitle:`Dedicated 24/7 anime channels & on-demand shonen series`,url:`https://pluto.tv/us/on-demand/categories/anime`},{id:`tubi-anime`,platform:`tubi`,platformName:`Tubi`,category:`anime`,categoryLabel:`Anime`,title:`Tubi Anime & Sub/Dub Library`,subtitle:`Hundreds of free anime series and animated features on demand`,url:`https://tubitv.com/category/anime`},{id:`pluto-comedy`,platform:`pluto`,platformName:`Pluto TV`,category:`comedy`,categoryLabel:`Comedy`,title:`Pluto TV Comedy Central & Sitcoms`,subtitle:`Classic sitcoms, stand-up specials & comedy movie marathons`,url:`https://pluto.tv/us/on-demand/categories/comedy`},{id:`tubi-comedy`,platform:`tubi`,platformName:`Tubi`,category:`comedy`,categoryLabel:`Comedy`,title:`Tubi Comedy Collection`,subtitle:`Fan-favorite comedies, buddy films & stand-up specials`,url:`https://tubitv.com/category/comedy`},{id:`pluto-sci-fi`,platform:`pluto`,platformName:`Pluto TV`,category:`sci-fi`,categoryLabel:`Sci-Fi`,title:`Pluto TV Sci-Fi Universe`,subtitle:`Space exploration, dystopian thrillers & cult sci-fi series`,url:`https://pluto.tv/us/on-demand/categories/sci-fi`},{id:`tubi-sci-fi`,platform:`tubi`,platformName:`Tubi`,category:`sci-fi`,categoryLabel:`Sci-Fi`,title:`Tubi Sci-Fi & Fantasy`,subtitle:`Free HD sci-fi films, time-travel adventures & fantasy epics`,url:`https://tubitv.com/category/sci_fi`},{id:`pluto-retro-cartoons`,platform:`pluto`,platformName:`Pluto TV`,category:`retro-cartoons`,categoryLabel:`Retro Cartoons`,title:`Pluto TV Retro Cartoons & Kids`,subtitle:`90s classics, Saturday morning cartoons & animated marathons`,url:`https://pluto.tv/us/on-demand/categories/kids`},{id:`tubi-retro-cartoons`,platform:`tubi`,platformName:`Tubi`,category:`retro-cartoons`,categoryLabel:`Retro Cartoons`,title:`Tubi Classic Cartoons & Family`,subtitle:`Retro animated series, nostalgic toons & family favorites`,url:`https://tubitv.com/category/kids_and_family`}],be=[{id:`archive:superman_1941`,externalId:`superman_1941`,source:`archive`,providerKind:`archive`,providerLabel:`Internet Archive`,mediaType:`movie`,title:`Superman: The Mad Scientist`,year:`1941`,rating:7.7,genres:[`Retro Cartoons`,`Action`,`Sci-Fi`],categoryTags:[`all`,`movies`,`action`,`sci-fi`,`public-domain`],summary:`Fleischer Studios’ acclaimed 1941 Technicolor animated sci-fi action classic streaming ad-free.`,poster:`https://archive.org/services/img/superman_1941`,backdrop:`https://archive.org/services/img/superman_1941`,networkOrStudio:`Internet Archive · Retro Cartoon`,cast:[`Bud Collyer`,`Joan Alexander`],embedUrl:`https://archive.org/embed/superman_1941`,watchPageUrl:`https://archive.org/details/superman_1941`,isFullMovie:!0},{id:`ytfree:R6MlUcmOul8`,externalId:`R6MlUcmOul8`,source:`archive`,providerKind:`youtube`,providerLabel:`YouTube Free Movies`,mediaType:`movie`,title:`Tears of Steel`,year:`2012`,rating:7.6,genres:[`Sci-Fi`,`Action`,`Free HD`],categoryTags:[`all`,`movies`,`sci-fi`,`action`],summary:`Live-action cyberpunk sci-fi short film set in futuristic Amsterdam, streaming ad-free via YouTube Free Cinema.`,poster:`https://i.ytimg.com/vi/R6MlUcmOul8/hqdefault.jpg`,backdrop:`https://i.ytimg.com/vi/R6MlUcmOul8/maxresdefault.jpg`,networkOrStudio:`YouTube Free Movies · Blender`,cast:[`Derek de Lint`,`Sergio Hasselbaink`],embedUrl:`https://www.youtube-nocookie.com/embed/R6MlUcmOul8?autoplay=1&rel=0`,watchPageUrl:`https://www.youtube.com/watch?v=R6MlUcmOul8`,isFullMovie:!0,youtubeKey:`R6MlUcmOul8`},{id:`archive:HisGirlFriday1940`,externalId:`HisGirlFriday1940`,source:`archive`,providerKind:`archive`,providerLabel:`Internet Archive`,mediaType:`movie`,title:`His Girl Friday`,year:`1940`,rating:7.9,genres:[`Comedy`,`Classic`,`Full Movie`],categoryTags:[`all`,`movies`,`comedy`,`public-domain`],summary:`Howard Hawks’ fast-talking screwball comedy starring Cary Grant and Rosalind Russell.`,poster:`https://archive.org/services/img/HisGirlFriday1940`,backdrop:`https://archive.org/services/img/HisGirlFriday1940`,networkOrStudio:`Internet Archive · Full Movie`,cast:[`Cary Grant`,`Rosalind Russell`],embedUrl:`https://archive.org/embed/HisGirlFriday1940`,watchPageUrl:`https://archive.org/details/HisGirlFriday1940`,isFullMovie:!0},{id:`ytfree:eRsGyueVLvQ`,externalId:`eRsGyueVLvQ`,source:`archive`,providerKind:`youtube`,providerLabel:`YouTube Free Movies`,mediaType:`movie`,title:`Sintel`,year:`2010`,rating:7.9,genres:[`Action`,`Fantasy`,`Animation`],categoryTags:[`all`,`movies`,`action`,`anime`],summary:`Acclaimed animated fantasy adventure following a lone warrior searching for her lost dragon.`,poster:`https://i.ytimg.com/vi/eRsGyueVLvQ/hqdefault.jpg`,backdrop:`https://i.ytimg.com/vi/eRsGyueVLvQ/maxresdefault.jpg`,networkOrStudio:`YouTube Free Movies · Blender`,cast:[`Halina Reijn`,`Thom Hoffman`],embedUrl:`https://www.youtube-nocookie.com/embed/eRsGyueVLvQ?autoplay=1&rel=0`,watchPageUrl:`https://www.youtube.com/watch?v=eRsGyueVLvQ`,isFullMovie:!0,youtubeKey:`eRsGyueVLvQ`},{id:`archive:house_on_haunted_hill_ipod`,externalId:`house_on_haunted_hill_ipod`,source:`archive`,providerKind:`archive`,providerLabel:`Internet Archive`,mediaType:`movie`,title:`House on Haunted Hill`,year:`1959`,rating:7.5,genres:[`Mystery`,`Sci-Fi`,`Classic`],categoryTags:[`all`,`movies`,`sci-fi`,`public-domain`],summary:`Vincent Price invites five guests to survive one night in a locked mansion for $10,000.`,poster:`https://archive.org/services/img/house_on_haunted_hill_ipod`,backdrop:`https://archive.org/services/img/house_on_haunted_hill_ipod`,networkOrStudio:`Internet Archive · Full Movie`,cast:[`Vincent Price`,`Carol Ohmart`],embedUrl:`https://archive.org/embed/house_on_haunted_hill_ipod`,watchPageUrl:`https://archive.org/details/house_on_haunted_hill_ipod`,isFullMovie:!0},{id:`ytfree:YE7VzlLtp-4`,externalId:`YE7VzlLtp-4`,source:`archive`,providerKind:`youtube`,providerLabel:`YouTube Free Movies`,mediaType:`movie`,title:`Big Buck Bunny`,year:`2008`,rating:7.4,genres:[`Comedy`,`Cartoons`,`Family`],categoryTags:[`all`,`movies`,`comedy`],summary:`Ad-free HD animated slapstick comedy starring a gentle giant rabbit taking on forest bullies.`,poster:`https://i.ytimg.com/vi/YE7VzlLtp-4/hqdefault.jpg`,backdrop:`https://i.ytimg.com/vi/YE7VzlLtp-4/maxresdefault.jpg`,networkOrStudio:`YouTube Free Movies · Blender`,cast:[`Open Cinema HD`],embedUrl:`https://www.youtube-nocookie.com/embed/YE7VzlLtp-4?autoplay=1&rel=0`,watchPageUrl:`https://www.youtube.com/watch?v=YE7VzlLtp-4`,isFullMovie:!0,youtubeKey:`YE7VzlLtp-4`},{id:`archive:Sita_Sings_the_Blues`,externalId:`Sita_Sings_the_Blues`,source:`archive`,providerKind:`archive`,providerLabel:`Internet Archive`,mediaType:`movie`,title:`Sita Sings the Blues`,year:`2008`,rating:7.8,genres:[`Animation`,`Comedy`,`Musical`],categoryTags:[`all`,`movies`,`comedy`,`public-domain`],summary:`Nina Paley’s acclaimed animated feature combining jazz vocals with ancient myth.`,poster:`https://archive.org/services/img/Sita_Sings_the_Blues`,backdrop:`https://archive.org/services/img/Sita_Sings_the_Blues`,networkOrStudio:`Internet Archive · Animated Film`,cast:[`Annette Hanshaw`,`Aseem Chhabra`],embedUrl:`https://archive.org/embed/Sita_Sings_the_Blues`,watchPageUrl:`https://archive.org/details/Sita_Sings_the_Blues`,isFullMovie:!0},{id:`ytfree:Y-rmzh0PI3c`,externalId:`Y-rmzh0PI3c`,source:`archive`,providerKind:`youtube`,providerLabel:`YouTube Free Movies`,mediaType:`movie`,title:`Cosmos Laundromat`,year:`2015`,rating:7.5,genres:[`Sci-Fi`,`Comedy`,`Animation`],categoryTags:[`all`,`movies`,`sci-fi`,`comedy`],summary:`Award-winning surreal sci-fi animated featurette about a sheep offered a second chance at life.`,poster:`https://i.ytimg.com/vi/Y-rmzh0PI3c/hqdefault.jpg`,backdrop:`https://i.ytimg.com/vi/Y-rmzh0PI3c/maxresdefault.jpg`,networkOrStudio:`YouTube Free Movies · Blender`,cast:[`Pierre Bokma`,`Reinout Scholten van Aschat`],embedUrl:`https://www.youtube-nocookie.com/embed/Y-rmzh0PI3c?autoplay=1&rel=0`,watchPageUrl:`https://www.youtube.com/watch?v=Y-rmzh0PI3c`,isFullMovie:!0,youtubeKey:`Y-rmzh0PI3c`}],xe=[{id:`tmdb:157336`,externalId:`157336`,source:`tmdb`,mediaType:`movie`,title:`Interstellar`,year:`2014`,rating:8.7,genres:[`Sci-Fi`,`Adventure`,`Drama`],categoryTags:[`all`,`trending`,`movies`,`sci-fi`,`action`],summary:`A team of explorers travels through a newly discovered wormhole in space to secure humanity’s survival.`,poster:`https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/xJHokMbljvjADYdit5fK5VQsXEG.jpg`,networkOrStudio:`Paramount · Christopher Nolan`,cast:[`Matthew McConaughey`,`Anne Hathaway`,`Jessica Chastain`],embedUrl:`https://www.youtube-nocookie.com/embed/zSWdZVtXT7E?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/Interstellar`,isFullMovie:!0,youtubeKey:`zSWdZVtXT7E`,imdbId:`tt0816692`},{id:`tmdb:569094`,externalId:`569094`,source:`tmdb`,mediaType:`movie`,title:`Spider-Man: Across the Spider-Verse`,year:`2023`,rating:8.4,genres:[`Animation`,`Action`,`Sci-Fi`],categoryTags:[`all`,`trending`,`movies`,`action`,`sci-fi`],summary:`Miles Morales catapults across the Multiverse and encounters a team of Spider-People charged with protecting its existence.`,poster:`https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg`,networkOrStudio:`Sony Pictures Animation`,cast:[`Shameik Moore`,`Hailee Steinfeld`,`Oscar Isaac`],embedUrl:`https://www.youtube-nocookie.com/embed/cqGjhVJWtEg?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/Spider-Man`,isFullMovie:!0,youtubeKey:`cqGjhVJWtEg`,imdbId:`tt9362722`},{id:`tmdb:693134`,externalId:`693134`,source:`tmdb`,mediaType:`movie`,title:`Dune: Part Two`,year:`2024`,rating:8.3,genres:[`Sci-Fi`,`Adventure`,`Action`],categoryTags:[`all`,`trending`,`movies`,`sci-fi`,`action`],summary:`Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.`,poster:`https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg`,networkOrStudio:`Legendary Pictures`,cast:[`Timothée Chalamet`,`Zendaya`,`Rebecca Ferguson`],embedUrl:`https://www.youtube-nocookie.com/embed/Way9Dexny3w?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/Dune`,isFullMovie:!0,youtubeKey:`Way9Dexny3w`,imdbId:`tt15239678`},{id:`tmdb:155`,externalId:`155`,source:`tmdb`,mediaType:`movie`,title:`The Dark Knight`,year:`2008`,rating:8.5,genres:[`Action`,`Crime`,`Thriller`],categoryTags:[`all`,`trending`,`movies`,`action`],summary:`Batman raises the stakes in his war on crime as the enigmatic Joker unleashes chaos across Gotham City.`,poster:`https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg`,networkOrStudio:`Warner Bros.`,cast:[`Christian Bale`,`Heath Ledger`,`Aaron Eckhart`],embedUrl:`https://www.youtube-nocookie.com/embed/EXeTwQWrcwY?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/The%20Dark%20Knight`,isFullMovie:!0,youtubeKey:`EXeTwQWrcwY`,imdbId:`tt0468569`},{id:`tmdb:66732`,externalId:`66732`,source:`tmdb`,mediaType:`tv`,title:`Stranger Things`,year:`2016`,rating:8.6,genres:[`Sci-Fi`,`Mystery`,`Drama`],categoryTags:[`all`,`trending`,`series`,`sci-fi`],summary:`When a young boy vanishes, a small town uncovers top-secret experiments, terrifying supernatural forces, and one strange girl.`,poster:`https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/56v2KjBlU4XaOv9rVYEQypROD7P.jpg`,networkOrStudio:`Series Spotlight`,cast:[`Millie Bobby Brown`,`Finn Wolfhard`,`Sadie Sink`],embedUrl:`https://www.youtube-nocookie.com/embed/b9EkMc79ZSU?autoplay=1&rel=0`,watchPageUrl:`https://pluto.tv/us/on-demand/categories/sci-fi`,isFullMovie:!1,youtubeKey:`b9EkMc79ZSU`,imdbId:`tt4574334`},{id:`tmdb:1396`,externalId:`1396`,source:`tmdb`,mediaType:`tv`,title:`Breaking Bad`,year:`2008`,rating:8.9,genres:[`Drama`,`Crime`,`Thriller`],categoryTags:[`all`,`trending`,`series`,`action`],summary:`A chemistry teacher diagnosed with terminal cancer turns to cooking with a former student to secure his family’s future.`,poster:`https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg`,networkOrStudio:`AMC`,cast:[`Bryan Cranston`,`Aaron Paul`,`Anna Gunn`],embedUrl:`https://www.youtube-nocookie.com/embed/HhesaQXLuRY?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/Breaking%20Bad`,isFullMovie:!1,youtubeKey:`HhesaQXLuRY`,imdbId:`tt0903747`},{id:`tmdb:95479`,externalId:`95479`,source:`tmdb`,mediaType:`tv`,title:`Jujutsu Kaisen`,year:`2020`,rating:8.6,genres:[`Anime`,`Action`,`Sci-Fi`],categoryTags:[`all`,`trending`,`series`,`anime`,`action`],summary:`Yuji Itadori swallows a cursed talisman and joins Tokyo Jujutsu High to exorcise curses alongside Gojo Satoru.`,poster:`https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPJTio2zaL8BPYPu.jpg`,networkOrStudio:`MAPPA · Anime Hub`,cast:[`Junya Enoki`,`Yuichi Nakamura`,`Yuma Uchida`],embedUrl:`https://www.youtube-nocookie.com/embed/4A_X-Dvl0ws?autoplay=1&rel=0`,watchPageUrl:`https://pluto.tv/us/on-demand/categories/anime`,isFullMovie:!1,youtubeKey:`4A_X-Dvl0ws`,imdbId:`tt12343534`},{id:`tmdb:27205`,externalId:`27205`,source:`tmdb`,mediaType:`movie`,title:`Inception`,year:`2010`,rating:8.4,genres:[`Action`,`Sci-Fi`,`Adventure`],categoryTags:[`all`,`trending`,`movies`,`sci-fi`,`action`],summary:`A thief who steals corporate secrets through dream-sharing technology is tasked with planting an idea into a CEO’s mind.`,poster:`https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg`,networkOrStudio:`Warner Bros. · Syncopy`,cast:[`Leonardo DiCaprio`,`Joseph Gordon-Levitt`,`Cillian Murphy`],embedUrl:`https://www.youtube-nocookie.com/embed/YoHD9XEInc0?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/search/Inception`,isFullMovie:!0,youtubeKey:`YoHD9XEInc0`,imdbId:`tt1375666`},{id:`tmdb:502356`,externalId:`502356`,source:`tmdb`,mediaType:`movie`,title:`The Super Mario Bros. Movie`,year:`2023`,rating:7.7,genres:[`Comedy`,`Animation`,`Adventure`],categoryTags:[`all`,`trending`,`movies`,`comedy`,`action`],summary:`Brooklyn plumbers Mario and Luigi are transported through a mysterious pipe into a vibrant magical kingdom.`,poster:`https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg`,networkOrStudio:`Illumination · Nintendo`,cast:[`Chris Pratt`,`Anya Taylor-Joy`,`Jack Black`],embedUrl:`https://www.youtube-nocookie.com/embed/TnGl01FkMMo?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/category/kids_and_family`,isFullMovie:!0,youtubeKey:`TnGl01FkMMo`,imdbId:`tt6718170`},{id:`tmdb:60625`,externalId:`60625`,source:`tmdb`,mediaType:`tv`,title:`Rick and Morty`,year:`2013`,rating:8.7,genres:[`Comedy`,`Sci-Fi`,`Animation`],categoryTags:[`all`,`trending`,`series`,`comedy`,`sci-fi`],summary:`An eccentric scientist drags his anxious grandson across chaotic multiverses, alien worlds, and sci-fi misadventures.`,poster:`https://image.tmdb.org/t/p/w500/gdIrmf2DdY5mgN6ycVP0XHzK56o.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/eV3XnUul4UfIivz3kxGEIozeo50.jpg`,networkOrStudio:`Adult Swim`,cast:[`Ian Cardoni`,`Harry Belden`,`Chris Parnell`],embedUrl:`https://www.youtube-nocookie.com/embed/WNhH00OIPP0?autoplay=1&rel=0`,watchPageUrl:`https://pluto.tv/us/on-demand/categories/comedy`,isFullMovie:!1,youtubeKey:`WNhH00OIPP0`,imdbId:`tt2861424`},{id:`tmdb:1429`,externalId:`1429`,source:`tmdb`,mediaType:`tv`,title:`Attack on Titan`,year:`2013`,rating:8.7,genres:[`Anime`,`Action`,`Sci-Fi`],categoryTags:[`all`,`trending`,`series`,`anime`,`action`],summary:`Humanity fights for survival behind colossal walls against towering Titans threatening to wipe out civilization.`,poster:`https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg`,networkOrStudio:`WIT Studio · MAPPA`,cast:[`Yuki Kaji`,`Yui Ishikawa`,`Marina Inoue`],embedUrl:`https://www.youtube-nocookie.com/embed/MGRm4IzK1SQ?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/category/anime`,isFullMovie:!1,youtubeKey:`MGRm4IzK1SQ`,imdbId:`tt2560140`},{id:`tmdb:324857`,externalId:`324857`,source:`tmdb`,mediaType:`movie`,title:`Spider-Man: Into the Spider-Verse`,year:`2018`,rating:8.4,genres:[`Animation`,`Action`,`Comedy`],categoryTags:[`all`,`trending`,`movies`,`action`,`comedy`],summary:`Teen Miles Morales becomes Spider-Man of his universe and teams up with counterparts from other dimensions.`,poster:`https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg`,backdrop:`https://image.tmdb.org/t/p/w1280/7d6EY00g1c39SGZOoCJ5Py9nNth.jpg`,networkOrStudio:`Sony Pictures Animation`,cast:[`Shameik Moore`,`Jake Johnson`,`Hailee Steinfeld`],embedUrl:`https://www.youtube-nocookie.com/embed/tg52up16eq0?autoplay=1&rel=0`,watchPageUrl:`https://tubitv.com/category/action`,isFullMovie:!0,youtubeKey:`tg52up16eq0`,imdbId:`tt4633694`}],C=[{id:`lofi-study`,title:`Lofi Study Beats`,artist:`Vux Tape Deck`,genre:`Lo-Fi Chill`,bpm:76,durationSec:210,filterHz:1050,waveform:`triangle`,chords:[[261.63,329.63,392,493.88],[220,261.63,329.63,392],[174.61,220,261.63,329.63],[196,246.94,293.66,349.23]],accentColor:`#ff5c7c`},{id:`synthwave-night`,title:`Synthwave Night`,artist:`Neon Horizon FM`,genre:`Retrowave`,bpm:96,durationSec:240,filterHz:1550,waveform:`sawtooth`,chords:[[146.83,220,261.63,349.23],[130.81,196,246.94,329.63],[116.54,174.61,220,293.66],[130.81,196,261.63,329.63]],accentColor:`#a855f7`},{id:`deep-focus`,title:`Deep Focus Ambient`,artist:`Quiet Drift`,genre:`Ambient`,bpm:60,durationSec:300,filterHz:780,waveform:`sine`,chords:[[246.94,293.66,369.99,440],[220,261.63,329.63,415.3],[196,246.94,293.66,369.99],[164.81,220,246.94,329.63]],accentColor:`#38bdf8`},{id:`chill-piano`,title:`Chill Piano`,artist:`Midnight Felt Keys`,genre:`Acoustic Keys`,bpm:72,durationSec:195,filterHz:1350,waveform:`triangle`,chords:[[293.66,349.23,440,523.25],[261.63,329.63,392,493.88],[220,261.63,329.63,440],[196,246.94,293.66,392]],accentColor:`#34d399`},{id:`gaming-bass`,title:`Gaming Bass`,artist:`Overdrive Radio`,genre:`Electronic`,bpm:118,durationSec:180,filterHz:1750,waveform:`sawtooth`,chords:[[130.81,196,261.63,311.13],[116.54,174.61,233.08,293.66],[103.83,155.56,207.65,261.63],[116.54,174.61,233.08,293.66]],accentColor:`#f59e0b`},{id:`nature-rain`,title:`Nature Rain`,artist:`Rainforest Canopy`,genre:`Nature Soundscape`,bpm:64,durationSec:360,filterHz:680,waveform:`sine`,chords:[[220,293.66,329.63,440],[196,261.63,329.63,392],[174.61,220,293.66,349.23],[196,246.94,293.66,392]],accentColor:`#2dd4bf`}],w=[{id:`rain`,label:`Rain`,description:`Soft steady rainfall`,defaultVolume:0},{id:`fireplace`,label:`Fireplace`,description:`Warm crackling hearth`,defaultVolume:0},{id:`cafe`,label:`Cafe Chatter`,description:`Mellow coffeehouse murmur`,defaultVolume:0},{id:`keyboard`,label:`Keyboard Clicks`,description:`Crisp tactile typing rhythm`,defaultVolume:0}],T=[{id:`general`,name:`general`,topic:`Hangout, chill & share Vux tips`},{id:`games`,name:`games`,topic:`Discuss gn-math, Seraph high scores & co-op links`},{id:`movies`,name:`movies`,topic:`Cinema watchlists, embeds & show recommendations`},{id:`links-and-themes`,name:`links-and-themes`,topic:`Share VUX1 theme codes & proxy bookmarks`}],E=[{id:`first-launch`,name:`First Launch`,description:`Opened the isolated Vux workspace`,check:()=>!0},{id:`tab-explorer`,name:`Tab Explorer`,description:`Opened 5+ proxy tabs`,check:e=>e.tabsOpened>=5},{id:`arcade-regular`,name:`Arcade Regular`,description:`Launched 3+ games`,check:e=>e.gamesLaunched>=3},{id:`style-architect`,name:`Style Architect`,description:`Tried 3+ themes or backgrounds`,check:e=>e.themesTried>=3},{id:`chatterbox`,name:`Chatterbox`,description:`Sent 3+ messages in Vux Chat`,check:e=>e.messagesSent>=3},{id:`audiophile`,name:`Audiophile`,description:`Played music in StudyHub MP3 Player`,check:e=>e.tracksPlayed>=1},{id:`streak-3`,name:`3-Day Streak`,description:`Visited Vux 3 days in a row`,check:e=>e.streakDays>=3},{id:`power-user`,name:`Vux Power User`,description:`10+ combined tabs & games launched`,check:e=>e.tabsOpened+e.gamesLaunched>=10}];function D(e=Date.now()){return[{id:`seed-gen-1`,channelId:`general`,author:`VuxBot`,avatarColor:`#ff5c7c`,text:`Welcome to #general! Messages sync live across your open Vux tabs. Press Ctrl+K anytime for instant search.`,timestamp:e-42e4,reactions:{"👋":4,"🔥":3}},{id:`seed-gen-2`,channelId:`general`,author:`Nova`,avatarColor:`#38bdf8`,text:`Try picking a Cursive & Calligraphy font or turning on Cursor Trails in Studio Settings — looks awesome over the Nebula canvas.`,timestamp:e-18e4,reactions:{"❤️":2}},{id:`seed-games-1`,channelId:`games`,author:`Kai`,avatarColor:`#34d399`,text:`Seraph + gn-math catalogs are both loaded. You can pop any game into the PiP mini-window while chatting here!`,timestamp:e-3e5,reactions:{"🎮":5}},{id:`seed-movies-1`,channelId:`movies`,author:`Elena`,avatarColor:`#a855f7`,text:`Internet Archive full public-domain classics play right inside the Cinema Theater player.`,timestamp:e-24e4,reactions:{"👍":3}},{id:`seed-themes-1`,channelId:`links-and-themes`,author:`Milo`,avatarColor:`#f59e0b`,text:`Drop your exported VUX1:... theme codes or favorite Speed-Dial links here to back them up.`,timestamp:e-12e4,reactions:{"🔥":2}}]}var O=[{id:`online`,label:`Online`,color:`#22c55e`},{id:`idle`,label:`Idle`,color:`#f59e0b`},{id:`dnd`,label:`Do Not Disturb`,color:`#ef4444`},{id:`gaming`,label:`Gaming`,color:`#a855f7`}],k=[{id:`none`,label:`Clean Ring`},{id:`neon-pulse`,label:`Neon Pulse`},{id:`prismatic`,label:`Prismatic Gradient`},{id:`owner-gold`,label:`Crown Gold`},{id:`cyber-scan`,label:`Cyber Holo`}],A=[`M18 8l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8L18 8z`,`M18 9a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6z`,`M10 14h16l-2 10H12l-2-10zm4-4l4 4 4-4`,`M18 8c5.5 0 10 4.5 10 10s-4.5 10-10 10S8 23.5 8 18 12.5 8 18 8zm-3 8h2v4h-2v-4zm4 0h2v4h-2v-4z`,`M11 23V13l7-4 7 4v10l-7 4-7-4z`,`M19 8l-7 10h5l-2 10 9-12h-5l0-8z`,`M10 18a8 8 0 0 1 16 0c0 4-3 7-8 7s-8-3-8-7zm5-2h2m2 0h2`,`M12 10h12v10a6 6 0 0 1-12 0V10zm4 4h4`],j=[[`Coral Spark`,`linear-gradient(135deg,#ff5c7c,#a855f7)`],[`Cobalt Pulse`,`linear-gradient(135deg,#38bdf8,#4f46e5)`],[`Emerald Mint`,`linear-gradient(135deg,#10b981,#06b6d4)`],[`Solar Flare`,`linear-gradient(135deg,#f59e0b,#ef4444)`],[`Royal Crown`,`linear-gradient(135deg,#fbbf24,#f97316)`],[`Cyber Magenta`,`linear-gradient(135deg,#ec4899,#6366f1)`],[`Frost Cyan`,`linear-gradient(135deg,#22d3ee,#0284c7)`],[`Obsidian Pearl`,`linear-gradient(135deg,#3f3f46,#18181b)`],[`Violet Haze`,`linear-gradient(135deg,#8b5cf6,#d946ef)`],[`Matcha Jade`,`linear-gradient(135deg,#22c55e,#15803d)`],[`Sunset Peach`,`linear-gradient(135deg,#fb7185,#fb923c)`],[`Deep Ocean`,`linear-gradient(135deg,#0ea5e9,#1e3a8a)`],[`Crimson Edge`,`linear-gradient(135deg,#dc2626,#7f1d1d)`],[`Aurora Borealis`,`linear-gradient(135deg,#34d399,#6366f1)`],[`Electric Lime`,`linear-gradient(135deg,#84cc16,#0d9488)`],[`Velvet Plum`,`linear-gradient(135deg,#9333ea,#4c1d95)`]],M=Array.from({length:32},(e,t)=>{let[n,r]=j[t%j.length],i=A[t%A.length];return{id:`preset-${t+1}`,label:`${n} ${Math.floor(t/j.length)+1}`,gradient:r,glyphPath:i}}),N=[{id:`airhorn`,label:`Airhorn`},{id:`vine-boom`,label:`Vine Boom`},{id:`applause`,label:`Applause`},{id:`bruh`,label:`Bruh`}],P=`https://cdn.jsdelivr.net/gh/a456pur/seraph@main`,Se=[`https://cdn.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`,`https://fastly.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`,`https://gcore.jsdelivr.net/gh/a456pur/seraph@main/games/index.html`],Ce=[{slug:`slope`,name:`Slope`,category:`Platformer`,thumb:`images/thumbnails/slope.jpg`},{slug:`subwaysurfers`,name:`Subway Surfers`,category:`Platformer`,thumb:`images/thumbnails/subwaysurfers.jpeg`},{slug:`flappy`,name:`Flappy Bird`,category:`Mobile`,thumb:`images/thumbnails/flappybird.jpg`},{slug:`papaspizzaria`,name:`Papa's Pizzaria`,category:`Simulation`,thumb:`images/thumbnails/papaspizzeria.jpg`},{slug:`papasburgeria`,name:`Papa's Burgeria`,category:`Simulation`,thumb:`images/thumbnails/papasburgeria.jpg`},{slug:`sm64`,name:`Super Mario 64`,category:`Platformer`,thumb:`images/thumbnails/sm64.jpg`},{slug:`run3`,name:`Run 3`,category:`Platformer`,thumb:`images/thumbnails/run3.jpg`},{slug:`1v1lol`,name:`1v1.LOL`,category:`Arcade`,thumb:`images/thumbnails/1v1lol.jpg`},{slug:`2048`,name:`2048`,category:`Puzzle`,thumb:`images/thumbnails/2048.png`},{slug:`bitlife`,name:`BitLife`,category:`Simulation`,thumb:`images/thumbnails/bitlife.jpg`},{slug:`retrobowl`,name:`Retro Bowl`,category:`Arcade`,thumb:`images/thumbnails/retrobowl.jpg`},{slug:`cookieclicker`,name:`Cookie Clicker`,category:`Simulation`,thumb:`images/thumbnails/cookieclicker.png`},{slug:`drifthunters`,name:`Drift Hunters`,category:`Arcade`,thumb:`images/thumbnails/drifthunters.jpg`},{slug:`drivemad`,name:`Drive Mad`,category:`Arcade`,thumb:`images/thumbnails/drivemad.jpg`},{slug:`geometrydash`,name:`Geometry Dash`,category:`Platformer`,thumb:`images/thumbnails/geometrydash.png`},{slug:`motox3m`,name:`Moto X3M`,category:`Arcade`,thumb:`images/thumbnails/motox3m.jpg`},{slug:`amongus`,name:`Among Us`,category:`Adventure`,thumb:`images/thumbnails/amongus.png`},{slug:`basketrandom`,name:`Basket Random`,category:`Arcade`,thumb:`images/thumbnails/basketrandom.jpeg`},{slug:`stickmanhook`,name:`Stickman Hook`,category:`Platformer`,thumb:`images/thumbnails/stickmanhook.jpg`},{slug:`monkeymart`,name:`Monkey Mart`,category:`Simulation`,thumb:`images/thumbnails/monkeymart.png`},{slug:`10minutestilldawn`,name:`10 Minutes Till Dawn`,category:`Arcade`,thumb:`images/thumbnails/10minutestilldawn.png`},{slug:`adofai`,name:`A Dance of Fire and Ice`,category:`Arcade`,thumb:`images/thumbnails/adofai.png`},{slug:`adventurecapitalist`,name:`AdVenture Capitalist`,category:`Simulation`,thumb:`images/thumbnails/adventurecapitalist.jpg`},{slug:`ageofwar`,name:`Age of War`,category:`Adventure`,thumb:`images/thumbnails/ageofwar.jpg`},{slug:`baldisbasics`,name:`Baldi's Basics`,category:`Adventure`,thumb:`images/thumbnails/baldisbasics.jpg`},{slug:`burritobison`,name:`Burrito Bison`,category:`Arcade`,thumb:`images/thumbnails/burritobison.jpg`},{slug:`chess`,name:`Chess`,category:`Puzzle`,thumb:`images/thumbnails/chess.png`},{slug:`crossyroad`,name:`Crossy Road`,category:`Arcade`,thumb:`images/thumbnails/crossyroad.jpg`},{slug:`doodlejump`,name:`Doodle Jump`,category:`Mobile`,thumb:`images/thumbnails/doodlejump.png`},{slug:`ducklife4`,name:`Duck Life 4`,category:`Adventure`,thumb:`images/thumbnails/ducklife4.png`},{slug:`fnaf`,name:`Five Nights at Freddy's`,category:`Adventure`,thumb:`images/thumbnails/fnaf.jpg`},{slug:`fruitninja`,name:`Fruit Ninja`,category:`Mobile`,thumb:`images/thumbnails/fruitninja.png`},{slug:`happywheels`,name:`Happy Wheels`,category:`Platformer`,thumb:`images/thumbnails/happywheels.jpg`},{slug:`jetpackjoyride`,name:`Jetpack Joyride`,category:`Mobile`,thumb:`images/thumbnails/jetpackjoyride.jpg`},{slug:`minesweeper`,name:`Minesweeper`,category:`Puzzle`,thumb:`images/thumbnails/minesweeper.png`},{slug:`ovo`,name:`OvO`,category:`Platformer`,thumb:`images/thumbnails/ovo.png`},{slug:`pacman`,name:`Pac-Man`,category:`Arcade`,thumb:`images/thumbnails/pacman.jpg`},{slug:`rooftopsnipers`,name:`Rooftop Snipers`,category:`Arcade`,thumb:`images/thumbnails/rooftopsnipers.jpg`},{slug:`tetris`,name:`Tetris`,category:`Puzzle`,thumb:`images/thumbnails/tetris.png`},{slug:`tinyfishing`,name:`Tiny Fishing`,category:`Mobile`,thumb:`images/thumbnails/tinyfishing.jpg`}];function we(e=P){let t=e.replace(/\/+$/,``);return Ce.map(e=>{let n=`${t}/games/${e.slug}/index.html`;return{id:`seraph:${e.slug}`,provider:`seraph`,name:e.name,slug:e.slug,category:e.category,url:n,baseUrl:`${t}/games/${e.slug}/`,cover:`${t}/${e.thumb}`,featured:!0}})}var F=`https://cdn.jsdelivr.net/gh/gmshelf/truffled@main`,I=`https://cdn.jsdelivr.net/gh/gmshelf/ugs@main`,Te=[{collection:`truffled`,cdnBase:F,manifestUrls:[`${F}/truffled.json`,`https://fastly.jsdelivr.net/gh/gmshelf/truffled@main/truffled.json`,`https://gcore.jsdelivr.net/gh/gmshelf/truffled@main/truffled.json`]},{collection:`ugs`,cdnBase:I,manifestUrls:[`${I}/ugs.json`,`https://fastly.jsdelivr.net/gh/gmshelf/ugs@main/ugs.json`]}];function Ee(e,t){let n=`${e} ${t}`.toLowerCase();return/soccer|basket|bowl|football|drift|drive|moto|racing|kart|golf|baseball|hockey|cup|slope/.test(n)?`Sports & Racing`:/2048|chess|sudoku|puzzle|tetris|minesweeper|wordle|portal|unblock|mahjong|cut the rope/.test(n)?`Puzzle`:/mario|celeste|ovo|run 3|run3|geometry|subway|stickman|platform|climbing|happy wheels|antonblast|hollow/.test(n)?`Platformer`:/bitlife|papa|cookie|mart|tycoon|craft|sim|animal crossing|stardew|farming|capitalist|clicker/.test(n)?`Simulation`:/1v1|dawn|doom|fnaf|undertale|deltarune|cuphead|hotline|smash|sniper|shooter|vampire|gun|combat|knight|roguelike/.test(n)?`Action`:`Arcade`}var De=[{slug:`10minutestilldawn`,name:`10 Minutes Till Dawn`,coverFile:`10.webp`},{slug:`1v1lol`,name:`1v1.LOL`,entryFile:`1v1.html`,coverFile:`1v1.webp`},{slug:`2048`,name:`2048`,coverFile:`2048.webp`},{slug:`asmallworldcup`,name:`A Small World Cup`,entryFile:`aswc.html`},{slug:`angrybirdsonline`,name:`Angry Birds Online`,entryFile:`angrybirdsonline.html`},{slug:`animalcrossingwildworld`,name:`Animal Crossing Wild World`,entryFile:`acww.html`},{slug:`antonblast`,name:`Antonblast`,entryFile:`anton.html`},{slug:`balatro`,name:`Balatro`},{slug:`basketballstars`,name:`Basketball Stars`},{slug:`bitlife`,name:`BitLife`},{slug:`celeste`,name:`Celeste`},{slug:`clusterrush`,name:`Cluster Rush`},{slug:`cookieclicker`,name:`Cookie Clicker`},{slug:`crossyroad`,name:`Crossy Road`},{slug:`cuphead`,name:`Cuphead`},{slug:`deltarune`,name:`Deltarune`},{slug:`doom`,name:`DOOM`},{slug:`drifthunters`,name:`Drift Hunters`},{slug:`drivemad`,name:`Drive Mad`},{slug:`ducklife4`,name:`Duck Life 4`},{slug:`fnaf`,name:`Five Nights at Freddy's`},{slug:`fridaynightfunkin`,name:`Friday Night Funkin'`},{slug:`geometrydash`,name:`Geometry Dash`},{slug:`hollowknight`,name:`Hollow Knight`},{slug:`hotlinemiami`,name:`Hotline Miami`},{slug:`minecraft`,name:`Minecraft Classic`},{slug:`monkeymart`,name:`Monkey Mart`},{slug:`motox3m`,name:`Moto X3M`},{slug:`omori`,name:`OMORI`},{slug:`ovo`,name:`OvO`},{slug:`papaspizzaria`,name:`Papa's Pizzeria`},{slug:`retrobowl`,name:`Retro Bowl`},{slug:`run3`,name:`Run 3`},{slug:`slope`,name:`Slope`},{slug:`smashkarts`,name:`Smash Karts`},{slug:`subwaysurfers`,name:`Subway Surfers`},{slug:`sm64`,name:`Super Mario 64`},{slug:`terraria`,name:`Terraria`},{slug:`undertale`,name:`Undertale`},{slug:`vampiresurvivors`,name:`Vampire Survivors`}];function Oe(e=F){let t=e.replace(/\/+$/,``);return De.map(e=>{let n=e.entryFile||`index.html`,r=`${t}/truffled/${e.slug}/${n}`,i=e.coverFile||`${e.slug}.webp`;return{id:`gmshelf:truffled:${e.slug}`,provider:`gmshelf`,name:e.name,slug:e.slug,collection:`truffled`,category:Ee(e.name,e.slug),url:r,baseUrl:`${t}/truffled/${e.slug}/`,cover:`${t}/covers/${i}`,featured:!0}})}var ke=[`Octopuses have three hearts: two pump blood to the gills, and one pumps it to the rest of the body.`,`Honey never spoils — archaeologists have tasted 3,000-year-old honey from Egyptian tombs that was still edible.`,`A day on Venus is longer than a year on Venus because it rotates more slowly than it orbits the Sun.`,`Bananas are botanically classified as berries, while strawberries are not.`,`Sharks existed on Earth before trees — shark fossils date back over 400 million years.`,`Wombat droppings are cube-shaped, helping them stay put on rocks to mark territory.`,`The Eiffel Tower grows roughly 15 centimeters taller during hot summer days due to thermal expansion.`,`Sea otters hold hands while sleeping in water so they do not drift apart.`,`Neutron stars are so dense that a single teaspoon of their matter would weigh billions of tons.`,`Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid of Giza.`,`Oxford University is older than the Aztec Empire — teaching began in Oxford around 1096.`,`Hot water can sometimes freeze faster than cold water under specific conditions, known as the Mpemba effect.`,`There are more possible iterations of a chess game than there are atoms in the observable universe.`,`A group of flamingos is officially called a flamboyance.`,`Sloths can hold their breath longer than dolphins by slowing their heart rate to a third of normal.`,`The human nose can distinguish more than one trillion distinct scents.`,`Saturn’s moon Titan has thick nitrogen clouds and rivers and lakes made of liquid methane.`,`Koalas have fingerprints nearly indistinguishable from human fingerprints, even under a microscope.`,`Scotland’s national animal is the unicorn, chosen in the 14th century as a symbol of purity and chivalry.`,`A bolt of lightning is roughly five times hotter than the surface of the Sun.`,`Dolphins give each other unique signature whistles that function much like personal names.`,`The first computer bug was an actual moth found stuck inside a Harvard Mark II relay in 1947.`,`Light takes only about 1.28 seconds to travel from the Moon to Earth.`,`Pineapples take nearly two years to grow from planting to harvest.`,`An adult blue whale’s heart weighs roughly as much as a small car and beats only 8–10 times per minute underwater.`,`The shortest war in recorded history lasted between 38 and 45 minutes (Anglo-Zanzibar War, 1896).`,`Crows can recognize individual human faces and even pass warnings about threatening people to their chicks.`,`Glass is neither a true liquid nor a classic crystal — it is an amorphous solid.`,`Nintendo was founded in 1889 in Kyoto as a handmade playing-card company.`,`Water expands by about 9% when it freezes, which is why icebergs float.`,`Mars appears red because its surface dust is rich in iron oxide — essentially rust.`,`A hummingbird’s wings beat up to 80 times per second, allowing it to hover and fly backward.`,`The Great Barrier Reef is the largest living structure on Earth and is visible from orbit.`,`Some bamboo species can grow up to 91 centimeters (35 inches) in a single day.`,`Voyager 1, launched in 1977, is the farthest human-made object from Earth and still transmits radio signals.`,`Humans share roughly 60% of their DNA with bananas.`,`Antarctica is technically Earth’s largest desert because it receives very little annual precipitation.`,`Bees can perceive ultraviolet light patterns on flower petals that are invisible to humans.`,`On Jupiter and Saturn, intense atmospheric pressure can compress carbon into falling diamond rain.`,`The wood frog of North America can survive freezing solid for weeks during winter and thaw alive in spring.`,`Sound travels more than four times faster in water than in air.`,`An apple floats in water because roughly 25% of its volume is air.`,`The Pacific Ocean is wider than the Moon’s diameter at its widest point.`,`A single strand of spider silk is stronger than a steel strand of the exact same thickness.`,`Butterflies taste food using chemoreceptors located on their feet.`,`The letter J was the last letter added to the modern English alphabet in the 1500s.`,`Bubble wrap was originally invented in 1957 as textured 3D plastic wallpaper.`,`Pluto’s surface area is slightly smaller than the land area of Russia.`,`Cats spend roughly 70% of their lives sleeping.`,`A flock of crows is called a murder, while a group of owls is called a parliament.`,`Polar bear fur is actually transparent and hollow — it only looks white because it scatters visible light.`,`Your stomach lining completely replaces itself every few days to avoid digesting itself.`,`In 1969, the Apollo 11 guidance computer had less memory and processing power than a modern USB-C charger.`,`The Sahara Desert transforms into a lush green savannah roughly every 20,000 years due to Earth’s axial tilt cycle.`,`There are more trees on Earth (around 3 trillion) than stars in the Milky Way galaxy.`,`Pigeons can learn to distinguish between paintings by Monet and Picasso in controlled studies.`,`Mantis shrimp can strike with an acceleration comparable to a .22 caliber bullet, boiling water around their claws.`,`Carrots were originally purple and yellow before orange varieties were bred in the Netherlands in the 17th century.`,`The longest musical piece ever composed is John Cage’s ASLSP, currently being played on an organ in Germany for 639 years.`,`Clouds look weightless, yet an average cumulus cloud weighs roughly 500 metric tons.`,`A chameleon’s tongue can accelerate faster than a fighter jet and reach twice its body length.`,`Venus rotates clockwise, opposite to nearly every other planet in our solar system.`,`Squirrels accidentally plant thousands of trees every year simply by forgetting where they buried their acorns.`,`The world’s oldest known wooden wheel is over 5,100 years old, discovered in Slovenia.`,`Tardigrades ("water bears") can survive extreme temperatures, crushing ocean depths, and even the vacuum of space.`,`Earth’s core is roughly as hot as the surface of the Sun — around 5,500 °C.`,`A single Google search uses roughly the energy needed to turn on a 60W lightbulb for 17 seconds, though modern chips cut that sharply.`,`Giraffes and humans both have exactly seven neck vertebrae.`,`The Mona Lisa has no clearly visible eyebrows or eyelashes.`,`An octopus has nine brains: one central brain plus one mini-brain in each of its eight arms.`,`Chocolate was once used as currency by the Aztecs.`,`Mount Everest grows roughly 4 millimeters taller each year due to tectonic plate collision.`,`Peanuts are not true nuts — they are legumes that grow underground.`,`The color orange was named after the fruit, not the other way around; before that, English speakers called it "yellow-red".`,`At the bottom of the Mariana Trench, water pressure exceeds 1,000 atmospheres — over 8 tons per square inch.`,`Elephants are the only mammals that cannot jump.`,`Every planet in our solar system could fit side-by-side in the distance between Earth and the Moon, with room to spare.`,`Dragonflies have a hunting success rate around 95%, making them one of nature’s most efficient predators.`,`The first webcam ever built was pointed at a coffee pot at Cambridge University in 1991 so researchers wouldn’t walk down empty-handed.`,`Your fingernails grow about four times faster than your toenails.`,`A jellyfish known as Turritopsis dohrnii can revert its cells back to an earlier stage, making it biologically immortal.`,`The total weight of all ants on Earth rivals or exceeds the combined weight of all wild birds and mammals.`,`Astronauts grow up to 5 centimeters taller in microgravity because their spinal discs decompress.`,`The word "robot" comes from the Czech word "robota," meaning forced labor, coined in a 1920 play.`,`Raindrops aren’t shaped like teardrops — surface tension flattens them into tiny hamburger-bun domes as they fall.`,`Starfish have no brains and no blood; they circulate filtered seawater through a water vascular system.`,`On Mercury, extreme temperature swings take the surface from 430 °C in daylight down to -180 °C at night.`,`A piano has 88 keys, spanning slightly more than seven octaves.`,`Kangaroos cannot walk backward due to their large muscular tail and hind-limb anatomy.`,`The Library of Congress holds over 170 million items across more than 800 miles of bookshelves.`,`Snakes smell with their tongues by carrying scent particles up to the Jacobson’s organ in the roof of their mouths.`,`Copper surfaces naturally neutralize many bacteria within hours through the oligodynamic effect.`,`Some turtles can absorb oxygen through specialized blood vessels in their rear end while hibernating underwater.`,`The Sun accounts for 99.86% of all mass in the entire solar system.`,`Morse code was invented by Samuel Morse, who was originally a portrait painter.`,`Iceland has no native mosquitoes due to its rapidly fluctuating oceanic freeze-thaw cycles.`,`A single lightning flash carries enough energy to toast roughly 100,000 slices of bread.`,`Platypuses glow blue-green under ultraviolet light, a phenomenon called biofluorescence.`,`The fastest wind speed recorded on Neptune reaches over 2,100 kilometers per hour — supersonic speed.`,`Freshwater lakes hold less than 1% of Earth’s water, yet they support over 40% of all fish species.`,`Cheetahs cannot roar; instead, they chirp, purr, and meow like giant housecats.`,`DNA inside a single human cell would stretch about 2 meters long if uncoiled.`,`In 1903, the Wright brothers’ first powered flight covered 120 feet — shorter than the wingspan of a Boeing 747.`,`Lobsters taste with tiny hairs on their legs and feet.`,`Auroras happen when charged solar wind particles collide with oxygen and nitrogen high in Earth’s magnetic field.`,`A day on Jupiter lasts just under 10 hours, making it the fastest-spinning planet in the solar system.`,`The world’s quietest anechoic chamber is so silent you can hear your own heartbeat and blood flowing.`,`Hippo sweat turns reddish-orange in sunlight and acts as both natural sunscreen and antibiotic.`,`Every time you shuffle a standard 52-card deck thoroughly, the resulting order has likely never existed before in history.`,`Trees in a forest share nutrients and chemical warning signals underground through symbiotic fungal networks.`,`The speed of light in vacuum is exactly 299,792,458 meters per second — defining the meter itself.`,`Axolotls can regenerate entire limbs, spinal cord segments, and even parts of their hearts and brains.`,`The tiny pocket above the main right pocket on jeans was originally designed in the 1870s to hold a pocket watch.`,`Whale songs can travel hundreds of miles through deep ocean sound channels.`,`The golden ratio (approximately 1.618) appears in sunflower seed spirals, pinecones, and nautilus shell geometry.`],L=[`Hypnotic Waves`,`Sacred Geometry`,`Particle Nebula`,`Matrix & Cyber`,`Liquid Gradients`,`Minimalist Flow`],Ae={"Hypnotic Waves":[`Sine Harmonics`,`Oceanic Swell`,`Resonant Ribbon`,`Tidal Whisper`,`Acoustic Drift`,`Standing Wave`,`Phase Interference`,`Boreal Currents`,`Silk Undulation`,`Pendulum Echo`,`Chorus Ribbons`,`Subharmonic Flow`,`Prism Oscillations`,`Spectral Crest`,`Zenith Tide`,`Drift Horizon`,`Harmonic Cascade`],"Sacred Geometry":[`Flower of Life`,`Metatron Orbits`,`Golden Mandala`,`Fibonacci Spiral`,`HexaLattice Spin`,`Rosette Bloom`,`Astral Compass`,`Polyhedral Prism`,`Vesica Rings`,`Lissajous Lotus`,`Octagon Kaleido`,`Spirograph Crown`,`Euclidean Orbit`,`Harmonic Mandala`,`Celestial Astrolabe`,`Infinite Knot`,`Solar Spiro`],"Particle Nebula":[`Constellation Mesh`,`Supernova Dust`,`Orion Drift`,`Firefly Canopy`,`Galaxy Core`,`Biolume Spores`,`Comet Shower`,`Gravity Well`,`Pulsar Halo`,`Deep Starfield`,`Stardust Veil`,`Orbital Cluster`,`Photosphere`,`Photon Drift`,`Nebula Filament`,`Ion Cloud`,`Quasar Bloom`],"Matrix & Cyber":[`Emerald Rain`,`Synth Horizon Grid`,`Cyber Tunnel`,`Oscilloscope Trace`,`Hex Stream`,`Radar Telemetry`,`Circuit Pulse`,`Neon Vector Floor`,`Laser Lattice`,`Wireframe Peaks`,`Subroutine Waterfall`,`Sonar Sweep`,`Binary Mist`,`Retro CRT Scan`,`Fiber Matrix`,`Telemetry Orbit`],"Liquid Gradients":[`Mercury Caustics`,`Plasma Veil`,`Velvet Smoke`,`Oil Prism`,`Lava Drift`,`Silk Aurora`,`Thermal Plume`,`Liquid Gold`,`Chroma Tide`,`Glass Refraction`,`Obsidian Ripple`,`Molten Coral`,`Mist Cauldron`,`Ether Flow`,`Fluid Bloom`,`Pearl Current`,`Iridescent Gel`],"Minimalist Flow":[`Whisper Mist`,`Topo Contours`,`Breathable Dots`,`Fine Horizon`,`Calm Vector`,`Zen Ripples`,`Monolith Grid`,`Soft Breath`,`Paper Grain Drift`,`Silent Isobar`,`Nordic Fog`,`Cloud Contour`,`Quiet Meridian`,`Subtle Spark`,`Dusk Horizon`,`Linen Drift`]},je={"Hypnotic Waves":[`waves`,`flow`,`rings`],"Sacred Geometry":[`sacred`,`rings`,`tunnel`],"Particle Nebula":[`nebula`,`constellation`,`tunnel`],"Matrix & Cyber":[`matrix`,`cybergrid`,`tunnel`],"Liquid Gradients":[`liquid`,`caustics`,`flow`],"Minimalist Flow":[`minimal`,`flow`,`rings`]},R=(()=>{let e=[],t=0;for(let n of L){let r=Ae[n],i=je[n];for(let a=0;a<r.length;a++){let o=r[a];e.push({id:`abg-${n.toLowerCase().replace(/[^a-z0-9]+/g,`-`)}-${a+1}`,name:o,category:n,algo:i[a%i.length],speedMul:Number((.65+t%7*.14).toFixed(2)),density:16+t*7%44,hueOffset:t*23%360,paramA:2+a%7,paramB:1.1+a%5*.35}),t+=1}}return e})(),z=[`Aurora`,`Sunset`,`Cyber Neon`,`Deep Ocean`,`Pastel Calm`,`Midnight`],Me={Aurora:[`Borealis Curtain`,`Polar Mint`,`Glacial Emerald`,`Solar Wind Veil`,`Arctic Glow`,`Nordic Ribbon`,`Ionized Sky`,`Tundra Shimmer`,`Magnetosphere`,`Fjord Haze`,`Frostfire Drift`,`Aurora Teal`,`Spectral Zenith`,`Luminous Ice`,`Starlight Veil`,`Subarctic Wave`,`Emerald Solstice`],Sunset:[`Amber Horizon`,`Tangerine Dusk`,`Crimson Sundown`,`Coral Flamingo`,`Desert Mirage`,`Golden Hour`,`Volcanic Dusk`,`Terracotta Fade`,`Peach Mirage`,`Saffron Glow`,`Caldera Ember`,`Canyon Twilight`,`Rosy Alpenglow`,`Honeyed Dusk`,`Apricot Breeze`,`Copper Skyline`,`Velvet Sundown`],"Cyber Neon":[`Synthwave Drive`,`Plasma Arc`,`Laser Grid`,`Hyper Cyan`,`Electric Orchid`,`Neon Tokyo`,`Overdrive Violet`,`Voltage Lime`,`Hologram Pulse`,`Arcade Flash`,`Ion Magenta`,`Circuit Blue`,`Chromic Flux`,`Turbo Ultraviolet`,`Matrix Glow`,`Vector Beam`,`Cybernetic Bloom`],"Deep Ocean":[`Mariana Trench`,`Bioluminescent Bay`,`Cobalt Abyss`,`Coral Reef Drift`,`Pacific Swell`,`Kelp Shadow`,`Pelagic Blue`,`Lagoon Tide`,`Midnight Atoll`,`Sunken Pearl`,`Aegean Depth`,`Tidal Basin`,`Seafoam Mist`,`Nautilus Deep`,`Glacier Current`,`Harbor Dusk`,`Azure Current`],"Pastel Calm":[`Lavender Mist`,`Sakura Breeze`,`Matcha Cloud`,`Cotton Candy`,`Mint Sorbet`,`Peach Milk`,`Cloud Nine`,`Iris Silk`,`Vanilla Sky`,`Periwinkle Soft`,`Powder Rose`,`Pistachio Dream`,`Lilac Dew`,`Morning Blossom`,`Misty Apricot`,`Soft Horizon`],Midnight:[`Obsidian Velvet`,`Nocturne Plum`,`Eclipse Shadow`,`Dark Sapphire`,`Moonlit Slate`,`Starless Void`,`Inkwell Indigo`,`Shadow Onyx`,`Deep Garnet`,`Charcoal Nebula`,`Carbon Frost`,`Twilight Charcoal`,`Dusk Espresso`,`Blackberry Night`,`Umbra Glow`,`Phantom Blue`]},Ne={Aurora:[[`#042f2e`,`#059669`,`#22d3ee`],[`#0f172a`,`#10b981`,`#818cf8`],[`#022c22`,`#2dd4bf`,`#a78bfa`],[`#064e3b`,`#34d399`,`#38bdf8`]],Sunset:[[`#431407`,`#ea580c`,`#fb7185`],[`#4c0519`,`#f43f5e`,`#f59e0b`],[`#3b0764`,`#ec4899`,`#fb923c`],[`#27272a`,`#d97706`,`#f43f5e`]],"Cyber Neon":[[`#1e1b4b`,`#e879f9`,`#22d3ee`],[`#052e16`,`#00ff88`,`#06b6d4`],[`#2e1065`,`#ff4ecd`,`#3b82f6`],[`#09090b`,`#f43f5e`,`#8b5cf6`]],"Deep Ocean":[[`#020617`,`#0369a1`,`#06b6d4`],[`#082f49`,`#0284c7`,`#2dd4bf`],[`#0c0a2a`,`#1d4ed8`,`#38bdf8`],[`#042f2e`,`#0e7490`,`#6366f1`]],"Pastel Calm":[[`#1e1b2e`,`#c4b5fd`,`#fbcfe8`],[`#1c1926`,`#99f6e4`,`#a5f3fc`],[`#231b22`,`#fda4af`,`#fed7aa`],[`#19212a`,`#bae6fd`,`#ddd6fe`]],Midnight:[[`#050508`,`#1e1b4b`,`#312e81`],[`#09090b`,`#27272a`,`#3f3f46`],[`#0b0608`,`#3b0764`,`#4c0519`],[`#020617`,`#0f172a`,`#1e3a5f`]]};function B(e,t){let n=e.replace(`#`,``),r=parseInt(n.slice(0,2),16)/255,i=parseInt(n.slice(2,4),16)/255,a=parseInt(n.slice(4,6),16)/255,o=Math.max(r,i,a),s=Math.min(r,i,a),c=0,l=0,u=(o+s)/2;if(o!==s){let e=o-s;l=u>.5?e/(2-o-s):e/(o+s),c=o===r?(i-a)/e+(i<a?6:0):o===i?(a-r)/e+2:(r-i)/e+4,c/=6}let d=((c*360+t)%360+360)%360/360,f=(e,t,n)=>{let r=n;return r<0&&(r+=1),r>1&&--r,r<1/6?e+(t-e)*6*r:r<1/2?t:r<2/3?e+(t-e)*(2/3-r)*6:e},p=u<.5?u*(1+l):u+l-u*l,m=2*u-p;return`#${[Math.round(f(m,p,d+1/3)*255),Math.round(f(m,p,d)*255),Math.round(f(m,p,d-1/3)*255)].map(e=>e.toString(16).padStart(2,`0`)).join(``)}`}var V=(()=>{let e=[],t=[`shift`,`pulse`,`conic`],n=0;for(let r of z){let i=Me[r],a=Ne[r];for(let o=0;o<i.length;o++){let s=a[o%a.length],c=o*11%36;e.push({id:`dcbg-${r.toLowerCase().replace(/[^a-z0-9]+/g,`-`)}-${o+1}`,name:i[o],category:r,colors:[B(s[0],c),B(s[1],c),B(s[2],c)],angle:(115+n*17)%360,mode:t[n%t.length]}),n+=1}}return e})(),H=[`Modern Sans`,`Geometric`,`Monospace & Code`,`Futuristic & Tech`,`Serif & Editorial`,`Cursive & Calligraphy`,`Handwritten & Display`],Pe={"Modern Sans":`Plus Jakarta Sans.DM Sans.Manrope.Public Sans.Work Sans.Rubik.Nunito.Nunito Sans.Mulish.Karla.Barlow.Quicksand.Raleway.Poppins.Figtree.Sora.Albert Sans.Hanken Grotesk.Onest.Red Hat Display.Red Hat Text.Lexend.Lexend Deca.Atkinson Hyperlegible.Lato.Open Sans.Noto Sans.Source Sans 3.IBM Plex Sans.Fira Sans.Cabin.Hind.Heebo.Assistant.Catamaran.Dosis.Exo.Titillium Web.Overpass.Signika.Asap.Varela Round.Chivo.Prompt.Kanit.Sarabun.Instrument Sans.Schibsted Grotesk.Bricolage Grotesque.Golos Text`.split(`.`),Geometric:`Outfit.Urbanist.Jost.Josefin Sans.Montserrat.Questrial.Comfortaa.Syncopate.Syne.Archivo.Epilogue.Kumbh Sans.Readex Pro.Be Vietnam Pro.Sen.Viga.Righteous.Didact Gothic.Monda.Niramit.K2D.Kodchasan.KoHo.Bai Jamjuree.Thasadith.Fahkwang.Palanquin.Alegreya Sans.Oxygen.Cantarell.Gudea.Pontano Sans.Telex.Voltaire.Paytone One.Francois One.Yanone Kaffeesatz.Oswald.Barlow Condensed.Antonio.Big Shoulders Display.Staatliches.Bebas Neue`.split(`.`),"Monospace & Code":`JetBrains Mono.IBM Plex Mono.Fira Code.Source Code Pro.Space Mono.Inconsolata.Roboto Mono.DM Mono.Ubuntu Mono.Azeret Mono.Anonymous Pro.VT323.Share Tech Mono.Victor Mono.Martian Mono.Spline Sans Mono.Courier Prime.Cousine.Nanum Gothic Coding.Overpass Mono.Oxygen Mono.PT Mono.Red Hat Mono.Syne Mono.Xanh Mono.Major Mono Display.Nova Mono.Cutive Mono.B612 Mono.Fira Mono.Chivo Mono.Sono.Fragment Mono.Georama.Lilex`.split(`.`),"Futuristic & Tech":`Orbitron.Exo 2.Rajdhani.Chakra Petch.Michroma.Audiowide.Saira.Saira Condensed.Oxanium.Jura.Electrolize.Quantico.Teko.Iceland.Bruno Ace.Bruno Ace SC.Tektur.Silkscreen.Press Start 2P.Russo One.Black Ops One.Bungee.Bungee Inline.Aldrich.Wallpoet.Keania One.Share Tech.Turret Road.Goldman.Space Grotesk.Nova Square.Geo.Wire One.Megrim.Codystar.Rationale.offside.Krona One.Genos.Tourney.MuseoModerno.Gruppo`.split(`.`),"Serif & Editorial":`Playfair Display.Fraunces.Cormorant Garamond.Bodoni Moda.Cinzel.Lora.Source Serif 4.Merriweather.Libre Baskerville.Crimson Pro.EB Garamond.Spectral.Bitter.Cardo.Vollkorn.DM Serif Display.DM Serif Text.Prata.Marcellus.Yeseva One.Cinzel Decorative.Cormorant.Alegreya.Arvo.Domine.Frank Ruhl Libre.Gelasio.Hepta Slab.Josefin Slab.Literata.Lusitana.Neuton.Noticia Text.Old Standard TT.Philosopher.Podkova.Quattrocento.Rokkitt.Rufina.Sorts Mill Goudy.Tinos.Unna.Vidaloka.Zilla Slab.Newsreader.Instrument Serif`.split(`.`),"Cursive & Calligraphy":`Dancing Script.Great Vibes.Pacifico.Sacramento.Allura.Alex Brush.Caveat.Kaushan Script.Lobster.Satisfy.Parisienne.Tangerine.Marck Script.Pinyon Script.Mr De Haviland.Petit Formal Script.Herr Von Muellerhoff.Italianno.Courgette.Yellowtail.Cookie.Damion.Bad Script.La Belle Aurore.Kristi.Cedarville Cursive.Homemade Apple.Zeyada.Bilbo Swash Caps.Seaweed Script.Niconne.Yesteryear.Rouge Script.Grand Hotel`.split(`.`),"Handwritten & Display":`Shadows Into Light.Indie Flower.Permanent Marker.Kalam.Patrick Hand.Abril Fatface.Anton.Bangers.Alfa Slab One.Unbounded.Fredoka.Amatic SC.Architects Daughter.Berkshire Swash.Boogaloo.Chewy.Covered By Your Grace.Creepster.Gloria Hallelujah.Handlee.Leckerli One.Lilita One.Lobster Two.Luckiest Guy.Merienda.Nothing You Could Do.Orbit.Poiret One.Reenie Beanie.Rock Salt.Titan One.Shrikhand`.split(`.`)};function Fe(e){return e.charAt(0).toUpperCase()+e.slice(1)}var U=(()=>{let e=new Set,t=[];for(let n of H){let r=n===`Monospace & Code`?`monospace`:n===`Serif & Editorial`?`serif`:n===`Handwritten & Display`||n===`Cursive & Calligraphy`?`cursive`:`sans-serif`;for(let i of Pe[n]){let a=Fe(i),o=a.toLowerCase().replace(/[^a-z0-9]+/g,`-`);e.has(o)||(e.add(o),t.push({id:o,name:a,category:n,family:a,fallback:r}))}}return t})(),W=[{id:`left-collapsible-default`,name:`Left Collapsible Sidebar`,description:`Classic left glass rail paired with split hero start page.`,navPosition:`left`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`right-sidebar-split`,name:`Right Sidebar`,description:`Moves the primary navigation rail to the right edge.`,navPosition:`right`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`top-horizontal-tabs`,name:`Top Horizontal Tabs`,description:`Full-width top navigation bar with clean horizontal tabs.`,navPosition:`top`,railMode:`expanded`,homeLayout:`normal`,radius:12,density:`cozy`},{id:`floating-dock`,name:`Floating Dock`,description:`Centered bottom glassmorphic dock inspired by macOS.`,navPosition:`dock`,railMode:`compact`,homeLayout:`normal`,radius:16,density:`spacious`},{id:`compact-icon-rail`,name:`Compact Icon Rail`,description:`Slim 58px icon-only left navigation for maximum viewport width.`,navPosition:`left`,railMode:`compact`,homeLayout:`split`,radius:10,density:`compact`},{id:`right-compact-rail`,name:`Right Compact Rail`,description:`Slim icon-only navigation anchored on the right side.`,navPosition:`right`,railMode:`compact`,homeLayout:`side`,radius:10,density:`compact`},{id:`dual-pane-split`,name:`Dual-Pane Split`,description:`Side-by-side command rail with balanced search and launchpad.`,navPosition:`left`,railMode:`expanded`,homeLayout:`side`,radius:12,density:`cozy`},{id:`minimalist-zen`,name:`Minimalist Zen Mode`,description:`Auto-hidden chrome with floating menu button and quiet start page.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`minimal`,radius:14,density:`spacious`},{id:`side-shortcuts-bar`,name:`Side Shortcuts Bar`,description:`Expanded sidebar paired with side-aligned social shortcuts.`,navPosition:`left`,railMode:`expanded`,homeLayout:`side`,radius:12,density:`cozy`},{id:`top-bar-split-hero`,name:`Top Bar + Split Hero`,description:`Horizontal header navigation over the 2-column launchpad.`,navPosition:`top`,railMode:`expanded`,homeLayout:`split`,radius:12,density:`cozy`},{id:`top-bar-minimal`,name:`Top Bar Minimalist`,description:`Sleek top navigation strip with distraction-free minimal search.`,navPosition:`top`,railMode:`compact`,homeLayout:`minimal`,radius:10,density:`compact`},{id:`dock-split-launchpad`,name:`Floating Dock + Launchpad`,description:`Bottom floating dock combined with full app shortcuts grid.`,navPosition:`dock`,railMode:`compact`,homeLayout:`split`,radius:16,density:`cozy`},{id:`dock-zen-focus`,name:`Dock Focus Mode`,description:`Bottom glass dock over minimal center search.`,navPosition:`dock`,railMode:`compact`,homeLayout:`minimal`,radius:18,density:`spacious`},{id:`right-normal-engine`,name:`Right Rail Search Engine`,description:`Right sidebar with classic centered search engine homepage.`,navPosition:`right`,railMode:`expanded`,homeLayout:`normal`,radius:12,density:`cozy`},{id:`right-zen-minimal`,name:`Right Rail Minimal`,description:`Right sidebar paired with minimal omnibar start screen.`,navPosition:`right`,railMode:`compact`,homeLayout:`minimal`,radius:10,density:`compact`},{id:`sharp-command-deck`,name:`Terminal Command Deck`,description:`Crisp 6px corners and compact rail for dense power browsing.`,navPosition:`left`,railMode:`compact`,homeLayout:`normal`,radius:6,density:`compact`},{id:`soft-glass-studio`,name:`Soft Glass Studio`,description:`Rounded 18px containers with roomy top navigation bar.`,navPosition:`top`,railMode:`expanded`,homeLayout:`side`,radius:18,density:`spacious`},{id:`wide-cinema-frame`,name:`Wide Cinema Focus`,description:`Zen auto-hide chrome for full-bleed games, movies, and browsing.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`split`,radius:12,density:`cozy`},{id:`arcade-cabinet`,name:`Arcade Command Frame`,description:`Top navigation bar with high-density shortcut launchpad.`,navPosition:`top`,railMode:`expanded`,homeLayout:`side`,radius:8,density:`compact`},{id:`editorial-left-normal`,name:`Editorial Left + Search`,description:`Full left sidebar paired with centered search engine layout.`,navPosition:`left`,railMode:`expanded`,homeLayout:`normal`,radius:10,density:`spacious`},{id:`floating-side-dock`,name:`Dock + Side Shortcuts`,description:`Bottom floating dock paired with side-column shortcuts.`,navPosition:`dock`,railMode:`compact`,homeLayout:`side`,radius:16,density:`cozy`},{id:`ultra-compact-left`,name:`Ultra-Compact Rail`,description:`Icon-only left rail with minimal center search.`,navPosition:`left`,railMode:`compact`,homeLayout:`minimal`,radius:8,density:`compact`},{id:`zen-normal-search`,name:`Zen Classic Search`,description:`Hidden rail with clean classic search engine view.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`normal`,radius:12,density:`spacious`},{id:`zen-side-panel`,name:`Zen Side Launchpad`,description:`Hidden rail with split side-by-side shortcuts.`,navPosition:`zen`,railMode:`hidden`,homeLayout:`side`,radius:14,density:`cozy`},{id:`top-compact-pill`,name:`Compact Top Ribbon`,description:`Sleek single-row header with sharp 6px controls.`,navPosition:`top`,railMode:`compact`,homeLayout:`split`,radius:6,density:`compact`},{id:`balanced-studio-left`,name:`Balanced Studio Shell`,description:`Soft 16px corners, expanded left rail, and minimal focus.`,navPosition:`left`,railMode:`expanded`,homeLayout:`minimal`,radius:16,density:`spacious`}],G=[{id:`vux-amoled`,name:`Vux AMOLED`,category:`Dark Glass`,tagline:`Pitch-black #000000 glassmorphic OS with collapsible left sidebar and full docks.`,navMode:`left`,homeLayout:`split`,radius:12,glassBlur:14,previewKind:`amoled-sidebar`,palette:{bg:`#000000`,bgSec:`#050505`,surface:`#0a0a0a`,text:`#ffffff`,muted:`#9ca3af`,accent:`#ffffff`,border:`#1f1f1f`}},{id:`emerald-minimalist`,name:`Emerald Minimalist`,category:`Minimal`,tagline:`Centered floating search pill, top-corner mini pills, and auto-hiding rail.`,navMode:`hidden-min`,homeLayout:`normal`,radius:16,glassBlur:16,previewKind:`minimal-corner`,palette:{bg:`#030d09`,bgSec:`#06160f`,surface:`#0a1f16`,text:`#ecfdf5`,muted:`#6ee7b7`,accent:`#10b981`,border:`#133828`}},{id:`interstellar-cosmic`,name:`Interstellar (1:1)`,category:`Cosmic & Cyber`,tagline:`1:1 Interstellar top horizontal bar, luminous centered cosmic hero search & circular app shelf.`,navMode:`top`,homeLayout:`normal`,radius:16,glassBlur:16,previewKind:`cosmic-top`,palette:{bg:`#060514`,bgSec:`#0c0b24`,surface:`#131233`,text:`#f5f3ff`,muted:`#a5b4fc`,accent:`#818cf8`,border:`#272459`}},{id:`nebula-glass-dock`,name:`Nebula Glass Dock`,category:`Dark Glass`,tagline:`Minimalist centered clock + search paired with a magnifying macOS bottom dock.`,navMode:`dock`,homeLayout:`normal`,radius:18,glassBlur:18,previewKind:`macos-dock`,palette:{bg:`#080512`,bgSec:`#100a21`,surface:`#17102e`,text:`#faf5ff`,muted:`#c4b5fd`,accent:`#c084fc`,border:`#2d2054`}},{id:`doge-browser-first`,name:`Doge Browser-First`,category:`Browser & Workspace`,tagline:`Classic Chrome-style top tab strip, bookmark ribbon beneath chrome, and wide omnibox.`,navMode:`top`,homeLayout:`split`,radius:10,glassBlur:12,previewKind:`chrome-bookmarks`,palette:{bg:`#0c1018`,bgSec:`#131a27`,surface:`#182132`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#60a5fa`,border:`#26344d`}},{id:`lucide-sleek-split`,name:`Lucide Sleek Split`,category:`Minimal`,tagline:`Crisp monochrome dark UI, compact left icon rail, and floating dual card grid.`,navMode:`compact-left`,homeLayout:`side`,radius:12,glassBlur:12,previewKind:`compact-split`,palette:{bg:`#09090b`,bgSec:`#101014`,surface:`#16161b`,text:`#fafafa`,muted:`#a1a1aa`,accent:`#e4e4e7`,border:`#27272a`}},{id:`fern-nature-glass`,name:`Fern Nature Glass`,category:`Dark Glass`,tagline:`Deep emerald dark glass, soft organic corners, and right-side quick-action rail.`,navMode:`right`,homeLayout:`split`,radius:18,glassBlur:16,previewKind:`right-organic`,palette:{bg:`#04100b`,bgSec:`#071b13`,surface:`#0b261b`,text:`#ecfdf5`,muted:`#86efac`,accent:`#34d399`,border:`#17402e`}},{id:`pyrus-neon-cyber`,name:`Pyrus Neon Cyber`,category:`Cosmic & Cyber`,tagline:`High-contrast cyber grid, glowing neon borders, angled sci-fi tabs, and telemetry strip.`,navMode:`top`,homeLayout:`split`,radius:6,glassBlur:12,previewKind:`cyber-angled`,palette:{bg:`#07030a`,bgSec:`#110618`,surface:`#180a22`,text:`#fdf4ff`,muted:`#f0abfc`,accent:`#f43f5e`,border:`#4c1238`}},{id:`rammerhead-classic`,name:`Rammerhead Classic Retro`,category:`Browser & Workspace`,tagline:`Lightweight classic proxy bar with crisp rectangular URL input and fast text shortcuts.`,navMode:`top`,homeLayout:`normal`,radius:4,glassBlur:0,previewKind:`retro-bar`,palette:{bg:`#0f172a`,bgSec:`#172236`,surface:`#1e293b`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#38bdf8`,border:`#334155`}},{id:`utopia-futuristic`,name:`Utopia Futuristic`,category:`Cosmic & Cyber`,tagline:`Wide glassmorphic command bar, giant digital clock hero, and bottom pill switcher.`,navMode:`dock`,homeLayout:`normal`,radius:16,glassBlur:18,previewKind:`utopia-clock`,palette:{bg:`#040914`,bgSec:`#081224`,surface:`#0c1b33`,text:`#f0f9ff`,muted:`#7dd3fc`,accent:`#22d3ee`,border:`#163554`}},{id:`shuttle-space`,name:`Shuttle Space`,category:`Cosmic & Cyber`,tagline:`Deep midnight space theme with dual-pill search bar and top-right utility drawer.`,navMode:`hidden-min`,homeLayout:`normal`,radius:14,glassBlur:16,previewKind:`shuttle-dual`,palette:{bg:`#04050e`,bgSec:`#090c1c`,surface:`#0f142b`,text:`#eef2ff`,muted:`#a5b4fc`,accent:`#a78bfa`,border:`#252952`}},{id:`shadow-stealth`,name:`Shadow (1:1)`,category:`Stealth`,tagline:`1:1 Shadow matte charcoal stealth shell with top nav tabs, Instant Cloak & Boss Doc.`,navMode:`top`,homeLayout:`minimal`,radius:10,glassBlur:8,previewKind:`shadow-cloak`,palette:{bg:`#09090b`,bgSec:`#0f0f12`,surface:`#151519`,text:`#e4e4e7`,muted:`#71717a`,accent:`#d4d4d8`,border:`#24242b`}},{id:`arc-vertical`,name:`Arc Vertical Workspace`,category:`Browser & Workspace`,tagline:`Vertical sidebar stack with pinned favorite tiles, live synced open tabs, and clean frame.`,navMode:`left`,homeLayout:`split`,radius:14,glassBlur:16,previewKind:`arc-tabs`,palette:{bg:`#0b0c14`,bgSec:`#111320`,surface:`#171a2b`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#fb7185`,border:`#262b45`}},{id:`studyhub-academic`,name:`StudyHub Academic Stealth`,category:`Stealth`,tagline:`Clean study-portal layout with built-in Pomodoro timer and quick scratchpad homepage.`,navMode:`top`,homeLayout:`normal`,radius:10,glassBlur:10,previewKind:`studyhub-portal`,palette:{bg:`#0d1117`,bgSec:`#151b23`,surface:`#1b222c`,text:`#f0f6fc`,muted:`#8b949e`,accent:`#f59e0b`,border:`#30363d`}},{id:`google-stealth`,name:`Google Search Stealth`,category:`Stealth`,tagline:`Disguised search-engine homepage with classic search buttons and stealth app menu.`,navMode:`hidden-min`,homeLayout:`normal`,radius:24,glassBlur:10,previewKind:`google-search`,palette:{bg:`#202124`,bgSec:`#171717`,surface:`#303134`,text:`#e8eaed`,muted:`#9aa0a6`,accent:`#8ab4f8`,border:`#3c4043`,isLight:!1}},{id:`monoxide`,name:`Monoxide (1:1)`,category:`Minimal`,tagline:`1:1 Monoxide obsidian contrast shell with monochrome side-rail, pill omnibox & clean app deck.`,navMode:`compact-left`,homeLayout:`normal`,radius:14,glassBlur:14,previewKind:`monoxide-deck`,palette:{bg:`#050505`,bgSec:`#0c0c0e`,surface:`#141417`,text:`#fafafa`,muted:`#a1a1aa`,accent:`#ffffff`,border:`#27272a`}},{id:`solara-os`,name:`SolaraOS Desktop (1:1)`,category:`OS & Desktop`,tagline:`1:1 SolaraOS desktop shell with icon wallpaper grid, floating glass windows & bottom taskbar.`,navMode:`dock`,homeLayout:`split`,radius:16,glassBlur:20,previewKind:`solara-desktop`,palette:{bg:`#060913`,bgSec:`#0b1224`,surface:`#121c36`,text:`#f8fafc`,muted:`#94a3b8`,accent:`#38bdf8`,border:`#253559`}},{id:`boba-rail`,name:`Boba Side-Rail (1:1)`,category:`Dark Glass`,tagline:`1:1 Boba espresso-and-cream glass shell with curved vertical side rail & cozy shortcut tiles.`,navMode:`compact-left`,homeLayout:`side`,radius:18,glassBlur:16,previewKind:`boba-rail`,palette:{bg:`#120d0a`,bgSec:`#1c1410`,surface:`#261b15`,text:`#fdf4eb`,muted:`#d6b49c`,accent:`#eab38f`,border:`#3f2d23`}},{id:`frogies-arcade`,name:`Frogie's Arcade (1:1)`,category:`Cosmic & Cyber`,tagline:`1:1 Frogie's Arcade neon-emerald top bar, giant search banner & crisp featured game shelves.`,navMode:`top`,homeLayout:`split`,radius:14,glassBlur:12,previewKind:`frogies-arcade`,palette:{bg:`#041109`,bgSec:`#071c10`,surface:`#0c2918`,text:`#ecfdf5`,muted:`#86efac`,accent:`#22c55e`,border:`#184a2c`}},{id:`voya`,name:`Voya (1:1)`,category:`Dark Glass`,tagline:`1:1 Voya indigo-cyan explorer bar with wide spatial launcher cards & sleek glass search.`,navMode:`top`,homeLayout:`normal`,radius:16,glassBlur:18,previewKind:`voya-spatial`,palette:{bg:`#050d1a`,bgSec:`#091529`,surface:`#0f203d`,text:`#f0f9ff`,muted:`#7dd3fc`,accent:`#38bdf8`,border:`#1d3a66`}}],K=[`Dark Glass`,`Minimal`,`Browser & Workspace`,`OS & Desktop`,`Cosmic & Cyber`,`Stealth`],q=[`All`,`Creative & 3D`,`Emulators & Engines`,`Dev & Tools`,`Social & Media`],J=[{id:`aerogel`,name:`Aerogel`,category:`Dev & Tools`,url:`https://webvm.io/`,proxyMode:`scramjet`,description:`WebAssembly Linux sandbox & airy cloud workspace`,gradient:`linear-gradient(135deg, #38bdf8 0%, #6366f1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 6C11.4 6 6 11.4 6 18s5.4 12 12 12 12-5.4 12-12" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="#fff" fill-opacity="0.9"/><circle cx="27" cy="9" r="3" fill="#e0f2fe"/></svg>`},{id:`auk`,name:`Auk`,category:`Creative & 3D`,url:`https://www.piskelapp.com/p/create/sprite`,proxyMode:`scramjet`,description:`Sprite, pixel art & animated frame studio`,gradient:`linear-gradient(135deg, #1e293b 0%, #475569 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M11 26c0-8 4-15 9-17 2 0 4 2 5 5l4 2-4 2c-1 4-4 8-8 8h-6z" fill="#fff"/><circle cx="20.5" cy="13.5" r="1.4" fill="#0f172a"/><path d="M25 14l4 1.5-4 1.5z" fill="#f59e0b"/></svg>`},{id:`blossom-petal`,name:`Blossom / Petal`,category:`Creative & 3D`,url:`https://weavesilk.com/`,proxyMode:`direct`,description:`Generative ambient silk & luminous petal canvas`,gradient:`linear-gradient(135deg, #ec4899 0%, #f43f5e 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7c3 4 3 8 0 11-3-3-3-7 0-11zM18 29c-3-4-3-8 0-11 3 3 3 7 0 11zM7 18c4-3 8-3 11 0-3 3-7 3-11 0zM29 18c-4 3-8 3-11 0 3-3 7-3 11 0z" fill="#fff" fill-opacity="0.92"/><circle cx="18" cy="18" r="2.6" fill="#fde047"/></svg>`},{id:`blender`,name:`Blender`,category:`Creative & 3D`,url:`https://threejs.org/editor/`,proxyMode:`direct`,description:`3D viewport, mesh modeling & scene graph editor`,gradient:`linear-gradient(135deg, #f97316 0%, #ea580c 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="19" cy="20" r="8.5" stroke="#fff" stroke-width="2.6"/><circle cx="19" cy="20" r="3.4" fill="#38bdf8" stroke="#fff" stroke-width="1.6"/><path d="M15 9l10 7M8 20h4M13 13l3 2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`},{id:`geektyper-matrix`,name:`GeekTyper / Matrix Eye`,category:`Dev & Tools`,url:`https://geektyper.com/`,proxyMode:`scramjet`,description:`Cyber terminal simulator & real-time telemetry HUD`,gradient:`linear-gradient(135deg, #065f46 0%, #10b981 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M5 18s5-8 13-8 13 8 13 8-5 8-13 8-13-8-13-8z" stroke="#ecfdf5" stroke-width="2.2"/><circle cx="18" cy="18" r="4.2" fill="#34d399" stroke="#ecfdf5" stroke-width="1.6"/><circle cx="18" cy="18" r="1.6" fill="#022c22"/></svg>`},{id:`dolphin`,name:`Dolphin`,category:`Emulators & Engines`,url:`https://dolphin-emu.org/`,proxyMode:`scramjet`,description:`GameCube & Wii emulator portal & compatibility hub`,gradient:`linear-gradient(135deg, #0284c7 0%, #2563eb 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M8 22c2-7 8-12 15-11 2 .3 4 1.5 5 3-3 .5-5 1.8-6.5 3.5C19 20.5 16 22 12 22c-1.5 0-2.8 0-4 0z" fill="#fff"/><path d="M16 11l2-4 2.5 4.2" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`},{id:`eden`,name:`Eden`,category:`Emulators & Engines`,url:`https://www.retrogames.cc/`,proxyMode:`scramjet`,description:`Console ROM arcade & multi-system web launcher`,gradient:`linear-gradient(135deg, #16a34a 0%, #0d9488 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7c6 3 10 8 10 14a10 10 0 1 1-20 0c0-6 4-11 10-14z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.16"/><path d="M18 11v15M18 19l5-4M18 22l-5-4" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`blob-fluffle`,name:`Blob / Fluffle`,category:`Creative & 3D`,url:`https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw`,proxyMode:`scramjet`,description:`Interactive harmonic voice & squishy synth blobs`,gradient:`linear-gradient(135deg, #f43f5e 0%, #a855f7 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 25c-1-7 2-15 8-15s9 8 8 15c-.8 3-4 4-8 4s-7.2-1-8-4z" fill="#fff"/><circle cx="15" cy="18" r="1.5" fill="#18181b"/><circle cx="21" cy="18" r="1.5" fill="#18181b"/><ellipse cx="18" cy="22.5" rx="2.2" ry="1.8" fill="#18181b"/></svg>`},{id:`retroarch-web`,name:`RetroArch Web`,category:`Emulators & Engines`,url:`https://web.libretro.com/`,proxyMode:`scramjet`,description:`Official Libretro multi-core WebAssembly emulator`,gradient:`linear-gradient(135deg, #334155 0%, #0f172a 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 14h4v-3h2v3h6v-3h2v3h4l2 8h-3l-1-3h-2v3h-2v-3h-6v3h-2v-3H11l-1 3H7l2-8z" fill="#fff"/><rect x="13" y="16" width="2" height="2" fill="#0f172a"/><rect x="21" y="16" width="2" height="2" fill="#0f172a"/></svg>`},{id:`firefox-mini-browser`,name:`Firefox / Mini Browser`,category:`Social & Media`,url:`https://start.duckduckgo.com/`,proxyMode:`scramjet`,description:`Private sandboxed mini browser window inside Vux`,gradient:`linear-gradient(135deg, #f97316 0%, #7c3aed 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" fill="#38bdf8" fill-opacity="0.35" stroke="#fff" stroke-width="2.2"/><path d="M25 11c2.5 2.5 3.5 6.5 2 10.5-1.6 4.2-6 6.8-10.5 6.3-5.2-.5-9-5-8.5-10.2.3-3.2 2-6 4.5-7.6-1 2.2-.8 4.8.7 6.5 1.8 2 5 2 6.8 0 1.3-1.5 1.4-3.8.3-5.4 1.6-.6 3.3-.5 4.7.1z" fill="#fff" fill-opacity="0.92"/></svg>`},{id:`godot-engine`,name:`Godot Engine`,category:`Emulators & Engines`,url:`https://editor.godotengine.org/releases/latest/`,proxyMode:`scramjet`,description:`Full 2D & 3D open-source game engine running in Wasm`,gradient:`linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 13l3-4 3 2 3-2 3 2 3-2 3 4v10c0 4-4 7-9 7s-9-3-9-7V13z" fill="#fff"/><circle cx="14" cy="19" r="2.1" fill="#1d4ed8"/><circle cx="22" cy="19" r="2.1" fill="#1d4ed8"/><path d="M13 24h10" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`kleki-ibispaint`,name:`Kleki / ibisPaint Web`,category:`Creative & 3D`,url:`https://kleki.com/`,proxyMode:`direct`,description:`Layered digital painting, brushes & blend modes`,gradient:`linear-gradient(135deg, #06b6d4 0%, #6366f1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M24.5 8.5l3 3-12 12-4 1 1-4 12-12z" fill="#fff"/><path d="M9 26c2 0 3.5 1 3.5 2.5S11 30 8.5 30c-1.5 0-2.5-.8-2.5-1.5 1.5 0 2-1.2 3-2.5z" fill="#e0f2fe"/></svg>`},{id:`n64-web`,name:`N64 Web`,category:`Emulators & Engines`,url:`https://www.neilb.net/n64wasm/`,proxyMode:`scramjet`,description:`Nintendo 64 WebAssembly emulator with save states`,gradient:`linear-gradient(135deg, #2563eb 0%, #dc2626 55%, #eab308 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 26V10l5 7v9H9zm13 0v-9l5-7v16h-5zm-8-9l4-5 4 5v9l-4-4-4 4v-9z" fill="#fff"/></svg>`},{id:`soundboard`,name:`Soundboard (!)`,category:`Social & Media`,url:`https://www.myinstants.com/en/index/us/`,proxyMode:`scramjet`,description:`Instant SFX, reaction buttons & viral soundboard clips`,gradient:`linear-gradient(135deg, #ef4444 0%, #b91c1c 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="15.5" y="7" width="5" height="14" rx="2.5" fill="#fff"/><circle cx="18" cy="26.5" r="2.7" fill="#fff"/></svg>`},{id:`protozoa`,name:`Protozoa`,category:`Creative & 3D`,url:`https://sandspiel.club/`,proxyMode:`direct`,description:`Cellular falling-sand, elements & physics playground`,gradient:`linear-gradient(135deg, #14b8a6 0%, #84cc16 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M12 10c5-3 12-1 15 4s1 12-5 14-13-1-14-7 0-8 4-11z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.2"/><circle cx="16" cy="17" r="3" fill="#fff"/><circle cx="22" cy="21" r="1.8" fill="#fef08a"/></svg>`},{id:`ruffle`,name:`Ruffle`,category:`Emulators & Engines`,url:`https://ruffle.rs/demo/`,proxyMode:`scramjet`,description:`Rust/Wasm Flash Player emulator for SWF classics`,gradient:`linear-gradient(135deg, #ea580c 0%, #facc15 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" fill="#18181b" fill-opacity="0.35" stroke="#fff" stroke-width="2.2"/><path d="M20 10l-7 9h5l-2 7 7-9h-5l2-7z" fill="#fff"/></svg>`},{id:`nautilus-compass`,name:`Nautilus / Compass`,category:`Dev & Tools`,url:`https://earth.nullschool.net/`,proxyMode:`direct`,description:`Interactive global wind, ocean & weather visualizer`,gradient:`linear-gradient(135deg, #0ea5e9 0%, #1e3a8a 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M22.5 13.5l-3 7-7 3 3-7 7-3z" fill="#fff"/></svg>`},{id:`tiermaker`,name:`TierMaker`,category:`Social & Media`,url:`https://tiermaker.com/`,proxyMode:`scramjet`,description:`Custom S-to-F tier list builder & image ranker`,gradient:`linear-gradient(135deg, #dc2626 0%, #f97316 55%, #facc15 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="9" width="22" height="5" rx="1.5" fill="#fff"/><rect x="7" y="15.5" width="17" height="5" rx="1.5" fill="#fff" fill-opacity="0.82"/><rect x="7" y="22" width="12" height="5" rx="1.5" fill="#fff" fill-opacity="0.65"/></svg>`},{id:`vim-wasm`,name:`Vim.wasm`,category:`Dev & Tools`,url:`https://rhysd.github.io/vim.wasm/`,proxyMode:`scramjet`,description:`Authentic Neovim/Vim modal editor compiled to Wasm`,gradient:`linear-gradient(135deg, #15803d 0%, #22c55e 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 6l12 12-12 12L6 18 18 6z" stroke="#fff" stroke-width="2" fill="#fff" fill-opacity="0.16"/><path d="M12 13l5 12 7-12h-3.5L17 20l-2-7h-3z" fill="#fff"/></svg>`},{id:`vita3k-web`,name:`Vita3K Web`,category:`Emulators & Engines`,url:`https://vita3k.org/`,proxyMode:`scramjet`,description:`PlayStation Vita emulator hub, builds & compatibility`,gradient:`linear-gradient(135deg, #1d4ed8 0%, #312e81 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="12" width="24" height="12" rx="6" stroke="#fff" stroke-width="2.2"/><rect x="12" y="14.5" width="12" height="7" rx="1.5" fill="#fff" fill-opacity="0.3"/><circle cx="9.5" cy="18" r="1.4" fill="#fff"/><circle cx="26.5" cy="18" r="1.4" fill="#fff"/></svg>`},{id:`vox`,name:`VOX`,category:`Creative & 3D`,url:`https://threejs.org/examples/webgl_interactive_voxelpainter.html`,proxyMode:`direct`,description:`3D voxel builder, cube sculpting & block canvas`,gradient:`linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 5.5v11L18 29 8 23.5v-11L18 7z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.18"/><path d="M8 12.5L18 18l10-5.5M18 18v11" stroke="#fff" stroke-width="2"/></svg>`},{id:`photopea`,name:`Photopea`,category:`Creative & 3D`,url:`https://www.photopea.com/`,proxyMode:`direct`,description:`Pro PSD, XCF, Sketch & raster photo editor in browser`,gradient:`linear-gradient(135deg, #0d9488 0%, #065f46 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M12 26V10h7.5a5.5 5.5 0 0 1 0 11H12" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="24" r="3" fill="#5eead4"/></svg>`},{id:`vscode-web`,name:`VS Code Web`,category:`Dev & Tools`,url:`https://vscode.dev/`,proxyMode:`scramjet`,description:`Microsoft Visual Studio Code IDE & GitHub workspace`,gradient:`linear-gradient(135deg, #0284c7 0%, #0369a1 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M25 7l4 2v18l-4 2-12-10-4.5 3.5-2.5-1.5 5.5-4L6 13l2.5-1.5L13 15 25 7z" fill="#fff"/></svg>`},{id:`figma-web`,name:`Figma Web`,category:`Creative & 3D`,url:`https://www.figma.com/`,proxyMode:`scramjet`,description:`Collaborative vector UI design & prototyping studio`,gradient:`linear-gradient(135deg, #18181b 0%, #3f3f46 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="11" y="7" width="7" height="7" rx="3.5" fill="#f43f5e"/><rect x="18" y="7" width="7" height="7" rx="3.5" fill="#fb923c"/><rect x="11" y="14" width="7" height="7" rx="3.5" fill="#a855f7"/><circle cx="21.5" cy="17.5" r="3.5" fill="#38bdf8"/><path d="M11 24.5a3.5 3.5 0 0 1 7 0v0a3.5 3.5 0 0 1-7 0z" fill="#22c55e"/></svg>`},{id:`excalidraw`,name:`Excalidraw`,category:`Creative & 3D`,url:`https://excalidraw.com/`,proxyMode:`direct`,description:`Hand-drawn virtual whiteboard & architecture diagrams`,gradient:`linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="8" y="9" width="12" height="10" rx="2" stroke="#fff" stroke-width="2.2"/><circle cx="23" cy="22" r="5.5" stroke="#fde047" stroke-width="2.2"/><path d="M11 26l6-6" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`codepen`,name:`CodePen`,category:`Dev & Tools`,url:`https://codepen.io/pen/`,proxyMode:`scramjet`,description:`Live HTML, CSS & JS front-end coding playground`,gradient:`linear-gradient(135deg, #27272a 0%, #09090b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 6.5v9L18 29 8 22.5v-9L18 7z" stroke="#fff" stroke-width="2.2"/><path d="M8 13.5L18 20l10-6.5M8 22.5L18 16l10 6.5M18 7v9M18 20v9" stroke="#fff" stroke-width="1.8"/></svg>`},{id:`bandlab-soundtrap`,name:`Soundtrap / BandLab`,category:`Social & Media`,url:`https://www.bandlab.com/`,proxyMode:`scramjet`,description:`Cloud DAW beatmaker, multitrack & vocal mixer`,gradient:`linear-gradient(135deg, #ef4444 0%, #f97316 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 21v-6M14 25V11M18 27V9M22 24V12M26 20v-4" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>`},{id:`discord-web`,name:`Discord Web`,category:`Social & Media`,url:`https://discord.com/app`,proxyMode:`scramjet`,description:`Voice, text servers & DMs routed via Vux Scramjet`,gradient:`linear-gradient(135deg, #5865f2 0%, #4338ca 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M11 12c2.5-1.2 4.5-1.4 7-1.4s4.5.2 7 1.4c1.5 3.5 2 7.5 1.5 12-2 1.5-4 2.2-6 2.5l-1-2c1-.4 1.8-.9 2.5-1.5m-10 0c.7.6 1.5 1.1 2.5 1.5l-1 2c-2-.3-4-1-6-2.5-.5-4.5 0-8.5 1.5-12z" stroke="#fff" stroke-width="2" fill="#fff" fill-opacity="0.16"/><circle cx="14.5" cy="18.5" r="1.8" fill="#fff"/><circle cx="21.5" cy="18.5" r="1.8" fill="#fff"/></svg>`},{id:`spotify-web`,name:`Spotify Web`,category:`Social & Media`,url:`https://open.spotify.com/`,proxyMode:`scramjet`,description:`Music streaming, podcasts & curated playlists`,gradient:`linear-gradient(135deg, #16a34a 0%, #15803d 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="2"/><path d="M12 14.5c4-1 8.5-.7 12 1M13 18.2c3.2-.8 6.8-.6 9.8.8M14 21.8c2.4-.5 5.2-.3 7.5.7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`twitch`,name:`Twitch`,category:`Social & Media`,url:`https://www.twitch.tv/`,proxyMode:`scramjet`,description:`Live gaming streams, esports & creator broadcasts`,gradient:`linear-gradient(135deg, #9146ff 0%, #6d28d9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 8h19v13l-5 5h-4l-3 3v-3h-7V8z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.16"/><path d="M16 13v5M21 13v5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`},{id:`desmos`,name:`Desmos Graphing Calculator`,category:`Dev & Tools`,url:`https://www.desmos.com/calculator`,proxyMode:`direct`,description:`Interactive graphing calculator, sliders & 2D curves`,gradient:`linear-gradient(135deg, #15803d 0%, #0ea5e9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M7 24c4-9 7-13 11-6s7 3 11-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><line x1="7" y1="18" x2="29" y2="18" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/><line x1="18" y1="7" x2="18" y2="29" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/></svg>`},{id:`geogebra`,name:`GeoGebra`,category:`Dev & Tools`,url:`https://www.geogebra.org/classic`,proxyMode:`direct`,description:`Dynamic geometry, algebra, calculus & 3D math studio`,gradient:`linear-gradient(135deg, #4f46e5 0%, #0284c7 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="10" ry="7" transform="rotate(-20 18 18)" stroke="#fff" stroke-width="2.2"/><circle cx="13" cy="12" r="2.2" fill="#e0e7ff"/><circle cx="25" cy="14" r="2.2" fill="#e0e7ff"/><circle cx="22" cy="24" r="2.2" fill="#e0e7ff"/><circle cx="10" cy="21" r="2.2" fill="#e0e7ff"/></svg>`},{id:`pixlr`,name:`Pixlr`,category:`Creative & 3D`,url:`https://pixlr.com/express/`,proxyMode:`scramjet`,description:`Fast cloud photo editor, layers, filters & retouching`,gradient:`linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="9" width="22" height="18" rx="4" stroke="#fff" stroke-width="2.2"/><circle cx="18" cy="18" r="4.5" stroke="#fff" stroke-width="2.2"/><circle cx="24.5" cy="13" r="1.4" fill="#fff"/></svg>`},{id:`capcut-web`,name:`CapCut Web`,category:`Creative & 3D`,url:`https://www.capcut.com/editor`,proxyMode:`scramjet`,description:`Timeline video editor, captions, keyframes & transitions`,gradient:`linear-gradient(135deg, #18181b 0%, #27272a 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 11l18 7-18 7v-4l10-3-10-3v-4z" fill="#fff"/><path d="M23 11l4 2v10l-4 2" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`notion`,name:`Notion`,category:`Dev & Tools`,url:`https://www.notion.so/`,proxyMode:`scramjet`,description:`Connected notes, wikis, task boards & study databases`,gradient:`linear-gradient(135deg, #27272a 0%, #52525b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 10l3-2h14l1 2v17l-3 1H10l-1-2V10z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.14"/><path d="M13.5 23V13h2l5 7v-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`},{id:`google-earth`,name:`Google Earth Web`,category:`Dev & Tools`,url:`https://earth.google.com/web/`,proxyMode:`scramjet`,description:`3D satellite globe, street exploration & terrain flyovers`,gradient:`linear-gradient(135deg, #0ea5e9 0%, #10b981 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M8.5 15c3.5 1.8 6.5 1 9.5-.5s6-2.5 9.5-.5M9.5 22c3-1.5 6.5-1 9.5.5s5.5 1.5 8-.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`pikimov`,name:`Pikimov`,category:`Creative & 3D`,url:`https://pikimov.com/`,proxyMode:`direct`,description:`Premiere & After Effects style motion graphics & video editor in WebGL`,gradient:`linear-gradient(135deg, #1b0036 0%, #4c1d95 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="6" width="24" height="24" rx="6" fill="#00005b" stroke="#ea77ff" stroke-width="2"/><text x="18" y="22.5" text-anchor="middle" fill="#ea77ff" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" letter-spacing="-0.5">Pr</text></svg>`},{id:`wide-video`,name:`Wide.video`,category:`Creative & 3D`,url:`https://wide.video/`,proxyMode:`direct`,description:`Fast local multi-track WebCodecs video editor & timeline studio`,gradient:`linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="9" width="24" height="18" rx="4" stroke="#fff" stroke-width="2.2"/><path d="M15 14l8 4-8 4v-8z" fill="#fff"/><path d="M8 23h20" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round"/></svg>`},{id:`clipchamp-web`,name:`Clipchamp Web`,category:`Creative & 3D`,url:`https://app.clipchamp.com/`,proxyMode:`scramjet`,description:`Cloud multi-track video editing, captions, stock & exports`,gradient:`linear-gradient(135deg, #7c3aed 0%, #ec4899 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="10" width="16" height="16" rx="4" fill="#fff" fill-opacity="0.22" stroke="#fff" stroke-width="2"/><path d="M13 15l6 3-6 3v-6z" fill="#fff"/><path d="M25 12l5 3v6l-5 3" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round"/></svg>`},{id:`canva-web`,name:`Canva Web`,category:`Creative & 3D`,url:`https://www.canva.com/`,proxyMode:`scramjet`,description:`Graphic design studio, presentations, posters & social templates`,gradient:`linear-gradient(135deg, #00c4cc 0%, #7d2ae8 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11.5" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.14"/><path d="M22.8 14.2a5.8 5.8 0 1 0 0 7.6" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg>`},{id:`vectr`,name:`Vectr`,category:`Creative & 3D`,url:`https://vectr.com/`,proxyMode:`scramjet`,description:`Free collaborative SVG vector graphics & bezier pen editor`,gradient:`linear-gradient(135deg, #10b981 0%, #0284c7 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M9 10l9 17 9-17" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="10" r="2.2" fill="#a7f3d0"/><circle cx="27" cy="10" r="2.2" fill="#a7f3d0"/><circle cx="18" cy="27" r="2.2" fill="#fff"/></svg>`},{id:`remove-bg`,name:`Remove.bg`,category:`Creative & 3D`,url:`https://www.remove.bg/`,proxyMode:`scramjet`,description:`Instant automatic image background removal & PNG cutouts`,gradient:`linear-gradient(135deg, #334155 0%, #0ea5e9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="8" width="14" height="14" rx="3" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/><rect x="15" y="14" width="14" height="14" rx="3" fill="#fff" fill-opacity="0.25" stroke="#fff" stroke-width="2"/></svg>`},{id:`squoosh`,name:`Squoosh`,category:`Dev & Tools`,url:`https://squoosh.app/`,proxyMode:`direct`,description:`Fast WebAssembly image compressor, resizer & WebP/AVIF converter`,gradient:`linear-gradient(135deg, #ec4899 0%, #f59e0b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 12h16M13 18h10M10 24h16" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M18 7v4M18 25v4" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round"/></svg>`},{id:`audiomass`,name:`AudioMass`,category:`Social & Media`,url:`https://audiomass.co/`,proxyMode:`direct`,description:`Audacity-style waveform audio editor, EQ, reverb & MP3 exporter`,gradient:`linear-gradient(135deg, #0f172a 0%, #0284c7 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M7 18h3l2.5-7 3.5 14 3.5-17 3.5 15 2.5-5H29" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>`},{id:`chrome-music-lab`,name:`Chrome Music Lab`,category:`Social & Media`,url:`https://musiclab.chromeexperiments.com/`,proxyMode:`direct`,description:`Interactive Song Maker, rhythm grid, spectrogram & synth experiments`,gradient:`linear-gradient(135deg, #2563eb 0%, #22c55e 55%, #facc15 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="10" width="6" height="6" rx="1.5" fill="#fff"/><rect x="15" y="10" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.65"/><rect x="23" y="10" width="6" height="6" rx="1.5" fill="#fff"/><rect x="7" y="19" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.65"/><rect x="15" y="19" width="6" height="6" rx="1.5" fill="#fff"/><rect x="23" y="19" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.8"/></svg>`},{id:`beepbox`,name:`BeepBox`,category:`Social & Media`,url:`https://www.beepbox.co/`,proxyMode:`direct`,description:`Online chiptune synthesizer, tracker & 8-bit loop composer`,gradient:`linear-gradient(135deg, #581c87 0%, #db2777 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M12 24V11l14-3v13" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="24" r="3" fill="#fff"/><circle cx="24" cy="21" r="3" fill="#f9a8d4"/></svg>`},{id:`js-paint`,name:`JS Paint`,category:`Creative & 3D`,url:`https://jspaint.app/`,proxyMode:`direct`,description:`Classic MS Paint pixel canvas, bucket fill & retro tools in browser`,gradient:`linear-gradient(135deg, #0ea5e9 0%, #f43f5e 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7a11 11 0 1 0 9.5 16.5c1-1.7-.4-3.5-2.3-3.5H22a3 3 0 0 1-3-3v-1c0-2.5 2-4 2-6.5A2.5 2.5 0 0 0 18 7z" fill="#fff" fill-opacity="0.22" stroke="#fff" stroke-width="2"/><circle cx="13" cy="14" r="1.7" fill="#fde047"/><circle cx="11" cy="20" r="1.7" fill="#4ade80"/><circle cx="16" cy="24" r="1.7" fill="#38bdf8"/></svg>`},{id:`piskel`,name:`Piskel`,category:`Creative & 3D`,url:`https://www.piskelapp.com/`,proxyMode:`scramjet`,description:`Pixel art editor, animated sprite sheets & GIF exporter`,gradient:`linear-gradient(135deg, #0f172a 0%, #f59e0b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><rect x="9" y="9" width="6" height="6" fill="#fff"/><rect x="15" y="9" width="6" height="6" fill="#fde047"/><rect x="21" y="9" width="6" height="6" fill="#fff"/><rect x="9" y="15" width="6" height="6" fill="#fde047"/><rect x="15" y="15" width="6" height="6" fill="#f97316"/><rect x="21" y="15" width="6" height="6" fill="#fde047"/><rect x="15" y="21" width="6" height="6" fill="#fff"/></svg>`},{id:`tinkercad`,name:`Tinkercad`,category:`Creative & 3D`,url:`https://www.tinkercad.com/`,proxyMode:`scramjet`,description:`3D CAD modeling, Arduino circuit simulator & STL maker`,gradient:`linear-gradient(135deg, #0284c7 0%, #2563eb 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 5v12l-10 5-10-5V12l10-5z" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="2.1"/><path d="M13 14h10M18 14v10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>`},{id:`sketchfab`,name:`Sketchfab`,category:`Creative & 3D`,url:`https://sketchfab.com/`,proxyMode:`scramjet`,description:`Interactive 3D model explorer, PBR viewer & asset gallery`,gradient:`linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M18 11l6.5 3.6v6.8L18 25l-6.5-3.6v-6.8L18 11z" fill="#fff" fill-opacity="0.9"/><path d="M11.5 14.6L18 18l6.5-3.4M18 18v7" stroke="#0284c7" stroke-width="1.6"/></svg>`},{id:`shadertoy`,name:`Shadertoy`,category:`Creative & 3D`,url:`https://www.shadertoy.com/`,proxyMode:`scramjet`,description:`Live GLSL fragment shader studio & real-time WebGL demos`,gradient:`linear-gradient(135deg, #ea580c 0%, #dc2626 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" stroke="#fff" stroke-width="2.2"/><path d="M12 22c2-6 5-10 8-10s4 5 5 9" stroke="#fde047" stroke-width="2.3" stroke-linecap="round"/><circle cx="15" cy="14" r="2" fill="#fff"/></svg>`},{id:`stackblitz`,name:`StackBlitz`,category:`Dev & Tools`,url:`https://stackblitz.com/`,proxyMode:`scramjet`,description:`Full-stack WebContainers IDE for Node.js, React & TypeScript`,gradient:`linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M20 6L9 20h7l-2 10 13-14h-7l2-10z" fill="#fff"/></svg>`},{id:`glitch`,name:`Glitch`,category:`Dev & Tools`,url:`https://glitch.com/`,proxyMode:`scramjet`,description:`Collaborative live web app builder & instant remix hosting`,gradient:`linear-gradient(135deg, #3b82f6 0%, #ec4899 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M10 19a7.5 7.5 0 0 1 13.5-4.5c2 0 4.5 1.5 4.5 4.5s-2.5 5-5 5H12c-2.5 0-4-1.8-4-4a3.5 3.5 0 0 1 2-3" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="15.5" cy="17.5" r="1.4" fill="#fff"/><circle cx="20.5" cy="17.5" r="1.4" fill="#fff"/></svg>`},{id:`wolframalpha`,name:`WolframAlpha`,category:`Dev & Tools`,url:`https://www.wolframalpha.com/`,proxyMode:`scramjet`,description:`Computational intelligence engine for calculus, physics & chemistry`,gradient:`linear-gradient(135deg, #ef4444 0%, #f97316 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l2.5 6.5L27 11l-3.5 6 5.5 3.5-6.5 1.8L25 29l-7-3.8L11 29l2.5-6.7L7 20.5l5.5-3.5L9 11l6.5 2.5L18 7z" stroke="#fff" stroke-width="1.9" fill="#fff" fill-opacity="0.2"/></svg>`},{id:`mathway`,name:`Photomath / Mathway`,category:`Dev & Tools`,url:`https://www.mathway.com/`,proxyMode:`scramjet`,description:`Step-by-step algebra, geometry, trigonometry & calculus solver`,gradient:`linear-gradient(135deg, #dc2626 0%, #991b1b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M8 21h5l4 7 6-19h6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 19l6 6M27 19l-6 6" stroke="#fecaca" stroke-width="2.2" stroke-linecap="round"/></svg>`},{id:`wayback-machine`,name:`Internet Archive Wayback Machine`,category:`Dev & Tools`,url:`https://web.archive.org/`,proxyMode:`scramjet`,description:`Explore 860B+ archived web snapshots & historical websites`,gradient:`linear-gradient(135deg, #18181b 0%, #52525b 100%)`,iconSvg:`<svg viewBox="0 0 36 36" fill="none"><path d="M7 13h22L18 7 7 13z" fill="#fff"/><path d="M10 15v10M15.3 15v10M20.7 15v10M26 15v10" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><rect x="7" y="26" width="22" height="3" rx="1" fill="#fff"/></svg>`}],Y=`<svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:76%;height:76%;display:block;" aria-hidden="true"><defs><linearGradient id="vuxPrismG" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ff6b8b"/><stop offset="55%" stop-color="#ff3b6b"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs><path d="M18 2.5L31.5 10.2V25.8L18 33.5L4.5 25.8V10.2L18 2.5Z" fill="url(#vuxPrismG)" fill-opacity="0.22" stroke="url(#vuxPrismG)" stroke-width="1.8"/><path d="M9.8 11.8L18 27L26.2 11.8H22L18 19.6L14 11.8H9.8Z" fill="#ffffff"/><path d="M18 19.6L22 11.8H26.2L18 27V19.6Z" fill="url(#vuxPrismG)" fill-opacity="0.9"/><circle cx="18" cy="7.8" r="1.4" fill="#ffffff"/></svg>`,X=`<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="vuxAiCoreG" x1="3" y1="3" x2="25" y2="25" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ff5c7c"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient></defs><polygon points="14,2.2 24.5,8.2 24.5,19.8 14,25.8 3.5,19.8 3.5,8.2" stroke="url(#vuxAiCoreG)" stroke-width="1.8" fill="url(#vuxAiCoreG)" fill-opacity="0.16"/><path d="M8.6 9.5L14 19.5L19.4 9.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="8.2" r="1.5" fill="url(#vuxAiCoreG)"/></svg>`;function Z(e){return JSON.stringify(e).replace(/<\//g,`<\\/`)}function Ie(a,c){let d=String(a||``).replace(/\/+$/,``),p=`${d}/scramjet-browser.html?${i()}`,m=Z({origin:d,originUrl:d,scramjetSrc:p,defaultWisp:l,renderWispUrl:e,vuxAiTargetUrl:t,panicUrl:r,classroomFavicon:o,standaloneWindowName:u,standaloneWindowFeatures:s,themePresets:g.map(e=>({...e,studioCategory:_(e)})),studioThemeCategories:h,funFacts:ke,animatedBgPresets:R,animatedBgCategories:L,dynamicColorBgPresets:V,dynamicColorBgCategories:z,fontLibrary:U,fontCategories:H,layoutPresets:W,proxyUiShells:G,proxyUiShellCategories:K,appsCatalog:J,appCategories:q,gnCoverUrl:se,gnHtmlUrl:ce,gnScriptUrls:le,staticModules:c.map(e=>({id:`builtin:`+e.slug,provider:`builtin`,name:e.title,category:e.category,url:e.url.startsWith(`/`)?`${d}${e.url}`:e.url,featured:!0})),fallbackUgs:n(f).map(e=>({...e,provider:`ugs`})),ckvCdnBase:v,ckvTreeApiUrl:y,ckvGmshelfMirrors:b,fallbackCkv:oe(v).map(e=>({...e,provider:`ckv`})),seraphCdnBase:P,seraphIndexMirrors:Se,fallbackSeraph:we(P),gmshelfSources:Te,fallbackGmshelf:Oe(),tvmazeShowsUrl:ue,tvmazeSearchUrl:de,archiveFeatureFilmsUrl:fe,cinemaFallbackShows:ge(),cinemaFallbackMovies:he(),cinemaTrendingCatalog:xe,streamingHubPlatforms:ve,streamingHubCategories:_e,streamingChannelGuide:ye,quickWatchCatalog:be,userStatuses:O,avatarBorders:k,avatarPresets:M,callSoundboard:N,audioStations:C,ambientLayers:w,chatChannels:T,badgeDefs:E,initialChatMessages:D(),adPrelude:ne,srcBlocklist:ee.map(e=>({source:e.source,flags:e.flags})),inlineBlocklist:te.map(e=>({source:e.source,flags:e.flags}))});return`<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -348,22 +348,25 @@ ins.adsbygoogle,
     }
     .vux-lite-pill {
       position: fixed;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 95;
+      top: 44px;
+      right: 14px;
+      left: auto;
+      bottom: auto;
+      transform: none;
+      z-index: 35;
       display: none;
       align-items: center;
-      gap: 10px;
-      padding: 8px 12px;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px 10px;
       border-radius: 12px;
       background: #0a0a0a;
       border: 1px solid var(--border-strong);
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
       color: var(--text);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 600;
-      max-width: calc(100vw - 24px);
+      max-width: min(520px, calc(100vw - 24px));
     }
     .vux-lite-pill.open {
       display: inline-flex;
@@ -547,6 +550,73 @@ ins.adsbygoogle,
       opacity: 0;
       height: 0;
       padding: 0;
+    }
+
+    .rail-cat {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .rail-cat-head {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 6px 8px 3px;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 7px;
+      transition: color 0.14s ease, background 0.14s ease;
+    }
+    .rail-cat-head:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .rail-cat-chevron {
+      font-size: 10px;
+      transition: transform 0.18s var(--ease);
+      opacity: 0.78;
+    }
+    .rail-cat.collapsed .rail-cat-chevron {
+      transform: rotate(-90deg);
+    }
+    .rail-cat-items {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .rail-cat.collapsed .rail-cat-items {
+      display: none;
+    }
+    .rail.compact .rail-cat-head,
+    body[data-nav-pos="top"] .rail-cat-head,
+    body[data-nav-pos="dock"] .rail-cat-head {
+      display: none !important;
+    }
+    .rail.compact .rail-cat.collapsed .rail-cat-items,
+    body[data-nav-pos="top"] .rail-cat.collapsed .rail-cat-items,
+    body[data-nav-pos="dock"] .rail-cat.collapsed .rail-cat-items {
+      display: flex !important;
+    }
+    body[data-nav-pos="top"] .rail-cat,
+    body[data-nav-pos="dock"] .rail-cat {
+      flex-direction: row;
+      align-items: center;
+    }
+    body[data-nav-pos="top"] .rail-cat-items,
+    body[data-nav-pos="dock"] .rail-cat-items {
+      flex-direction: row;
+      align-items: center;
+      gap: 3px;
     }
 
     .rail-divider {
@@ -2778,7 +2848,38 @@ ins.adsbygoogle,
       box-shadow: inset 0 2px 0 var(--accent);
     }
     @media (max-width: 760px) {
-      .vux-workspace-bar { padding: 0 8px; }
+      .vux-workspace-bar {
+        height: auto;
+        min-height: 36px;
+        padding: 6px 8px;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .vux-ws-left {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .vux-ws-controls {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 4px;
+        flex-shrink: 1;
+      }
+      .vux-ws-controls .pill-btn {
+        height: 24px !important;
+        padding: 0 8px !important;
+        font-size: 10px !important;
+      }
+      .vux-lite-pill {
+        top: 118px;
+        left: 10px;
+        right: 10px;
+        max-width: none;
+        padding: 6px 10px;
+        font-size: 11px;
+        gap: 6px;
+      }
       .vux-split-controls .select { max-width: 105px; }
       .stage-panes.is-split { flex-direction: column; }
       .stage-panes.is-split .view-panel.split-left {
@@ -3027,8 +3128,374 @@ ins.adsbygoogle,
       border-color: #22c55e;
       box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.35), 0 0 12px rgba(34, 197, 94, 0.7);
     }
+    .vux-call-sfx-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px;
+      padding-top: 2px;
+    }
+    .vux-call-sfx-btn {
+      height: 22px;
+      padding: 0 5px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .vux-call-sfx-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
 
-    /* ---------------- PROXY UI HUB (15 SHELLS) & FLOATING NAVIGATION SURFACES ---------------- */
+    /* ---------------- DISCORD SOCIAL: #0001 BADGES, AVATAR BORDERS, FRIENDS & MOD ---------------- */
+    .vux-owner-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 800;
+      color: #fef08a;
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.24), rgba(249, 115, 22, 0.24));
+      border: 1px solid rgba(250, 204, 21, 0.55);
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.28);
+      white-space: nowrap;
+    }
+    .vux-id-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .vux-status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1.5px solid var(--bg);
+    }
+    .st-online { background: #22c55e; }
+    .st-idle { background: #f59e0b; }
+    .st-dnd { background: #ef4444; }
+    .st-gaming { background: #a855f7; }
+
+    .chat-avatar {
+      position: relative;
+      overflow: hidden;
+    }
+    .chat-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+    .chat-avatar svg {
+      width: 68%;
+      height: 68%;
+      display: block;
+    }
+    .av-border-none { border: 2px solid rgba(255, 255, 255, 0.16); }
+    .av-border-neon-pulse {
+      border: 2px solid var(--accent);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 32%, transparent);
+    }
+    .av-border-prismatic {
+      border: 2px solid #38bdf8;
+      box-shadow: 0 0 10px rgba(168, 85, 247, 0.55);
+    }
+    .av-border-owner-gold {
+      border: 2px solid #facc15;
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
+    }
+    .av-border-cyber-scan {
+      border: 2px solid #10b981;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.52);
+    }
+    .chat-mode-tabs {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .chat-mode-tab {
+      flex: 1;
+      min-width: 64px;
+      height: 27px;
+      padding: 0 7px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: var(--font-ui);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chat-mode-tab.active {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: transparent;
+    }
+    .chat-activity-feed {
+      display: none;
+      gap: 8px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+      background: color-mix(in srgb, var(--surface) 70%, transparent);
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+    .chat-activity-feed.open {
+      display: flex;
+    }
+    .chat-feed-card {
+      min-width: 225px;
+      max-width: 260px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .avatar-preset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 7px;
+      max-height: 185px;
+      overflow-y: auto;
+      padding: 2px;
+    }
+    .avatar-preset-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #ffffff;
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .avatar-preset-btn:hover { transform: scale(1.06); }
+    .avatar-preset-btn.active {
+      border-color: #ffffff;
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .avatar-preset-btn svg { width: 24px; height: 24px; }
+
+    .vux-ban-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 255;
+      background: rgba(8, 3, 6, 0.96);
+      backdrop-filter: blur(18px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .vux-ban-screen.open { display: flex; }
+
+    /* ---------------- VUX CINEMA HERO & CONTINUE WATCHING ---------------- */
+    .cinema-hero-banner {
+      position: relative;
+      min-height: 220px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.45);
+    }
+    .cinema-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(4, 6, 12, 0.94) 0%, rgba(4, 6, 12, 0.72) 55%, rgba(4, 6, 12, 0.25) 100%);
+      z-index: 1;
+    }
+    .cinema-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cinema-continue-wrap {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cinema-continue-wrap.open { display: flex; }
+    .cinema-continue-row {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .cinema-continue-card {
+      width: 210px;
+      flex-shrink: 0;
+      padding: 10px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      transition: border-color 0.14s ease, transform 0.14s ease;
+    }
+    .cinema-continue-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .cinema-hub-platforms {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    @media (max-width: 820px) {
+      .cinema-hub-platforms {
+        grid-template-columns: 1fr;
+      }
+    }
+    .cinema-platform-card {
+      position: relative;
+      padding: 18px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 12px 32px rgba(0, 0, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .cinema-platform-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cinema-platform-brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .cinema-platform-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16px;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .cinema-drm-tip {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cinema-channels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .cinema-channel-card {
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.16s var(--ease), transform 0.16s var(--ease), background 0.16s var(--ease);
+    }
+    .cinema-channel-card:hover {
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+    .cinema-quick-watch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 12px;
+    }
+    .cinema-quick-card {
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      padding: 0;
+      transition: border-color 0.16s var(--ease), transform 0.16s var(--ease);
+    }
+    .cinema-quick-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .cinema-quick-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+    .cinema-quick-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ---------------- PROXY UI HUB (${G.length} SHELLS) & SCALED LIVE PREVIEWS ---------------- */
     .uihub-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
@@ -3063,114 +3530,211 @@ ins.adsbygoogle,
     }
     .uihub-preview {
       width: 100%;
-      height: 112px;
-      border-radius: 8px;
+      height: 122px;
+      border-radius: 9px;
       overflow: hidden;
       position: relative;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #06070b;
+    }
+    .uihub-live-viewport {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .uihub-live-canvas {
+      width: 454.55%;
+      height: 454.55%;
+      transform: scale(0.22);
+      transform-origin: top left;
       display: flex;
       flex-direction: column;
+      overflow: hidden;
+      user-select: none;
     }
-    .uihub-wf-topbar {
-      height: 16px;
+    .ulc-bar {
+      height: 46px;
+      padding: 0 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 6px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      gap: 4px;
+      gap: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
     }
-    .uihub-wf-dots {
+    .ulc-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .ulc-tab {
+      height: 30px;
+      padding: 0 16px;
+      border-radius: 9px;
       display: inline-flex;
-      gap: 3px;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
-    .uihub-wf-dots span {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: currentColor;
-      opacity: 0.45;
+    .ulc-omni {
+      flex: 1;
+      max-width: 420px;
+      height: 30px;
+      border-radius: 999px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
     }
-    .uihub-wf-body {
+    .ulc-body {
       flex: 1;
       min-height: 0;
       display: flex;
       position: relative;
     }
-    .uihub-wf-rail {
-      width: 24px;
-      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    .ulc-rail {
+      width: 158px;
+      padding: 16px 12px;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      padding: 5px 3px;
-      gap: 4px;
+      gap: 9px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
       flex-shrink: 0;
     }
-    .uihub-wf-rail.compact { width: 15px; }
-    .uihub-wf-rail.right { order: 2; border-right: none; border-left: 1px solid rgba(255, 255, 255, 0.08); }
-    .uihub-wf-dot {
-      width: 8px;
-      height: 3px;
-      border-radius: 2px;
-      opacity: 0.65;
+    .ulc-rail.compact { width: 58px; align-items: center; padding: 14px 8px; }
+    .ulc-rail.right { order: 2; border-right: 0; border-left: 1px solid rgba(255, 255, 255, 0.1); }
+    .ulc-nav-item {
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
     }
-    .uihub-wf-stage {
+    .ulc-stage {
       flex: 1;
-      min-width: 0;
+      padding: 26px 34px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 8px;
-      gap: 5px;
+      gap: 18px;
       position: relative;
     }
-    .uihub-wf-search {
-      width: 72%;
-      height: 11px;
+    .ulc-hero-title {
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .ulc-search-big {
+      width: min(640px, 84%);
+      height: 52px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 0 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 4px;
+      font-size: 17px;
+      font-weight: 600;
+      border: 2px solid rgba(255, 255, 255, 0.18);
     }
-    .uihub-wf-grid {
+    .ulc-card-row {
       display: flex;
-      gap: 4px;
+      gap: 14px;
       align-items: center;
       justify-content: center;
       flex-wrap: wrap;
     }
-    .uihub-wf-tile {
-      width: 14px;
-      height: 10px;
-      border-radius: 3px;
-      opacity: 0.72;
+    .ulc-app-card {
+      width: 138px;
+      height: 82px;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .uihub-wf-tile.circle {
-      width: 11px;
-      height: 11px;
+    .ulc-circle-app {
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
-    }
-    .uihub-wf-dock {
-      position: absolute;
-      bottom: 5px;
-      left: 50%;
-      transform: translateX(-50%);
-      height: 11px;
-      padding: 0 6px;
-      border-radius: 999px;
       display: flex;
       align-items: center;
-      gap: 4px;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
-    .uihub-wf-dock span {
-      width: 5px;
-      height: 5px;
-      border-radius: 2px;
+    .ulc-dock {
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 52px;
+      padding: 0 18px;
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .ulc-solara-desktop {
+      flex: 1;
+      position: relative;
+      padding: 22px 26px 76px;
+      display: flex;
+      gap: 24px;
+    }
+    .ulc-solara-icons {
+      display: grid;
+      grid-template-columns: repeat(2, 66px);
+      gap: 14px;
+      align-content: start;
+    }
+    .ulc-solara-icon {
+      width: 66px;
+      height: 66px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .ulc-solara-win {
+      flex: 1;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .ulc-taskbar {
+      position: absolute;
+      bottom: 12px;
+      left: 18px;
+      right: 18px;
+      height: 50px;
+      border-radius: 16px;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
     .uihub-meta {
       display: flex;
@@ -3451,6 +4015,40 @@ ins.adsbygoogle,
       background: #151b23;
       border-bottom-color: #30363d;
     }
+    body[data-ui-shell="monoxide"] .rail,
+    body[data-ui-shell="monoxide"] .vux-workspace-bar,
+    body[data-ui-shell="monoxide"] .card,
+    body[data-ui-shell="monoxide"] .panel-box {
+      border-radius: 6px !important;
+      border-color: #26262b;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    body[data-ui-shell="solara-os"] .vux-shell-dock {
+      display: flex;
+      left: 12px;
+      right: 12px;
+      transform: none;
+      max-width: none;
+      justify-content: center;
+      border-radius: 14px;
+    }
+    body[data-ui-shell="solara-os"] .rail,
+    body[data-ui-shell="solara-os"] .rail-reopen-btn {
+      display: none !important;
+    }
+    body[data-ui-shell="boba-rail"] .rail {
+      border-right-color: rgba(216, 180, 254, 0.34);
+    }
+    body[data-ui-shell="frogies-arcade"] .vux-workspace-bar,
+    body[data-ui-shell="frogies-arcade"] .rail {
+      border-color: rgba(74, 222, 128, 0.34);
+      box-shadow: 0 0 20px rgba(74, 222, 128, 0.12);
+    }
+    body[data-ui-shell="voya"] .vux-workspace-bar,
+    body[data-ui-shell="voya"] .rail {
+      border-color: rgba(168, 85, 247, 0.34);
+    }
   </style>
   <style id="vux-user-custom-css"></style>
 </head>
@@ -3474,7 +4072,7 @@ ins.adsbygoogle,
       <div class="rail-top">
         <div class="rail-header">
           <div class="rail-brand">
-            <span class="rail-logo-mark">${X}</span>
+            <span class="rail-logo-mark">${Y}</span>
             <span class="rail-logo-name">Vux</span>
           </div>
           <button type="button" class="rail-collapse-btn" id="btn-rail-toggle" aria-expanded="true" aria-label="Collapse or Expand Sidebar" title="Collapse / Expand Sidebar">
@@ -3496,22 +4094,20 @@ ins.adsbygoogle,
           <span class="rail-badge">Ctrl+K</span>
         </button>
 
-        <button type="button" class="rail-btn active" data-view="browser" aria-label="Vux Proxy Browser" title="Vux Proxy Browser">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          <span class="rail-label">Vux Browser</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="chat" aria-label="Vux Discord Community Chat" title="Vux Chat">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          <span class="rail-label">Vux Chat</span>
-          <span class="rail-badge" id="badge-chat">4 ch</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-ai" data-view="ai" aria-label="Vux.ai Private Assistant" title="Vux.ai">
-          ${Z}
-          <span class="rail-label">Vux.ai</span>
-          <span class="rail-badge">AI</span>
-        </button>
+        <div class="rail-cat" data-rcat="browse">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Browse</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn active" data-view="browser" aria-label="Vux Proxy Browser" title="Vux Proxy Browser">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span class="rail-label">Vux Browser</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-ai" data-view="ai" aria-label="Vux.ai Private Assistant" title="Vux.ai">
+              ${X}
+              <span class="rail-label">Vux.ai</span>
+              <span class="rail-badge">AI</span>
+            </button>
+          </div>
+        </div>
 
         <div class="vux-arc-workspace-panel" id="vux-arc-workspace-panel" aria-label="Arc Vertical Workspace">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -3528,67 +4124,111 @@ ins.adsbygoogle,
           <div class="vux-arc-tabs-list" id="vux-arc-tabs-list"></div>
         </div>
 
-        <div class="rail-group-label">Arcade Hub</div>
+        <div class="rail-cat" data-rcat="play">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Play</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="modules" aria-label="All Games Hub" title="All Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
+              <span class="rail-label">All Games</span>
+              <span class="rail-badge" id="badge-modules">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="seraph" aria-label="Seraph Games Library" title="Seraph Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="rail-label">Seraph Games</span>
+              <span class="rail-badge" id="badge-seraph">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="gmshelf" aria-label="GMShelf Games Library" title="GMShelf Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
+              <span class="rail-label">GMShelf</span>
+              <span class="rail-badge" id="badge-gmshelf">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="ckv" aria-label="CKV Games Library" title="CKV Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 6.5 19 17.5 12 22 5 17.5 5 6.5 12 2"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+              <span class="rail-label">CKV Games</span>
+              <span class="rail-badge" id="badge-ckv">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="gnmath" aria-label="gn-math Script and Zones" title="gn-math Script">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span class="rail-label">gn-math Script</span>
+              <span class="rail-badge" id="badge-gn">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="retro" aria-label="Retro Consoles Emulator" title="Retro Consoles (GBA, NDS, N64, SNES, NES, PS1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4"/><path d="M8 10v4"/><circle cx="15.5" cy="11" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>
+              <span class="rail-label">Retro Consoles</span>
+              <span class="rail-badge">ROM</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="modules" aria-label="All Games Hub" title="All Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
-          <span class="rail-label">All Games</span>
-          <span class="rail-badge" id="badge-modules">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="watch">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Watch</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="movies" aria-label="Vux Cinema Movies and TV" title="Vux Cinema (Movies & TV)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+              <span class="rail-label">Vux Cinema</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="books" aria-label="Books and Manga" title="Books & Manga">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span class="rail-label">Books &amp; Manga</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="seraph" aria-label="Seraph Games Library" title="Seraph Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          <span class="rail-label">Seraph Games</span>
-          <span class="rail-badge" id="badge-seraph">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="listen">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Listen</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="music" aria-label="Vux StudyHub MP3 Player" title="MP3 &amp; Ambient Player">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              <span class="rail-label">MP3 &amp; Ambient</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="gmshelf" aria-label="GMShelf Games Library" title="GMShelf Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
-          <span class="rail-label">GMShelf</span>
-          <span class="rail-badge" id="badge-gmshelf">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="social">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Social</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="chat" aria-label="Vux Discord Community Chat" title="Vux Chat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span class="rail-label">Vux Chat</span>
+              <span class="rail-badge" id="badge-chat">#ID</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="ckv" aria-label="CKV Games Library" title="CKV Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 6.5 19 17.5 12 22 5 17.5 5 6.5 12 2"/><path d="M9.5 12l2 2 3.5-4"/></svg>
-          <span class="rail-label">CKV Games</span>
-          <span class="rail-badge" id="badge-ckv">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="apps">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Apps</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="apps" aria-label="Web Apps Hub (${J.length} Apps)" title="Apps Hub (${J.length} Web Apps)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+              <span class="rail-label">Apps</span>
+              <span class="rail-badge" id="badge-apps">${J.length}</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="apps" aria-label="Web Apps Hub (${Y.length} Apps)" title="Apps Hub (${Y.length} Web Apps)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
-          <span class="rail-label">Apps</span>
-          <span class="rail-badge" id="badge-apps">${Y.length}</span>
-        </button>
-
-        <div class="rail-divider"></div>
-        <div class="rail-group-label">Media &amp; Library</div>
-
-        <button type="button" class="rail-btn" data-view="gnmath" aria-label="gn-math Script and Zones" title="gn-math Script">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          <span class="rail-label">gn-math Script</span>
-          <span class="rail-badge" id="badge-gn">0</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="retro" aria-label="Retro Consoles Emulator" title="Retro Consoles (GBA, NDS, N64, SNES, NES, PS1)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4"/><path d="M8 10v4"/><circle cx="15.5" cy="11" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>
-          <span class="rail-label">Retro Consoles</span>
-          <span class="rail-badge">ROM</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="movies" aria-label="Movies and TV" title="Movies & TV">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-          <span class="rail-label">Movies &amp; TV</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="books" aria-label="Books and Manga" title="Books & Manga">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <span class="rail-label">Books &amp; Manga</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="music" aria-label="Vux StudyHub MP3 Player" title="MP3 &amp; Ambient Player">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-          <span class="rail-label">MP3 &amp; Ambient</span>
-        </button>
+        <div class="rail-cat" data-rcat="studio">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Studio</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" id="btn-rail-notes" aria-label="Open Scratchpad Notes" title="Scratchpad Notes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span class="rail-label">Scratchpad</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-tools" aria-label="Open Utility Tools Drawer (Calculator, Whiteboard, Timer)" title="Utility Tools (Calculator, Whiteboard, Timer)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg>
+              <span class="rail-label">Tools Drawer</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-badges" aria-label="Daily Streak and Badges" title="Streak &amp; Badges">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span class="rail-label">Streak &amp; Badges</span>
+              <span class="rail-badge" id="badge-streak-days">1d</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-open-settings" aria-label="Vux Customization Studio &amp; ${g.length} Themes" title="Vux Customization Studio (${g.length} Themes, ${U.length}+ Fonts)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span class="rail-label">Studio Settings</span>
+              <span class="rail-badge">${g.length}</span>
+            </button>
+          </div>
+        </div>
       </div>
 
       <div class="rail-bottom">
@@ -3610,28 +4250,15 @@ ins.adsbygoogle,
             <button type="button" class="btn" id="vux-call-deafen" style="flex:1;height:24px;padding:0 6px;font-size:10px;">Deafen</button>
             <button type="button" class="btn" id="vux-call-hangup" style="height:24px;padding:0 8px;font-size:10px;border-color:rgba(244,63,94,0.5);color:#fda4af;">End</button>
           </div>
+          <div class="vux-call-sfx-row" id="vux-call-sfx-row" aria-label="Call Soundboard">
+            ${N.map(e=>`<button type="button" class="vux-call-sfx-btn" data-callsfx="${e.id}" title="Play ${e.label} soundboard SFX">${e.label}</button>`).join(``)}
+          </div>
         </div>
         <div class="vux-perf-pill" id="vux-perf-pill">
           <span id="vux-fps-text">60 FPS</span>
           <span id="vux-ping-text">Wisp: --</span>
           <button type="button" class="vux-wake-btn" id="btn-wake-wisp" title="Ping Mercury &amp; Render Wisp servers">Wake</button>
         </div>
-
-        <button type="button" class="rail-btn" id="btn-rail-notes" aria-label="Open Scratchpad Notes" title="Scratchpad Notes">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          <span class="rail-label">Scratchpad</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-tools" aria-label="Open Utility Tools Drawer (Calculator, Whiteboard, Timer)" title="Utility Tools (Calculator, Whiteboard, Timer)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg>
-          <span class="rail-label">Tools Drawer</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-badges" aria-label="Daily Streak and Badges" title="Streak &amp; Badges">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-          <span class="rail-label">Streak &amp; Badges</span>
-          <span class="rail-badge" id="badge-streak-days">1d</span>
-        </button>
 
         <button type="button" class="rail-btn" id="btn-rail-standalone-blob" aria-label="Open Standalone :blob Window" title="Open Standalone :blob Window">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -3641,12 +4268,6 @@ ins.adsbygoogle,
         <button type="button" class="rail-btn" id="btn-rail-hide" aria-label="Auto-Hide Sidebar" title="Hide Sidebar for Fullscreen Width">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
           <span class="rail-label">Hide Sidebar</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-open-settings" aria-label="Vux Customization Studio &amp; ${g.length} Themes" title="Vux Customization Studio (${g.length} Themes, ${W.length}+ Fonts)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-          <span class="rail-label">Studio Settings</span>
-          <span class="rail-badge">${g.length}</span>
         </button>
 
         <button type="button" class="rail-btn panic" id="btn-rail-panic" aria-label="Panic Redirect to Google Classroom (Esc)" title="Panic (Esc) — Google Classroom">
@@ -3675,7 +4296,7 @@ ins.adsbygoogle,
             <button type="button" class="btn" id="btn-split-swap" style="height:26px;padding:0 8px;font-size:11px;" title="Swap Split Panes">Swap</button>
             <select class="select" id="split-right-select" aria-label="Right Split Pane View"></select>
           </div>
-          <button type="button" class="pill-btn" id="btn-ws-ui-hub" style="height:26px;padding:0 10px;font-size:11px;" title="Open Proxy UI Hub (15 Complete Interface Shells)">UI Hub (${K.length} Shells)</button>
+          <button type="button" class="pill-btn" id="btn-ws-ui-hub" style="height:26px;padding:0 10px;font-size:11px;" title="Open Proxy UI Hub (${G.length} Complete Interface Shells)">UI Hub (${G.length} Shells)</button>
           <button type="button" class="pill-btn vux-cloak-front-btn" id="btn-ws-cloak-instant" style="height:26px;padding:0 10px;font-size:11px;" title="Instantly cloak tab title &amp; favicon">Instant Cloak</button>
           <button type="button" class="pill-btn" id="btn-ws-tools" style="height:26px;padding:0 10px;font-size:11px;">Tools</button>
           <button type="button" class="pill-btn" id="btn-ws-boss" style="height:26px;padding:0 10px;font-size:11px;" title="Double-tap Shift anywhere to toggle Boss Screen">Boss Doc (Shift×2)</button>
@@ -3699,33 +4320,75 @@ ins.adsbygoogle,
         ></iframe>
       </section>
 
-      <!-- 1B. Built-In Discord-Styled Community Chat (Vux Chat) -->
+      <!-- 1B. Built-In Discord-Styled Community Chat + #0001 IDs + Friends + Groups + Mod (Vux Chat) -->
       <section class="view-panel" id="view-chat" aria-label="Vux Community Chat Room">
         <div class="vux-chat-shell">
           <div class="chat-sidebar">
-            <div style="display:flex;flex-direction:column;gap:12px;">
-              <div style="display:flex;flex-direction:column;gap:8px;">
-                <div style="display:flex;align-items:center;justify-content:space-between;padding:0 4px;">
-                  <span class="eyebrow">Vux Chat Channels</span>
-                  <span class="sub" id="chat-sync-status">Live Sync</span>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;padding:0 2px;">
+                <span class="eyebrow">Vux Social</span>
+                <span class="sub" id="chat-sync-status">Live Sync</span>
+              </div>
+
+              <div class="chat-mode-tabs" id="chat-sidebar-tabs" role="tablist" aria-label="Social Sections">
+                <button type="button" class="chat-mode-tab active" data-socialtab="channels">Channels</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="friends">Friends</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="groups">Groups</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="dms">DMs</button>
+              </div>
+
+              <div id="social-pane-channels" style="display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;flex-direction:column;gap:4px;" id="chat-channel-list"></div>
+              </div>
+
+              <div id="social-pane-friends" style="display:none;flex-direction:column;gap:8px;">
+                <form id="chat-add-friend-form" style="display:flex;gap:4px;">
+                  <input type="text" class="input" id="chat-add-friend-input" placeholder="Add #0002..." aria-label="Friend Tag ID" maxlength="10" style="flex:1;height:28px;font-size:11px;padding:0 8px;" />
+                  <button type="submit" class="btn btn-primary" style="height:28px;padding:0 8px;font-size:11px;">Add</button>
+                </form>
+                <div id="chat-friend-requests" style="display:flex;flex-direction:column;gap:4px;"></div>
+                <span class="eyebrow" style="font-size:10px;padding:0 2px;">Friends List</span>
+                <div id="chat-friends-list" class="chat-online-list" style="max-height:130px;"></div>
+              </div>
+
+              <div id="social-pane-groups" style="display:none;flex-direction:column;gap:6px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span class="eyebrow" style="font-size:10px;">Group Chats</span>
+                  <button type="button" class="btn btn-primary" id="btn-open-create-group" style="height:24px;padding:0 8px;font-size:11px;" title="Create Group Chat">+ New</button>
                 </div>
-                <div id="chat-channel-list" style="display:flex;flex-direction:column;gap:4px;"></div>
+                <div id="chat-groups-list" style="display:flex;flex-direction:column;gap:4px;"></div>
               </div>
-              <div style="display:flex;flex-direction:column;gap:6px;">
-                <span class="eyebrow" id="chat-online-heading" style="padding:0 4px;">Online Users (1)</span>
-                <div class="chat-online-list" id="chat-online-users"></div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:6px;" id="chat-dm-section">
-                <span class="eyebrow" style="padding:0 4px;">Direct Messages</span>
+
+              <div id="social-pane-dms" style="display:none;flex-direction:column;gap:6px;">
+                <span class="eyebrow" style="font-size:10px;">Direct Messages</span>
                 <div class="chat-online-list" id="chat-dm-list"></div>
               </div>
+
+              <div style="display:flex;flex-direction:column;gap:6px;">
+                <span class="eyebrow" id="chat-online-heading" style="padding:0 2px;">Online Users (1)</span>
+                <div class="chat-online-list" id="chat-online-users"></div>
+              </div>
             </div>
+
             <div class="panel-box" style="padding:10px;gap:8px;">
-              <span class="eyebrow">Chat Identity</span>
-              <input type="text" class="input" id="chat-profile-name" placeholder="Nickname..." maxlength="20" style="height:30px;font-size:12px;" />
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
-                <span class="sub">Avatar Color</span>
-                <div id="chat-color-swatches" style="display:flex;gap:4px;"></div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div class="chat-avatar av-border-none" id="chat-my-avatar-preview" style="width:34px;height:34px;font-size:13px;">G</div>
+                <div style="min-width:0;flex:1;">
+                  <div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap;">
+                    <strong id="chat-my-name-label" style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Guest</strong>
+                    <span class="vux-id-tag" id="chat-my-id-pill">#0002</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:4px;margin-top:2px;">
+                    <span class="vux-status-dot st-online" id="chat-my-status-dot"></span>
+                    <span class="sub" id="chat-my-status-label" style="font-size:10px;">Online</span>
+                    <span class="vux-owner-pill" id="chat-my-owner-badge" style="display:none;">👑 Owner #0001</span>
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                <button type="button" class="btn" id="btn-open-profile-modal" style="flex:1;height:26px;font-size:10px;padding:0 7px;">Customize PFP</button>
+                <button type="button" class="btn" id="btn-open-owner-auth" style="height:26px;font-size:10px;padding:0 7px;" title="Claim or verify Owner #0001">👑 #0001</button>
+                <button type="button" class="btn" id="btn-open-owner-mod" style="display:none;height:26px;font-size:10px;padding:0 7px;border-color:rgba(250,204,21,0.5);color:#fef08a;">Mod</button>
               </div>
             </div>
           </div>
@@ -3734,13 +4397,16 @@ ins.adsbygoogle,
             <div class="chat-topbar">
               <div>
                 <div style="font-family:var(--font-display);font-size:16px;font-weight:800;" id="chat-active-channel-title">#general</div>
-                <div class="sub" id="chat-active-channel-topic">Hang out, share links, right-click usernames to call or DM</div>
+                <div class="sub" id="chat-active-channel-topic">Hang out, share links, right-click usernames to call, add friend, or DM</div>
               </div>
               <div class="pill-row">
+                <button type="button" class="pill-btn" id="btn-toggle-activity-feed" style="height:28px;font-size:11px;">Friends Activity</button>
                 <button type="button" class="btn" id="chat-call-dm-peer-btn" style="display:none;height:28px;font-size:11px;">Call User</button>
                 <button type="button" class="btn" id="chat-clear-channel-btn" style="height:28px;font-size:11px;">Reset Room</button>
               </div>
             </div>
+
+            <div class="chat-activity-feed" id="chat-activity-feed" aria-label="Live Friends Activity Feed"></div>
 
             <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
 
@@ -3764,7 +4430,7 @@ ins.adsbygoogle,
         <div class="vux-ai-shell">
           <div class="vux-ai-topbar">
             <div class="vux-ai-brand">
-              <span class="vux-ai-crest-box">${Z}</span>
+              <span class="vux-ai-crest-box">${X}</span>
               <div>
                 <div style="font-family:var(--font-display);font-size:17px;font-weight:800;letter-spacing:-0.025em;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                   <span>Vux.ai</span>
@@ -3789,7 +4455,7 @@ ins.adsbygoogle,
               allow="autoplay; fullscreen; clipboard-read; clipboard-write"
             ></iframe>
             <div class="overlay-status" id="ai-panel-loading">
-              <div class="vux-ai-crest-box" style="width:44px;height:44px;margin-bottom:4px;">${Z}</div>
+              <div class="vux-ai-crest-box" style="width:44px;height:44px;margin-bottom:4px;">${X}</div>
               <div class="spinner"></div>
               <div id="ai-panel-loading-msg" style="font-size:13px;font-weight:600;">Initializing Vux.ai via Render Wisp...</div>
               <button type="button" class="btn" id="ai-panel-dismiss-load" style="height:28px;font-size:11px;">Dismiss Loader</button>
@@ -3838,24 +4504,24 @@ ins.adsbygoogle,
         </div>
       </section>
 
-      <!-- 2A-Apps. Dedicated Web Apps Hub (${Y.length} Truffled-Style + Creative/Dev Apps) -->
+      <!-- 2A-Apps. Dedicated Web Apps Hub (${J.length} Truffled-Style + Creative/Dev Apps) -->
       <section class="view-panel" id="view-apps" aria-label="Web Apps Hub">
         <div class="view-scroll">
           <div class="container">
             <div class="section-head">
               <div>
                 <div class="eyebrow">Vux App Launcher · Creative, Emulators, Dev &amp; Social</div>
-                <h1 class="h1">Apps (<span id="apps-total-count">${Y.length}</span>)</h1>
+                <h1 class="h1">Apps (<span id="apps-total-count">${J.length}</span>)</h1>
               </div>
               <span class="sub" id="apps-status">Click any app to launch in Vux Overlay or Scramjet Browser</span>
             </div>
 
             <div class="toolbar">
               <div class="pill-row" id="apps-cat-pills">
-                ${J.map((e,t)=>`<button type="button" class="pill-btn${t===0?` active`:``}" data-appcat="${e.replace(/&/g,`&amp;`)}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+                ${q.map((e,t)=>`<button type="button" class="pill-btn${t===0?` active`:``}" data-appcat="${e.replace(/&/g,`&amp;`)}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
                 `)}
               </div>
-              <input type="text" class="input" id="apps-search" placeholder="Search ${Y.length} web apps..." style="width:240px;" />
+              <input type="text" class="input" id="apps-search" placeholder="Search ${J.length} web apps..." style="width:240px;" />
             </div>
 
             <div class="apps-grid" id="apps-grid"></div>
@@ -4062,36 +4728,152 @@ ins.adsbygoogle,
         </div>
       </section>
 
-      <!-- 4. Movies & TV Catalog (TVMaze + Internet Archive + Optional TMDB) -->
-      <section class="view-panel" id="view-movies" aria-label="Movies and TV">
+      <!-- 4. Vux Cinema (Pluto TV & Tubi Streaming Hub + Ad-Free Quick Watch) -->
+      <section class="view-panel" id="view-movies" aria-label="Vux Cinema Pluto TV and Tubi Streaming Hub">
         <div class="view-scroll">
           <div class="container">
             <div class="section-head">
               <div>
-                <div class="eyebrow">TVMaze Live API · Internet Archive Cinema · Optional TMDB</div>
-                <h1 class="h1">Movies &amp; TV</h1>
+                <div class="eyebrow">Vux Cinema · Pluto TV &amp; Tubi Streaming Hub · Ad-Free Quick Watch</div>
+                <h1 class="h1">Vux Cinema</h1>
               </div>
               <div class="pill-row">
-                <span class="sub" id="movies-status">Loading live TVMaze &amp; Archive.org catalog...</span>
-                <button type="button" class="btn btn-primary" id="btn-launch-cineruv" style="height:28px;font-size:11px;">Launch Cineruv</button>
+                <span class="sub" id="movies-status">Pluto TV, Tubi &amp; Ad-Free Quick Watch ready</span>
                 <button type="button" class="btn" id="btn-movies-tmdb-shortcut" style="height:28px;font-size:11px;">TMDB Key</button>
               </div>
+            </div>
+
+            <!-- Pluto TV & Tubi Platform Launcher -->
+            <div class="cinema-hub-platforms" id="cinema-streaming-hub">
+              <div class="cinema-platform-card" data-platform-card="pluto">
+                <div class="cinema-platform-head">
+                  <div class="cinema-platform-brand">
+                    <div class="cinema-platform-logo" style="background:linear-gradient(135deg,#fff200,#f59e0b);color:#09090b;" aria-hidden="true">P</div>
+                    <div>
+                      <strong style="font-size:16px;font-family:var(--font-display);display:block;">Pluto TV</strong>
+                      <span class="sub">pluto.tv · 250+ Free Live Channels &amp; Movies</span>
+                    </div>
+                  </div>
+                  <span class="eyebrow" style="color:#fde047;">Free Live TV</span>
+                </div>
+                <p class="sub" style="line-height:1.5;">
+                  Drop in for 24/7 live broadcast channels, anime marathons, action cinema, sci-fi, and retro cartoons with zero sign-up.
+                </p>
+                <div class="pill-row">
+                  <button type="button" class="btn btn-primary" id="btn-pluto-proxy" data-hub-proxy="https://pluto.tv">Open in Proxy Tab</button>
+                  <button type="button" class="btn" id="btn-pluto-blob" data-hub-blob="https://pluto.tv">Open in :blob Window</button>
+                </div>
+              </div>
+
+              <div class="cinema-platform-card" data-platform-card="tubi">
+                <div class="cinema-platform-head">
+                  <div class="cinema-platform-brand">
+                    <div class="cinema-platform-logo" style="background:linear-gradient(135deg,#ff4d4d,#a855f7);color:#ffffff;" aria-hidden="true">T</div>
+                    <div>
+                      <strong style="font-size:16px;font-family:var(--font-display);display:block;">Tubi</strong>
+                      <span class="sub">tubitv.com · Free HD Movies, Anime &amp; Live TV</span>
+                    </div>
+                  </div>
+                  <span class="eyebrow" style="color:#fb7185;">Free On-Demand</span>
+                </div>
+                <p class="sub" style="line-height:1.5;">
+                  Stream thousands of licensed HD action hits, anime series, comedies, sci-fi features, and retro cartoons legally with zero pop-up ads.
+                </p>
+                <div class="pill-row">
+                  <button type="button" class="btn btn-primary" id="btn-tubi-proxy" data-hub-proxy="https://tubitv.com">Open in Proxy Tab</button>
+                  <button type="button" class="btn" id="btn-tubi-blob" data-hub-blob="https://tubitv.com">Open in :blob Window</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Helpful DRM / X-Frame-Options Tip Banner -->
+            <div class="cinema-drm-tip" id="cinema-drm-tip" role="note" aria-label="Streaming Compatibility Tip">
+              <div style="min-width:0;flex:1;">
+                <strong style="font-size:12px;display:block;color:var(--text);">Why Pluto TV &amp; Tubi open in a Proxy Tab or :blob Window</strong>
+                <span class="sub" style="line-height:1.45;display:block;margin-top:2px;">
+                  Pluto TV and Tubi protect streams with Widevine DRM and <code style="color:var(--text);">X-Frame-Options</code> headers that block standard iframes. Use Proxy Tab (Scramjet + Wisp) or :blob Window below, or watch ad-free Quick Watch films directly in-page.
+                </span>
+              </div>
+              <button type="button" class="btn" id="btn-cinema-drm-help" style="height:30px;font-size:11px;white-space:nowrap;">Iframe Blocked Help</button>
+            </div>
+
+            <!-- Channel Guide & Category Shortcuts -->
+            <div style="display:flex;flex-direction:column;gap:12px;" id="cinema-channel-guide">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <div class="eyebrow">Pluto TV &amp; Tubi Channel Guide</div>
+                  <strong style="font-size:16px;font-family:var(--font-display);">Quick Category Shortcuts</strong>
+                </div>
+                <div class="pill-row" id="cinema-hub-platform-filter" role="tablist" aria-label="Filter streaming platforms">
+                  <button type="button" class="pill-btn active" data-hub-platform="all">All Platforms</button>
+                  <button type="button" class="pill-btn" data-hub-platform="pluto">Pluto TV</button>
+                  <button type="button" class="pill-btn" data-hub-platform="tubi">Tubi</button>
+                </div>
+              </div>
+
+              <div class="pill-row" id="cinema-hub-categories" role="tablist" aria-label="Streaming categories">
+                <button type="button" class="pill-btn active" data-hub-cat="all">All Categories</button>
+                <button type="button" class="pill-btn" data-hub-cat="live-tv">Live TV</button>
+                <button type="button" class="pill-btn" data-hub-cat="action">Action Movies</button>
+                <button type="button" class="pill-btn" data-hub-cat="anime">Anime</button>
+                <button type="button" class="pill-btn" data-hub-cat="comedy">Comedy</button>
+                <button type="button" class="pill-btn" data-hub-cat="sci-fi">Sci-Fi</button>
+                <button type="button" class="pill-btn" data-hub-cat="retro-cartoons">Retro Cartoons</button>
+              </div>
+
+              <div class="cinema-channels-grid" id="cinema-channels-grid"></div>
+            </div>
+
+            <!-- Quick Watch (In-Page) Row -->
+            <div style="display:flex;flex-direction:column;gap:10px;" id="cinema-quick-watch-wrap">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+                <div>
+                  <div class="eyebrow">Instant In-Page Playback · Zero Pop-Up Ads</div>
+                  <strong style="font-size:16px;font-family:var(--font-display);">Quick Watch (In-Page)</strong>
+                </div>
+                <div class="pill-row">
+                  <span class="sub">Internet Archive &amp; YouTube Free Movies</span>
+                  <button type="button" class="btn" id="btn-yt-free-movies-proxy" style="height:28px;font-size:11px;">Browse YouTube Free Movies</button>
+                </div>
+              </div>
+              <div class="cinema-quick-watch-grid" id="cinema-quick-watch-grid"></div>
+            </div>
+
+            <div class="cinema-hero-banner" id="cinema-hero-banner">
+              <div class="cinema-hero-overlay"></div>
+              <div class="cinema-hero-content">
+                <span class="eyebrow" id="cinema-hero-eyebrow">FEATURED DISCOVERY</span>
+                <h2 id="cinema-hero-title" style="font-family:var(--font-display);font-size:26px;font-weight:900;color:#ffffff;margin:0;">Interstellar</h2>
+                <p id="cinema-hero-summary" class="sub" style="color:#e2e8f0;line-height:1.5;max-width:520px;">A team of explorers travels through a newly discovered wormhole in space to secure humanity&apos;s survival.</p>
+                <div class="pill-row" style="margin-top:4px;">
+                  <button type="button" class="btn btn-primary" id="cinema-hero-play">Watch Trailer / Find Stream</button>
+                  <button type="button" class="btn" id="cinema-hero-next">Next Featured</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cinema-continue-wrap" id="cinema-continue-wrap">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <span class="eyebrow">Continue Watching</span>
+                <button type="button" class="btn" id="btn-clear-continue-watching" style="height:24px;padding:0 8px;font-size:10px;">Clear</button>
+              </div>
+              <div class="cinema-continue-row" id="cinema-continue-row"></div>
             </div>
 
             <div class="toolbar">
               <div class="pill-row" id="movie-genres">
                 <button type="button" class="pill-btn active" data-genre="all">All</button>
                 <button type="button" class="pill-btn" data-genre="trending">Trending</button>
+                <button type="button" class="pill-btn" data-genre="movies">Movies</button>
+                <button type="button" class="pill-btn" data-genre="series">Series</button>
                 <button type="button" class="pill-btn" data-genre="action">Action</button>
                 <button type="button" class="pill-btn" data-genre="sci-fi">Sci-Fi</button>
                 <button type="button" class="pill-btn" data-genre="comedy">Comedy</button>
                 <button type="button" class="pill-btn" data-genre="anime">Anime</button>
-                <button type="button" class="pill-btn" data-genre="public-domain">Full Public-Domain Movies</button>
-                <button type="button" class="pill-btn" data-genre="cineruv">Cineruv</button>
               </div>
 
               <form id="movies-search-form" class="pill-row">
-                <input type="text" class="input" id="movies-query" placeholder="Search TVMaze shows, anime, or Archive films..." style="width:265px;" />
+                <input type="text" class="input" id="movies-query" placeholder="Search movies, series, anime..." style="width:265px;" />
                 <button type="submit" class="btn btn-primary">Search</button>
                 <button type="button" class="btn" id="btn-movies-reset">Reset</button>
               </form>
@@ -4280,7 +5062,7 @@ ins.adsbygoogle,
     </div>
   </div>
 
-  <!-- Embedded Theater View Overlay -->
+  <!-- Embedded Theater View Overlay (Ad-Free In-Page + Pluto/Tubi Proxy Launcher) -->
   <div class="overlay" id="movie-overlay" aria-label="Embedded Theater View">
     <div class="overlay-bar">
       <div style="display:flex;align-items:center;gap:10px;min-width:0;">
@@ -4291,67 +5073,61 @@ ins.adsbygoogle,
         <button type="button" class="btn" id="movie-ov-pip">PiP Window</button>
         <button type="button" class="btn" id="movie-ov-theater">Theater Mode</button>
         <button type="button" class="btn" id="movie-ov-fs">Fullscreen</button>
-        <button type="button" class="btn" id="movie-ov-proxy">Open in Vux</button>
+        <button type="button" class="btn" id="movie-ov-proxy">Open in Proxy Tab</button>
         <button type="button" class="btn btn-primary" id="movie-ov-close">Close</button>
       </div>
     </div>
     <div class="theater-body">
       <div class="theater-inner">
         <div class="theater-source-bar" id="cinema-source-bar">
-          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Player Source Switcher">
-            <span class="eyebrow" style="margin-right:4px;">Player Source</span>
-            <button type="button" class="pill-btn" data-player-source="trailer" id="src-btn-trailer">Trailer</button>
-            <button type="button" class="pill-btn" data-player-source="archive" id="src-btn-archive">Internet Archive</button>
-            <button type="button" class="pill-btn" data-player-source="custom" id="src-btn-custom">Custom Embed URL</button>
+          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Cinema Playback Sources">
+            <span class="eyebrow" style="margin-right:4px;">Playback</span>
+            <button type="button" class="pill-btn active" data-player-source="inpage" id="src-btn-inpage">Quick Watch (In-Page)</button>
+            <button type="button" class="pill-btn" data-player-source="trailer" id="src-btn-trailer">Official Trailer</button>
+            <button type="button" class="pill-btn" id="btn-ov-pluto-proxy">Find on Pluto TV</button>
+            <button type="button" class="pill-btn" id="btn-ov-tubi-proxy">Find on Tubi</button>
+            <button type="button" class="pill-btn" id="btn-ov-blob-window">Open in :blob</button>
           </div>
-          <a
-            id="cinema-open-new-tab"
-            class="btn"
-            href="https://archive.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Open current player directly in a new tab if X-Frame-Options blocks embedding"
-          >Open Player in New Tab</a>
+          <div class="pill-row">
+            <a
+              id="cinema-open-new-tab"
+              class="btn"
+              href="https://tubitv.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open current stream directly in a new browser tab"
+            >Open in New Tab</a>
+          </div>
         </div>
 
         <div class="theater-player-box" id="movie-ov-stage">
           <iframe
             id="cinema-player-frame"
-            title="Vux Embedded Theater Player"
+            title="Vux Cinema Video Player"
             allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-            referrerpolicy="no-referrer"
+            allowfullscreen
+            referrerpolicy="origin"
           ></iframe>
           <div class="theater-fallback" id="cinema-player-fallback">
-            <span class="eyebrow">Embedded Player Notice</span>
-            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">No direct video stream attached to this metadata title</strong>
-            <p class="sub" id="cinema-fallback-msg" style="max-width:520px;line-height:1.5;">
-              TVMaze provides full episode guides, cast, and metadata without requiring an API key. Switch to Internet Archive, paste a custom embed URL below, or open the player directly in a new tab if the host blocks embedding.
+            <span class="eyebrow">Iframe Blocked / DRM Guidance</span>
+            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">Pluto TV &amp; Tubi require a Proxy Tab or :blob Window</strong>
+            <p class="sub" id="cinema-fallback-msg" style="max-width:540px;line-height:1.55;">
+              Services like Pluto TV and Tubi use DRM and X-Frame-Options headers that block standard iframes. Launch in a Vux Proxy Browser tab (Scramjet + Wisp) or a standalone :blob window to watch cleanly without blocks.
             </p>
-            <div class="pill-row" style="justify-content:center;">
-              <button type="button" class="btn btn-primary" id="cinema-fallback-retry">Reload Embed</button>
+            <div class="pill-row" style="justify-content:center;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" id="cinema-fallback-proxy">Open in Proxy Tab</button>
+              <button type="button" class="btn" id="cinema-fallback-blob">Open in :blob Window</button>
+              <button type="button" class="btn" id="cinema-fallback-retry">Reload In-Page</button>
               <a
                 id="cinema-fallback-new-tab"
                 class="btn"
-                href="https://archive.org"
+                href="https://tubitv.com"
                 target="_blank"
                 rel="noopener noreferrer"
-              >Open Player in New Tab</a>
-              <button type="button" class="btn" id="cinema-fallback-proxy">Search Watch Page in Vux</button>
+              >Open in New Tab</a>
             </div>
           </div>
         </div>
-
-        <form class="panel-box" id="cinema-embed-form" style="padding:12px 14px;gap:8px;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-            <span class="eyebrow">Configurable Embed Player URL</span>
-            <span class="sub" id="cinema-embed-hint">Supports Archive.org embeds, YouTube embeds, or custom player URLs</span>
-          </div>
-          <div class="pill-row" style="width:100%;">
-            <input type="text" class="input" id="cinema-embed-input" placeholder="https://archive.org/embed/... or custom embed URL..." style="flex:1;min-width:220px;" />
-            <button type="submit" class="btn btn-primary">Load Embed</button>
-            <button type="button" class="btn" id="cinema-embed-auto">Auto Stream</button>
-          </div>
-        </form>
 
         <div class="panel-box" id="cinema-episodes-panel" style="display:none;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
@@ -4528,7 +5304,7 @@ ins.adsbygoogle,
   <div class="vux-pip-widget" id="vux-pip-widget" role="dialog" aria-label="Vux Floating Mini Window">
     <div class="vux-pip-head" id="vux-pip-drag-handle">
       <div style="display:flex;align-items:center;gap:6px;min-width:0;flex:1;">
-        <span class="rail-logo-mark" style="width:20px;height:20px;font-size:10px;">${X}</span>
+        <span class="rail-logo-mark" style="width:20px;height:20px;font-size:10px;">${Y}</span>
         <strong id="vux-pip-title" style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Vux Mini Player</strong>
       </div>
       <div class="pill-row">
@@ -4567,40 +5343,40 @@ ins.adsbygoogle,
     </div>
   </div>
 
-  <!-- Customization Studio Modal (${g.length} Themes, ${z.length} Animated BGs, ${H.length} Color Shifts, ${W.length}+ Fonts, ${G.length} Layouts) -->
+  <!-- Customization Studio Modal (${g.length} Themes, ${R.length} Animated BGs, ${V.length} Color Shifts, ${U.length}+ Fonts, ${W.length} Layouts) -->
   <div class="modal-backdrop" id="settings-modal">
     <div class="modal-card studio-modal-card">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
         <div>
           <strong style="font-size:17px;font-family:var(--font-display);">Vux Customization Studio</strong>
-          <div class="sub">${g.length} Themes · ${z.length} Animated BGs · ${H.length} Dynamic Gradients · ${W.length}+ Fonts (incl. Cursive) · ${G.length} Layouts</div>
+          <div class="sub">${g.length} Themes · ${R.length} Animated BGs · ${V.length} Dynamic Gradients · ${U.length}+ Fonts (incl. Cursive) · ${W.length} Layouts</div>
         </div>
         <button type="button" class="btn" id="btn-close-settings">Close</button>
       </div>
 
       <div class="settings-nav" id="settings-tabs">
         <button type="button" class="pill-btn active" data-stab="appearance">${g.length} Themes</button>
-        <button type="button" class="pill-btn" data-stab="uihub">UI Hub (${K.length} Shells)</button>
-        <button type="button" class="pill-btn" data-stab="animbg">${z.length} Animated BGs</button>
-        <button type="button" class="pill-btn" data-stab="dynbg">${H.length} Color Shifts</button>
-        <button type="button" class="pill-btn" data-stab="fonts">${W.length}+ Fonts</button>
-        <button type="button" class="pill-btn" data-stab="layout">${G.length}+ Layouts</button>
+        <button type="button" class="pill-btn" data-stab="uihub">UI Hub (${G.length} Shells)</button>
+        <button type="button" class="pill-btn" data-stab="animbg">${R.length} Animated BGs</button>
+        <button type="button" class="pill-btn" data-stab="dynbg">${V.length} Color Shifts</button>
+        <button type="button" class="pill-btn" data-stab="fonts">${U.length}+ Fonts</button>
+        <button type="button" class="pill-btn" data-stab="layout">${W.length}+ Layouts</button>
         <button type="button" class="pill-btn" data-stab="scripts">Adblock &amp; Scripts</button>
         <button type="button" class="pill-btn" data-stab="cloak">Cloak &amp; Share</button>
       </div>
 
-      <!-- Pane 0: Proxy UI Hub (${K.length} Complete Interface Shells) -->
+      <!-- Pane 0: Proxy UI Hub (${G.length} Complete Interface Shells) -->
       <div class="settings-pane" id="spane-uihub">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <span class="eyebrow">Proxy UI Shells (<span id="studio-uihub-count">${K.length}</span> / ${K.length})</span>
+          <span class="eyebrow">Proxy UI Shells (<span id="studio-uihub-count">${G.length}</span> / ${G.length})</span>
           <div class="pill-row">
-            <input type="text" class="input" id="studio-uihub-search" placeholder="Search ${K.length} UI shells..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
+            <input type="text" class="input" id="studio-uihub-search" placeholder="Search ${G.length} UI shells..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
             <button type="button" class="pill-btn" id="btn-studio-random-shell">Randomize on Launch: Off</button>
           </div>
         </div>
         <div class="pill-row" id="studio-uihub-cats">
-          <button type="button" class="pill-btn active" data-shcat="All">All (${K.length})</button>
-          ${q.map(e=>`<button type="button" class="pill-btn" data-shcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+          <button type="button" class="pill-btn active" data-shcat="All">All (${G.length})</button>
+          ${K.map(e=>`<button type="button" class="pill-btn" data-shcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
           `)}
         </div>
         <div class="uihub-grid" id="studio-uihub-grid"></div>
@@ -4670,18 +5446,18 @@ ins.adsbygoogle,
         </div>
       </div>
 
-      <!-- Pane 2: ${z.length} Animated Canvas Backgrounds -->
+      <!-- Pane 2: ${R.length} Animated Canvas Backgrounds -->
       <div class="settings-pane" id="spane-animbg">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <span class="eyebrow">Canvas FX (<span id="animbg-count-shown">${z.length}</span> / ${z.length})</span>
+          <span class="eyebrow">Canvas FX (<span id="animbg-count-shown">${R.length}</span> / ${R.length})</span>
           <div class="pill-row">
-            <input type="text" class="input" id="animbg-search" placeholder="Search ${z.length} canvas effects..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
+            <input type="text" class="input" id="animbg-search" placeholder="Search ${R.length} canvas effects..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
             <button type="button" class="btn" id="btn-animbg-off" style="height:28px;font-size:11px;padding:0 10px;">Turn Off</button>
           </div>
         </div>
         <div class="pill-row" id="animbg-cat-pills">
-          <button type="button" class="pill-btn active" data-animcat="All">All (${z.length})</button>
-          ${R.map(e=>`<button type="button" class="pill-btn" data-animcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+          <button type="button" class="pill-btn active" data-animcat="All">All (${R.length})</button>
+          ${L.map(e=>`<button type="button" class="pill-btn" data-animcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
           `)}
         </div>
         <div class="studio-grid" id="animbg-grid"></div>
@@ -4713,18 +5489,18 @@ ins.adsbygoogle,
         </div>
       </div>
 
-      <!-- Pane 3: ${H.length} Dynamic Color-Changing Backgrounds -->
+      <!-- Pane 3: ${V.length} Dynamic Color-Changing Backgrounds -->
       <div class="settings-pane" id="spane-dynbg">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <span class="eyebrow">Color-Shifting Ambients (<span id="dynbg-count-shown">${H.length}</span> / ${H.length})</span>
+          <span class="eyebrow">Color-Shifting Ambients (<span id="dynbg-count-shown">${V.length}</span> / ${V.length})</span>
           <div class="pill-row">
-            <input type="text" class="input" id="dynbg-search" placeholder="Search ${H.length} mood shifts..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
+            <input type="text" class="input" id="dynbg-search" placeholder="Search ${V.length} mood shifts..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
             <button type="button" class="btn" id="btn-dynbg-off" style="height:28px;font-size:11px;padding:0 10px;">Turn Off</button>
           </div>
         </div>
         <div class="pill-row" id="dynbg-cat-pills">
-          <button type="button" class="pill-btn active" data-dyncat="All">All (${H.length})</button>
-          ${B.map(e=>`<button type="button" class="pill-btn" data-dyncat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+          <button type="button" class="pill-btn active" data-dyncat="All">All (${V.length})</button>
+          ${z.map(e=>`<button type="button" class="pill-btn" data-dyncat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
           `)}
         </div>
         <div class="studio-grid" id="dynbg-grid"></div>
@@ -4742,29 +5518,29 @@ ins.adsbygoogle,
         </div>
       </div>
 
-      <!-- Pane 4: ${W.length}+ Curated Google Fonts -->
+      <!-- Pane 4: ${U.length}+ Curated Google Fonts -->
       <div class="settings-pane" id="spane-fonts">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <span class="eyebrow">Font Library (<span id="fonts-count-shown">${W.length}</span> fonts · lazy loaded)</span>
+          <span class="eyebrow">Font Library (<span id="fonts-count-shown">${U.length}</span> fonts · lazy loaded)</span>
           <div class="pill-row">
             <input type="text" class="input" id="font-preview-sample" value="The quick brown fox jumps — 12345" placeholder="Preview text..." style="height:28px;width:205px;font-size:11px;padding:0 9px;" />
-            <input type="text" class="input" id="fonts-search" placeholder="Search ${W.length}+ fonts..." style="height:28px;width:145px;font-size:11px;padding:0 9px;" />
+            <input type="text" class="input" id="fonts-search" placeholder="Search ${U.length}+ fonts..." style="height:28px;width:145px;font-size:11px;padding:0 9px;" />
             <button type="button" class="btn" id="btn-font-reset" style="height:28px;font-size:11px;padding:0 10px;">Default Font</button>
           </div>
         </div>
         <div class="pill-row" id="fonts-cat-pills">
-          <button type="button" class="pill-btn active" data-fcat="All">All (${W.length})</button>
-          ${U.map(e=>`<button type="button" class="pill-btn" data-fcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+          <button type="button" class="pill-btn active" data-fcat="All">All (${U.length})</button>
+          ${H.map(e=>`<button type="button" class="pill-btn" data-fcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
           `)}
         </div>
         <div class="studio-grid" id="fonts-grid"></div>
       </div>
 
-      <!-- Pane 5: ${G.length}+ Switchable Layout Presets -->
+      <!-- Pane 5: ${W.length}+ Switchable Layout Presets -->
       <div class="settings-pane" id="spane-layout">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-          <span class="eyebrow">Workspace Layout Presets (${G.length})</span>
-          <input type="text" class="input" id="layouts-search" placeholder="Search ${G.length} layouts..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
+          <span class="eyebrow">Workspace Layout Presets (${W.length})</span>
+          <input type="text" class="input" id="layouts-search" placeholder="Search ${W.length} layouts..." style="height:28px;width:185px;font-size:11px;padding:0 9px;" />
         </div>
         <div class="studio-grid" id="layouts-grid" style="max-height:230px;"></div>
 
@@ -4980,7 +5756,7 @@ ins.adsbygoogle,
     <div class="vb-loader-card">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
         <div style="display:flex;align-items:center;gap:10px;">
-          <span class="rail-logo-mark" style="width:38px;height:38px;font-size:16px;">${X}</span>
+          <span class="rail-logo-mark" style="width:38px;height:38px;font-size:16px;">${Y}</span>
           <div>
             <div style="font-family:var(--font-display);font-size:18px;font-weight:800;letter-spacing:-0.03em;">Vux</div>
             <div class="sub" id="vb-loader-status">Preparing isolated workspace &amp; themes...</div>
@@ -5008,7 +5784,10 @@ ins.adsbygoogle,
     <div class="vux-ctx-head" id="vux-ctx-target-label">User Actions</div>
     <button type="button" class="vux-ctx-item" id="ctx-call-user">📞 Call User</button>
     <button type="button" class="vux-ctx-item" id="ctx-dm-user">💬 Direct Message</button>
-    <button type="button" class="vux-ctx-item" id="ctx-copy-user">📋 Copy Username</button>
+    <button type="button" class="vux-ctx-item" id="ctx-friend-user">🤝 Add Friend</button>
+    <button type="button" class="vux-ctx-item" id="ctx-copy-user">📋 Copy Name &amp; #ID</button>
+    <button type="button" class="vux-ctx-item" id="ctx-mute-user" style="display:none;color:#fcd34d;">🔇 Mute #ID</button>
+    <button type="button" class="vux-ctx-item" id="ctx-ban-user" style="display:none;color:#fda4af;">🔨 Ban #ID</button>
   </div>
 
   <!-- Incoming 1-on-1 Voice Call Modal -->
@@ -5033,28 +5812,161 @@ ins.adsbygoogle,
     <button type="button" class="btn" id="btn-lite-pill-dismiss" style="height:24px;padding:0 8px;font-size:11px;" aria-label="Dismiss Lite Mode notice">&times;</button>
   </div>
 
-  <!-- Floating Proxy UI Hub Modal (15 Shells Gallery) -->
-  <div class="modal-backdrop" id="vux-ui-hub-modal" role="dialog" aria-modal="true" aria-label="Proxy UI Hub (15 Shells)">
+  <!-- Floating Proxy UI Hub Modal (${G.length} Shells Gallery) -->
+  <div class="modal-backdrop" id="vux-ui-hub-modal" role="dialog" aria-modal="true" aria-label="Proxy UI Hub (${G.length} Shells)">
     <div class="modal-card" style="max-width:980px;">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
         <div>
-          <strong style="font-size:18px;font-family:var(--font-display);">Proxy UI Hub (${K.length} Interface Shells)</strong>
-          <div class="sub">Switch layout, navigation chrome, and homepage style instantaneously with zero reload — active tabs, music &amp; calls stay live.</div>
+          <strong style="font-size:18px;font-family:var(--font-display);">Proxy UI Hub (${G.length} Interface Shells)</strong>
+          <div class="sub">Scaled 1:1 live previews — switch layout, navigation chrome, and homepage style instantaneously with zero reload.</div>
         </div>
         <button type="button" class="btn" id="btn-close-ui-hub">Close</button>
       </div>
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
         <div class="pill-row" id="modal-uihub-cats">
-          <button type="button" class="pill-btn active" data-shcat="All">All (${K.length})</button>
-          ${q.map(e=>`<button type="button" class="pill-btn" data-shcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
+          <button type="button" class="pill-btn active" data-shcat="All">All (${G.length})</button>
+          ${K.map(e=>`<button type="button" class="pill-btn" data-shcat="${e}">${e.replace(/&/g,`&amp;`)}</button>`).join(`
           `)}
         </div>
         <div class="pill-row">
-          <input type="text" class="input" id="modal-uihub-search" placeholder="Search ${K.length} proxy UIs..." aria-label="Search Proxy UI Shells" style="height:30px;width:190px;font-size:12px;" />
+          <input type="text" class="input" id="modal-uihub-search" placeholder="Search ${G.length} proxy UIs..." aria-label="Search Proxy UI Shells" style="height:30px;width:190px;font-size:12px;" />
           <button type="button" class="pill-btn" id="btn-toggle-random-shell">Randomize on Launch: Off</button>
         </div>
       </div>
       <div class="uihub-grid" id="modal-uihub-grid" style="max-height:460px;"></div>
+    </div>
+  </div>
+
+  <!-- Profile & PFP Customizer Modal -->
+  <div class="modal-backdrop" id="vux-profile-modal" role="dialog" aria-modal="true" aria-label="Customize Profile and Avatar">
+    <div class="modal-card" style="max-width:620px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow">Vux Identity</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Profile &amp; Avatar Customizer</h3>
+        </div>
+        <button type="button" class="btn" id="vux-profile-close">Close</button>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label class="eyebrow" for="vux-prof-name-in">Display Name</label>
+          <input type="text" class="input" id="vux-prof-name-in" maxlength="20" placeholder="Your name..." />
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label class="eyebrow" for="vux-prof-status-sel">Status</label>
+          <select class="select" id="vux-prof-status-sel">
+            ${O.map(e=>`<option value="${e.id}">${e.label}</option>`).join(``)}
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <label class="eyebrow" for="vux-prof-bio-in">Bio</label>
+        <input type="text" class="input" id="vux-prof-bio-in" maxlength="100" placeholder="Short bio or favorite game..." />
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Animated Avatar Border</span>
+        <div class="pill-row" id="vux-prof-borders">
+          ${k.map(e=>`<button type="button" class="pill-btn" data-avborder="${e.id}">${e.label}</button>`).join(``)}
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+        <div>
+          <span class="eyebrow">Custom Photo Upload (128x128)</span>
+          <div class="sub">Upload any image or pick from 32 SVG/gradient presets below</div>
+        </div>
+        <div class="pill-row">
+          <input type="file" id="vux-pfp-upload" accept="image/*" style="font-size:11px;max-width:190px;" aria-label="Upload custom profile picture" />
+          <button type="button" class="btn" id="vux-pfp-clear-upload" style="height:28px;font-size:11px;">Use Preset</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">32 Avatar Presets</span>
+        <div class="avatar-preset-grid" id="vux-avatar-preset-grid"></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn btn-primary" id="vux-profile-save">Save Profile</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner #0001 PIN Claim & Verification Modal -->
+  <div class="modal-backdrop" id="vux-owner-auth-modal" role="dialog" aria-modal="true" aria-label="Owner #0001 Verification">
+    <div class="modal-card" style="max-width:440px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow" style="color:#facc15;">👑 Reserved ID #0001</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Owner Account Verification</h3>
+        </div>
+        <button type="button" class="btn" id="vux-owner-auth-close">Close</button>
+      </div>
+      <p class="sub" id="vux-owner-auth-desc" style="line-height:1.5;">
+        ID #0001 (Val) is locked by an Owner PIN so nobody else can spoof it. Set your Owner PIN on first setup or enter your PIN to unlock Owner #0001 moderation controls.
+      </p>
+      <form id="vux-owner-auth-form" style="display:flex;flex-direction:column;gap:10px;">
+        <input type="password" class="input" id="vux-owner-pin-input" placeholder="Enter Owner #0001 PIN (min 4 chars)..." minlength="4" maxlength="32" required />
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn" id="vux-owner-release-btn" style="display:none;">Sign Out #0001</button>
+          <button type="submit" class="btn btn-primary" id="vux-owner-submit-btn">Verify / Claim #0001</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Create Group Chat Modal -->
+  <div class="modal-backdrop" id="vux-create-group-modal" role="dialog" aria-modal="true" aria-label="Create Group Chat">
+    <div class="modal-card" style="max-width:480px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow">Group Room</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Create Group Chat</h3>
+        </div>
+        <button type="button" class="btn" id="vux-group-create-close">Close</button>
+      </div>
+      <form id="vux-create-group-form" style="display:flex;flex-direction:column;gap:10px;">
+        <input type="text" class="input" id="vux-group-name-in" placeholder="Group name (e.g. Squad Lobby)..." maxlength="32" required />
+        <input type="text" class="input" id="vux-group-invites-in" placeholder="Invite #IDs comma-separated (e.g. #0002, #0004)..." />
+        <div id="vux-group-friend-checks" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        <button type="submit" class="btn btn-primary">Create Group Room</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Owner #0001 Moderation Panel Modal -->
+  <div class="modal-backdrop" id="vux-owner-mod-modal" role="dialog" aria-modal="true" aria-label="Owner #0001 Moderation Panel">
+    <div class="modal-card" style="max-width:620px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow" style="color:#facc15;">👑 Owner #0001 Controls</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">User Moderation &amp; Ban Panel</h3>
+        </div>
+        <button type="button" class="btn" id="vux-owner-mod-close">Close</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <input type="text" class="input" id="vux-mod-target-tag" placeholder="Target #ID (e.g. #0003)" style="width:155px;" />
+        <input type="text" class="input" id="vux-mod-reason" placeholder="Reason (optional)" style="flex:1;min-width:160px;" />
+        <button type="button" class="btn" id="vux-mod-mute-btn">Mute</button>
+        <button type="button" class="btn btn-primary" id="vux-mod-ban-btn" style="background:#e11d48;color:#fff;">Ban ID</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Active Online Tags</span>
+        <div id="vux-mod-online-list" class="chat-online-list" style="max-height:140px;"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Banned &amp; Muted Registry</span>
+        <div id="vux-mod-registry-list" class="chat-online-list" style="max-height:150px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banned Account Lock Screen (Enforced for Banned #IDs) -->
+  <div class="vux-ban-screen" id="vux-ban-screen" role="alertdialog" aria-modal="true" aria-label="Account Restricted">
+    <div class="modal-card" style="max-width:440px;text-align:center;border-color:rgba(244,63,94,0.6);">
+      <span class="eyebrow" style="color:#fb7185;">🔨 Moderation Enforcement</span>
+      <h2 style="font-family:var(--font-display);font-size:22px;font-weight:900;">Your ID <span id="vux-ban-tag-label">#0000</span> Has Been Banned</h2>
+      <p class="sub" id="vux-ban-reason-text" style="line-height:1.5;">Access to Vux Chat and WebRTC voice calling was suspended by 👑 Owner #0001.</p>
+      <div class="pill-row" style="justify-content:center;">
+        <button type="button" class="btn" id="vux-ban-leave-chat">Return to Vux Browser</button>
+      </div>
     </div>
   </div>
 
@@ -5161,6 +6073,39 @@ ins.adsbygoogle,
           showToast('Popup blocked — click the popup icon in Chrome\\u2019s address bar to allow popups, then try again.');
         }
         setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
+      }
+
+      function openUrlInStandaloneBlob(targetUrl, label) {
+        var cleanTarget = String(targetUrl || '').trim();
+        if (!cleanTarget || !/^https?:/i.test(cleanTarget)) return;
+        var proxiedBrowserUrl = CFG.origin + '/scramjet-browser.html?q=' + encodeURIComponent(cleanTarget);
+        var safeTitle = String(label || 'Home - Classroom').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        var wrapperHtml = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8" />' +
+          '<meta name="viewport" content="width=device-width,initial-scale=1.0" />' +
+          '<title>Home - Classroom</title>' +
+          '<link rel="icon" type="image/png" href="' + CFG.classroomFavicon + '" />' +
+          '<style>html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000000;}' +
+          'iframe{width:100vw;height:100vh;border:none;display:block;}</style></head>' +
+          '<body><iframe name="VALemStandaloneFrame" src="' + proxiedBrowserUrl.replace(/"/g, '&quot;') + '" title="' + safeTitle + '" ' +
+          'allow="autoplay; gamepad; fullscreen; encrypted-media; picture-in-picture; clipboard-read; clipboard-write"></iframe>' +
+          '<script>(function(){var p=' + JSON.stringify(CFG.panicUrl) + ';' +
+          'function go(){try{if(document.documentElement)document.documentElement.style.display="none";}catch(_e){}' +
+          'try{if(window.top&&window.top.opener&&typeof window.top.close==="function")window.top.close();}catch(_e){}' +
+          'try{(window.top||window).location.replace(p);}catch(_e){}}' +
+          'window.addEventListener("keydown",function(e){if(e&&e.key==="Escape"){e.preventDefault();go();}},true);' +
+          'window.addEventListener("message",function(ev){if(ev&&ev.data&&ev.data.type==="valbrowse-panic")go();});' +
+          '})();<\\/script></body></html>';
+
+        var blob = new Blob([wrapperHtml], { type: 'text/html' });
+        var blobUrl = URL.createObjectURL(blob);
+        var win = window.open(blobUrl, 'VuxStreamStandalone', CFG.standaloneWindowFeatures);
+        setTimeout(function () { try { URL.revokeObjectURL(blobUrl); } catch (_e) {} }, 10000);
+        if (!win) {
+          showToast('Popup blocked for :blob window — opening inside Vux Proxy Browser tab instead.');
+          openInValBrowse(cleanTarget);
+        } else {
+          showToast('Opened ' + (label || 'stream') + ' in standalone :blob window (Esc to panic).');
+        }
       }
 
       /* ---------------- PANIC REDIRECT (ESC -> CLOSE / GOOGLE CLASSROOM) ---------------- */
@@ -5558,6 +6503,28 @@ ins.adsbygoogle,
         railEl.classList.toggle('mobile-open');
       });
 
+      /* Collapsible Categorized Sidebar Groups */
+      var railCatStates = Object.create(null);
+      try {
+        var savedCats = safeLSGet('vux_nav_groups_v1');
+        if (savedCats) railCatStates = JSON.parse(savedCats) || Object.create(null);
+      } catch (_e) {}
+      document.querySelectorAll('.rail-cat[data-rcat]').forEach(function (grp) {
+        var catKey = grp.getAttribute('data-rcat');
+        var head = grp.querySelector('.rail-cat-head');
+        if (!catKey || !head) return;
+        var isCollapsed = Boolean(railCatStates[catKey]);
+        grp.classList.toggle('collapsed', isCollapsed);
+        head.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
+        head.addEventListener('click', function () {
+          var nextCol = !grp.classList.contains('collapsed');
+          grp.classList.toggle('collapsed', nextCol);
+          head.setAttribute('aria-expanded', nextCol ? 'false' : 'true');
+          railCatStates[catKey] = nextCol;
+          safeLSSet('vux_nav_groups_v1', JSON.stringify(railCatStates));
+        });
+      });
+
       window.addEventListener('message', function (ev) {
         if (!ev || !ev.data) return;
         if (ev.data.type === 'valbrowse-panic') {
@@ -5575,7 +6542,7 @@ ins.adsbygoogle,
           }
         } else if (ev.data.type === 'gn-switch-tab' && typeof ev.data.tab === 'string') {
           var targetTab = ev.data.tab === 'games' ? 'modules' : ev.data.tab;
-          var allowed = { browser: 1, chat: 1, ai: 1, modules: 1, seraph: 1, gmshelf: 1, ckv: 1, gnmath: 1, retro: 1, movies: 1, books: 1, music: 1 };
+          var allowed = { browser: 1, chat: 1, ai: 1, modules: 1, seraph: 1, gmshelf: 1, ckv: 1, apps: 1, gnmath: 1, retro: 1, movies: 1, books: 1, music: 1 };
           if (allowed[targetTab]) {
             switchView(targetTab);
           }
@@ -6924,16 +7891,24 @@ ins.adsbygoogle,
         openInValBrowse('https://cdn.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html');
       });
 
-      /* ---------------- MOVIES & TV (TVMAZE + ARCHIVE.ORG + OPTIONAL TMDB) ---------------- */
+      /* ---------------- VUX CINEMA (PLUTO TV & TUBI HUB + AD-FREE QUICK WATCH) ---------------- */
       var movieGenre = 'all';
+      var hubCategoryFilter = 'all';
+      var hubPlatformFilter = 'all';
       var activeMovieObj = null;
       var activeMovieEpisodes = [];
       var activeSelectedEpisode = null;
-      var tvMazeShowsCache = Array.isArray(CFG.cinemaFallbackShows) ? CFG.cinemaFallbackShows.slice() : [];
-      var archiveMoviesCache = Array.isArray(CFG.cinemaFallbackMovies) ? CFG.cinemaFallbackMovies.slice() : [];
+      var trendingCatalogCache = Array.isArray(CFG.cinemaTrendingCatalog) ? CFG.cinemaTrendingCatalog.slice() : [];
+      var quickWatchCatalogCache = Array.isArray(CFG.quickWatchCatalog) ? CFG.quickWatchCatalog.slice() : [];
+      var streamingChannelGuideCache = Array.isArray(CFG.streamingChannelGuide) ? CFG.streamingChannelGuide.slice() : [];
+      var tvMazeShowsCache = (Array.isArray(CFG.cinemaFallbackShows) ? CFG.cinemaFallbackShows.slice() : []).map(function (s) {
+        if (s && Array.isArray(s.categoryTags) && s.categoryTags.indexOf('series') === -1) s.categoryTags.push('series');
+        return s;
+      });
       var tmdbMoviesCache = [];
       var cinemaSearchResults = null;
       var cinemaLiveFetched = false;
+      var cinemaHeroIdx = 0;
 
       function stripHtmlClient(raw) {
         return String(raw || '')
@@ -6948,10 +7923,11 @@ ins.adsbygoogle,
           .trim();
       }
 
-      function mapGenresClient(genres, source, showType, lang, rating) {
+      function mapGenresClient(genres, source, showType, lang, rating, mediaType) {
         var tags = ['all'];
-        if (source === 'archive') tags.push('public-domain');
         if (source === 'tmdb' || (typeof rating === 'number' && rating >= 7.8)) tags.push('trending');
+        if (mediaType === 'movie') tags.push('movies');
+        else if (mediaType === 'tv' || source === 'tvmaze') tags.push('series');
         var gs = (genres || []).map(function (g) { return String(g || '').toLowerCase(); });
         var st = String(showType || '').toLowerCase();
         var ln = String(lang || '').toLowerCase();
@@ -6972,78 +7948,350 @@ ins.adsbygoogle,
           id: 'tvmaze:' + show.id,
           externalId: String(show.id),
           source: 'tvmaze',
+          mediaType: 'tv',
           title: String(show.name).trim(),
           year: ym ? ym[1] : '',
           rating: rating,
           genres: genres,
-          categoryTags: mapGenresClient(genres, 'tvmaze', show.type, show.language, rating),
+          categoryTags: mapGenresClient(genres, 'tvmaze', show.type, show.language, rating, 'tv'),
           summary: stripHtmlClient(show.summary) || 'No synopsis available.',
           poster: (show.image && (show.image.medium || show.image.original)) || null,
           backdrop: (show.image && (show.image.original || show.image.medium)) || null,
           networkOrStudio: net,
           cast: [],
           embedUrl: '',
-          watchPageUrl: (show.officialSite && String(show.officialSite).trim()) || ('https://www.tvmaze.com/shows/' + show.id),
+          watchPageUrl: 'https://tubitv.com/search/' + encodeURIComponent(String(show.name).trim()),
           isFullMovie: false,
           imdbId: show.externals && show.externals.imdb ? String(show.externals.imdb).trim() : null
         };
       }
 
-      function normalizeArchiveClient(doc) {
-        if (!doc || !doc.identifier) return null;
-        var id = String(doc.identifier).trim();
-        var title = Array.isArray(doc.title) ? String(doc.title[0] || id).trim() : String(doc.title || id).trim();
-        var desc = stripHtmlClient(Array.isArray(doc.description) ? doc.description[0] : doc.description) || 'Complete legal public-domain feature film on Internet Archive.';
-        var yr = Array.isArray(doc.year) ? doc.year[0] : doc.year;
-        var low = (title + ' ' + desc).toLowerCase();
-        var tags = ['all', 'public-domain'];
-        var genres = ['Public Domain'];
-        if (/comedy|keaton|chaplin|friday/.test(low)) { genres.push('Comedy'); tags.push('comedy'); }
-        if (/sci-fi|space|living dead|plan 9|superman|scientist/.test(low)) { genres.push('Sci-Fi'); tags.push('sci-fi'); }
-        if (/action|adventure|general|war|western/.test(low)) { genres.push('Action'); tags.push('action'); }
-        return {
-          id: 'archive:' + id,
-          externalId: id,
-          source: 'archive',
-          title: title,
-          year: yr ? String(yr).slice(0, 4) : '',
-          rating: null,
-          genres: genres,
-          categoryTags: tags,
-          summary: desc,
-          poster: 'https://archive.org/services/img/' + encodeURIComponent(id),
-          backdrop: 'https://archive.org/services/img/' + encodeURIComponent(id),
-          networkOrStudio: 'Internet Archive Cinema',
-          cast: ['Public Domain Feature'],
-          embedUrl: 'https://archive.org/embed/' + encodeURIComponent(id),
-          watchPageUrl: 'https://archive.org/details/' + encodeURIComponent(id),
-          isFullMovie: true
-        };
-      }
-
-      function normalizeTmdbClient(m) {
+      function normalizeTmdbClient(m, mediaTypeHint) {
         if (!m || !m.id || !(m.title || m.name)) return null;
         var rel = String(m.release_date || m.first_air_date || '');
         var rating = typeof m.vote_average === 'number' && m.vote_average > 0 ? Number(m.vote_average.toFixed(1)) : null;
+        var mType = mediaTypeHint || (m.media_type === 'tv' || m.first_air_date ? 'tv' : 'movie');
+        var baseTags = ['all', 'trending', mType === 'tv' ? 'series' : 'movies'];
+        var titleStr = String(m.title || m.name).trim();
         return {
           id: 'tmdb:' + m.id,
           externalId: String(m.id),
           source: 'tmdb',
-          title: String(m.title || m.name).trim(),
+          mediaType: mType,
+          title: titleStr,
           year: rel ? rel.slice(0, 4) : '',
           rating: rating,
-          genres: ['TMDB Trending'],
-          categoryTags: ['all', 'trending'],
-          summary: String(m.overview || '').trim() || 'Trending TMDB movie.',
+          genres: [mType === 'tv' ? 'Series' : 'Movie'],
+          categoryTags: baseTags,
+          summary: String(m.overview || '').trim() || 'Discovery title ready to preview.',
           poster: m.poster_path ? ('https://image.tmdb.org/t/p/w500' + m.poster_path) : null,
-          backdrop: m.backdrop_path ? ('https://image.tmdb.org/t/p/w780' + m.backdrop_path) : null,
-          networkOrStudio: 'TMDB',
+          backdrop: m.backdrop_path ? ('https://image.tmdb.org/t/p/w1280' + m.backdrop_path) : (m.poster_path ? ('https://image.tmdb.org/t/p/w780' + m.poster_path) : null),
+          networkOrStudio: 'Vux Cinema · Discovery',
           cast: [],
           embedUrl: '',
-          watchPageUrl: 'https://www.themoviedb.org/movie/' + m.id,
-          isFullMovie: false
+          watchPageUrl: 'https://tubitv.com/search/' + encodeURIComponent(titleStr),
+          isFullMovie: mType === 'movie'
         };
       }
+
+      function renderStreamingChannels() {
+        var grid = document.getElementById('cinema-channels-grid');
+        if (!grid) return;
+        var items = streamingChannelGuideCache.filter(function (ch) {
+          if (hubCategoryFilter !== 'all' && ch.category !== hubCategoryFilter) return false;
+          if (hubPlatformFilter !== 'all' && ch.platform !== hubPlatformFilter) return false;
+          return true;
+        });
+        grid.innerHTML = '';
+        items.forEach(function (ch) {
+          var card = document.createElement('div');
+          card.className = 'cinema-channel-card';
+          card.setAttribute('data-channel-id', ch.id);
+
+          var top = document.createElement('div');
+          top.style.cssText = 'display:flex;flex-direction:column;gap:6px;';
+
+          var metaRow = document.createElement('div');
+          metaRow.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:8px;';
+          var platSpan = document.createElement('span');
+          platSpan.className = 'eyebrow';
+          platSpan.style.color = ch.platform === 'pluto' ? '#fde047' : '#fb7185';
+          platSpan.textContent = ch.platformName + ' · ' + ch.categoryLabel;
+          metaRow.appendChild(platSpan);
+          top.appendChild(metaRow);
+
+          var titleEl = document.createElement('strong');
+          titleEl.style.cssText = 'font-size:14px;font-family:var(--font-display);color:var(--text);';
+          titleEl.textContent = ch.title;
+          top.appendChild(titleEl);
+
+          var subEl = document.createElement('p');
+          subEl.className = 'sub';
+          subEl.style.cssText = 'line-height:1.45;margin:0;';
+          subEl.textContent = ch.subtitle;
+          top.appendChild(subEl);
+
+          var actions = document.createElement('div');
+          actions.className = 'pill-row';
+
+          var proxyBtn = document.createElement('button');
+          proxyBtn.type = 'button';
+          proxyBtn.className = 'btn btn-primary';
+          proxyBtn.style.cssText = 'height:30px;font-size:11px;';
+          proxyBtn.textContent = 'Proxy Tab';
+          proxyBtn.onclick = function () {
+            openInValBrowse(ch.url);
+            showToast('Opening ' + ch.title + ' inside Vux Proxy Browser.');
+          };
+
+          var blobBtn = document.createElement('button');
+          blobBtn.type = 'button';
+          blobBtn.className = 'btn';
+          blobBtn.style.cssText = 'height:30px;font-size:11px;';
+          blobBtn.textContent = ':blob Window';
+          blobBtn.onclick = function () {
+            openUrlInStandaloneBlob(ch.url, ch.title);
+          };
+
+          actions.appendChild(proxyBtn);
+          actions.appendChild(blobBtn);
+          card.appendChild(top);
+          card.appendChild(actions);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderQuickWatchGrid() {
+        var grid = document.getElementById('cinema-quick-watch-grid');
+        if (!grid) return;
+        grid.innerHTML = '';
+        quickWatchCatalogCache.forEach(function (item) {
+          var card = document.createElement('button');
+          card.type = 'button';
+          card.className = 'cinema-quick-card';
+          card.setAttribute('data-quick-watch-id', item.id);
+          card.onclick = function () { openMovie(item); };
+
+          var thumb = document.createElement('div');
+          thumb.className = 'cinema-quick-thumb';
+          var fb = document.createElement('div');
+          fb.className = 'thumb-fallback';
+          fb.textContent = item.title;
+          thumb.appendChild(fb);
+
+          if (item.poster) {
+            var img = document.createElement('img');
+            img.src = item.poster;
+            img.alt = item.title;
+            img.loading = 'lazy';
+            img.referrerPolicy = 'no-referrer';
+            img.style.cssText = 'position:relative;z-index:2;';
+            img.onerror = function () { img.style.display = 'none'; };
+            thumb.appendChild(img);
+          }
+
+          var body = document.createElement('div');
+          body.className = 'card-body';
+          var prov = document.createElement('div');
+          prov.className = 'eyebrow';
+          prov.textContent = item.providerLabel || 'Quick Watch';
+          var t = document.createElement('div');
+          t.className = 'card-title';
+          t.textContent = item.title + (item.year ? ' (' + item.year + ')' : '');
+          var d = document.createElement('div');
+          d.className = 'card-meta';
+          d.textContent = (item.genres || []).slice(0, 2).join(' · ') + ' · Plays In-Page';
+          body.appendChild(prov);
+          body.appendChild(t);
+          body.appendChild(d);
+
+          card.appendChild(thumb);
+          card.appendChild(body);
+          grid.appendChild(card);
+        });
+      }
+
+      function loadCinemaContinueWatching() {
+        try {
+          var raw = safeLSGet('vux_cinema_continue_v1');
+          var arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (_e) {
+          return [];
+        }
+      }
+
+      function saveCinemaContinueWatching(m, season, episode) {
+        if (!m || !m.id) return;
+        var list = loadCinemaContinueWatching().filter(function (x) { return x && x.id !== m.id; });
+        list.unshift({
+          id: m.id,
+          externalId: m.externalId || '',
+          source: m.source || 'archive',
+          mediaType: m.mediaType || (m.isFullMovie ? 'movie' : 'tv'),
+          title: m.title,
+          year: m.year || '',
+          poster: m.poster || null,
+          backdrop: m.backdrop || null,
+          embedUrl: m.embedUrl || '',
+          watchPageUrl: m.watchPageUrl || '',
+          summary: m.summary || '',
+          rating: m.rating || null,
+          genres: m.genres || [],
+          networkOrStudio: m.networkOrStudio || 'Vux Cinema',
+          youtubeKey: m.youtubeKey || null,
+          imdbId: m.imdbId || null,
+          isFullMovie: Boolean(m.isFullMovie),
+          season: Number(season || 1),
+          episode: Number(episode || 1),
+          updatedAt: Date.now()
+        });
+        safeLSSet('vux_cinema_continue_v1', JSON.stringify(list.slice(0, 10)));
+        renderCinemaContinueWatching();
+      }
+
+      function renderCinemaContinueWatching() {
+        var wrap = document.getElementById('cinema-continue-wrap');
+        var row = document.getElementById('cinema-continue-row');
+        if (!wrap || !row) return;
+        var list = loadCinemaContinueWatching();
+        if (!list.length) {
+          wrap.classList.remove('open');
+          row.innerHTML = '';
+          return;
+        }
+        wrap.classList.add('open');
+        row.innerHTML = '';
+        list.forEach(function (item) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'cinema-continue-card';
+          b.onclick = function () { openMovie(item, { season: item.season || 1, episode: item.episode || 1 }); };
+          var img = document.createElement('img');
+          img.src = item.poster || '';
+          img.alt = item.title;
+          img.referrerPolicy = 'no-referrer';
+          img.style.cssText = 'width:42px;height:58px;border-radius:6px;object-fit:cover;background:var(--surface-2);flex-shrink:0;';
+          img.onerror = function () { img.style.display = 'none'; };
+          var meta = document.createElement('div');
+          meta.style.cssText = 'min-width:0;flex:1;display:flex;flex-direction:column;gap:2px;';
+          var nm = document.createElement('strong');
+          nm.style.cssText = 'font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+          nm.textContent = item.title;
+          var sub = document.createElement('span');
+          sub.className = 'sub';
+          sub.textContent = item.mediaType === 'tv' ? ('Resume S' + (item.season || 1) + 'E' + (item.episode || 1)) : ('Resume ' + (item.year || 'Movie'));
+          meta.appendChild(nm);
+          meta.appendChild(sub);
+          b.appendChild(img);
+          b.appendChild(meta);
+          row.appendChild(b);
+        });
+      }
+
+      function renderCinemaHero() {
+        var banner = document.getElementById('cinema-hero-banner');
+        var eye = document.getElementById('cinema-hero-eyebrow');
+        var titleEl = document.getElementById('cinema-hero-title');
+        var sumEl = document.getElementById('cinema-hero-summary');
+        var playBtn = document.getElementById('cinema-hero-play');
+        if (!banner || !trendingCatalogCache.length) return;
+        var item = trendingCatalogCache[cinemaHeroIdx % trendingCatalogCache.length];
+        if (!item) return;
+        if (item.backdrop || item.poster) {
+          banner.style.backgroundImage = 'url("' + (item.backdrop || item.poster) + '")';
+        }
+        if (eye) eye.textContent = 'FEATURED · ' + (item.mediaType === 'tv' ? 'SERIES' : 'MOVIE') + (item.rating ? ' · ★ ' + item.rating.toFixed(1) : '');
+        if (titleEl) titleEl.textContent = item.title + (item.year ? ' (' + item.year + ')' : '');
+        if (sumEl) sumEl.textContent = item.summary;
+        if (playBtn) playBtn.onclick = function () { openMovie(item); };
+      }
+
+      var heroNextBtn = document.getElementById('cinema-hero-next');
+      if (heroNextBtn) {
+        heroNextBtn.addEventListener('click', function () {
+          cinemaHeroIdx = (cinemaHeroIdx + 1) % Math.max(1, trendingCatalogCache.length);
+          renderCinemaHero();
+        });
+      }
+      var clearContBtn = document.getElementById('btn-clear-continue-watching');
+      if (clearContBtn) {
+        clearContBtn.addEventListener('click', function () {
+          safeLSSet('vux_cinema_continue_v1', '[]');
+          renderCinemaContinueWatching();
+          showToast('Cleared Continue Watching row.');
+        });
+      }
+
+      document.querySelectorAll('[data-hub-proxy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-hub-proxy');
+          if (target) openInValBrowse(target);
+        });
+      });
+
+      document.querySelectorAll('[data-hub-blob]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-hub-blob');
+          var label = target && target.indexOf('pluto.tv') !== -1 ? 'Pluto TV' : 'Tubi';
+          if (target) openUrlInStandaloneBlob(target, label);
+        });
+      });
+
+      var ytFreeBtn = document.getElementById('btn-yt-free-movies-proxy');
+      if (ytFreeBtn) {
+        ytFreeBtn.addEventListener('click', function () {
+          openInValBrowse('https://www.youtube.com/feed/storefront?bp=ogUCKAU%3D');
+        });
+      }
+
+      var drmHelpBtn = document.getElementById('btn-cinema-drm-help');
+      if (drmHelpBtn) {
+        drmHelpBtn.addEventListener('click', function () {
+          activeMovieObj = {
+            id: 'hub:pluto-tubi-help',
+            externalId: 'pluto-tubi',
+            source: 'archive',
+            mediaType: 'movie',
+            title: 'Pluto TV & Tubi Streaming Guide',
+            year: '2026',
+            genres: ['Live TV', 'Free Streaming'],
+            networkOrStudio: 'Pluto TV & Tubi Hub',
+            summary: 'Pluto TV and Tubi require Widevine DRM and send X-Frame-Options headers, so standard iframes cannot render them directly. Click Open in Proxy Tab or Open in :blob Window above to watch cleanly.',
+            watchPageUrl: 'https://tubitv.com'
+          };
+          document.getElementById('movie-ov-title').textContent = 'Pluto TV & Tubi — Iframe Compatibility Guide';
+          document.getElementById('movie-ov-source').textContent = 'STREAMING HUB';
+          document.getElementById('cinema-ov-network').textContent = 'Pluto TV & Tubi';
+          document.getElementById('cinema-ov-rating').textContent = '';
+          document.getElementById('cinema-ov-genres').textContent = 'Live TV · Movies · Anime · Retro Cartoons';
+          document.getElementById('cinema-ov-synopsis').textContent = activeMovieObj.summary;
+          document.getElementById('cinema-ov-cast').textContent = '';
+          document.getElementById('cinema-episodes-panel').style.display = 'none';
+          document.getElementById('movie-overlay').classList.add('open');
+          setTheaterIframeUrl('', 'Blocked by DRM & X-Frame-Options Headers', 'Pluto TV and Tubi block standard iframe embeds for copyright/DRM protection. Choose Open in Proxy Tab (Scramjet + Wisp) or Open in :blob Window to launch cleanly.');
+        });
+      }
+
+      document.querySelectorAll('#cinema-hub-categories [data-hub-cat]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          hubCategoryFilter = btn.getAttribute('data-hub-cat') || 'all';
+          document.querySelectorAll('#cinema-hub-categories [data-hub-cat]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderStreamingChannels();
+        });
+      });
+
+      document.querySelectorAll('#cinema-hub-platform-filter [data-hub-platform]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          hubPlatformFilter = btn.getAttribute('data-hub-platform') || 'all';
+          document.querySelectorAll('#cinema-hub-platform-filter [data-hub-platform]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderStreamingChannels();
+        });
+      });
 
       function getActiveCinemaPool() {
         if (Array.isArray(cinemaSearchResults)) return cinemaSearchResults;
@@ -7056,42 +8304,21 @@ ins.adsbygoogle,
             combined.push(item);
           });
         }
-        if (movieGenre === 'public-domain') {
-          pushUnique(archiveMoviesCache);
-        } else {
-          pushUnique(tmdbMoviesCache);
-          pushUnique(tvMazeShowsCache);
-          pushUnique(archiveMoviesCache);
-        }
+        pushUnique(quickWatchCatalogCache);
+        pushUnique(trendingCatalogCache);
+        pushUnique(tmdbMoviesCache);
+        pushUnique(tvMazeShowsCache);
         return combined;
       }
 
       function renderMoviesFiltered() {
+        renderStreamingChannels();
+        renderQuickWatchGrid();
         var grid = document.getElementById('movies-grid');
         if (!grid) return;
+        renderCinemaHero();
+        renderCinemaContinueWatching();
         var q = (document.getElementById('movies-query').value || '').trim().toLowerCase();
-
-        if (movieGenre === 'cineruv') {
-          grid.innerHTML = '';
-          var cCard = document.createElement('div');
-          cCard.className = 'panel-box';
-          cCard.style.cssText = 'grid-column:1 / -1;gap:12px;';
-          cCard.innerHTML =
-            '<div><span class="eyebrow">Cineruv Theater Stream</span><h2 style="font-family:var(--font-display);font-size:20px;font-weight:800;margin-top:4px;">Stream Movies &amp; Shows on Cineruv</h2>' +
-            '<p class="sub" style="margin-top:4px;line-height:1.5;">Routes https://cineruv.website inside the Vux Embedded Theater via Scramjet v2 + Wisp so you stay inside your workspace.</p></div>' +
-            '<div class="pill-row">' +
-            '<button type="button" class="btn btn-primary" id="btn-cineruv-card-launch">Launch Cineruv Theater</button>' +
-            '<button type="button" class="btn" id="btn-cineruv-card-browser">Open in Vux Browser</button>' +
-            '</div>';
-          grid.appendChild(cCard);
-          var launchBtn = document.getElementById('btn-cineruv-card-launch');
-          var browserBtn = document.getElementById('btn-cineruv-card-browser');
-          if (launchBtn) launchBtn.onclick = function () { launchCineruvTheater(); };
-          if (browserBtn) browserBtn.onclick = function () { openInValBrowse('https://cineruv.website'); };
-          var cSt = document.getElementById('movies-status');
-          if (cSt) cSt.textContent = 'Cineruv ready via Scramjet proxy';
-          return;
-        }
 
         var pool = getActiveCinemaPool();
         var list = pool.filter(function (m) {
@@ -7107,12 +8334,12 @@ ins.adsbygoogle,
         if (list.length === 0) {
           var empty = document.createElement('div');
           empty.className = 'sub';
-          empty.textContent = 'No titles matched this filter. Try searching TVMaze or switching to All / Full Public-Domain Movies.';
+          empty.textContent = 'No titles matched this filter. Try searching or switching to All.';
           grid.appendChild(empty);
           return;
         }
 
-        list.slice(0, 60).forEach(function (m) {
+        list.slice(0, 64).forEach(function (m) {
           var card = document.createElement('div');
           card.className = 'card';
           card.setAttribute('data-cinema-id', m.id);
@@ -7123,7 +8350,7 @@ ins.adsbygoogle,
 
           var srcChip = document.createElement('span');
           srcChip.className = 'provider-chip';
-          srcChip.textContent = m.source === 'archive' ? 'FULL MOVIE' : (m.source === 'tmdb' ? 'TMDB' : 'TVMAZE');
+          srcChip.textContent = m.providerLabel || (m.mediaType === 'tv' ? 'SERIES' : 'MOVIE');
           thumb.appendChild(srcChip);
 
           if (typeof m.rating === 'number') {
@@ -7167,21 +8394,20 @@ ins.adsbygoogle,
         });
 
         var statusEl = document.getElementById('movies-status');
-        if (statusEl && cinemaLiveFetched) {
-          statusEl.textContent = 'Showing ' + Math.min(list.length, 60) + ' of ' + list.length + ' titles';
+        if (statusEl) {
+          statusEl.textContent = 'Showing ' + Math.min(list.length, 64) + ' of ' + list.length + ' titles · Pluto TV & Tubi Ready';
         }
       }
 
       async function loadCinemaLiveCatalog() {
         var statusEl = document.getElementById('movies-status');
-        if (statusEl) statusEl.textContent = 'Syncing TVMaze + Internet Archive cinema...';
+        if (statusEl) statusEl.textContent = 'Syncing Vux Cinema catalog...';
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
 
         var tasks = [
           fetch(CFG.tvmazeShowsUrl).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-          fetch(CFG.archiveFeatureFilmsUrl).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
           tmdbKey
-            ? fetch('https://api.themoviedb.org/3/trending/movie/week?api_key=' + encodeURIComponent(tmdbKey)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+            ? fetch('https://api.themoviedb.org/3/trending/all/week?api_key=' + encodeURIComponent(tmdbKey)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
             : Promise.resolve(null)
         ];
 
@@ -7189,14 +8415,8 @@ ins.adsbygoogle,
         if (Array.isArray(results[0]) && results[0].length > 0) {
           tvMazeShowsCache = results[0].slice(0, 72).map(normalizeTvMazeClient).filter(Boolean);
         }
-        if (results[1] && results[1].response && Array.isArray(results[1].response.docs) && results[1].response.docs.length > 0) {
-          var liveArchive = results[1].response.docs.map(normalizeArchiveClient).filter(Boolean);
-          archiveMoviesCache = liveArchive.concat(CFG.cinemaFallbackMovies || []).filter(function (item, idx, arr) {
-            return arr.findIndex(function (x) { return x.id === item.id; }) === idx;
-          });
-        }
-        if (results[2] && Array.isArray(results[2].results)) {
-          tmdbMoviesCache = results[2].results.slice(0, 24).map(normalizeTmdbClient).filter(Boolean);
+        if (results[1] && Array.isArray(results[1].results)) {
+          tmdbMoviesCache = results[1].results.slice(0, 24).map(function (it) { return normalizeTmdbClient(it); }).filter(Boolean);
         } else {
           tmdbMoviesCache = [];
         }
@@ -7204,21 +8424,11 @@ ins.adsbygoogle,
         renderMoviesFiltered();
       }
 
-      var activePlayerSource = 'archive';
-      var activePlayerSources = { trailer: '', archive: '', custom: '' };
+      var activePlayerSource = 'inpage';
+      var activePlayerSources = { inpage: '', trailer: '' };
 
-      function normalizeDirectEmbedUrlClient(rawUrl) {
+      function normalizeSafeInPageUrlClient(rawUrl) {
         var trimmed = String(rawUrl || '').trim();
-        var scramIdx = trimmed.indexOf('/scram/');
-        if (scramIdx !== -1) {
-          var after = trimmed.slice(scramIdx + 7);
-          try {
-            var dec = decodeURIComponent(after);
-            if (/^https?:\\/\\//i.test(dec)) trimmed = dec;
-          } catch (_e) {
-            if (/^https?:\\/\\//i.test(after)) trimmed = after;
-          }
-        }
         if (!trimmed || /^(javascript|data|vbscript|file):/i.test(trimmed)) return '';
         var withProto = /^https?:\\/\\//i.test(trimmed) ? trimmed : ('https://' + trimmed);
         try {
@@ -7240,61 +8450,15 @@ ins.adsbygoogle,
             return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
           }
           if (host === 'archive.org') {
-            var am = parsed.pathname.match(/^\\/(?:details|embed)\\/([^\\/?#]+)/);
-            if (am && am[1]) {
-              return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(am[1]));
-            }
+            var det = parsed.pathname.match(/^\\/details\\/([^\\/?#]+)/);
+            if (det && det[1]) return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(det[1]));
+            var emb = parsed.pathname.match(/^\\/embed\\/([^\\/?#]+)/);
+            if (emb && emb[1]) return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(emb[1]));
           }
-          if (host === 'vimeo.com') {
-            var vm = parsed.pathname.match(/^\\/(\\d+)/);
-            if (vm && vm[1]) {
-              return 'https://player.vimeo.com/video/' + vm[1];
-            }
-          }
-          if (host === 'dailymotion.com' || host === 'dai.ly' || host === 'geo.dailymotion.com') {
-            if (host === 'dai.ly') {
-              var dmShort = parsed.pathname.replace(/^\\/+/, '').split('/')[0];
-              if (dmShort) return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(dmShort) + '?autoplay=1';
-            }
-            if (host === 'geo.dailymotion.com') {
-              var vidParam = parsed.searchParams.get('video');
-              if (vidParam) return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(vidParam) + '?autoplay=1';
-            }
-            var dmm = parsed.pathname.match(/^\\/(?:embed\\/)?video\\/([^\\/?#_]+)/);
-            if (dmm && dmm[1]) {
-              return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(dmm[1]) + '?autoplay=1';
-            }
-          }
-          return parsed.toString();
+          return '';
         } catch (_e) {
           return '';
         }
-      }
-
-      function pickBestArchiveMovieIdClient(docs, showTitle) {
-        if (!Array.isArray(docs) || docs.length === 0) return null;
-        var cleanTitle = String(showTitle || '').toLowerCase().trim();
-        var bestId = null;
-        var bestScore = -999;
-        for (var i = 0; i < docs.length; i++) {
-          var d = docs[i];
-          if (!d || !d.identifier) continue;
-          var id = String(d.identifier).trim();
-          var rawTitle = Array.isArray(d.title) ? d.title[0] : d.title;
-          var t = String(rawTitle || id).toLowerCase();
-          var lowId = id.toLowerCase();
-          var score = 0;
-          if (cleanTitle && t.indexOf(cleanTitle) !== -1) score += 6;
-          if (/trailer|promo|teaser|intro|clip|episode|feature|film|movie/.test(t)) score += 4;
-          if (lowId.indexOf('youtube-') === 0 || t.indexOf('video') !== -1) score += 1;
-          if (/podcast|soundtrack|score|audio|mp3|radio|coptx-/.test(lowId + ' ' + t)) score -= 10;
-          if (/essay|review|disaster|promotes|violence|explained|analysis|reaction|debate/.test(t)) score -= 6;
-          if (score > bestScore) {
-            bestScore = score;
-            bestId = id;
-          }
-        }
-        return bestId;
       }
 
       function syncSourceSwitcherUi(mode) {
@@ -7306,8 +8470,8 @@ ins.adsbygoogle,
 
       function syncNewTabPlayerLinks(candidateUrl) {
         var fallbackSearch = activeMovieObj
-          ? (activeMovieObj.watchPageUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(activeMovieObj.title + ' trailer')))
-          : 'https://archive.org';
+          ? (activeMovieObj.watchPageUrl || ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title || '')))
+          : 'https://tubitv.com';
         var href = String(candidateUrl || '').trim() || fallbackSearch;
         var topLink = document.getElementById('cinema-open-new-tab');
         var fbLink = document.getElementById('cinema-fallback-new-tab');
@@ -7318,85 +8482,28 @@ ins.adsbygoogle,
       function setTheaterIframeUrl(url, fallbackTitle, fallbackMsg) {
         var ifr = document.getElementById('cinema-player-frame');
         var fb = document.getElementById('cinema-player-fallback');
-        var embedIn = document.getElementById('cinema-embed-input');
-        var cleanUrl = normalizeDirectEmbedUrlClient(url);
-        if (embedIn && cleanUrl) embedIn.value = cleanUrl;
+        var cleanUrl = normalizeSafeInPageUrlClient(url);
         syncNewTabPlayerLinks(cleanUrl);
         if (!cleanUrl) {
           ifr.removeAttribute('src');
-          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'No direct embed stream selected';
-          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Use Internet Archive for full public-domain streams, paste a custom embed URL below, or click Open Player in New Tab.';
+          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'Blocked by DRM or No In-Page Stream';
+          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Pluto TV and Tubi require Widevine DRM and block standard iframes with X-Frame-Options. Open in a Vux Proxy Browser tab or standalone :blob window to watch cleanly.';
           fb.classList.add('open');
           return;
         }
         fb.classList.remove('open');
-        ifr.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
-        ifr.setAttribute('referrerpolicy', 'no-referrer');
         ifr.removeAttribute('sandbox');
+        ifr.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
+        ifr.setAttribute('allowfullscreen', '');
+        ifr.allowFullscreen = true;
+        ifr.setAttribute('referrerpolicy', 'origin');
+        ifr.referrerPolicy = 'origin';
         ifr.onerror = function () {
-          document.getElementById('cinema-fallback-title').textContent = 'External embed blocked or unavailable';
-          document.getElementById('cinema-fallback-msg').textContent = 'This host may block iframe embedding via X-Frame-Options. Click "Open Player in New Tab" or switch Player Source above.';
+          document.getElementById('cinema-fallback-title').textContent = 'Iframe blocked by security headers';
+          document.getElementById('cinema-fallback-msg').textContent = 'This stream refused standard iframe embedding (X-Frame-Options / DRM). Click Open in Proxy Tab or Open in :blob Window below.';
           fb.classList.add('open');
         };
         ifr.src = cleanUrl;
-      }
-
-      async function launchCineruvTheater() {
-        activeMovieObj = {
-          id: 'cineruv:home',
-          externalId: 'cineruv',
-          source: 'cineruv',
-          title: 'Cineruv',
-          year: '',
-          rating: null,
-          genres: ['Movies', 'TV Shows', 'Streaming'],
-          summary: 'Streaming https://cineruv.website inside the Vux Theater frame via Scramjet v2 + Wisp.',
-          networkOrStudio: 'cineruv.website',
-          cast: [],
-          watchPageUrl: 'https://cineruv.website'
-        };
-        activeMovieEpisodes = [];
-        activeSelectedEpisode = null;
-        activePlayerSources = { trailer: '', archive: '', custom: 'https://cineruv.website' };
-        syncSourceSwitcherUi('custom');
-        if (typeof setCurrentUserActivity === 'function') {
-          setCurrentUserActivity('movie', 'Watching Cineruv Theater', 'cineruv.website', {
-            id: 'cineruv:home',
-            source: 'cineruv',
-            title: 'Cineruv',
-            watchPageUrl: 'https://cineruv.website'
-          });
-        }
-
-        document.getElementById('movie-ov-title').textContent = 'Cineruv — Free Streaming Theater';
-        document.getElementById('movie-ov-source').textContent = 'CINERUV PROXY STREAM';
-        document.getElementById('cinema-ov-network').textContent = 'cineruv.website';
-        document.getElementById('cinema-ov-rating').textContent = 'HD Streams via Scramjet';
-        document.getElementById('cinema-ov-genres').textContent = 'Movies · TV Series · Anime';
-        document.getElementById('cinema-ov-synopsis').textContent = 'Loading Cineruv through Scramjet v2 + Wisp. If a server refuses framing, click Open Player in New Tab or Open in Vux.';
-        document.getElementById('cinema-ov-cast').textContent = '';
-        document.getElementById('cinema-episodes-panel').style.display = 'none';
-        var embedIn = document.getElementById('cinema-embed-input');
-        if (embedIn) embedIn.value = 'https://cineruv.website';
-        syncNewTabPlayerLinks('https://cineruv.website');
-
-        var ifr = document.getElementById('cinema-player-frame');
-        var fb = document.getElementById('cinema-player-fallback');
-        fb.classList.remove('open');
-        ifr.removeAttribute('sandbox');
-        document.getElementById('movie-overlay').classList.add('open');
-        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
-
-        try {
-          var res = await resolveScramUrlViaBridge('https://cineruv.website');
-          if (activeMovieObj && activeMovieObj.id === 'cineruv:home') {
-            ifr.src = (res && res.encodedUrl) || (CFG.origin + '/scram/' + encodeURIComponent('https://cineruv.website'));
-          }
-        } catch (_e) {
-          if (activeMovieObj && activeMovieObj.id === 'cineruv:home') {
-            ifr.src = CFG.origin + '/scram/' + encodeURIComponent('https://cineruv.website');
-          }
-        }
       }
 
       async function selectPlayerSource(mode) {
@@ -7404,149 +8511,71 @@ ins.adsbygoogle,
         if (!activeMovieObj) return;
         var m = activeMovieObj;
 
-        if (mode === 'custom') {
-          var embedIn = document.getElementById('cinema-embed-input');
-          var rawIn = (embedIn && embedIn.value ? embedIn.value : '').trim();
-          var candidate = activePlayerSources.custom || normalizeDirectEmbedUrlClient(rawIn);
-          if (candidate) {
-            activePlayerSources.custom = candidate;
-            setTheaterIframeUrl(candidate);
-          } else {
-            setTheaterIframeUrl(
-              '',
-              'Paste a Custom Embed URL below',
-              'Supports direct YouTube, youtube-nocookie, Archive.org, Vimeo, or custom embed URLs (never routed through /scram/).'
-            );
-            if (embedIn) embedIn.focus();
-          }
+        if (mode === 'inpage' && activePlayerSources.inpage) {
+          setTheaterIframeUrl(activePlayerSources.inpage);
           return;
         }
 
-        if (mode === 'archive') {
-          if (activePlayerSources.archive) {
-            setTheaterIframeUrl(activePlayerSources.archive);
-            return;
-          }
-          setTheaterIframeUrl('', 'Searching Internet Archive for "' + m.title + '"...', 'Looking up public-domain Archive.org embed stream...');
-          try {
-            var queries = [
-              'title:("' + m.title + '") AND mediatype:(movies)',
-              'title:(' + m.title + ') AND mediatype:(movies)',
-              '("' + m.title + '") AND mediatype:(movies)'
-            ];
-            for (var qi = 0; qi < queries.length; qi++) {
-              var arcRes = await fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(queries[qi]) + '&fl[]=identifier,title&rows=10&output=json');
-              if (arcRes.ok && activeMovieObj === m) {
-                var arcJson = await arcRes.json();
-                var docs = (arcJson && arcJson.response && Array.isArray(arcJson.response.docs)) ? arcJson.response.docs : [];
-                var pickedId = pickBestArchiveMovieIdClient(docs, m.title);
-                if (pickedId) {
-                  var foundUrl = 'https://archive.org/embed/' + encodeURIComponent(pickedId);
-                  activePlayerSources.archive = foundUrl;
-                  if (activePlayerSource === 'archive') setTheaterIframeUrl(foundUrl);
-                  return;
-                }
-              }
-            }
-          } catch (_e) {}
-          if (activeMovieObj === m && activePlayerSource === 'archive') {
-            setTheaterIframeUrl(
-              '',
-              'No public-domain Internet Archive stream matched "' + m.title + '"',
-              'Switch to Trailer or Custom Embed URL above, or click Open Player in New Tab.'
-            );
-          }
-          return;
-        }
-
-        // Trailer mode: try TMDB (if key present), then Internet Archive video stream (zero 403/no-referrer issues), then /api/cinema/trailer fallback
         if (activePlayerSources.trailer) {
           setTheaterIframeUrl(activePlayerSources.trailer);
           return;
         }
-        setTheaterIframeUrl('', 'Loading video stream for "' + m.title + '"...', 'Resolving playable theater embed...');
+
+        setTheaterIframeUrl('', 'Loading Official Trailer for "' + m.title + '"...', 'Searching YouTube Free / Official Trailer...');
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
         if (tmdbKey) {
           try {
-            var tmdbVidEndpoint = '';
-            if (m.source === 'tmdb') {
-              tmdbVidEndpoint = 'https://api.themoviedb.org/3/movie/' + encodeURIComponent(m.externalId) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
-            } else {
+            var epUrl = m.source === 'tmdb'
+              ? ('https://api.themoviedb.org/3/' + (m.mediaType === 'tv' ? 'tv' : 'movie') + '/' + encodeURIComponent(m.externalId) + '/videos?api_key=' + encodeURIComponent(tmdbKey))
+              : '';
+            if (!epUrl) {
               var sr = await fetch('https://api.themoviedb.org/3/search/tv?query=' + encodeURIComponent(m.title) + '&api_key=' + encodeURIComponent(tmdbKey));
               if (sr.ok) {
                 var srJson = await sr.json();
-                var firstMatch = srJson && Array.isArray(srJson.results) ? srJson.results[0] : null;
-                if (firstMatch && firstMatch.id) {
-                  tmdbVidEndpoint = 'https://api.themoviedb.org/3/tv/' + encodeURIComponent(firstMatch.id) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
-                }
+                var fm = srJson && Array.isArray(srJson.results) ? srJson.results[0] : null;
+                if (fm && fm.id) epUrl = 'https://api.themoviedb.org/3/tv/' + encodeURIComponent(fm.id) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
               }
             }
-            if (tmdbVidEndpoint) {
-              var vRes = await fetch(tmdbVidEndpoint);
-              if (vRes.ok && activeMovieObj === m) {
-                var vJson = await vRes.json();
-                var vids = Array.isArray(vJson && vJson.results) ? vJson.results : [];
+            if (epUrl) {
+              var vr = await fetch(epUrl);
+              if (vr.ok && activeMovieObj === m) {
+                var vj = await vr.json();
+                var vids = Array.isArray(vj && vj.results) ? vj.results : [];
                 var tr = vids.find(function (v) { return v.site === 'YouTube' && v.type === 'Trailer' && v.key; }) ||
                          vids.find(function (v) { return v.site === 'YouTube' && v.key; });
                 if (tr) {
-                  var ytUrl = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
-                  activePlayerSources.trailer = ytUrl;
-                  if (activePlayerSource === 'trailer') setTheaterIframeUrl(ytUrl);
+                  activePlayerSources.trailer = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
+                  if (!activePlayerSources.inpage) activePlayerSources.inpage = activePlayerSources.trailer;
+                  setTheaterIframeUrl(activePlayerSources.trailer);
                   return;
                 }
               }
             }
           } catch (_e) {}
         }
-
-        // Lookup matching video/trailer clip on Internet Archive (embeds reliably with referrerpolicy="no-referrer")
-        try {
-          var arcTrailerQueries = [
-            'title:(' + m.title + ') AND mediatype:(movies)',
-            '("' + m.title + '") AND mediatype:(movies)'
-          ];
-          for (var ati = 0; ati < arcTrailerQueries.length; ati++) {
-            var fbArcRes = await fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(arcTrailerQueries[ati]) + '&fl[]=identifier,title&rows=10&output=json');
-            if (fbArcRes.ok && activeMovieObj === m) {
-              var fbArcJson = await fbArcRes.json();
-              var fbDocs = (fbArcJson && fbArcJson.response && Array.isArray(fbArcJson.response.docs)) ? fbArcJson.response.docs : [];
-              var bestArcId = pickBestArchiveMovieIdClient(fbDocs, m.title);
-              if (bestArcId) {
-                var fbArcUrl = 'https://archive.org/embed/' + encodeURIComponent(bestArcId);
-                activePlayerSources.archive = fbArcUrl;
-                activePlayerSources.trailer = fbArcUrl;
-                if (activePlayerSource === 'trailer') setTheaterIframeUrl(fbArcUrl);
-                return;
-              }
-            }
-          }
-        } catch (_e) {}
-
-        // Server-side trailer ID fallback (sets both iframe & Open Player in New Tab URL)
         try {
           if (CFG.originUrl && /^https?:/i.test(CFG.originUrl)) {
             var srvRes = await fetch(CFG.originUrl + '/api/cinema/trailer?q=' + encodeURIComponent(m.title + (m.year ? ' ' + m.year : '') + ' official trailer'));
             if (srvRes.ok && activeMovieObj === m) {
               var srvJson = await srvRes.json();
               if (srvJson && srvJson.embedUrl) {
-                activePlayerSources.trailer = srvJson.embedUrl;
-                if (activePlayerSource === 'trailer') {
-                  setTheaterIframeUrl(srvJson.embedUrl);
+                var safeTrailer = normalizeSafeInPageUrlClient(srvJson.embedUrl);
+                if (safeTrailer) {
+                  activePlayerSources.trailer = safeTrailer;
+                  if (!activePlayerSources.inpage) activePlayerSources.inpage = safeTrailer;
+                  setTheaterIframeUrl(safeTrailer);
                   if (srvJson.watchUrl) syncNewTabPlayerLinks(srvJson.watchUrl);
+                  return;
                 }
-                return;
               }
             }
           }
         } catch (_e) {}
 
-        if (activeMovieObj === m && activePlayerSource === 'trailer') {
-          var ytSearchUrl = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(m.title + (m.year ? ' ' + m.year : '') + ' trailer');
-          syncNewTabPlayerLinks(ytSearchUrl);
-          document.getElementById('cinema-player-frame').removeAttribute('src');
-          document.getElementById('cinema-fallback-title').textContent = m.title + ' — Trailer Ready in New Tab';
-          document.getElementById('cinema-fallback-msg').textContent = 'Click Open Player in New Tab to watch "' + m.title + '" trailer directly, or paste a Custom Embed URL below.';
-          document.getElementById('cinema-player-fallback').classList.add('open');
+        if (activeMovieObj === m) {
+          var tubiUrl = 'https://tubitv.com/search/' + encodeURIComponent(m.title);
+          syncNewTabPlayerLinks(tubiUrl);
+          setTheaterIframeUrl('', m.title + ' — Stream via Tubi or Pluto TV', 'No direct in-page stream found for "' + m.title + '". Open it cleanly on Tubi or Pluto TV inside a Vux Proxy Tab or standalone :blob window.');
         }
       }
 
@@ -7576,16 +8605,8 @@ ins.adsbygoogle,
             listWrap.querySelectorAll('.episode-btn').forEach(function (x) { x.classList.remove('active'); });
             b.classList.add('active');
             detailEl.textContent = 'S' + ep.season + 'E' + ep.number + ' — ' + ep.name + ': ' + ep.summary;
-            var tmpl = (safeLSGet('valem_embed_template') || '').trim();
-            if (tmpl && activeMovieObj) {
-              var resolved = tmpl
-                .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj.externalId))
-                .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj.imdbId || activeMovieObj.externalId))
-                .replace(/\\{season\\}/gi, String(ep.season))
-                .replace(/\\{episode\\}/gi, String(ep.number));
-              activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
-              syncSourceSwitcherUi('custom');
-              setTheaterIframeUrl(activePlayerSources.custom);
+            if (activeMovieObj) {
+              saveCinemaContinueWatching(activeMovieObj, ep.season, ep.number);
             }
           };
           listWrap.appendChild(b);
@@ -7595,171 +8616,206 @@ ins.adsbygoogle,
         detailEl.textContent = 'S' + firstEp.season + 'E' + firstEp.number + ' — ' + firstEp.name + ': ' + firstEp.summary;
       }
 
-      async function openMovie(m) {
+      async function openMovie(m, opts) {
+        if (!m) return;
+        var openOpts = opts || {};
+        var initSeason = Number(openOpts.season || 1);
+        var initEp = Number(openOpts.episode || 1);
         activeMovieObj = m;
         activeMovieEpisodes = [];
-        activeSelectedEpisode = null;
-        if (typeof setCurrentUserActivity === 'function' && m) {
-          setCurrentUserActivity('movie', 'Watching ' + m.title, m.networkOrStudio || m.source || 'Cinema', {
+        activeSelectedEpisode = { id: 0, season: initSeason, number: initEp, name: 'Episode ' + initEp, summary: '' };
+        saveCinemaContinueWatching(m, initSeason, initEp);
+
+        if (typeof setCurrentUserActivity === 'function') {
+          setCurrentUserActivity('movie', 'Watching ' + m.title, m.networkOrStudio || m.source || 'Vux Cinema', {
             id: m.id,
             externalId: m.externalId,
             source: m.source,
+            mediaType: m.mediaType || (m.isFullMovie ? 'movie' : 'tv'),
             title: m.title,
             year: m.year || '',
             watchPageUrl: m.watchPageUrl || ''
           });
         }
 
-        var tmpl = (safeLSGet('valem_embed_template') || '').trim();
-        var templateUrl = tmpl
-          ? normalizeDirectEmbedUrlClient(
-              tmpl
-                .replace(/\\{id\\}/gi, encodeURIComponent(m.externalId))
-                .replace(/\\{imdb\\}/gi, encodeURIComponent(m.imdbId || m.externalId))
-                .replace(/\\{season\\}/gi, '1')
-                .replace(/\\{episode\\}/gi, '1')
-            )
+        var archiveDirect = m.source === 'archive' && m.externalId && !String(m.id || '').startsWith('ytfree:')
+          ? ('https://archive.org/embed/' + encodeURIComponent(m.externalId))
+          : normalizeSafeInPageUrlClient(m.embedUrl);
+        var trailerDirect = m.youtubeKey
+          ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0')
           : '';
         activePlayerSources = {
-          trailer: m.youtubeKey ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0') : '',
-          archive: m.source === 'archive' ? ('https://archive.org/embed/' + encodeURIComponent(m.externalId)) : '',
-          custom: templateUrl
+          inpage: archiveDirect || trailerDirect || '',
+          trailer: trailerDirect || ''
         };
 
         document.getElementById('movie-ov-title').textContent = m.title + (m.year ? ' (' + m.year + ')' : '');
-        document.getElementById('movie-ov-source').textContent = m.source === 'archive' ? 'FULL PUBLIC-DOMAIN MOVIE' : (m.source === 'tmdb' ? 'TMDB DISCOVERY' : 'TVMAZE SERIES');
-        document.getElementById('cinema-ov-network').textContent = m.networkOrStudio || 'Cinema';
+        document.getElementById('movie-ov-source').textContent = m.providerLabel ? m.providerLabel.toUpperCase() : (m.mediaType === 'tv' ? 'SERIES GUIDE' : 'CINEMA');
+        document.getElementById('cinema-ov-network').textContent = m.networkOrStudio || 'Vux Cinema';
         document.getElementById('cinema-ov-rating').textContent = typeof m.rating === 'number' ? ('Rating: ★ ' + m.rating.toFixed(1) + ' / 10') : '';
         document.getElementById('cinema-ov-genres').textContent = (m.genres || []).join(' · ');
         document.getElementById('cinema-ov-synopsis').textContent = m.summary || 'No synopsis available.';
         document.getElementById('cinema-ov-cast').textContent = (m.cast && m.cast.length) ? ('Cast: ' + m.cast.join(', ')) : '';
-        var embedIn = document.getElementById('cinema-embed-input');
-        if (embedIn) embedIn.value = activePlayerSources.archive || activePlayerSources.trailer || activePlayerSources.custom || '';
 
         var epPanel = document.getElementById('cinema-episodes-panel');
         epPanel.style.display = 'none';
         document.getElementById('movie-overlay').classList.add('open');
         if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
 
-        if (m.source === 'archive') {
-          await selectPlayerSource('archive');
-          return;
-        }
+        var playTask = selectPlayerSource(activePlayerSources.inpage ? 'inpage' : 'trailer');
 
-        if (m.source === 'tmdb') {
-          await selectPlayerSource(activePlayerSources.custom ? 'custom' : 'trailer');
-          return;
-        }
-
-        // TVMaze Show: auto-play live official trailer AND load episodes/cast concurrently
-        var trailerTask = selectPlayerSource(activePlayerSources.custom ? 'custom' : 'trailer');
-
-        try {
-          var epRes = await fetch('https://api.tvmaze.com/shows/' + encodeURIComponent(m.externalId) + '?embed[]=episodes&embed[]=cast');
-          if (epRes.ok && activeMovieObj === m) {
-            var details = await epRes.json();
-            var castArr = (details && details._embedded && Array.isArray(details._embedded.cast))
-              ? details._embedded.cast.slice(0, 8).map(function (c) {
-                  return c && c.person ? (c.person.name + (c.character && c.character.name ? ' (' + c.character.name + ')' : '')) : '';
-                }).filter(Boolean)
-              : [];
-            if (castArr.length) {
-              document.getElementById('cinema-ov-cast').textContent = 'Cast: ' + castArr.join(', ');
-            }
-            var epsRaw = (details && details._embedded && Array.isArray(details._embedded.episodes)) ? details._embedded.episodes : [];
-            activeMovieEpisodes = epsRaw.map(function (ep) {
-              return {
-                id: ep.id,
-                season: Number(ep.season || 1),
-                number: Number(ep.number || 1),
-                name: String(ep.name || ('Episode ' + (ep.number || 1))),
-                runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
-                airdate: String(ep.airdate || ''),
-                summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
-              };
-            });
-            if (activeMovieEpisodes.length > 0) {
-              var seasonNums = [];
-              activeMovieEpisodes.forEach(function (ep) {
-                if (seasonNums.indexOf(ep.season) === -1) seasonNums.push(ep.season);
+        if (m.source === 'tvmaze' && m.externalId) {
+          try {
+            var epRes = await fetch('https://api.tvmaze.com/shows/' + encodeURIComponent(m.externalId) + '?embed[]=episodes&embed[]=cast');
+            if (epRes.ok && activeMovieObj === m) {
+              var details = await epRes.json();
+              var castArr = (details && details._embedded && Array.isArray(details._embedded.cast))
+                ? details._embedded.cast.slice(0, 8).map(function (c) {
+                    return c && c.person ? (c.person.name + (c.character && c.character.name ? ' (' + c.character.name + ')' : '')) : '';
+                  }).filter(Boolean)
+                : [];
+              if (castArr.length) document.getElementById('cinema-ov-cast').textContent = 'Cast: ' + castArr.join(', ');
+              var epsRaw = (details && details._embedded && Array.isArray(details._embedded.episodes)) ? details._embedded.episodes : [];
+              activeMovieEpisodes = epsRaw.map(function (ep) {
+                return {
+                  id: ep.id,
+                  season: Number(ep.season || 1),
+                  number: Number(ep.number || 1),
+                  name: String(ep.name || ('Episode ' + (ep.number || 1))),
+                  runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
+                  airdate: String(ep.airdate || ''),
+                  summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
+                };
               });
-              seasonNums.sort(function (a, b) { return a - b; });
-              var seasonSel = document.getElementById('cinema-season-select');
-              seasonSel.innerHTML = '';
-              seasonNums.forEach(function (sn) {
-                var opt = document.createElement('option');
-                opt.value = String(sn);
-                opt.textContent = 'Season ' + sn;
-                seasonSel.appendChild(opt);
-              });
-              document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
-              epPanel.style.display = 'flex';
-              renderEpisodesForSeason(seasonNums[0]);
+              if (activeMovieEpisodes.length > 0) {
+                var seasonNums = [];
+                activeMovieEpisodes.forEach(function (ep) {
+                  if (seasonNums.indexOf(ep.season) === -1) seasonNums.push(ep.season);
+                });
+                seasonNums.sort(function (a, b) { return a - b; });
+                var seasonSel = document.getElementById('cinema-season-select');
+                seasonSel.innerHTML = '';
+                seasonNums.forEach(function (sn) {
+                  var opt = document.createElement('option');
+                  opt.value = String(sn);
+                  opt.textContent = 'Season ' + sn;
+                  seasonSel.appendChild(opt);
+                });
+                seasonSel.value = String(seasonNums.indexOf(initSeason) !== -1 ? initSeason : seasonNums[0]);
+                document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
+                epPanel.style.display = 'flex';
+                renderEpisodesForSeason(Number(seasonSel.value) || seasonNums[0]);
+              }
             }
-          }
-        } catch (_e) {}
-        await trailerTask;
+          } catch (_e) {}
+        } else if (m.mediaType === 'tv') {
+          try {
+            var tvEpRes = await fetch('https://api.tvmaze.com/singlesearch/shows?q=' + encodeURIComponent(m.title) + '&embed=episodes');
+            if (tvEpRes.ok && activeMovieObj === m) {
+              var tvDet = await tvEpRes.json();
+              var tvEps = (tvDet && tvDet._embedded && Array.isArray(tvDet._embedded.episodes)) ? tvDet._embedded.episodes : [];
+              activeMovieEpisodes = tvEps.map(function (ep) {
+                return {
+                  id: ep.id,
+                  season: Number(ep.season || 1),
+                  number: Number(ep.number || 1),
+                  name: String(ep.name || ('Episode ' + (ep.number || 1))),
+                  runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
+                  airdate: String(ep.airdate || ''),
+                  summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
+                };
+              });
+              if (activeMovieEpisodes.length > 0) {
+                var tvSeasons = [];
+                activeMovieEpisodes.forEach(function (ep) {
+                  if (tvSeasons.indexOf(ep.season) === -1) tvSeasons.push(ep.season);
+                });
+                tvSeasons.sort(function (a, b) { return a - b; });
+                var tvSel = document.getElementById('cinema-season-select');
+                tvSel.innerHTML = '';
+                tvSeasons.forEach(function (sn) {
+                  var opt = document.createElement('option');
+                  opt.value = String(sn);
+                  opt.textContent = 'Season ' + sn;
+                  tvSel.appendChild(opt);
+                });
+                tvSel.value = String(tvSeasons.indexOf(initSeason) !== -1 ? initSeason : tvSeasons[0]);
+                document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
+                epPanel.style.display = 'flex';
+                renderEpisodesForSeason(Number(tvSel.value) || tvSeasons[0]);
+              }
+            }
+          } catch (_e) {}
+        }
+        await playTask;
       }
 
       document.querySelectorAll('#cinema-source-switcher [data-player-source]').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          var mode = btn.getAttribute('data-player-source') || 'trailer';
+          var mode = btn.getAttribute('data-player-source') || 'inpage';
           selectPlayerSource(mode);
         });
       });
+
+      var ovPlutoBtn = document.getElementById('btn-ov-pluto-proxy');
+      if (ovPlutoBtn) {
+        ovPlutoBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.title && activeMovieObj.id !== 'hub:pluto-tubi-help'
+            ? ('https://pluto.tv/us/search/details/channels/' + encodeURIComponent(activeMovieObj.title))
+            : 'https://pluto.tv';
+          document.getElementById('movie-ov-close').click();
+          openInValBrowse(target);
+        });
+      }
+
+      var ovTubiBtn = document.getElementById('btn-ov-tubi-proxy');
+      if (ovTubiBtn) {
+        ovTubiBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.title && activeMovieObj.id !== 'hub:pluto-tubi-help'
+            ? ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title))
+            : 'https://tubitv.com';
+          document.getElementById('movie-ov-close').click();
+          openInValBrowse(target);
+        });
+      }
+
+      var ovBlobBtn = document.getElementById('btn-ov-blob-window');
+      if (ovBlobBtn) {
+        ovBlobBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+            ? activeMovieObj.watchPageUrl
+            : 'https://tubitv.com';
+          openUrlInStandaloneBlob(target, activeMovieObj ? activeMovieObj.title : 'Tubi');
+        });
+      }
 
       document.getElementById('cinema-season-select').addEventListener('change', function () {
         renderEpisodesForSeason(Number(this.value) || 1);
       });
 
-      document.getElementById('cinema-embed-form').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var raw = (document.getElementById('cinema-embed-input').value || '').trim();
-        if (!raw) return;
-        if (raw.indexOf('{id}') !== -1 || raw.indexOf('{imdb}') !== -1 || raw.indexOf('{season}') !== -1) {
-          safeLSSet('valem_embed_template', raw);
-          var ep = activeSelectedEpisode || { season: 1, number: 1 };
-          var resolved = raw
-            .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj ? activeMovieObj.externalId : ''))
-            .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj ? (activeMovieObj.imdbId || activeMovieObj.externalId) : ''))
-            .replace(/\\{season\\}/gi, String(ep.season))
-            .replace(/\\{episode\\}/gi, String(ep.number));
-          activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
-          syncSourceSwitcherUi('custom');
-          setTheaterIframeUrl(activePlayerSources.custom);
-          showToast('Saved configurable embed URL template.');
-        } else {
-          var directUrl = normalizeDirectEmbedUrlClient(raw);
-          activePlayerSources.custom = directUrl;
-          syncSourceSwitcherUi('custom');
-          setTheaterIframeUrl(directUrl);
-        }
-      });
-
-      document.getElementById('cinema-embed-auto').addEventListener('click', function () {
-        if (!activeMovieObj) return;
-        if (activeMovieObj.source === 'archive') {
-          selectPlayerSource('archive');
-        } else {
-          openMovie(activeMovieObj);
-        }
-      });
-
       document.getElementById('cinema-fallback-retry').addEventListener('click', function () {
-        var cur = (document.getElementById('cinema-embed-input').value || '').trim();
-        if (cur) {
-          setTheaterIframeUrl(cur);
-        } else if (activeMovieObj) {
+        if (activeMovieObj) {
           selectPlayerSource(activePlayerSource);
         }
       });
 
       document.getElementById('cinema-fallback-proxy').addEventListener('click', function () {
-        if (!activeMovieObj) return;
-        var target = activeMovieObj.watchPageUrl || ('https://search.brave.com/search?q=' + encodeURIComponent(activeMovieObj.title + ' watch'));
+        var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+          ? activeMovieObj.watchPageUrl
+          : 'https://tubitv.com';
         document.getElementById('movie-ov-close').click();
         openInValBrowse(target);
       });
+
+      var fbBlobBtn = document.getElementById('cinema-fallback-blob');
+      if (fbBlobBtn) {
+        fbBlobBtn.addEventListener('click', function () {
+          var target = activeMovieObj && activeMovieObj.watchPageUrl && /^https?:/i.test(activeMovieObj.watchPageUrl)
+            ? activeMovieObj.watchPageUrl
+            : 'https://tubitv.com';
+          openUrlInStandaloneBlob(target, activeMovieObj ? activeMovieObj.title : 'Streaming Hub');
+        });
+      }
 
       document.getElementById('movie-ov-theater').addEventListener('click', function () {
         var ov = document.getElementById('movie-overlay');
@@ -7797,11 +8853,11 @@ ins.adsbygoogle,
       }
 
       document.getElementById('movie-ov-proxy').addEventListener('click', function () {
-        if (activeMovieObj) {
-          var u = activeMovieObj.watchPageUrl || ('https://search.brave.com/search?q=' + encodeURIComponent(activeMovieObj.title));
-          document.getElementById('movie-ov-close').click();
-          openInValBrowse(u);
-        }
+        var u = activeMovieObj && activeMovieObj.watchPageUrl
+          ? activeMovieObj.watchPageUrl
+          : (activeMovieObj && activeMovieObj.title ? ('https://tubitv.com/search/' + encodeURIComponent(activeMovieObj.title)) : 'https://tubitv.com');
+        document.getElementById('movie-ov-close').click();
+        openInValBrowse(u);
       });
 
       document.getElementById('btn-movies-tmdb-shortcut').addEventListener('click', function () {
@@ -7843,24 +8899,23 @@ ins.adsbygoogle,
           renderMoviesFiltered();
           return;
         }
-        document.getElementById('movies-status').textContent = 'Searching TVMaze & Internet Archive for "' + q + '"...';
+        document.getElementById('movies-status').textContent = 'Searching Vux Cinema for "' + q + '"...';
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
         try {
           var resArr = await Promise.all([
             fetch(CFG.tvmazeSearchUrl + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-            fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(q + ' AND mediatype:(movies) AND collection:(feature_films)') + '&fl[]=identifier,title,description,year&rows=20&output=json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
             tmdbKey
-              ? fetch('https://api.themoviedb.org/3/search/movie?api_key=' + encodeURIComponent(tmdbKey) + '&query=' + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+              ? fetch('https://api.themoviedb.org/3/search/multi?api_key=' + encodeURIComponent(tmdbKey) + '&query=' + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
               : Promise.resolve(null)
           ]);
           var mappedTv = Array.isArray(resArr[0]) ? resArr[0].map(function (entry) { return normalizeTvMazeClient(entry && entry.show); }).filter(Boolean) : [];
-          var mappedArc = (resArr[1] && resArr[1].response && Array.isArray(resArr[1].response.docs))
-            ? resArr[1].response.docs.map(normalizeArchiveClient).filter(Boolean)
+          var mappedTmdb = (resArr[1] && Array.isArray(resArr[1].results))
+            ? resArr[1].results.slice(0, 14).map(function (it) { return normalizeTmdbClient(it); }).filter(Boolean)
             : [];
-          var mappedTmdb = (resArr[2] && Array.isArray(resArr[2].results))
-            ? resArr[2].results.slice(0, 12).map(normalizeTmdbClient).filter(Boolean)
-            : [];
-          var mergedSearch = mappedTmdb.concat(mappedTv).concat(mappedArc);
+          var localHits = quickWatchCatalogCache.concat(trendingCatalogCache).filter(function (c) {
+            return (c.title + ' ' + c.summary).toLowerCase().indexOf(q.toLowerCase()) !== -1;
+          });
+          var mergedSearch = localHits.concat(mappedTmdb).concat(mappedTv);
           if (mergedSearch.length > 0) {
             cinemaSearchResults = mergedSearch;
             renderMoviesFiltered();
@@ -7868,7 +8923,7 @@ ins.adsbygoogle,
           } else {
             cinemaSearchResults = null;
             renderMoviesFiltered();
-            document.getElementById('movies-status').textContent = 'No live API hits — filtering local catalog';
+            document.getElementById('movies-status').textContent = 'Filtering built-in cinema catalog';
           }
         } catch (_e) {
           cinemaSearchResults = null;
@@ -7876,12 +8931,8 @@ ins.adsbygoogle,
         }
       });
 
-      var cineruvBtn = document.getElementById('btn-launch-cineruv');
-      if (cineruvBtn) {
-        cineruvBtn.addEventListener('click', function () {
-          launchCineruvTheater();
-        });
-      }
+      renderStreamingChannels();
+      renderQuickWatchGrid();
 
       /* Deferred until Movies view opens for faster startup */
 
@@ -10563,70 +11614,230 @@ ins.adsbygoogle,
       function buildShellWireframeHtml(sh) {
         var p = sh.palette;
         var kind = sh.previewKind;
-        var isRight = kind === 'right-organic';
-        var isCompactRail = kind === 'compact-split' || kind === 'shadow-cloak';
-        var showLeftRail = kind === 'amoled-sidebar' || kind === 'compact-split' || kind === 'arc-tabs' || kind === 'shadow-cloak' || isRight;
-        var isDock = kind === 'macos-dock' || kind === 'utopia-clock';
-        var isCircleTiles = kind === 'cosmic-top';
-        var isAngledTabs = kind === 'cyber-angled';
 
-        var railHtml = showLeftRail
-          ? '<div class="uihub-wf-rail' + (isCompactRail ? ' compact' : '') + (isRight ? ' right' : '') + '" style="background:' + p.bgSec + ';">' +
-              '<span class="uihub-wf-dot" style="background:' + p.accent + ';opacity:1;"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-            '</div>'
-          : '';
-
-        var barStyle = isAngledTabs
-          ? 'border-bottom:1px solid ' + p.accent + ';box-shadow:0 2px 10px ' + p.accent + '44;'
-          : '';
-        var clockLine = (kind === 'utopia-clock' || kind === 'macos-dock')
-          ? '<div style="font-family:var(--font-mono);font-size:10px;font-weight:800;color:' + p.text + ';letter-spacing:0.06em;">12:48</div>'
-          : '';
-        var brandLine = kind === 'google-search'
-          ? '<div style="font-size:11px;font-weight:800;letter-spacing:-0.03em;"><span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span></div>'
-          : (kind === 'studyhub-portal'
-            ? '<div style="font-size:9px;font-weight:700;color:' + p.accent + ';">StudyHub · 25:00</div>'
-            : '<div style="font-size:9px;font-weight:800;color:' + p.accent + ';letter-spacing:0.02em;">' + (kind === 'shadow-cloak' ? 'Cloak Ready' : sh.name.split(' ')[0]) + '</div>');
-
-        var tilesHtml = '';
-        if (kind === 'google-search') {
-          tilesHtml = '<div style="display:flex;gap:4px;"><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Search</span><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Lucky</span></div>';
-        } else if (kind === 'studyhub-portal') {
-          tilesHtml = '<div class="uihub-wf-grid"><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span></div>';
-        } else {
-          for (var ti = 0; ti < 4; ti++) {
-            tilesHtml += '<span class="uihub-wf-tile' + (isCircleTiles ? ' circle' : '') + '" style="background:' + (ti === 0 ? p.accent : p.surface) + ';border:1px solid ' + p.border + ';"></span>';
-          }
-          tilesHtml = '<div class="uihub-wf-grid">' + tilesHtml + '</div>';
+        function liveWrap(inner) {
+          return '<div class="uihub-preview" style="background:' + p.bg + ';color:' + p.text + ';">' +
+            '<div class="uihub-live-viewport"><div class="uihub-live-canvas" style="background:' + p.bg + ';color:' + p.text + ';border-color:' + p.border + ';">' +
+            inner +
+            '</div></div></div>';
         }
 
+        if (kind === 'solara-desktop') {
+          return liveWrap(
+            '<div class="ulc-solara-desktop" style="background:radial-gradient(circle at 20% 20%,' + p.accent + '33,transparent 55%),' + p.bg + ';">' +
+              '<div class="ulc-solara-icons">' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.accent + ';">Browser</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Games</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Apps</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Chat</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Cinema</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Studio</div>' +
+              '</div>' +
+              '<div class="ulc-solara-win" style="background:' + p.surface + 'ee;border-color:' + p.border + ';">' +
+                '<div style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid ' + p.border + ';padding-bottom:10px;">' +
+                  '<strong style="font-size:17px;">SolaraOS Workspace</strong>' +
+                  '<span style="color:' + p.accent + ';font-size:13px;font-weight:700;">● ● ●</span>' +
+                '</div>' +
+                '<div class="ulc-search-big" style="width:100%;background:' + p.bgSec + ';border-color:' + p.accent + ';color:' + p.muted + ';">' +
+                  '<span>Search the web securely...</span><span style="color:' + p.accent + ';">→</span>' +
+                '</div>' +
+                '<div class="ulc-card-row" style="justify-content:flex-start;">' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>Discord</span><span style="color:' + p.accent + ';font-size:11px;">Open</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>YouTube</span><span style="color:' + p.accent + ';font-size:11px;">Open</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>Roblox / Now.gg</span><span style="color:' + p.accent + ';font-size:11px;">Play</span></div>' +
+                '</div>' +
+              '</div>' +
+              '<div class="ulc-taskbar" style="background:' + p.bgSec + 'ee;border-color:' + p.border + ';">' +
+                '<strong style="color:' + p.accent + ';font-size:14px;">⊞ Solara</strong>' +
+                '<div class="ulc-tabs"><span class="ulc-tab" style="background:' + p.accent + ';color:#000;">Browser</span><span class="ulc-tab" style="background:' + p.surface + ';">Games</span><span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span><span class="ulc-tab" style="background:' + p.surface + ';">Chat</span></div>' +
+                '<span style="font-size:13px;color:' + p.muted + ';">12:48 PM</span>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'cosmic-top') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:17px;color:' + p.accent + ';">INTERSTELLAR</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Home</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Apps</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Settings</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 50% 35%,' + p.accent + '28,transparent 65%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.text + ';text-shadow:0 0 28px ' + p.accent + ';">Interstellar</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';box-shadow:0 0 28px ' + p.accent + '44;color:' + p.muted + ';">' +
+                '<span>Search freely or enter a URL...</span><span style="color:' + p.accent + ';">GO</span>' +
+              '</div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.accent + ';">YT</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">DC</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">TT</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">GM</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">AI</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'shadow-cloak') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:16px;color:' + p.text + ';">SHADOW // STEALTH</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.accent + ';">Proxy</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Instant Cloak</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Boss Doc</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:' + p.bg + ';">' +
+              '<div class="ulc-hero-title" style="color:' + p.accent + ';font-size:52px;">Shadow</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:10px;color:' + p.muted + ';">' +
+                '<span>Enter stealth URL or search query...</span><span style="color:' + p.accent + ';">⌘</span>' +
+              '</div>' +
+              '<div style="display:flex;gap:12px;">' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.border + ';">about:blank / :blob</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.border + ';">Esc Panic</span>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'monoxide-deck') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:16px;letter-spacing:0.14em;color:' + p.accent + ';">MONOXIDE</strong>' +
+              '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.border + ';color:' + p.muted + ';"><span>vux://monoxide</span><span>Libcurl</span></div>' +
+              '<span class="ulc-tab" style="background:' + p.accent + ';color:#000;">New Tab</span>' +
+            '</div>' +
+            '<div class="ulc-body">' +
+              '<div class="ulc-rail compact" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+                '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#000;">M</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">G</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">A</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">C</div>' +
+              '</div>' +
+              '<div class="ulc-stage">' +
+                '<div class="ulc-hero-title" style="color:' + p.text + ';">Monoxide</div>' +
+                '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.muted + ';"><span>Search cleanly in obsidian mode...</span><span style="color:' + p.accent + ';">↵</span></div>' +
+                '<div class="ulc-card-row">' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Browser</span><span style="color:' + p.muted + ';font-size:11px;">Active</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Games</span><span style="color:' + p.muted + ';font-size:11px;">Catalog</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Apps</span><span style="color:' + p.muted + ';font-size:11px;">36</span></div>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'boba-rail') {
+          return liveWrap(
+            '<div class="ulc-body">' +
+              '<div class="ulc-rail compact" style="width:74px;background:' + p.bgSec + ';border-color:' + p.accent + '55;">' +
+                '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#140d09;border-radius:18px;">Boba</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Play</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Watch</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Chat</div>' +
+              '</div>' +
+              '<div class="ulc-stage" style="align-items:flex-start;padding:34px 44px;background:radial-gradient(circle at 80% 20%,' + p.accent + '22,transparent 55%);">' +
+                '<div class="ulc-hero-title" style="color:' + p.accent + ';">Boba Workspace</div>' +
+                '<div class="ulc-search-big" style="width:100%;border-radius:20px;background:' + p.surface + ';border-color:' + p.accent + '88;color:' + p.muted + ';"><span>Sip &amp; browse via Scramjet + Render Wisp...</span><span style="color:' + p.accent + ';">→</span></div>' +
+                '<div class="ulc-card-row" style="justify-content:flex-start;">' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Arcade</span><span style="color:' + p.accent + ';font-size:11px;">Warm Glass</span></div>' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Music</span><span style="color:' + p.accent + ';font-size:11px;">Lofi Mix</span></div>' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Social</span><span style="color:' + p.accent + ';font-size:11px;">#0001</span></div>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'frogies-arcade') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.accent + '66;">' +
+              '<strong style="font-size:18px;color:' + p.accent + ';">FROGIE&apos;S ARCADE</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.accent + ';color:#031208;">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Proxy</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Apps</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 50% 0%,' + p.accent + '28,transparent 60%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.accent + ';">Frogie&apos;s Arcade</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.muted + ';"><span>Search 1,000+ games or unblock URLs...</span><span style="color:' + p.accent + ';">PLAY</span></div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.accent + ';"><span>gn-math</span><span style="color:' + p.accent + ';font-size:11px;">Featured</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Seraph</span><span style="color:' + p.accent + ';font-size:11px;">Hot</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>CKV</span><span style="color:' + p.accent + ';font-size:11px;">Catalog</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Retro</span><span style="color:' + p.accent + ';font-size:11px;">ROMs</span></div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'voya-spatial') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:17px;color:' + p.accent + ';">VOYA</strong>' +
+              '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.accent + '55;color:' + p.muted + ';"><span>Spatial explorer omnibox...</span><span style="color:' + p.accent + ';">Wisp</span></div>' +
+              '<div class="ulc-tabs"><span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span><span class="ulc-tab" style="background:' + p.surface + ';">Apps</span></div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 25% 30%,' + p.accent + '2b,transparent 55%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.text + ';">Voya Spatial</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + 'cc;border-color:' + p.accent + ';color:' + p.muted + ';"><span>Navigate privately anywhere...</span><span style="color:' + p.accent + ';">Launch</span></div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.accent + '55;"><span>Web Explorer</span><span style="color:' + p.accent + ';font-size:11px;">Scramjet v2</span></div>' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Vux Cinema</span><span style="color:' + p.accent + ';font-size:11px;">3 Servers</span></div>' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Discord Social</span><span style="color:' + p.accent + ';font-size:11px;">Live</span></div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        var isRight = kind === 'right-organic';
+        var isCompactRail = kind === 'compact-split';
+        var showLeftRail = kind === 'amoled-sidebar' || kind === 'compact-split' || kind === 'arc-tabs' || isRight;
+        var isDock = kind === 'macos-dock' || kind === 'utopia-clock';
+        var railHtml = showLeftRail
+          ? '<div class="ulc-rail' + (isCompactRail ? ' compact' : '') + (isRight ? ' right' : '') + '" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#09090b;">Browser</div>' +
+              (!isCompactRail ? '<div class="ulc-nav-item" style="background:' + p.surface + ';">Games</div><div class="ulc-nav-item" style="background:' + p.surface + ';">Cinema</div><div class="ulc-nav-item" style="background:' + p.surface + ';">Chat</div>' : '') +
+            '</div>'
+          : '';
+        var brandTitle = kind === 'google-search'
+          ? '<span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>'
+          : (kind === 'utopia-clock' ? '12:48' : sh.name);
         var dockHtml = isDock
-          ? '<div class="uihub-wf-dock" style="background:' + p.surface + ';"><span style="background:' + p.accent + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span></div>'
+          ? '<div class="ulc-dock" style="background:' + p.surface + ';border-color:' + p.border + ';"><span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Browser</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Games</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Cinema</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Chat</span></div>'
           : '';
 
-        return '<div class="uihub-preview" style="background:' + p.bg + ';color:' + p.text + ';">' +
-          '<div class="uihub-wf-topbar" style="background:' + p.bgSec + ';' + barStyle + '">' +
-            '<span class="uihub-wf-dots"><span></span><span></span><span></span></span>' +
-            '<span style="width:44%;height:6px;border-radius:99px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span>' +
-            '<span style="width:10px;height:6px;border-radius:3px;background:' + p.accent + ';opacity:0.8;"></span>' +
+        return liveWrap(
+          '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+            '<strong style="font-size:15px;color:' + p.accent + ';">' + sh.name + '</strong>' +
+            '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.border + ';color:' + p.muted + ';"><span>vux://workspace</span><span>Scramjet v2</span></div>' +
+            '<span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Wisp</span>' +
           '</div>' +
-          '<div class="uihub-wf-body">' +
+          '<div class="ulc-body">' +
             railHtml +
-            '<div class="uihub-wf-stage">' +
-              brandLine +
-              clockLine +
-              '<div class="uihub-wf-search" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:' + (kind === 'retro-bar' ? '2px' : '999px') + ';">' +
-                '<span style="width:40%;height:3px;border-radius:2px;background:' + p.muted + ';opacity:0.5;"></span>' +
-                '<span style="width:8px;height:5px;border-radius:99px;background:' + p.accent + ';"></span>' +
+            '<div class="ulc-stage">' +
+              '<div class="ulc-hero-title" style="color:' + (kind === 'google-search' ? '#fff' : p.accent) + ';">' + brandTitle + '</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:' + (kind === 'retro-bar' ? '6px' : '999px') + ';color:' + p.muted + ';">' +
+                '<span>Search Brave or enter URL...</span><span style="color:' + p.accent + ';">→</span>' +
               '</div>' +
-              tilesHtml +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Games</span><span style="color:' + p.accent + ';font-size:11px;">Ready</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Cinema</span><span style="color:' + p.accent + ';font-size:11px;">Stream</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Apps</span><span style="color:' + p.accent + ';font-size:11px;">36</span></div>' +
+              '</div>' +
               dockHtml +
             '</div>' +
-          '</div>' +
-        '</div>';
+          '</div>'
+        );
       }
 
       function renderUiHubInto(gridEl, countEl) {
@@ -11366,7 +12577,7 @@ ins.adsbygoogle,
         });
       });
 
-      /* ---------------- LIVE MULTI-DEVICE MQTT + MULTI-TAB PRESENCE, CHAT, DMs & WEBRTC CALLS ---------------- */
+      /* ---------------- LIVE MULTI-DEVICE MQTT + #0001 TAGS, PROFILE, FRIENDS, GROUPS, MOD & WEBRTC ---------------- */
       var onlineCountEl = document.getElementById('vux-online-count');
       var chatStatusBadgeEl = document.getElementById('chat-sync-status');
       var presenceTabId = 'vux_' + Math.random().toString(36).slice(2, 10);
@@ -11377,18 +12588,159 @@ ins.adsbygoogle,
       var chatSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_chat_sync') : null;
       var rtcSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_rtc_sync') : null;
       var dmSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_dm_sync') : null;
+      var modSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_mod_chan') : null;
+      var friendSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_friend_chan') : null;
+      var groupSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_group_chan') : null;
       var seenMqttMsgIds = Object.create(null);
       var seenMqttReacts = Object.create(null);
       var seenRtcOps = Object.create(null);
       var seenDmIds = Object.create(null);
+      var seenModIds = Object.create(null);
+      var seenGroupMsgIds = Object.create(null);
       var lastChatSendAt = 0;
 
+      function formatTagClient(num) {
+        var clamped = Math.max(1, Math.min(99999, Math.floor(Number(num) || 2)));
+        var s = String(clamped);
+        while (s.length < 4) s = '0' + s;
+        return '#' + s;
+      }
+
+      function parseTagNumClient(raw) {
+        var m = String(raw || '').trim().match(/^#?(\\d{1,5})$/);
+        if (!m) return null;
+        var v = Number(m[1]);
+        return isFinite(v) && v >= 1 ? v : null;
+      }
+
+      function normalizeTagClient(raw) {
+        var n = parseTagNumClient(raw);
+        return n ? formatTagClient(n) : '';
+      }
+
+      function hashPinClient(pin, salt) {
+        var input = String(salt || 'vux-owner-0001') + '::' + String(pin || '').trim();
+        var h1 = 0x811c9dc5;
+        var h2 = 0x9e3779b9;
+        for (var i = 0; i < input.length; i++) {
+          var c = input.charCodeAt(i);
+          h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+          h2 = Math.imul(h2 ^ (c + i * 17), 0x85ebca6b) >>> 0;
+        }
+        return ('00000000' + h1.toString(16)).slice(-8) + ('00000000' + h2.toString(16)).slice(-8);
+      }
+
+      function createOwnerModSig(targetTag, action, ts, pinHash) {
+        return hashPinClient(String(targetTag) + '|' + String(action) + '|' + String(ts) + '|' + String(pinHash), 'vux-mod-sig-v1');
+      }
+
+      var avatarPresetsList = Array.isArray(CFG.avatarPresets) ? CFG.avatarPresets : [];
+      function findAvatarPresetById(id) {
+        for (var i = 0; i < avatarPresetsList.length; i++) {
+          if (avatarPresetsList[i] && avatarPresetsList[i].id === id) return avatarPresetsList[i];
+        }
+        return avatarPresetsList[0] || null;
+      }
+
+      function allocateNextSequentialTag() {
+        var cur = Number(safeLSGet('vux_id_counter_v1') || '1');
+        var next = Math.max(2, (isFinite(cur) ? Math.floor(cur) : 1) + 1);
+        safeLSSet('vux_id_counter_v1', String(next));
+        var t = formatTagClient(next);
+        safeLSSet('vux_user_tag_v1', t);
+        return t;
+      }
+
+      var initialStoredTag = normalizeTagClient(safeLSGet('vux_user_tag_v1'));
+      var ownerClaimedFlag = safeLSGet('vux_owner_claimed_v1') === '1' && Boolean(safeLSGet('vux_owner_pin_hash_v1'));
+      if (!initialStoredTag || (initialStoredTag === '#0001' && !ownerClaimedFlag)) {
+        initialStoredTag = allocateNextSequentialTag();
+      } else {
+        var existingNum = parseTagNumClient(initialStoredTag);
+        if (existingNum && existingNum > Number(safeLSGet('vux_id_counter_v1') || '1')) {
+          safeLSSet('vux_id_counter_v1', String(existingNum));
+        }
+      }
+
       var CHAT_COLORS = ['#ffffff', '#38bdf8', '#34d399', '#a855f7', '#f59e0b', '#ec4899'];
-      var chatProfile = { name: 'Guest-' + Math.floor(100 + Math.random() * 899), color: CHAT_COLORS[1] };
+      var chatProfile = {
+        name: ownerClaimedFlag ? 'Val' : ('Guest-' + initialStoredTag.replace('#', '')),
+        color: CHAT_COLORS[1],
+        tag: ownerClaimedFlag ? '#0001' : initialStoredTag,
+        prevTag: initialStoredTag === '#0001' ? '' : initialStoredTag,
+        bio: '',
+        status: 'online',
+        border: ownerClaimedFlag ? 'owner-gold' : 'none',
+        avatarPresetId: 'preset-1',
+        avatarDataUrl: '',
+        isOwner: ownerClaimedFlag
+      };
       try {
         var savedProf = safeLSGet('vux_chat_profile');
-        if (savedProf) chatProfile = Object.assign(chatProfile, JSON.parse(savedProf));
+        if (savedProf) {
+          var parsedProf = JSON.parse(savedProf);
+          if (parsedProf && typeof parsedProf === 'object') {
+            chatProfile = Object.assign(chatProfile, parsedProf);
+          }
+        }
       } catch (_e) {}
+      if (!ownerClaimedFlag) {
+        chatProfile.isOwner = false;
+        if (!chatProfile.tag || chatProfile.tag === '#0001') {
+          chatProfile.tag = chatProfile.prevTag && chatProfile.prevTag !== '#0001' ? chatProfile.prevTag : initialStoredTag;
+        }
+      } else {
+        chatProfile.isOwner = true;
+        chatProfile.tag = '#0001';
+      }
+      safeLSSet('vux_user_tag_v1', chatProfile.tag);
+      safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+
+      var bannedTagsMap = Object.create(null);
+      var mutedTagsMap = Object.create(null);
+      try {
+        var sb = safeLSGet('vux_banned_tags_v1');
+        if (sb) bannedTagsMap = JSON.parse(sb) || Object.create(null);
+      } catch (_e) {}
+      try {
+        var sm = safeLSGet('vux_muted_tags_v1');
+        if (sm) mutedTagsMap = JSON.parse(sm) || Object.create(null);
+      } catch (_e) {}
+
+      var friendsList = [];
+      var friendRequests = [];
+      try {
+        var sf = safeLSGet('vux_friends_v1');
+        if (sf) friendsList = JSON.parse(sf) || [];
+      } catch (_e) {}
+      try {
+        var sfr = safeLSGet('vux_friend_reqs_v1');
+        if (sfr) friendRequests = JSON.parse(sfr) || [];
+      } catch (_e) {}
+
+      var groupChats = [];
+      var groupMessagesMap = Object.create(null);
+      try {
+        var sg = safeLSGet('vux_group_chats_v1');
+        if (sg) groupChats = JSON.parse(sg) || [];
+      } catch (_e) {}
+      try {
+        var sgm = safeLSGet('vux_group_msgs_v1');
+        if (sgm) groupMessagesMap = JSON.parse(sgm) || Object.create(null);
+      } catch (_e) {}
+
+      function persistModLists() {
+        try { safeLSSet('vux_banned_tags_v1', JSON.stringify(bannedTagsMap)); } catch (_e) {}
+        try { safeLSSet('vux_muted_tags_v1', JSON.stringify(mutedTagsMap)); } catch (_e) {}
+      }
+      function persistFriends() {
+        try { safeLSSet('vux_friends_v1', JSON.stringify(friendsList.slice(0, 120))); } catch (_e) {}
+        try { safeLSSet('vux_friend_reqs_v1', JSON.stringify(friendRequests.slice(0, 60))); } catch (_e) {}
+      }
+      function persistGroups() {
+        try { safeLSSet('vux_group_chats_v1', JSON.stringify(groupChats.slice(0, 40))); } catch (_e) {}
+        try { safeLSSet('vux_group_msgs_v1', JSON.stringify(groupMessagesMap)); } catch (_e) {}
+      }
 
       var currentUserActivity = { kind: 'browsing', label: 'Browsing Vux', detail: '', payload: null };
 
@@ -11406,35 +12758,102 @@ ins.adsbygoogle,
         };
       }
 
-      function upsertPresencePeer(id, name, color, activity) {
+      function applyAvatarVisual(el, metaObj) {
+        if (!el) return;
+        var m = metaObj || {};
+        var nm = String(m.name || 'V').trim() || 'V';
+        var col = /^#[0-9a-f]{6}$/i.test(String(m.color || '')) ? m.color : '#38bdf8';
+        var border = String(m.border || 'none');
+        el.className = 'chat-avatar av-border-' + (border === 'neon-pulse' || border === 'prismatic' || border === 'owner-gold' || border === 'cyber-scan' ? border : 'none');
+        el.innerHTML = '';
+        var dataUrl = String(m.avatarDataUrl || '');
+        if (dataUrl.indexOf('data:image/') === 0) {
+          el.style.background = '#111114';
+          var img = document.createElement('img');
+          img.src = dataUrl;
+          img.alt = nm;
+          el.appendChild(img);
+          return;
+        }
+        var preset = m.avatarPresetId ? findAvatarPresetById(m.avatarPresetId) : null;
+        if (preset) {
+          el.style.background = preset.gradient;
+          el.style.color = '#ffffff';
+          var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 36 36');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2.1');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', preset.glyphPath);
+          svg.appendChild(path);
+          el.appendChild(svg);
+          return;
+        }
+        el.style.background = col;
+        el.style.color = getContrastInk(col);
+        el.textContent = nm.charAt(0).toUpperCase();
+      }
+
+      function buildSelfPresenceEnvelope(op) {
+        return {
+          op: op || 'ping',
+          type: op || 'ping',
+          id: presenceTabId,
+          tag: chatProfile.tag,
+          name: chatProfile.name,
+          color: chatProfile.color,
+          bio: chatProfile.bio || '',
+          status: chatProfile.status || 'online',
+          border: chatProfile.border || 'none',
+          avatarPresetId: chatProfile.avatarPresetId || 'preset-1',
+          avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+          isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
+          activity: currentUserActivity
+        };
+      }
+
+      function upsertPresencePeer(id, dataObj, colorArg, actArg) {
         if (!id) return;
+        var info = (dataObj && typeof dataObj === 'object') ? dataObj : { name: dataObj, color: colorArg, activity: actArg };
         presencePeers[id] = Date.now();
-        var prev = presenceMeta[id];
-        var nextAct = activity ? sanitizeActivityPayload(activity) : (id === presenceTabId ? sanitizeActivityPayload(currentUserActivity) : (prev ? prev.activity : null));
+        var prev = presenceMeta[id] || {};
+        var tagVal = normalizeTagClient(info.tag) || prev.tag || '';
+        var tagN = parseTagNumClient(tagVal);
+        if (tagN && tagN > Number(safeLSGet('vux_id_counter_v1') || '1')) {
+          safeLSSet('vux_id_counter_v1', String(tagN));
+        }
+        var nextAct = info.activity ? sanitizeActivityPayload(info.activity) : (id === presenceTabId ? sanitizeActivityPayload(currentUserActivity) : (prev.activity || null));
+        var isOwnerPeer = Boolean(info.isOwner && tagVal === '#0001');
         presenceMeta[id] = {
           id: id,
-          name: String(name || (id === presenceTabId ? chatProfile.name : 'Vux User')).slice(0, 24),
-          color: /^#[0-9a-f]{6}$/i.test(String(color || '')) ? color : '#38bdf8',
+          tag: tagVal || '#0002',
+          name: String(info.name || prev.name || (id === presenceTabId ? chatProfile.name : 'Vux User')).slice(0, 24),
+          color: /^#[0-9a-f]{6}$/i.test(String(info.color || '')) ? info.color : (prev.color || '#38bdf8'),
+          bio: String(info.bio !== undefined ? info.bio : (prev.bio || '')).slice(0, 100),
+          status: String(info.status || prev.status || 'online'),
+          border: String(info.border || prev.border || 'none'),
+          avatarPresetId: String(info.avatarPresetId || prev.avatarPresetId || 'preset-1'),
+          avatarDataUrl: String(info.avatarDataUrl !== undefined ? info.avatarDataUrl : (prev.avatarDataUrl || '')),
+          isOwner: isOwnerPeer,
           activity: nextAct,
           lastSeen: Date.now()
         };
       }
-      upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+      upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
 
       function broadcastPresencePingNow() {
+        var env = buildSelfPresenceEnvelope('ping');
+        upsertPresencePeer(presenceTabId, env);
+        if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
         if (presenceChan) {
-          try {
-            presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-          } catch (_e) {}
+          try { presenceChan.postMessage(env); } catch (_e) {}
         }
         if (typeof mqttPublishJson === 'function' && typeof mqttReady !== 'undefined' && mqttReady) {
-          mqttPublishJson('vux-global-chat-v1/presence', {
-            id: presenceTabId,
-            name: chatProfile.name,
-            color: chatProfile.color,
-            activity: currentUserActivity,
-            op: 'ping'
-          });
+          mqttPublishJson('vux-global-chat-v1/presence', env);
         }
       }
 
@@ -11445,8 +12864,9 @@ ins.adsbygoogle,
           detail: String(detail || '').slice(0, 48),
           payload: payload || null
         };
-        upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+        upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
         if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
         broadcastPresencePingNow();
       }
 
@@ -11471,7 +12891,7 @@ ins.adsbygoogle,
 
       function updateOnlineBadgeCount() {
         var now = Date.now();
-        upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+        upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
         var count = 0;
         Object.keys(presencePeers).forEach(function (id) {
           if (now - presencePeers[id] > 42000) {
@@ -11484,29 +12904,27 @@ ins.adsbygoogle,
         if (onlineCountEl) {
           onlineCountEl.textContent = Math.max(1, count) + ' active';
         }
-        if (typeof renderChatOnlineUsers === 'function') {
-          renderChatOnlineUsers();
-        }
+        if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
+        if (typeof renderOwnerModLists === 'function') renderOwnerModLists();
       }
 
       if (presenceChan) {
         presenceChan.onmessage = function (ev) {
           if (!ev || !ev.data) return;
-          if (ev.data.type === 'ping' && ev.data.id) {
-            upsertPresencePeer(ev.data.id, ev.data.name, ev.data.color, ev.data.activity);
+          if ((ev.data.type === 'ping' || ev.data.op === 'ping') && ev.data.id) {
+            upsertPresencePeer(ev.data.id, ev.data);
             updateOnlineBadgeCount();
-          } else if (ev.data.type === 'bye' && ev.data.id) {
+          } else if ((ev.data.type === 'bye' || ev.data.op === 'bye') && ev.data.id) {
             delete presencePeers[ev.data.id];
             delete presenceMeta[ev.data.id];
             updateOnlineBadgeCount();
           }
         };
-        try {
-          presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-        } catch (_e) {}
+        try { presenceChan.postMessage(buildSelfPresenceEnvelope('ping')); } catch (_e) {}
       }
 
-      /* Pure-JS MQTT 3.1.1 over WebSockets (Cross-Device Real-Time Room, Presence, DMs & WebRTC Signaling) */
+      /* Pure-JS MQTT 3.1.1 over WebSockets (Cross-Device Real-Time Room, Presence, DMs, Friends, Groups, Mod & WebRTC) */
       var MQTT_BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
       var mqttBrokerIdx = 0;
       var mqttSocket = null;
@@ -11585,26 +13003,29 @@ ins.adsbygoogle,
         } catch (_e) {}
       }
 
+      function subscribeSocialMqttTopics() {
+        if (!mqttReady) return;
+        mqttSendSubscribe([
+          'vux-global-chat-v1/msg/+',
+          'vux-global-chat-v1/react/+',
+          'vux-global-chat-v1/presence',
+          'vux-global-chat-v1/rtc/' + presenceTabId,
+          'vux-global-chat-v1/dm/' + presenceTabId,
+          'vux-global-chat-v1/friend/' + chatProfile.tag,
+          'vux-global-chat-v1/group-invite/' + chatProfile.tag,
+          'vux-global-chat-v1/group-msg/+',
+          'vux-global-chat-v1/mod'
+        ]);
+      }
+
       function handleMqttIncomingPacket(byte0, pkt) {
         var ptype = byte0 >> 4;
         if (ptype === 2) {
           if (pkt.length >= 2 && pkt[1] === 0) {
             mqttReady = true;
             setChatSyncStatusLabel('MQTT Live');
-            mqttSendSubscribe([
-              'vux-global-chat-v1/msg/+',
-              'vux-global-chat-v1/react/+',
-              'vux-global-chat-v1/presence',
-              'vux-global-chat-v1/rtc/' + presenceTabId,
-              'vux-global-chat-v1/dm/' + presenceTabId
-            ]);
-            mqttPublishJson('vux-global-chat-v1/presence', {
-              id: presenceTabId,
-              name: chatProfile.name,
-              color: chatProfile.color,
-              activity: currentUserActivity,
-              op: 'ping'
-            });
+            subscribeSocialMqttTopics();
+            mqttPublishJson('vux-global-chat-v1/presence', buildSelfPresenceEnvelope('ping'));
           }
           return;
         }
@@ -11627,24 +13048,47 @@ ins.adsbygoogle,
                 delete presenceMeta[data.id];
                 updateOnlineBadgeCount();
               } else if (data.id) {
-                upsertPresencePeer(data.id, data.name, data.color, data.activity);
+                upsertPresencePeer(data.id, data);
                 updateOnlineBadgeCount();
               }
             } else if (topic.indexOf('vux-global-chat-v1/rtc/') === 0) {
               if (typeof handleRtcSignal === 'function') handleRtcSignal(data);
             } else if (topic.indexOf('vux-global-chat-v1/dm/') === 0) {
               if (typeof handleIncomingDmPayload === 'function') handleIncomingDmPayload(data);
+            } else if (topic.indexOf('vux-global-chat-v1/friend/') === 0) {
+              if (typeof handleIncomingFriendEvent === 'function') handleIncomingFriendEvent(data);
+            } else if (topic.indexOf('vux-global-chat-v1/group-invite/') === 0) {
+              if (typeof handleIncomingGroupInvite === 'function') handleIncomingGroupInvite(data);
+            } else if (topic.indexOf('vux-global-chat-v1/group-msg/') === 0) {
+              if (typeof handleIncomingGroupMsg === 'function') handleIncomingGroupMsg(data);
+            } else if (topic === 'vux-global-chat-v1/mod') {
+              if (typeof handleIncomingModEvent === 'function') handleIncomingModEvent(data);
             } else if (topic.indexOf('vux-global-chat-v1/msg/') === 0) {
               if (!data.id || !data.text || seenMqttMsgIds[data.id]) return;
               seenMqttMsgIds[data.id] = true;
               if (chatMessages.some(function (m) { return m && m.id === data.id; })) return;
-              if (data.peerId && data.author) upsertPresencePeer(data.peerId, data.author, data.avatarColor);
+              if (data.peerId && data.author) {
+                upsertPresencePeer(data.peerId, {
+                  name: data.author,
+                  color: data.avatarColor,
+                  tag: data.authorTag,
+                  isOwner: data.isOwner,
+                  avatarPresetId: data.avatarPresetId,
+                  avatarDataUrl: data.avatarDataUrl,
+                  border: data.avatarBorder
+                });
+              }
               chatMessages.push({
                 id: String(data.id).slice(0, 64),
                 channelId: String(data.channelId || 'general').slice(0, 24),
                 peerId: data.peerId ? String(data.peerId).slice(0, 32) : undefined,
                 author: String(data.author || 'Guest').slice(0, 24),
+                authorTag: normalizeTagClient(data.authorTag) || undefined,
+                isOwner: Boolean(data.isOwner && data.authorTag === '#0001'),
                 avatarColor: /^#[0-9a-f]{6}$/i.test(String(data.avatarColor || '')) ? data.avatarColor : '#ffffff',
+                avatarPresetId: data.avatarPresetId ? String(data.avatarPresetId) : undefined,
+                avatarDataUrl: data.avatarDataUrl ? String(data.avatarDataUrl) : undefined,
+                avatarBorder: data.avatarBorder ? String(data.avatarBorder) : undefined,
                 text: String(data.text).slice(0, 420),
                 activityCard: sanitizeActivityPayload(data.activityCard),
                 timestamp: Number(data.timestamp) || Date.now(),
@@ -11713,13 +13157,7 @@ ins.adsbygoogle,
               if (ws.readyState === 1) {
                 try { ws.send(new Uint8Array([0xc0, 0x00])); } catch (_e) {}
                 if (mqttReady) {
-                  mqttPublishJson('vux-global-chat-v1/presence', {
-                    id: presenceTabId,
-                    name: chatProfile.name,
-                    color: chatProfile.color,
-                    activity: currentUserActivity,
-                    op: 'ping'
-                  });
+                  mqttPublishJson('vux-global-chat-v1/presence', buildSelfPresenceEnvelope('ping'));
                 }
               }
             }, 15000);
@@ -11746,19 +13184,12 @@ ins.adsbygoogle,
         if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat' && !activeCallPeerId) {
           return;
         }
+        var env = buildSelfPresenceEnvelope('ping');
         if (presenceChan) {
-          try {
-            presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-          } catch (_e) {}
+          try { presenceChan.postMessage(env); } catch (_e) {}
         }
         if (mqttReady) {
-          mqttPublishJson('vux-global-chat-v1/presence', {
-            id: presenceTabId,
-            name: chatProfile.name,
-            color: chatProfile.color,
-            activity: currentUserActivity,
-            op: 'ping'
-          });
+          mqttPublishJson('vux-global-chat-v1/presence', env);
         }
         updateOnlineBadgeCount();
       }, 15000);
@@ -11766,7 +13197,7 @@ ins.adsbygoogle,
       window.addEventListener('beforeunload', function () {
         if (typeof teardownActiveCall === 'function') teardownActiveCall(true);
         if (presenceChan) {
-          try { presenceChan.postMessage({ type: 'bye', id: presenceTabId }); } catch (_e) {}
+          try { presenceChan.postMessage({ type: 'bye', op: 'bye', id: presenceTabId }); } catch (_e) {}
         }
         if (mqttReady) {
           mqttPublishJson('vux-global-chat-v1/presence', { id: presenceTabId, op: 'bye' });
@@ -11843,12 +13274,15 @@ ins.adsbygoogle,
       }
       setTimeout(function () { probeWispLatency(false); }, 1800);
 
-      /* ---------------- 1-ON-1 WEBRTC VOICE CALLING & RIGHT-CLICK USER CONTEXT MENU ---------------- */
+      /* ---------------- 1-ON-1 WEBRTC VOICE CALLING, SOUNDBOARD & CONTEXT MENU ---------------- */
       var ctxMenuEl = document.getElementById('vux-user-ctx-menu');
       var ctxTargetLabel = document.getElementById('vux-ctx-target-label');
       var ctxCallBtn = document.getElementById('ctx-call-user');
       var ctxDmBtn = document.getElementById('ctx-dm-user');
+      var ctxFriendBtn = document.getElementById('ctx-friend-user');
       var ctxCopyBtn = document.getElementById('ctx-copy-user');
+      var ctxMuteBtn = document.getElementById('ctx-mute-user');
+      var ctxBanBtn = document.getElementById('ctx-ban-user');
       var ctxTargetUser = null;
 
       var incCallModal = document.getElementById('vux-incoming-call-modal');
@@ -11892,9 +13326,20 @@ ins.adsbygoogle,
         var ids = Object.keys(presenceMeta);
         for (var i = 0; i < ids.length; i++) {
           var pm = presenceMeta[ids[i]];
-          if (pm && pm.id !== presenceTabId && String(pm.name || '').toLowerCase() === lower) {
+          if (pm && pm.id !== presenceTabId && (String(pm.name || '').toLowerCase() === lower || String(pm.tag || '').toLowerCase() === lower)) {
             return pm.id;
           }
+        }
+        return '';
+      }
+
+      function resolvePeerIdByTag(tag) {
+        var norm = normalizeTagClient(tag);
+        if (!norm) return '';
+        var ids = Object.keys(presenceMeta);
+        for (var i = 0; i < ids.length; i++) {
+          var pm = presenceMeta[ids[i]];
+          if (pm && pm.id !== presenceTabId && pm.tag === norm) return pm.id;
         }
         return '';
       }
@@ -11904,6 +13349,7 @@ ins.adsbygoogle,
         var msg = Object.assign({
           seq: Date.now() + '_' + Math.random().toString(36).slice(2, 6),
           from: presenceTabId,
+          fromTag: chatProfile.tag,
           fromName: chatProfile.name || 'Guest',
           fromColor: chatProfile.color || '#38bdf8',
           to: targetPeerId
@@ -11915,6 +13361,82 @@ ins.adsbygoogle,
           mqttPublishJson('vux-global-chat-v1/rtc/' + targetPeerId, msg);
         }
       }
+
+      function playCallSoundboardFx(soundId) {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          var ctx = rtcState.audioCtx || new AC();
+          rtcState.audioCtx = ctx;
+          if (ctx.state === 'suspended') ctx.resume().catch(function () {});
+          var t0 = ctx.currentTime;
+          if (soundId === 'airhorn') {
+            [370, 440, 554.37].forEach(function (f) {
+              var o = ctx.createOscillator();
+              var g = ctx.createGain();
+              o.type = 'sawtooth';
+              o.frequency.setValueAtTime(f, t0);
+              o.frequency.linearRampToValueAtTime(f * 0.96, t0 + 0.55);
+              g.gain.setValueAtTime(0.001, t0);
+              g.gain.linearRampToValueAtTime(0.07, t0 + 0.03);
+              g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.58);
+              o.connect(g);
+              g.connect(ctx.destination);
+              o.start(t0);
+              o.stop(t0 + 0.6);
+            });
+          } else if (soundId === 'vine-boom') {
+            var bo = ctx.createOscillator();
+            var bg = ctx.createGain();
+            bo.type = 'sine';
+            bo.frequency.setValueAtTime(115, t0);
+            bo.frequency.exponentialRampToValueAtTime(34, t0 + 0.55);
+            bg.gain.setValueAtTime(0.24, t0);
+            bg.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.72);
+            bo.connect(bg);
+            bg.connect(ctx.destination);
+            bo.start(t0);
+            bo.stop(t0 + 0.74);
+          } else if (soundId === 'applause') {
+            for (var k = 0; k < 6; k++) {
+              var ao = ctx.createOscillator();
+              var ag = ctx.createGain();
+              ao.type = 'triangle';
+              ao.frequency.setValueAtTime(320 + k * 55, t0 + k * 0.07);
+              ag.gain.setValueAtTime(0.001, t0 + k * 0.07);
+              ag.gain.linearRampToValueAtTime(0.06, t0 + k * 0.07 + 0.015);
+              ag.gain.exponentialRampToValueAtTime(0.0001, t0 + k * 0.07 + 0.14);
+              ao.connect(ag);
+              ag.connect(ctx.destination);
+              ao.start(t0 + k * 0.07);
+              ao.stop(t0 + k * 0.07 + 0.16);
+            }
+          } else {
+            var br = ctx.createOscillator();
+            var brg = ctx.createGain();
+            br.type = 'sawtooth';
+            br.frequency.setValueAtTime(175, t0);
+            br.frequency.exponentialRampToValueAtTime(98, t0 + 0.34);
+            brg.gain.setValueAtTime(0.09, t0);
+            brg.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.36);
+            br.connect(brg);
+            brg.connect(ctx.destination);
+            br.start(t0);
+            br.stop(t0 + 0.38);
+          }
+        } catch (_e) {}
+      }
+
+      document.querySelectorAll('#vux-call-sfx-row [data-callsfx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sid = btn.getAttribute('data-callsfx') || 'airhorn';
+          if (!rtcState.deafened) playCallSoundboardFx(sid);
+          if (rtcState.peerId && rtcState.callId) {
+            sendRtcSignal(rtcState.peerId, { op: 'call-sfx', callId: rtcState.callId, soundId: sid });
+          }
+          showToast('Soundboard: ' + btn.textContent);
+        });
+      });
 
       function playCallRingtoneBurst() {
         try {
@@ -12119,7 +13641,12 @@ ins.adsbygoogle,
       }
 
       async function initiateVoiceCall(target) {
-        if (!target || !target.peerId || target.peerId === presenceTabId) {
+        if (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]) {
+          showToast('Voice calling disabled while banned.');
+          return;
+        }
+        var resolvedId = (target && target.peerId) || (target && target.tag ? resolvePeerIdByTag(target.tag) : '');
+        if (!resolvedId || resolvedId === presenceTabId) {
           showToast('That user is currently offline or is your own session.');
           return;
         }
@@ -12135,14 +13662,14 @@ ins.adsbygoogle,
           var stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
           var cid = 'call_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
           rtcState.callId = cid;
-          rtcState.peerId = target.peerId;
+          rtcState.peerId = resolvedId;
           rtcState.peerName = target.name || 'Vux User';
           rtcState.peerColor = target.color || '#38bdf8';
           rtcState.localStream = stream;
           updateCallDockUi('Calling...');
-          sendRtcSignal(target.peerId, { op: 'call-invite', callId: cid });
+          sendRtcSignal(resolvedId, { op: 'call-invite', callId: cid });
           showToast('Calling ' + rtcState.peerName + '...');
-        } catch (err) {
+        } catch (_err) {
           teardownActiveCall(false);
           showToast('Microphone permission required for voice calls.');
         }
@@ -12186,10 +13713,10 @@ ins.adsbygoogle,
         if (data.op !== 'rtc-ice' && seenRtcOps[sigKey]) return;
         seenRtcOps[sigKey] = true;
 
-        if (data.fromName) upsertPresencePeer(data.from, data.fromName, data.fromColor);
+        if (data.fromName) upsertPresencePeer(data.from, { name: data.fromName, color: data.fromColor, tag: data.fromTag });
 
         if (data.op === 'call-invite') {
-          if (rtcState.callId || rtcState.incomingOffer) {
+          if (rtcState.callId || rtcState.incomingOffer || (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag])) {
             sendRtcSignal(data.from, { op: 'call-decline', callId: data.callId, busy: true });
             return;
           }
@@ -12199,7 +13726,7 @@ ins.adsbygoogle,
             incAvatarEl.style.color = getContrastInk(data.fromColor || '#38bdf8');
             incAvatarEl.textContent = String(data.fromName || 'V').charAt(0).toUpperCase();
           }
-          if (incNameEl) incNameEl.textContent = data.fromName || 'Vux User';
+          if (incNameEl) incNameEl.textContent = (data.fromName || 'Vux User') + (data.fromTag ? (' (' + data.fromTag + ')') : '');
           if (incCallModal) incCallModal.classList.add('open');
           playCallRingtoneBurst();
           if (rtcState.ringTimer) clearInterval(rtcState.ringTimer);
@@ -12228,6 +13755,11 @@ ins.adsbygoogle,
           if (rtcState.callId === data.callId) {
             showToast((rtcState.peerName || 'Peer') + ' ended the call.');
             teardownActiveCall(false);
+          }
+        } else if (data.op === 'call-sfx') {
+          if (rtcState.callId === data.callId && !rtcState.deafened) {
+            playCallSoundboardFx(data.soundId || 'airhorn');
+            showToast((data.fromName || 'Peer') + ' played ' + String(data.soundId || 'SFX'));
           }
         } else if (data.op === 'rtc-offer') {
           if (!rtcState.callId || rtcState.callId !== data.callId) return;
@@ -12300,14 +13832,16 @@ ins.adsbygoogle,
 
       function openUserContextMenu(clientX, clientY, userObj) {
         if (!ctxMenuEl || !userObj) return;
-        var resolvedPeer = userObj.peerId || resolvePeerIdByName(userObj.name);
+        var targetTag = normalizeTagClient(userObj.tag);
+        var resolvedPeer = userObj.peerId || (targetTag ? resolvePeerIdByTag(targetTag) : resolvePeerIdByName(userObj.name));
         ctxTargetUser = {
           peerId: resolvedPeer,
+          tag: targetTag || '',
           name: String(userObj.name || 'Guest').slice(0, 24),
           color: userObj.color || '#38bdf8'
         };
         if (ctxTargetLabel) {
-          ctxTargetLabel.textContent = ctxTargetUser.name + (resolvedPeer === presenceTabId ? ' (You)' : (resolvedPeer ? ' · Online' : ' · Offline'));
+          ctxTargetLabel.textContent = ctxTargetUser.name + (ctxTargetUser.tag ? (' ' + ctxTargetUser.tag) : '') + (resolvedPeer === presenceTabId ? ' (You)' : (resolvedPeer ? ' · Online' : ' · Offline'));
         }
         if (ctxCallBtn) {
           var canCall = Boolean(resolvedPeer && resolvedPeer !== presenceTabId);
@@ -12317,8 +13851,20 @@ ins.adsbygoogle,
         if (ctxDmBtn) {
           ctxDmBtn.disabled = resolvedPeer === presenceTabId;
         }
-        var maxX = Math.max(8, window.innerWidth - 210);
-        var maxY = Math.max(8, window.innerHeight - 150);
+        if (ctxFriendBtn) {
+          ctxFriendBtn.disabled = !ctxTargetUser.tag || ctxTargetUser.tag === chatProfile.tag;
+        }
+        var showOwnerTools = Boolean(chatProfile.isOwner && chatProfile.tag === '#0001' && ctxTargetUser.tag && ctxTargetUser.tag !== '#0001');
+        if (ctxMuteBtn) {
+          ctxMuteBtn.style.display = showOwnerTools ? 'flex' : 'none';
+          ctxMuteBtn.textContent = (ctxTargetUser.tag && mutedTagsMap[ctxTargetUser.tag]) ? ('🔊 Unmute ' + ctxTargetUser.tag) : ('🔇 Mute ' + (ctxTargetUser.tag || '#ID'));
+        }
+        if (ctxBanBtn) {
+          ctxBanBtn.style.display = showOwnerTools ? 'flex' : 'none';
+          ctxBanBtn.textContent = (ctxTargetUser.tag && bannedTagsMap[ctxTargetUser.tag]) ? ('🔓 Unban ' + ctxTargetUser.tag) : ('🔨 Ban ' + (ctxTargetUser.tag || '#ID'));
+        }
+        var maxX = Math.max(8, window.innerWidth - 220);
+        var maxY = Math.max(8, window.innerHeight - 210);
         ctxMenuEl.style.left = Math.min(maxX, Math.max(8, clientX)) + 'px';
         ctxMenuEl.style.top = Math.min(maxY, Math.max(8, clientY)) + 'px';
         ctxMenuEl.classList.add('open');
@@ -12347,23 +13893,860 @@ ins.adsbygoogle,
           }
         });
       }
+      if (ctxFriendBtn) {
+        ctxFriendBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) sendFriendRequestToTag(t.tag, t.name);
+        });
+      }
       if (ctxCopyBtn) {
         ctxCopyBtn.addEventListener('click', function () {
           var t = ctxTargetUser;
           closeUserContextMenu();
           if (t && t.name) {
-            try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.name); } catch (_e) {}
-            showToast('Copied username: ' + t.name);
+            var copyText = t.name + (t.tag ? (' ' + t.tag) : '');
+            try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(copyText); } catch (_e) {}
+            showToast('Copied: ' + copyText);
           }
+        });
+      }
+      if (ctxMuteBtn) {
+        ctxMuteBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) {
+            var act = mutedTagsMap[t.tag] ? 'unmute' : 'mute';
+            dispatchOwnerModAction(t.tag, act, '');
+          }
+        });
+      }
+      if (ctxBanBtn) {
+        ctxBanBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) {
+            var modTargetIn = document.getElementById('vux-mod-target-tag');
+            if (modTargetIn) modTargetIn.value = t.tag;
+            var modModal = document.getElementById('vux-owner-mod-modal');
+            if (modModal) {
+              renderOwnerModLists();
+              modModal.classList.add('open');
+            }
+          }
+        });
+      }
+
+      /* ---------------- #0001 OWNER PIN AUTH, BAN ENFORCEMENT, PROFILE CUSTOMIZER, FRIENDS & GROUPS ---------------- */
+      var banScreenEl = document.getElementById('vux-ban-screen');
+      var banTagLabelEl = document.getElementById('vux-ban-tag-label');
+      var banReasonTextEl = document.getElementById('vux-ban-reason-text');
+      var banLeaveChatBtn = document.getElementById('vux-ban-leave-chat');
+
+      function enforceModerationState() {
+        var isSelfBanned = Boolean(!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]);
+        if (banTagLabelEl) banTagLabelEl.textContent = chatProfile.tag;
+        if (banReasonTextEl) {
+          var bInfo = bannedTagsMap[chatProfile.tag];
+          banReasonTextEl.textContent = (bInfo && bInfo.reason)
+            ? ('Reason: ' + bInfo.reason + ' — enforced by 👑 Owner #0001.')
+            : 'Access to Vux Chat and WebRTC voice calling was suspended by 👑 Owner #0001.';
+        }
+        if (isSelfBanned) {
+          if (rtcState.callId) teardownActiveCall(true);
+          if (banScreenEl && currentView === 'chat') banScreenEl.classList.add('open');
+        } else if (banScreenEl) {
+          banScreenEl.classList.remove('open');
+        }
+      }
+      if (banLeaveChatBtn) {
+        banLeaveChatBtn.addEventListener('click', function () {
+          if (banScreenEl) banScreenEl.classList.remove('open');
+          switchView('browser');
+        });
+      }
+
+      function dispatchOwnerModAction(rawTag, action, reason) {
+        if (!chatProfile.isOwner || chatProfile.tag !== '#0001') {
+          showToast('Only verified 👑 Owner #0001 can moderate IDs.');
+          return;
+        }
+        var targetTag = normalizeTagClient(rawTag);
+        if (!targetTag || targetTag === '#0001') {
+          showToast('Enter a valid #0002+ user tag.');
+          return;
+        }
+        var pinHash = safeLSGet('vux_owner_pin_hash_v1') || '';
+        if (!pinHash) {
+          showToast('Verify your Owner #0001 PIN first.');
+          return;
+        }
+        var ts = Date.now();
+        var sig = createOwnerModSig(targetTag, action, ts, pinHash);
+        var payload = {
+          id: 'mod_' + ts + '_' + Math.random().toString(36).slice(2, 6),
+          op: action,
+          targetTag: targetTag,
+          reason: String(reason || '').trim().slice(0, 120),
+          ts: ts,
+          sig: sig,
+          ownerPinHash: pinHash
+        };
+        applyModPayload(payload);
+        if (modSyncChan) { try { modSyncChan.postMessage(payload); } catch (_e) {} }
+        if (mqttReady) mqttPublishJson('vux-global-chat-v1/mod', payload);
+        showToast('Owner #0001: ' + action.toUpperCase() + ' ' + targetTag);
+      }
+
+      function applyModPayload(data) {
+        if (!data || !data.op) return;
+        if (data.id && seenModIds[data.id]) return;
+        if (data.id) seenModIds[data.id] = true;
+
+        var knownHash = safeLSGet('vux_known_owner_pin_hash_v1') || safeLSGet('vux_owner_pin_hash_v1') || '';
+        if (data.op === 'claim') {
+          if (data.ownerPinHash && (!knownHash || knownHash === data.ownerPinHash)) {
+            safeLSSet('vux_known_owner_pin_hash_v1', String(data.ownerPinHash));
+          }
+          return;
+        }
+
+        if (data.ownerPinHash && !knownHash) {
+          knownHash = String(data.ownerPinHash);
+          safeLSSet('vux_known_owner_pin_hash_v1', knownHash);
+        }
+        var expectedSig = createOwnerModSig(data.targetTag, data.op, Number(data.ts), knownHash);
+        if (!knownHash || expectedSig !== data.sig) return;
+
+        var tg = normalizeTagClient(data.targetTag);
+        if (!tg || tg === '#0001') return;
+        if (data.op === 'ban') {
+          bannedTagsMap[tg] = { reason: data.reason || 'Moderated by Owner #0001', ts: Number(data.ts) || Date.now() };
+        } else if (data.op === 'unban') {
+          delete bannedTagsMap[tg];
+        } else if (data.op === 'mute') {
+          mutedTagsMap[tg] = { reason: data.reason || 'Muted by Owner #0001', ts: Number(data.ts) || Date.now() };
+        } else if (data.op === 'unmute') {
+          delete mutedTagsMap[tg];
+        }
+        persistModLists();
+        enforceModerationState();
+        if (typeof renderOwnerModLists === 'function') renderOwnerModLists();
+        if (typeof renderChatView === 'function') renderChatView();
+      }
+
+      function handleIncomingModEvent(data) {
+        applyModPayload(data);
+      }
+      if (modSyncChan) {
+        modSyncChan.onmessage = function (ev) {
+          if (ev && ev.data) applyModPayload(ev.data);
+        };
+      }
+
+      var ownerAuthModal = document.getElementById('vux-owner-auth-modal');
+      var ownerAuthForm = document.getElementById('vux-owner-auth-form');
+      var ownerPinIn = document.getElementById('vux-owner-pin-input');
+      var ownerReleaseBtn = document.getElementById('vux-owner-release-btn');
+      var btnOpenOwnerAuth = document.getElementById('btn-open-owner-auth');
+      var btnCloseOwnerAuth = document.getElementById('vux-owner-auth-close');
+      var btnOpenOwnerMod = document.getElementById('btn-open-owner-mod');
+      var ownerModModal = document.getElementById('vux-owner-mod-modal');
+      var ownerModClose = document.getElementById('vux-owner-mod-close');
+
+      function refreshProfileHeaderUi() {
+        var avPrev = document.getElementById('chat-my-avatar-preview');
+        var nameLbl = document.getElementById('chat-my-name-label');
+        var idPill = document.getElementById('chat-my-id-pill');
+        var stDot = document.getElementById('chat-my-status-dot');
+        var stLbl = document.getElementById('chat-my-status-label');
+        var ownBadge = document.getElementById('chat-my-owner-badge');
+        var badgeChat = document.getElementById('badge-chat');
+
+        applyAvatarVisual(avPrev, chatProfile);
+        if (nameLbl) nameLbl.textContent = chatProfile.name || 'Guest';
+        if (idPill) idPill.textContent = chatProfile.tag || '#0002';
+        if (badgeChat) badgeChat.textContent = chatProfile.isOwner ? '👑#0001' : (chatProfile.tag || '#ID');
+        if (stDot) stDot.className = 'vux-status-dot st-' + (chatProfile.status || 'online');
+        if (stLbl) {
+          var stMatch = (CFG.userStatusOptions || []).find(function (s) { return s.id === chatProfile.status; });
+          stLbl.textContent = stMatch ? stMatch.label : 'Online';
+        }
+        var isOwn = Boolean(chatProfile.isOwner && chatProfile.tag === '#0001');
+        if (ownBadge) ownBadge.style.display = isOwn ? 'inline-flex' : 'none';
+        if (btnOpenOwnerMod) btnOpenOwnerMod.style.display = isOwn ? 'inline-flex' : 'none';
+        if (ownerReleaseBtn) ownerReleaseBtn.style.display = isOwn ? 'inline-flex' : 'none';
+      }
+
+      if (btnOpenOwnerAuth && ownerAuthModal) {
+        btnOpenOwnerAuth.addEventListener('click', function () {
+          refreshProfileHeaderUi();
+          if (ownerPinIn) ownerPinIn.value = '';
+          ownerAuthModal.classList.add('open');
+          if (ownerPinIn) setTimeout(function () { ownerPinIn.focus(); }, 30);
+        });
+      }
+      if (btnCloseOwnerAuth && ownerAuthModal) {
+        btnCloseOwnerAuth.addEventListener('click', function () { ownerAuthModal.classList.remove('open'); });
+      }
+      if (ownerAuthModal) {
+        ownerAuthModal.addEventListener('click', function (e) { if (e.target === ownerAuthModal) ownerAuthModal.classList.remove('open'); });
+      }
+      if (ownerAuthForm && ownerPinIn) {
+        ownerAuthForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var pin = (ownerPinIn.value || '').trim();
+          if (pin.length < 4) {
+            showToast('Owner PIN must be at least 4 characters.');
+            return;
+          }
+          var enteredHash = hashPinClient(pin, 'vux-owner-0001');
+          var knownHash = safeLSGet('vux_known_owner_pin_hash_v1') || safeLSGet('vux_owner_pin_hash_v1') || '';
+          if (knownHash && knownHash !== enteredHash) {
+            showToast('Incorrect Owner #0001 PIN.');
+            return;
+          }
+          safeLSSet('vux_owner_pin_hash_v1', enteredHash);
+          safeLSSet('vux_known_owner_pin_hash_v1', enteredHash);
+          safeLSSet('vux_owner_claimed_v1', '1');
+          if (chatProfile.tag !== '#0001') chatProfile.prevTag = chatProfile.tag;
+          chatProfile.tag = '#0001';
+          chatProfile.isOwner = true;
+          if (!chatProfile.name || chatProfile.name.indexOf('Guest') === 0) chatProfile.name = 'Val';
+          if (!chatProfile.border || chatProfile.border === 'none') chatProfile.border = 'owner-gold';
+          safeLSSet('vux_user_tag_v1', '#0001');
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          subscribeSocialMqttTopics();
+          broadcastPresencePingNow();
+          var ts = Date.now();
+          var claimPayload = {
+            id: 'claim_' + ts,
+            op: 'claim',
+            targetTag: '#0001',
+            ts: ts,
+            sig: createOwnerModSig('#0001', 'claim', ts, enteredHash),
+            ownerPinHash: enteredHash
+          };
+          if (modSyncChan) { try { modSyncChan.postMessage(claimPayload); } catch (_e) {} }
+          if (mqttReady) mqttPublishJson('vux-global-chat-v1/mod', claimPayload);
+          enforceModerationState();
+          renderChatView();
+          ownerAuthModal.classList.remove('open');
+          showToast('👑 Verified as Owner #0001 (Val)!');
+        });
+      }
+      if (ownerReleaseBtn) {
+        ownerReleaseBtn.addEventListener('click', function () {
+          safeLSSet('vux_owner_claimed_v1', '0');
+          chatProfile.isOwner = false;
+          chatProfile.tag = (chatProfile.prevTag && chatProfile.prevTag !== '#0001') ? chatProfile.prevTag : allocateNextSequentialTag();
+          if (chatProfile.border === 'owner-gold') chatProfile.border = 'none';
+          safeLSSet('vux_user_tag_v1', chatProfile.tag);
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          subscribeSocialMqttTopics();
+          broadcastPresencePingNow();
+          enforceModerationState();
+          renderChatView();
+          if (ownerAuthModal) ownerAuthModal.classList.remove('open');
+          showToast('Signed out of #0001 — active tag: ' + chatProfile.tag);
+        });
+      }
+
+      function renderOwnerModLists() {
+        var onList = document.getElementById('vux-mod-online-list');
+        var regList = document.getElementById('vux-mod-registry-list');
+        if (onList) {
+          onList.innerHTML = '';
+          Object.keys(presencePeers).forEach(function (id) {
+            var m = presenceMeta[id];
+            if (!m || m.tag === '#0001') return;
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            var lbl = document.createElement('span');
+            lbl.style.fontSize = '12px';
+            lbl.textContent = m.name + ' (' + (m.tag || '#0002') + ')';
+            var acts = document.createElement('div');
+            acts.className = 'pill-row';
+            var mb = document.createElement('button');
+            mb.type = 'button';
+            mb.className = 'btn';
+            mb.style.cssText = 'height:22px;padding:0 7px;font-size:10px;';
+            mb.textContent = mutedTagsMap[m.tag] ? 'Unmute' : 'Mute';
+            mb.onclick = function () { dispatchOwnerModAction(m.tag, mutedTagsMap[m.tag] ? 'unmute' : 'mute', ''); };
+            var bb = document.createElement('button');
+            bb.type = 'button';
+            bb.className = 'btn';
+            bb.style.cssText = 'height:22px;padding:0 7px;font-size:10px;border-color:rgba(244,63,94,0.5);color:#fda4af;';
+            bb.textContent = bannedTagsMap[m.tag] ? 'Unban' : 'Ban';
+            bb.onclick = function () { dispatchOwnerModAction(m.tag, bannedTagsMap[m.tag] ? 'unban' : 'ban', document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : ''); };
+            acts.appendChild(mb);
+            acts.appendChild(bb);
+            row.appendChild(lbl);
+            row.appendChild(acts);
+            onList.appendChild(row);
+          });
+          if (!onList.children.length) {
+            onList.innerHTML = '<div class="sub" style="padding:4px 6px;">No other online #IDs detected right now — enter any #0002+ ID above.</div>';
+          }
+        }
+        if (regList) {
+          regList.innerHTML = '';
+          Object.keys(bannedTagsMap).forEach(function (tg) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:12px;color:#fda4af;">🔨 BANNED ' + tg + '</span>';
+            var ub = document.createElement('button');
+            ub.type = 'button';
+            ub.className = 'btn';
+            ub.style.cssText = 'height:22px;padding:0 8px;font-size:10px;';
+            ub.textContent = 'Unban';
+            ub.onclick = function () { dispatchOwnerModAction(tg, 'unban', ''); };
+            row.appendChild(ub);
+            regList.appendChild(row);
+          });
+          Object.keys(mutedTagsMap).forEach(function (tg) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:12px;color:#fcd34d;">🔇 MUTED ' + tg + '</span>';
+            var um = document.createElement('button');
+            um.type = 'button';
+            um.className = 'btn';
+            um.style.cssText = 'height:22px;padding:0 8px;font-size:10px;';
+            um.textContent = 'Unmute';
+            um.onclick = function () { dispatchOwnerModAction(tg, 'unmute', ''); };
+            row.appendChild(um);
+            regList.appendChild(row);
+          });
+          if (!regList.children.length) {
+            regList.innerHTML = '<div class="sub" style="padding:4px 6px;">No banned or muted #IDs.</div>';
+          }
+        }
+      }
+
+      if (btnOpenOwnerMod && ownerModModal) {
+        btnOpenOwnerMod.addEventListener('click', function () {
+          renderOwnerModLists();
+          ownerModModal.classList.add('open');
+        });
+      }
+      if (ownerModClose && ownerModModal) {
+        ownerModClose.addEventListener('click', function () { ownerModModal.classList.remove('open'); });
+      }
+      if (ownerModModal) {
+        ownerModModal.addEventListener('click', function (e) { if (e.target === ownerModModal) ownerModModal.classList.remove('open'); });
+      }
+      var modMuteBtn = document.getElementById('vux-mod-mute-btn');
+      var modBanBtn = document.getElementById('vux-mod-ban-btn');
+      if (modMuteBtn) {
+        modMuteBtn.addEventListener('click', function () {
+          var tg = document.getElementById('vux-mod-target-tag') ? document.getElementById('vux-mod-target-tag').value : '';
+          var rsn = document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : '';
+          dispatchOwnerModAction(tg, 'mute', rsn);
+        });
+      }
+      if (modBanBtn) {
+        modBanBtn.addEventListener('click', function () {
+          var tg = document.getElementById('vux-mod-target-tag') ? document.getElementById('vux-mod-target-tag').value : '';
+          var rsn = document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : '';
+          dispatchOwnerModAction(tg, 'ban', rsn);
+        });
+      }
+
+      /* Profile & Avatar Customizer Modal */
+      var profileModal = document.getElementById('vux-profile-modal');
+      var btnOpenProfModal = document.getElementById('btn-open-profile-modal');
+      var btnCloseProfModal = document.getElementById('vux-profile-close');
+      var profNameIn = document.getElementById('vux-prof-name-in');
+      var profStatusSel = document.getElementById('vux-prof-status-sel');
+      var profBioIn = document.getElementById('vux-prof-bio-in');
+      var profBordersEl = document.getElementById('vux-prof-borders');
+      var profUploadIn = document.getElementById('vux-pfp-upload');
+      var profClearUploadBtn = document.getElementById('vux-pfp-clear-upload');
+      var profPresetGrid = document.getElementById('vux-avatar-preset-grid');
+      var profSaveBtn = document.getElementById('vux-profile-save');
+      var draftProfState = { border: 'none', avatarPresetId: 'preset-1', avatarDataUrl: '' };
+
+      function renderProfileModalDraft() {
+        if (profBordersEl) {
+          profBordersEl.querySelectorAll('[data-avborder]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-avborder') === draftProfState.border);
+          });
+        }
+        if (profPresetGrid) {
+          profPresetGrid.innerHTML = '';
+          avatarPresetsList.forEach(function (pr) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'avatar-preset-btn' + (!draftProfState.avatarDataUrl && draftProfState.avatarPresetId === pr.id ? ' active' : '');
+            b.style.background = pr.gradient;
+            b.title = pr.label;
+            b.innerHTML = '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="' + pr.glyphPath + '"/></svg>';
+            b.onclick = function () {
+              draftProfState.avatarPresetId = pr.id;
+              draftProfState.avatarDataUrl = '';
+              renderProfileModalDraft();
+            };
+            profPresetGrid.appendChild(b);
+          });
+        }
+      }
+
+      if (profBordersEl) {
+        profBordersEl.querySelectorAll('[data-avborder]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            draftProfState.border = b.getAttribute('data-avborder') || 'none';
+            renderProfileModalDraft();
+          });
+        });
+      }
+      if (profUploadIn) {
+        profUploadIn.addEventListener('change', function () {
+          var file = profUploadIn.files && profUploadIn.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            var img = new Image();
+            img.onload = function () {
+              try {
+                var c = document.createElement('canvas');
+                c.width = 128;
+                c.height = 128;
+                var ctx = c.getContext('2d');
+                var side = Math.min(img.width, img.height);
+                var sx = Math.max(0, (img.width - side) / 2);
+                var sy = Math.max(0, (img.height - side) / 2);
+                ctx.drawImage(img, sx, sy, side, side, 0, 0, 128, 128);
+                draftProfState.avatarDataUrl = c.toDataURL('image/webp', 0.82);
+                renderProfileModalDraft();
+                showToast('Custom PFP cropped (128×128) — click Save Profile!');
+              } catch (_e) {}
+            };
+            img.src = String(ev.target && ev.target.result ? ev.target.result : '');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+      if (profClearUploadBtn) {
+        profClearUploadBtn.addEventListener('click', function () {
+          draftProfState.avatarDataUrl = '';
+          if (profUploadIn) profUploadIn.value = '';
+          renderProfileModalDraft();
+        });
+      }
+      if (btnOpenProfModal && profileModal) {
+        btnOpenProfModal.addEventListener('click', function () {
+          if (profNameIn) profNameIn.value = chatProfile.name || '';
+          if (profStatusSel) profStatusSel.value = chatProfile.status || 'online';
+          if (profBioIn) profBioIn.value = chatProfile.bio || '';
+          draftProfState.border = chatProfile.border || 'none';
+          draftProfState.avatarPresetId = chatProfile.avatarPresetId || 'preset-1';
+          draftProfState.avatarDataUrl = chatProfile.avatarDataUrl || '';
+          renderProfileModalDraft();
+          profileModal.classList.add('open');
+        });
+      }
+      if (btnCloseProfModal && profileModal) {
+        btnCloseProfModal.addEventListener('click', function () { profileModal.classList.remove('open'); });
+      }
+      if (profileModal) {
+        profileModal.addEventListener('click', function (e) { if (e.target === profileModal) profileModal.classList.remove('open'); });
+      }
+      if (profSaveBtn) {
+        profSaveBtn.addEventListener('click', function () {
+          if (profNameIn) chatProfile.name = (profNameIn.value || '').trim().slice(0, 20) || 'Guest';
+          if (profStatusSel) chatProfile.status = profStatusSel.value || 'online';
+          if (profBioIn) chatProfile.bio = (profBioIn.value || '').trim().slice(0, 100);
+          chatProfile.border = draftProfState.border || 'none';
+          chatProfile.avatarPresetId = draftProfState.avatarPresetId || 'preset-1';
+          chatProfile.avatarDataUrl = draftProfState.avatarDataUrl || '';
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          broadcastPresencePingNow();
+          renderChatView();
+          if (profileModal) profileModal.classList.remove('open');
+          showToast('Profile & avatar saved!');
+        });
+      }
+
+      /* Friends, Friend Requests & Live Activity Feed */
+      var activeSocialTab = 'channels';
+      var socialTabBtns = document.querySelectorAll('#chat-sidebar-tabs [data-socialtab]');
+      function setSocialSidebarTab(tabId) {
+        activeSocialTab = tabId || 'channels';
+        socialTabBtns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-socialtab') === activeSocialTab);
+        });
+        ['channels', 'friends', 'groups', 'dms'].forEach(function (pane) {
+          var el = document.getElementById('social-pane-' + pane);
+          if (el) el.style.display = pane === activeSocialTab ? 'flex' : 'none';
+        });
+      }
+      socialTabBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          setSocialSidebarTab(b.getAttribute('data-socialtab') || 'channels');
+        });
+      });
+
+      function sendFriendRequestToTag(rawTag, optName) {
+        var norm = normalizeTagClient(rawTag);
+        if (!norm) {
+          showToast('Enter a valid tag like #0002');
+          return;
+        }
+        if (norm === chatProfile.tag) {
+          showToast('Cannot add your own tag.');
+          return;
+        }
+        if (friendsList.some(function (f) { return f && f.tag === norm; })) {
+          showToast(norm + ' is already in your friends list.');
+          return;
+        }
+        var ev = {
+          id: 'fr_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          op: 'request',
+          fromTag: chatProfile.tag,
+          fromName: chatProfile.name,
+          fromPeerId: presenceTabId,
+          toTag: norm,
+          toName: optName || '',
+          ts: Date.now()
+        };
+        if (friendSyncChan) { try { friendSyncChan.postMessage(ev); } catch (_e) {} }
+        if (mqttReady) mqttPublishJson('vux-global-chat-v1/friend/' + norm, ev);
+        showToast('Sent friend request to ' + norm + '!');
+      }
+
+      function handleIncomingFriendEvent(data) {
+        if (!data || !data.op) return;
+        if (data.toTag !== chatProfile.tag) return;
+        if (data.op === 'request') {
+          if (friendsList.some(function (f) { return f && f.tag === data.fromTag; })) return;
+          if (!friendRequests.some(function (r) { return r && r.fromTag === data.fromTag; })) {
+            friendRequests.push({
+              fromTag: data.fromTag,
+              fromName: data.fromName || 'Vux User',
+              fromPeerId: data.fromPeerId || ''
+            });
+            persistFriends();
+            renderFriendsSidebar();
+            showToast('Friend request from ' + (data.fromName || 'User') + ' (' + data.fromTag + ')');
+          }
+        } else if (data.op === 'accept') {
+          if (!friendsList.some(function (f) { return f && f.tag === data.fromTag; })) {
+            friendsList.push({
+              tag: data.fromTag,
+              name: data.fromName || 'Friend',
+              peerId: data.fromPeerId || ''
+            });
+            persistFriends();
+            renderFriendsSidebar();
+            showToast((data.fromName || data.fromTag) + ' accepted your friend request!');
+          }
+        }
+      }
+      if (friendSyncChan) {
+        friendSyncChan.onmessage = function (ev) {
+          if (ev && ev.data) handleIncomingFriendEvent(ev.data);
+        };
+      }
+
+      function renderFriendsSidebar() {
+        var reqEl = document.getElementById('chat-friend-requests');
+        var listEl = document.getElementById('chat-friends-list');
+        if (reqEl) {
+          reqEl.innerHTML = '';
+          friendRequests.forEach(function (req, idx) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:11px;font-weight:700;">' + req.fromName + ' ' + req.fromTag + '</span>';
+            var btns = document.createElement('div');
+            btns.className = 'pill-row';
+            var acc = document.createElement('button');
+            acc.type = 'button';
+            acc.className = 'btn btn-primary';
+            acc.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            acc.textContent = 'Accept';
+            acc.onclick = function () {
+              friendRequests.splice(idx, 1);
+              if (!friendsList.some(function (f) { return f && f.tag === req.fromTag; })) {
+                friendsList.push({ tag: req.fromTag, name: req.fromName, peerId: req.fromPeerId || '' });
+              }
+              persistFriends();
+              var ack = { op: 'accept', fromTag: chatProfile.tag, fromName: chatProfile.name, fromPeerId: presenceTabId, toTag: req.fromTag };
+              if (friendSyncChan) { try { friendSyncChan.postMessage(ack); } catch (_e) {} }
+              if (mqttReady) mqttPublishJson('vux-global-chat-v1/friend/' + req.fromTag, ack);
+              renderFriendsSidebar();
+            };
+            var dec = document.createElement('button');
+            dec.type = 'button';
+            dec.className = 'btn';
+            dec.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            dec.textContent = '×';
+            dec.onclick = function () {
+              friendRequests.splice(idx, 1);
+              persistFriends();
+              renderFriendsSidebar();
+            };
+            btns.appendChild(acc);
+            btns.appendChild(dec);
+            row.appendChild(btns);
+            reqEl.appendChild(row);
+          });
+        }
+        if (listEl) {
+          listEl.innerHTML = '';
+          if (!friendsList.length) {
+            listEl.innerHTML = '<div class="sub" style="padding:3px 6px;font-size:11px;">Add friends by #ID above or right-click users</div>';
+            return;
+          }
+          friendsList.forEach(function (fr) {
+            var onlineId = resolvePeerIdByTag(fr.tag);
+            var meta = onlineId ? presenceMeta[onlineId] : null;
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            var left = document.createElement('div');
+            left.style.cssText = 'display:flex;align-items:center;gap:6px;min-width:0;flex:1;';
+            var dot = document.createElement('span');
+            dot.className = 'vux-status-dot ' + (meta ? ('st-' + (meta.status || 'online')) : '');
+            if (!meta) dot.style.background = '#52525b';
+            var nm = document.createElement('span');
+            nm.style.cssText = 'font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+            nm.textContent = (meta ? meta.name : fr.name) + ' ' + fr.tag;
+            left.appendChild(dot);
+            left.appendChild(nm);
+            var acts = document.createElement('div');
+            acts.className = 'pill-row';
+            var dmBtn = document.createElement('button');
+            dmBtn.type = 'button';
+            dmBtn.className = 'btn';
+            dmBtn.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            dmBtn.textContent = 'DM';
+            dmBtn.onclick = function () {
+              openDirectMessageThread({ peerId: onlineId || ('tag_' + fr.tag), tag: fr.tag, name: (meta ? meta.name : fr.name), color: (meta ? meta.color : '#38bdf8') });
+            };
+            acts.appendChild(dmBtn);
+            if (onlineId) {
+              var clBtn = document.createElement('button');
+              clBtn.type = 'button';
+              clBtn.className = 'btn btn-primary';
+              clBtn.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+              clBtn.textContent = 'Call';
+              clBtn.onclick = function () { initiateVoiceCall({ peerId: onlineId, tag: fr.tag, name: meta.name, color: meta.color }); };
+              acts.appendChild(clBtn);
+            }
+            row.appendChild(left);
+            row.appendChild(acts);
+            listEl.appendChild(row);
+          });
+        }
+      }
+
+      var addFriendForm = document.getElementById('chat-add-friend-form');
+      var addFriendInput = document.getElementById('chat-add-friend-input');
+      if (addFriendForm && addFriendInput) {
+        addFriendForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          sendFriendRequestToTag(addFriendInput.value);
+          addFriendInput.value = '';
+        });
+      }
+
+      var activityFeedEl = document.getElementById('chat-activity-feed');
+      var btnToggleActFeed = document.getElementById('btn-toggle-activity-feed');
+      if (btnToggleActFeed && activityFeedEl) {
+        btnToggleActFeed.addEventListener('click', function () {
+          activityFeedEl.classList.toggle('open');
+          btnToggleActFeed.classList.toggle('active', activityFeedEl.classList.contains('open'));
+          renderActivityFeed();
+        });
+      }
+
+      function renderActivityFeed() {
+        if (!activityFeedEl) return;
+        activityFeedEl.innerHTML = '';
+        var cards = [];
+        Object.keys(presencePeers).forEach(function (id) {
+          var m = presenceMeta[id];
+          if (!m) return;
+          if (m.activity && m.activity.kind !== 'browsing') {
+            cards.push({ meta: m, act: m.activity });
+          }
+        });
+        if (!cards.length) {
+          var empty = document.createElement('div');
+          empty.className = 'sub';
+          empty.style.fontSize = '11px';
+          empty.textContent = 'No friends in a game, movie, or track right now — launch one or share your own activity!';
+          activityFeedEl.appendChild(empty);
+          return;
+        }
+        cards.forEach(function (item) {
+          var card = document.createElement('div');
+          card.className = 'chat-feed-card';
+          var left = document.createElement('div');
+          left.style.cssText = 'min-width:0;flex:1;';
+          left.innerHTML = '<div style="font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + item.meta.name + ' <span style="opacity:0.65;">' + (item.meta.tag || '') + '</span></div>' +
+            '<div class="sub" style="font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + item.act.label + '</div>';
+          var jBtn = document.createElement('button');
+          jBtn.type = 'button';
+          jBtn.className = 'btn btn-primary';
+          jBtn.style.cssText = 'height:24px;padding:0 9px;font-size:10px;flex-shrink:0;';
+          jBtn.textContent = 'Join';
+          jBtn.onclick = function () {
+            if (typeof launchSharedActivity === 'function') launchSharedActivity(item.act);
+          };
+          card.appendChild(left);
+          card.appendChild(jBtn);
+          activityFeedEl.appendChild(card);
+        });
+      }
+
+      /* Group Chats */
+      var createGroupModal = document.getElementById('vux-create-group-modal');
+      var btnOpenCreateGroup = document.getElementById('btn-open-create-group');
+      var btnCloseCreateGroup = document.getElementById('vux-group-create-close');
+      var createGroupForm = document.getElementById('vux-create-group-form');
+      var groupNameIn = document.getElementById('vux-group-name-in');
+      var groupInvitesIn = document.getElementById('vux-group-invites-in');
+      var groupFriendChecks = document.getElementById('vux-group-friend-checks');
+      var activeChatMode = 'channel';
+      var activeChatChannel = 'general';
+      var activeDmKey = '';
+      var activeGroupId = '';
+      var chatReplyState = null;
+
+      function handleIncomingGroupInvite(data) {
+        if (!data || !data.id || !data.name) return;
+        if (Array.isArray(data.members) && data.members.indexOf(chatProfile.tag) === -1 && data.targetTag !== chatProfile.tag) return;
+        if (!groupChats.some(function (g) { return g && g.id === data.id; })) {
+          groupChats.push({
+            id: String(data.id),
+            name: String(data.name).slice(0, 32),
+            members: Array.isArray(data.members) ? data.members : [chatProfile.tag],
+            creatorTag: String(data.creatorTag || '#0002')
+          });
+          persistGroups();
+          renderGroupsSidebar();
+          showToast('Added to group chat: ' + data.name);
+        }
+      }
+
+      function handleIncomingGroupMsg(data) {
+        if (!data || !data.id || !data.groupId || !data.text || seenGroupMsgIds[data.id]) return;
+        seenGroupMsgIds[data.id] = true;
+        if (!groupChats.some(function (g) { return g && g.id === data.groupId; })) return;
+        groupMessagesMap[data.groupId] = groupMessagesMap[data.groupId] || [];
+        if (groupMessagesMap[data.groupId].some(function (m) { return m && m.id === data.id; })) return;
+        groupMessagesMap[data.groupId].push(data);
+        groupMessagesMap[data.groupId] = groupMessagesMap[data.groupId].slice(-150);
+        persistGroups();
+        renderChatView();
+      }
+      if (groupSyncChan) {
+        groupSyncChan.onmessage = function (ev) {
+          if (!ev || !ev.data) return;
+          if (ev.data.op === 'invite') handleIncomingGroupInvite(ev.data.group);
+          else if (ev.data.op === 'msg') handleIncomingGroupMsg(ev.data.msg);
+        };
+      }
+
+      function renderGroupsSidebar() {
+        var el = document.getElementById('chat-groups-list');
+        if (!el) return;
+        el.innerHTML = '';
+        if (!groupChats.length) {
+          el.innerHTML = '<div class="sub" style="padding:3px 6px;font-size:11px;">No group rooms yet — click + New</div>';
+          return;
+        }
+        groupChats.forEach(function (grp) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'chat-ch-btn' + (activeChatMode === 'group' && activeGroupId === grp.id ? ' active' : '');
+          btn.textContent = '👥 ' + grp.name + ' (' + (grp.members ? grp.members.length : 1) + ')';
+          btn.onclick = function () {
+            activeChatMode = 'group';
+            activeGroupId = grp.id;
+            renderChatView();
+          };
+          el.appendChild(btn);
+        });
+      }
+
+      if (btnOpenCreateGroup && createGroupModal) {
+        btnOpenCreateGroup.addEventListener('click', function () {
+          if (groupNameIn) groupNameIn.value = '';
+          if (groupInvitesIn) groupInvitesIn.value = '';
+          if (groupFriendChecks) {
+            groupFriendChecks.innerHTML = '';
+            friendsList.forEach(function (fr) {
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'pill-btn';
+              b.style.cssText = 'height:24px;padding:0 8px;font-size:10px;';
+              b.textContent = '+ ' + fr.name + ' (' + fr.tag + ')';
+              b.onclick = function () {
+                if (!groupInvitesIn) return;
+                var cur = groupInvitesIn.value ? groupInvitesIn.value.split(',').map(function (s) { return s.trim(); }).filter(Boolean) : [];
+                if (cur.indexOf(fr.tag) === -1) cur.push(fr.tag);
+                groupInvitesIn.value = cur.join(', ');
+              };
+              groupFriendChecks.appendChild(b);
+            });
+          }
+          createGroupModal.classList.add('open');
+          if (groupNameIn) setTimeout(function () { groupNameIn.focus(); }, 30);
+        });
+      }
+      if (btnCloseCreateGroup && createGroupModal) {
+        btnCloseCreateGroup.addEventListener('click', function () { createGroupModal.classList.remove('open'); });
+      }
+      if (createGroupModal) {
+        createGroupModal.addEventListener('click', function (e) { if (e.target === createGroupModal) createGroupModal.classList.remove('open'); });
+      }
+      if (createGroupForm && groupNameIn) {
+        createGroupForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var gName = (groupNameIn.value || '').trim().slice(0, 32);
+          if (!gName) return;
+          var rawInv = groupInvitesIn ? groupInvitesIn.value : '';
+          var members = [chatProfile.tag];
+          rawInv.split(/[,\\s]+/).forEach(function (tok) {
+            var nt = normalizeTagClient(tok);
+            if (nt && members.indexOf(nt) === -1) members.push(nt);
+          });
+          var grp = {
+            id: 'grp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+            name: gName,
+            members: members,
+            creatorTag: chatProfile.tag
+          };
+          groupChats.push(grp);
+          groupMessagesMap[grp.id] = [];
+          persistGroups();
+          members.forEach(function (tg) {
+            if (tg === chatProfile.tag) return;
+            var invObj = Object.assign({ targetTag: tg }, grp);
+            if (groupSyncChan) { try { groupSyncChan.postMessage({ op: 'invite', group: invObj }); } catch (_e) {} }
+            if (mqttReady) mqttPublishJson('vux-global-chat-v1/group-invite/' + tg, invObj);
+          });
+          activeChatMode = 'group';
+          activeGroupId = grp.id;
+          setSocialSidebarTab('groups');
+          renderChatView();
+          if (createGroupModal) createGroupModal.classList.remove('open');
+          showToast('Created group room: ' + gName);
         });
       }
 
       /* ---------------- BUILT-IN DISCORD-STYLED COMMUNITY CHAT & DIRECT MESSAGES (VUX CHAT) ---------------- */
       var chatChannels = Array.isArray(CFG.chatChannels) ? CFG.chatChannels : [{ id: 'general', name: 'general', topic: 'Vux chat' }];
-      var activeChatMode = 'channel';
-      var activeChatChannel = 'general';
-      var activeDmKey = '';
-      var chatReplyState = null;
 
       var dmThreads = Object.create(null);
       try {
@@ -12408,19 +14791,22 @@ ins.adsbygoogle,
         var peerId = data.from === presenceTabId ? data.to : data.from;
         var peerName = data.from === presenceTabId ? (data.toName || 'Vux User') : (data.fromName || 'Vux User');
         var peerColor = data.from === presenceTabId ? (data.toColor || '#38bdf8') : (data.fromColor || '#38bdf8');
-        if (peerId) upsertPresencePeer(peerId, peerName, peerColor);
+        if (peerId) upsertPresencePeer(peerId, { name: peerName, color: peerColor, tag: data.from === presenceTabId ? data.toTag : data.fromTag });
         var key = 'dm_' + peerId;
         if (!dmThreads[key]) {
-          dmThreads[key] = { peerId: peerId, peerName: peerName, peerColor: peerColor, messages: [] };
+          dmThreads[key] = { peerId: peerId, peerTag: data.from === presenceTabId ? (data.toTag || '') : (data.fromTag || ''), peerName: peerName, peerColor: peerColor, messages: [] };
         }
         dmThreads[key].peerName = peerName;
         dmThreads[key].peerColor = peerColor;
         dmThreads[key].messages.push({
           id: String(data.id).slice(0, 64),
           author: String(data.fromName || 'Guest').slice(0, 24),
+          authorTag: normalizeTagClient(data.fromTag) || undefined,
+          isOwner: Boolean(data.isOwner && data.fromTag === '#0001'),
           avatarColor: data.fromColor || '#38bdf8',
           peerId: String(data.from || '').slice(0, 32),
           text: String(data.text).slice(0, 420),
+          activityCard: sanitizeActivityPayload(data.activityCard),
           timestamp: Number(data.timestamp) || Date.now()
         });
         dmThreads[key].messages = dmThreads[key].messages.slice(-120);
@@ -12438,11 +14824,12 @@ ins.adsbygoogle,
 
       function openDirectMessageThread(userObj) {
         if (!userObj) return;
-        var peerId = userObj.peerId || resolvePeerIdByName(userObj.name) || ('name_' + String(userObj.name || 'guest').toLowerCase().replace(/[^a-z0-9]/g, ''));
+        var peerId = userObj.peerId || (userObj.tag ? resolvePeerIdByTag(userObj.tag) : '') || resolvePeerIdByName(userObj.name) || ('name_' + String(userObj.name || 'guest').toLowerCase().replace(/[^a-z0-9]/g, ''));
         var key = 'dm_' + peerId;
         if (!dmThreads[key]) {
           dmThreads[key] = {
             peerId: peerId,
+            peerTag: userObj.tag || '',
             peerName: userObj.name || 'Vux User',
             peerColor: userObj.color || '#38bdf8',
             messages: []
@@ -12451,6 +14838,7 @@ ins.adsbygoogle,
         }
         activeChatMode = 'dm';
         activeDmKey = key;
+        setSocialSidebarTab('dms');
         switchView('chat');
         renderChatView();
         var msgInEl = document.getElementById('chat-message-input');
@@ -12476,13 +14864,27 @@ ins.adsbygoogle,
           var left = document.createElement('div');
           left.style.cssText = 'display:flex;align-items:center;gap:7px;min-width:0;flex:1;';
           var dot = document.createElement('span');
-          dot.className = 'chat-peer-dot';
+          dot.className = 'vux-status-dot st-' + (meta.status || 'online');
           var nameStack = document.createElement('div');
           nameStack.style.cssText = 'display:flex;flex-direction:column;min-width:0;flex:1;';
+          var nmRow = document.createElement('div');
+          nmRow.style.cssText = 'display:flex;align-items:center;gap:4px;min-width:0;';
           var nm = document.createElement('span');
           nm.style.cssText = 'white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:' + (meta.color || 'var(--text)') + ';';
           nm.textContent = meta.name + (id === presenceTabId ? ' (You)' : '');
-          nameStack.appendChild(nm);
+          nmRow.appendChild(nm);
+          if (meta.isOwner && meta.tag === '#0001') {
+            var ow = document.createElement('span');
+            ow.className = 'vux-owner-pill';
+            ow.textContent = '👑 #0001';
+            nmRow.appendChild(ow);
+          } else if (meta.tag) {
+            var tg = document.createElement('span');
+            tg.className = 'vux-id-tag';
+            tg.textContent = meta.tag;
+            nmRow.appendChild(tg);
+          }
+          nameStack.appendChild(nmRow);
           if (meta.activity && meta.activity.label && meta.activity.kind !== 'browsing') {
             var actEl = document.createElement('span');
             actEl.className = 'chat-peer-activity';
@@ -12496,19 +14898,19 @@ ins.adsbygoogle,
           moreBtn.type = 'button';
           moreBtn.className = 'chat-peer-more-btn';
           moreBtn.textContent = '⋯';
-          moreBtn.title = 'User actions (Call, DM, Copy)';
+          moreBtn.title = 'User actions (Call, DM, Add Friend, Copy)';
           moreBtn.onclick = function (ev) {
             ev.stopPropagation();
             var r = moreBtn.getBoundingClientRect();
-            openUserContextMenu(r.left, r.bottom + 4, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(r.left, r.bottom + 4, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           };
           row.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
-            openUserContextMenu(ev.clientX, ev.clientY, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(ev.clientX, ev.clientY, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           });
           row.onclick = function (ev) {
             var r = row.getBoundingClientRect();
-            openUserContextMenu(ev.clientX || r.left, (ev.clientY || r.bottom) + 4, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(ev.clientX || r.left, (ev.clientY || r.bottom) + 4, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           };
           row.appendChild(left);
           row.appendChild(moreBtn);
@@ -12535,7 +14937,7 @@ ins.adsbygoogle,
           var btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'chat-ch-btn' + (activeChatMode === 'dm' && activeDmKey === k ? ' active' : '');
-          btn.textContent = '@ ' + thr.peerName;
+          btn.textContent = '@ ' + thr.peerName + (thr.peerTag ? (' ' + thr.peerTag) : '');
           btn.onclick = function () {
             activeChatMode = 'dm';
             activeDmKey = k;
@@ -12546,25 +14948,7 @@ ins.adsbygoogle,
       }
 
       function renderChatProfileControls() {
-        var nameIn = document.getElementById('chat-profile-name');
-        var swWrap = document.getElementById('chat-color-swatches');
-        if (nameIn && document.activeElement !== nameIn) nameIn.value = chatProfile.name;
-        if (swWrap) {
-          swWrap.innerHTML = '';
-          CHAT_COLORS.forEach(function (hex) {
-            var b = document.createElement('button');
-            b.type = 'button';
-            b.style.cssText = 'width:16px;height:16px;border-radius:50%;border:2px solid ' + (chatProfile.color === hex ? '#fff' : 'rgba(255,255,255,0.22)') + ';background:' + hex + ';cursor:pointer;';
-            b.title = 'Avatar color ' + hex;
-            b.onclick = function () {
-              chatProfile.color = hex;
-              safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
-              renderChatProfileControls();
-              updateOnlineBadgeCount();
-            };
-            swWrap.appendChild(b);
-          });
-        }
+        refreshProfileHeaderUi();
       }
 
       function reactToChatMsg(msg, emoji) {
@@ -12609,8 +14993,13 @@ ins.adsbygoogle,
 
         renderChatOnlineUsers();
         renderChatDmSidebar();
+        renderFriendsSidebar();
+        renderGroupsSidebar();
+        refreshProfileHeaderUi();
+        enforceModerationState();
 
         var activeDmThread = activeChatMode === 'dm' ? dmThreads[activeDmKey] : null;
+        var activeGroup = activeChatMode === 'group' ? groupChats.find(function (g) { return g && g.id === activeGroupId; }) : null;
         if (activeDmThread) {
           if (titleEl) titleEl.textContent = '@ ' + activeDmThread.peerName;
           if (topicEl) topicEl.textContent = 'Private direct message thread · right-click or use Call User for 1-on-1 WebRTC voice';
@@ -12620,11 +15009,17 @@ ins.adsbygoogle,
             callDmBtn.onclick = function () {
               initiateVoiceCall({
                 peerId: activeDmThread.peerId,
+                tag: activeDmThread.peerTag,
                 name: activeDmThread.peerName,
                 color: activeDmThread.peerColor
               });
             };
           }
+        } else if (activeGroup) {
+          if (titleEl) titleEl.textContent = '👥 ' + activeGroup.name;
+          if (topicEl) topicEl.textContent = 'Members: ' + (activeGroup.members || []).join(', ');
+          if (msgInEl) msgInEl.placeholder = 'Message ' + activeGroup.name + '...';
+          if (callDmBtn) callDmBtn.style.display = 'none';
         } else {
           activeChatMode = 'channel';
           if (titleEl && activeSpec) titleEl.textContent = '#' + activeSpec.name;
@@ -12635,19 +15030,26 @@ ins.adsbygoogle,
 
         var roomMsgs = activeDmThread
           ? (activeDmThread.messages || [])
-          : chatMessages.filter(function (m) { return m && m.channelId === activeChatChannel; });
+          : (activeGroup
+              ? (groupMessagesMap[activeGroup.id] || [])
+              : chatMessages.filter(function (m) { return m && m.channelId === activeChatChannel; }));
+
         msgListEl.innerHTML = '';
         roomMsgs.forEach(function (m) {
+          if (m.authorTag && bannedTagsMap[m.authorTag]) return;
           var row = document.createElement('div');
           row.className = 'chat-msg';
-          var userCtxPayload = { peerId: m.peerId || '', name: m.author, color: m.avatarColor || '#38bdf8' };
+          var userCtxPayload = { peerId: m.peerId || '', tag: m.authorTag || '', name: m.author, color: m.avatarColor || '#38bdf8' };
 
           var av = document.createElement('div');
-          av.className = 'chat-avatar';
-          av.style.background = m.avatarColor || '#38bdf8';
-          av.style.color = getContrastInk(m.avatarColor || '#38bdf8');
+          applyAvatarVisual(av, {
+            name: m.author,
+            color: m.avatarColor || '#38bdf8',
+            border: m.avatarBorder || (m.isOwner ? 'owner-gold' : 'none'),
+            avatarPresetId: m.avatarPresetId,
+            avatarDataUrl: m.avatarDataUrl
+          });
           av.style.cursor = 'pointer';
-          av.textContent = String(m.author || 'V').charAt(0).toUpperCase();
           av.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
             openUserContextMenu(ev.clientX, ev.clientY, userCtxPayload);
@@ -12664,20 +15066,31 @@ ins.adsbygoogle,
           }
 
           var meta = document.createElement('div');
-          meta.style.cssText = 'display:flex;align-items:baseline;gap:8px;';
+          meta.style.cssText = 'display:flex;align-items:center;gap:6px;flex-wrap:wrap;';
           var auth = document.createElement('span');
           auth.style.cssText = 'font-size:13px;font-weight:700;cursor:pointer;color:' + (m.avatarColor || 'var(--accent)') + ';';
           auth.textContent = m.author;
-          auth.title = 'Right-click for Call / DM / Copy';
+          auth.title = 'Right-click for Call / DM / Add Friend';
           auth.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
             openUserContextMenu(ev.clientX, ev.clientY, userCtxPayload);
           });
+          meta.appendChild(auth);
+          if (m.isOwner && m.authorTag === '#0001') {
+            var ownPill = document.createElement('span');
+            ownPill.className = 'vux-owner-pill';
+            ownPill.textContent = '👑 Owner #0001';
+            meta.appendChild(ownPill);
+          } else if (m.authorTag) {
+            var idPillEl = document.createElement('span');
+            idPillEl.className = 'vux-id-tag';
+            idPillEl.textContent = m.authorTag;
+            meta.appendChild(idPillEl);
+          }
           var ts = document.createElement('span');
           ts.className = 'sub';
           ts.style.fontSize = '10px';
           ts.textContent = new Date(m.timestamp || Date.now()).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-          meta.appendChild(auth);
           meta.appendChild(ts);
 
           var txt = document.createElement('div');
@@ -12728,7 +15141,7 @@ ins.adsbygoogle,
           moreUserBtn.type = 'button';
           moreUserBtn.className = 'chat-tool-btn';
           moreUserBtn.textContent = '⋯';
-          moreUserBtn.title = 'Call / DM / Copy Username';
+          moreUserBtn.title = 'Call / DM / Add Friend / Copy';
           moreUserBtn.onclick = function () {
             var r = moreUserBtn.getBoundingClientRect();
             openUserContextMenu(r.left, r.bottom + 4, userCtxPayload);
@@ -12778,14 +15191,6 @@ ins.adsbygoogle,
         msgListEl.scrollTop = msgListEl.scrollHeight;
       }
 
-      var chatNameIn = document.getElementById('chat-profile-name');
-      if (chatNameIn) {
-        chatNameIn.addEventListener('input', function () {
-          chatProfile.name = (chatNameIn.value || '').trim().slice(0, 20) || 'Guest';
-          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
-          updateOnlineBadgeCount();
-        });
-      }
       var chatReplyCancel = document.getElementById('chat-reply-cancel');
       if (chatReplyCancel) {
         chatReplyCancel.addEventListener('click', function () {
@@ -12804,6 +15209,13 @@ ins.adsbygoogle,
             showToast('Cleared DM thread.');
             return;
           }
+          if (activeChatMode === 'group' && activeGroupId) {
+            groupMessagesMap[activeGroupId] = [];
+            persistGroups();
+            renderChatView();
+            showToast('Cleared group chat.');
+            return;
+          }
           var seeds = (CFG.initialChatMessages || []).filter(function (m) { return m.channelId === activeChatChannel; });
           chatMessages = chatMessages.filter(function (m) { return m.channelId !== activeChatChannel; }).concat(seeds);
           persistAndBroadcastChat();
@@ -12816,6 +15228,14 @@ ins.adsbygoogle,
       if (chatForm && chatInput) {
         chatForm.addEventListener('submit', function (e) {
           e.preventDefault();
+          if (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]) {
+            enforceModerationState();
+            return;
+          }
+          if (!chatProfile.isOwner && mutedTagsMap[chatProfile.tag]) {
+            showToast('You are muted by 👑 Owner #0001.');
+            return;
+          }
           var text = (chatInput.value || '').trim().slice(0, 420);
           if (!text) return;
           var now = Date.now();
@@ -12827,9 +15247,12 @@ ins.adsbygoogle,
             var dmPayload = {
               id: 'dm_' + now + '_' + Math.random().toString(36).slice(2, 7),
               from: presenceTabId,
+              fromTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
               fromName: chatProfile.name || 'Guest',
               fromColor: chatProfile.color || '#38bdf8',
               to: thr.peerId,
+              toTag: thr.peerTag || '',
               toName: thr.peerName,
               toColor: thr.peerColor,
               text: text,
@@ -12842,12 +15265,40 @@ ins.adsbygoogle,
             return;
           }
 
+          if (activeChatMode === 'group' && activeGroupId) {
+            var gMsg = {
+              id: 'gmsg_' + now + '_' + Math.random().toString(36).slice(2, 7),
+              groupId: activeGroupId,
+              peerId: presenceTabId,
+              author: chatProfile.name || 'Guest',
+              authorTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
+              avatarColor: chatProfile.color || '#38bdf8',
+              avatarPresetId: chatProfile.avatarPresetId,
+              avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+              avatarBorder: chatProfile.border,
+              text: text,
+              timestamp: now,
+              reactions: {}
+            };
+            chatInput.value = '';
+            handleIncomingGroupMsg(gMsg);
+            if (groupSyncChan) { try { groupSyncChan.postMessage({ op: 'msg', msg: gMsg }); } catch (_e) {} }
+            if (mqttReady) mqttPublishJson('vux-global-chat-v1/group-msg/' + activeGroupId, gMsg);
+            return;
+          }
+
           var nextMsg = {
             id: 'msg_' + now + '_' + Math.random().toString(36).slice(2, 7),
             channelId: activeChatChannel,
             peerId: presenceTabId,
             author: chatProfile.name || 'Guest',
+            authorTag: chatProfile.tag,
+            isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
             avatarColor: chatProfile.color || '#38bdf8',
+            avatarPresetId: chatProfile.avatarPresetId,
+            avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+            avatarBorder: chatProfile.border,
             text: text,
             timestamp: now,
             replyToAuthor: chatReplyState ? chatReplyState.author : undefined,
@@ -12891,10 +15342,6 @@ ins.adsbygoogle,
             showToast('Could not match shared game URL — opened Games Hub.');
           }
         } else if (card.kind === 'movie') {
-          if (p.source === 'cineruv' || p.id === 'cineruv:home') {
-            launchCineruvTheater();
-            return;
-          }
           var pool = typeof getActiveCinemaPool === 'function' ? getActiveCinemaPool() : [];
           var foundMovie = p.id ? pool.find(function (m) { return m && m.id === p.id; }) : null;
           if (!foundMovie && p.title) {
@@ -12947,6 +15394,10 @@ ins.adsbygoogle,
       var shareActivityBtn = document.getElementById('chat-share-activity-btn');
       if (shareActivityBtn) {
         shareActivityBtn.addEventListener('click', function () {
+          if (!chatProfile.isOwner && mutedTagsMap[chatProfile.tag]) {
+            showToast('You are muted by 👑 Owner #0001.');
+            return;
+          }
           var act = sanitizeActivityPayload(currentUserActivity);
           if (!act || act.kind === 'browsing') {
             if (activeModuleObj) {
@@ -12985,9 +15436,12 @@ ins.adsbygoogle,
             var dmPayload = {
               id: 'dm_' + now + '_' + Math.random().toString(36).slice(2, 7),
               from: presenceTabId,
+              fromTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
               fromName: chatProfile.name || 'Guest',
               fromColor: chatProfile.color || '#38bdf8',
               to: thr.peerId,
+              toTag: thr.peerTag || '',
               toName: thr.peerName,
               toColor: thr.peerColor,
               text: act.label,
@@ -13004,7 +15458,11 @@ ins.adsbygoogle,
             channelId: activeChatChannel,
             peerId: presenceTabId,
             author: chatProfile.name || 'Guest',
+            authorTag: chatProfile.tag,
+            isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
             avatarColor: chatProfile.color || '#38bdf8',
+            avatarPresetId: chatProfile.avatarPresetId,
+            avatarBorder: chatProfile.border,
             text: 'Shared live activity:',
             activityCard: act,
             timestamp: now,
@@ -13028,6 +15486,7 @@ ins.adsbygoogle,
 
       updateOnlineBadgeCount();
       renderChatProfileControls();
+      enforceModerationState();
       setTimeout(function () {
         if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat') {
           setChatSyncStatusLabel('Paused (Potato Mode)');
@@ -13136,7 +15595,7 @@ ins.adsbygoogle,
         add('Pomodoro Study Timer', 'Utility', function () { if (typeof toggleToolsDrawer === 'function') { toggleToolsDrawer(true); if (typeof activateToolTab === 'function') activateToolTab('timer'); } });
         add('Adblocker & Custom Userscripts', 'Proxy', function () { openStudioModal('scripts'); });
         add('Toggle Boss Screen (Fake Google Doc)', 'Stealth', function () { if (typeof toggleBossScreen === 'function') toggleBossScreen(); });
-        add('Proxy UI Hub (15 Interface Shells)', 'Studio', function () { openUiHubModal(); });
+        add('Proxy UI Hub (' + (Array.isArray(CFG.proxyUiShells) ? CFG.proxyUiShells.length : 20) + ' Interface Shells)', 'Studio', function () { openUiHubModal(); });
         add('Customization Studio Settings', 'Studio', function () { openStudioModal('appearance'); });
         add('Cursive & Calligraphy Fonts', 'Studio', function () { activeFontCat = 'Cursive & Calligraphy'; openStudioModal('fonts'); });
         add('Streak & Achievement Badges', 'Profile', function () { openBadgesModal(); });
@@ -14405,4 +16864,4 @@ ins.adsbygoogle,
     </div>
   </div>
 </body>
-</html>`}var Q=d(),$=()=>{let e=(0,p.useMemo)(()=>Te(typeof window<`u`?window.location.origin:``,m),[]);return(0,Q.jsx)(`div`,{className:`fixed inset-0 z-50 bg-[#000000] flex flex-col`,role:`dialog`,"aria-modal":`true`,"aria-label":`Vux Workspace`,children:(0,Q.jsx)(`iframe`,{"data-testid":`valbrowse-blob-iframe`,srcDoc:e,title:`Vux Workspace`,allow:`autoplay; gamepad; fullscreen; clipboard-read; clipboard-write`,className:`w-full h-full border-0 bg-[#000000]`})})};export{$ as VuxWorkspaceFrame,$ as default};
+</html>`}var Q=d(),$=()=>{let e=(0,p.useMemo)(()=>Ie(typeof window<`u`?window.location.origin:``,m),[]);return(0,Q.jsx)(`div`,{className:`fixed inset-0 z-50 bg-[#000000] flex flex-col`,role:`dialog`,"aria-modal":`true`,"aria-label":`Vux Workspace`,children:(0,Q.jsx)(`iframe`,{"data-testid":`valbrowse-blob-iframe`,srcDoc:e,title:`Vux Workspace`,allow:`autoplay; gamepad; fullscreen; clipboard-read; clipboard-write`,className:`w-full h-full border-0 bg-[#000000]`})})};export{$ as VuxWorkspaceFrame,$ as default};

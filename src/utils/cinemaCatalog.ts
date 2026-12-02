@@ -250,40 +250,22 @@ export function filterCinemaCatalog(
 export function buildArchiveMovieFallbackList(): CinemaTitleItem[] {
   const seeds = [
     {
-      identifier: 'night_of_the_living_dead',
-      title: 'Night of the Living Dead',
-      year: '1968',
-      description: 'George A. Romero’s landmark sci-fi horror feature following strangers trapped inside a Pennsylvania farmhouse.',
+      identifier: 'superman_1941',
+      title: 'Superman: The Mad Scientist',
+      year: '1941',
+      description: 'Fleischer Studios’ acclaimed 1941 animated sci-fi action theatrical short.',
     },
     {
-      identifier: 'Charade_1963',
-      title: 'Charade',
-      year: '1963',
-      description: 'Cary Grant and Audrey Hepburn star in Stanley Donen’s acclaimed Parisian mystery thriller.',
-    },
-    {
-      identifier: 'The_General_1926',
-      title: 'The General',
-      year: '1926',
-      description: 'Buster Keaton’s iconic silent action comedy masterpiece centered on a daring locomotive chase.',
-    },
-    {
-      identifier: 'House_on_Haunted_Hill_1959',
+      identifier: 'house_on_haunted_hill_ipod',
       title: 'House on Haunted Hill',
       year: '1959',
       description: 'Vincent Price invites five guests to survive one night in a locked hillside mansion for $10,000.',
     },
     {
-      identifier: 'GulliversTravels1939',
-      title: "Gulliver's Travels",
-      year: '1939',
-      description: 'Fleischer Studios’ full-length Technicolor animated adventure adapting Jonathan Swift’s classic.',
-    },
-    {
-      identifier: 'Plan_9_from_Outer_Space_1959',
-      title: 'Plan 9 from Outer Space',
-      year: '1959',
-      description: 'Cult-classic 1950s retro sci-fi feature involving flying saucers over Southern California.',
+      identifier: 'charlie_chaplin_film_fest',
+      title: 'Charlie Chaplin Comedy Festival',
+      year: '1938',
+      description: 'Classic Charlie Chaplin silent slapstick comedy collection streaming in full.',
     },
     {
       identifier: 'HisGirlFriday1940',
@@ -292,10 +274,28 @@ export function buildArchiveMovieFallbackList(): CinemaTitleItem[] {
       description: 'Howard Hawks’ fast-talking screwball comedy starring Cary Grant and Rosalind Russell.',
     },
     {
-      identifier: 'superman_1941',
-      title: 'Superman: The Mad Scientist',
-      year: '1941',
-      description: 'Fleischer Studios’ acclaimed 1941 animated sci-fi action theatrical short.',
+      identifier: 'JungleBook',
+      title: 'The Jungle Book',
+      year: '1942',
+      description: 'Alexander Korda’s Technicolor adventure adaptation of Rudyard Kipling’s classic.',
+    },
+    {
+      identifier: 'Sita_Sings_the_Blues',
+      title: 'Sita Sings the Blues',
+      year: '2008',
+      description: 'Award-winning animated musical comedy by Nina Paley released free under Creative Commons.',
+    },
+    {
+      identifier: 'VoyagetothePlanetofPrehistoricWomen',
+      title: 'Voyage to the Planet of Prehistoric Women',
+      year: '1967',
+      description: 'Cult-classic retro space sci-fi expedition to Venus directed by Peter Bogdanovich.',
+    },
+    {
+      identifier: 'dressed_to_kill',
+      title: 'Sherlock Holmes: Dressed to Kill',
+      year: '1946',
+      description: 'Basil Rathbone stars as Sherlock Holmes solving a Bank of England counterfeit mystery.',
     },
   ];
   return seeds
@@ -380,7 +380,7 @@ export function buildTvFallbackCatalog(): CinemaTitleItem[] {
   ];
 }
 
-export type CinemaPlayerSourceMode = 'trailer' | 'archive' | 'custom';
+export type CinemaPlayerSourceMode = 'inpage' | 'trailer';
 
 const DIRECT_EMBED_HOSTS = [
   'youtube.com',
@@ -392,10 +392,6 @@ const DIRECT_EMBED_HOSTS = [
   'twitch.tv',
   'soundcloud.com',
   'streamable.com',
-  'embed.su',
-  'vidsrc.cc',
-  'vidsrc.in',
-  'multiembed.mov',
 ];
 
 function stripScramPrefixIfAny(rawUrl: string): string {
@@ -569,34 +565,17 @@ export function pickBestDailymotionTrailerId(
   return bestId;
 }
 
-export function resolveTemplateEmbedUrl(
-  template: string | null | undefined,
-  externalId: string,
-  season: number = 1,
-  episode: number = 1,
-  imdbId?: string | null
-): string {
-  const raw = String(template || '').trim();
-  if (!raw) return '';
-  const replaced = raw
-    .replace(/\{id\}/gi, encodeURIComponent(String(externalId || '')))
-    .replace(/\{imdb\}/gi, encodeURIComponent(String(imdbId || externalId || '')))
-    .replace(/\{season\}/gi, String(season || 1))
-    .replace(/\{episode\}/gi, String(episode || 1));
-  return normalizeDirectEmbedUrl(replaced);
-}
-
 export interface PlayerSourceCandidates {
   defaultSource: CinemaPlayerSourceMode;
+  inPageUrl: string;
   trailerUrl: string;
-  archiveUrl: string;
-  customUrl: string;
+  plutoSearchUrl: string;
+  tubiSearchUrl: string;
   newTabUrl: string;
 }
 
 export function buildPlayerSourceCandidates(
-  item: Pick<CinemaTitleItem, 'source' | 'externalId' | 'title' | 'embedUrl' | 'watchPageUrl' | 'youtubeKey'>,
-  options: { embedTemplate?: string; customUrl?: string; season?: number; episode?: number } = {}
+  item: Pick<CinemaTitleItem, 'source' | 'externalId' | 'title' | 'embedUrl' | 'watchPageUrl' | 'youtubeKey'>
 ): PlayerSourceCandidates {
   const trailerUrl = item.youtubeKey
     ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.youtubeKey)}?autoplay=1&rel=0`
@@ -607,104 +586,427 @@ export function buildPlayerSourceCandidates(
       : normalizeDirectEmbedUrl(item.embedUrl).includes('archive.org/embed/')
         ? normalizeDirectEmbedUrl(item.embedUrl)
         : '';
-  const customFromOption = normalizeDirectEmbedUrl(options.customUrl);
-  const customFromTemplate = resolveTemplateEmbedUrl(
-    options.embedTemplate,
-    item.externalId,
-    options.season ?? 1,
-    options.episode ?? 1
-  );
-  const customUrl = customFromOption || customFromTemplate;
+  const directNormalized = normalizeDirectEmbedUrl(item.embedUrl);
+  const safeDirect =
+    directNormalized &&
+    (directNormalized.includes('archive.org/embed/') ||
+      directNormalized.includes('youtube-nocookie.com/embed/'))
+      ? directNormalized
+      : '';
 
-  let defaultSource: CinemaPlayerSourceMode = 'trailer';
-  if (archiveUrl && item.source === 'archive') {
-    defaultSource = 'archive';
-  } else if (customUrl) {
-    defaultSource = 'custom';
-  } else if (trailerUrl) {
-    defaultSource = 'trailer';
-  } else if (archiveUrl) {
-    defaultSource = 'archive';
-  }
-
-  const activeUrl =
-    defaultSource === 'archive'
-      ? archiveUrl
-      : defaultSource === 'custom'
-        ? customUrl
-        : trailerUrl;
-
+  const inPageUrl = archiveUrl || safeDirect || trailerUrl;
+  const defaultSource: CinemaPlayerSourceMode = inPageUrl ? 'inpage' : 'trailer';
+  const plutoSearchUrl = `https://pluto.tv/us/search/details/channels/${encodeURIComponent(item.title || '')}`;
+  const tubiSearchUrl = `https://tubitv.com/search/${encodeURIComponent(item.title || '')}`;
   const newTabUrl =
-    activeUrl ||
+    inPageUrl ||
+    trailerUrl ||
     item.watchPageUrl ||
-    `https://www.youtube.com/results?search_query=${encodeURIComponent(`${item.title} trailer`)}`;
+    tubiSearchUrl;
 
   return {
     defaultSource,
+    inPageUrl,
     trailerUrl,
-    archiveUrl,
-    customUrl,
+    plutoSearchUrl,
+    tubiSearchUrl,
     newTabUrl,
   };
 }
 
-export interface VuxCinemaServerUrls {
-  server1: string;
-  server2: string;
-  server3: string;
-  server4: string;
-  server5: string;
+export type StreamingHubPlatform = 'pluto' | 'tubi';
+export type StreamingHubCategory =
+  | 'live-tv'
+  | 'action'
+  | 'anime'
+  | 'comedy'
+  | 'sci-fi'
+  | 'retro-cartoons';
+
+export interface StreamingCategoryDef {
+  id: StreamingHubCategory;
+  label: string;
+  shortDesc: string;
 }
 
-export function buildCinemaServerUrls(
-  item: Pick<CinemaTitleItem, 'externalId' | 'source' | 'isFullMovie' | 'mediaType' | 'youtubeKey' | 'imdbId' | 'embedUrl'>,
-  options: { season?: number; episode?: number; tmdbOverrideId?: string } = {}
-): VuxCinemaServerUrls {
-  const season = Math.max(1, Number(options.season || 1));
-  const episode = Math.max(1, Number(options.episode || 1));
-  const mediaKind: 'movie' | 'tv' =
-    options.tmdbOverrideId && item.source === 'tvmaze'
-      ? 'tv'
-      : item.mediaType || (item.isFullMovie ? 'movie' : 'tv');
-  let rawId = String(options.tmdbOverrideId || item.externalId || item.imdbId || '').trim();
-  if (item.source === 'tvmaze' && !options.tmdbOverrideId && item.imdbId) {
-    rawId = String(item.imdbId).trim();
-  }
-  const safeId = encodeURIComponent(rawId);
-  const isImdb = /^tt\d+/i.test(rawId);
+export const STREAMING_HUB_CATEGORIES: readonly StreamingCategoryDef[] = [
+  { id: 'live-tv', label: 'Live TV', shortDesc: '24/7 broadcast channels & live streams' },
+  { id: 'action', label: 'Action Movies', shortDesc: 'Thrillers, martial arts & blockbusters' },
+  { id: 'anime', label: 'Anime', shortDesc: 'Subbed & dubbed series & anime marathons' },
+  { id: 'comedy', label: 'Comedy', shortDesc: 'Stand-up specials, sitcoms & comedies' },
+  { id: 'sci-fi', label: 'Sci-Fi', shortDesc: 'Space epics, cyberpunk & cult sci-fi' },
+  { id: 'retro-cartoons', label: 'Retro Cartoons', shortDesc: 'Classic animation & Saturday morning toons' },
+];
 
-  const server1 = rawId
-    ? mediaKind === 'movie'
-      ? `https://embed.su/embed/movie/${safeId}`
-      : `https://embed.su/embed/tv/${safeId}/${season}/${episode}`
-    : '';
-  const server2 = rawId
-    ? mediaKind === 'movie'
-      ? `https://vidsrc.cc/v2/embed/movie/${safeId}`
-      : `https://vidsrc.cc/v2/embed/tv/${safeId}/${season}/${episode}`
-    : '';
-  const server3 = rawId
-    ? mediaKind === 'movie'
-      ? `https://vidsrc.in/embed/movie/${safeId}`
-      : `https://vidsrc.in/embed/tv/${safeId}/${season}/${episode}`
-    : '';
-  const server4 = rawId
-    ? mediaKind === 'movie'
-      ? `https://multiembed.mov/?video_id=${safeId}${isImdb ? '' : '&tmdb=1'}`
-      : `https://multiembed.mov/?video_id=${safeId}${isImdb ? '' : '&tmdb=1'}&s=${season}&e=${episode}`
-    : '';
-  const server5 = item.youtubeKey
-    ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.youtubeKey)}?autoplay=1&rel=0`
-    : '';
-
-  return {
-    server1,
-    server2,
-    server3,
-    server4,
-    server5,
-  };
+export interface StreamingPlatformInfo {
+  id: StreamingHubPlatform;
+  name: string;
+  homeUrl: string;
+  tagline: string;
+  description: string;
+  accentColor: string;
+  badgeText: string;
 }
+
+export const STREAMING_HUB_PLATFORMS: readonly StreamingPlatformInfo[] = [
+  {
+    id: 'pluto',
+    name: 'Pluto TV',
+    homeUrl: 'https://pluto.tv',
+    tagline: '250+ Free Live Channels & On-Demand Movies',
+    description: 'Drop-in live TV guide, 24/7 anime & sci-fi channels, and free blockbuster movies with zero account required.',
+    accentColor: '#ffe033',
+    badgeText: 'FREE LIVE TV',
+  },
+  {
+    id: 'tubi',
+    name: 'Tubi',
+    homeUrl: 'https://tubitv.com',
+    tagline: 'Free HD Movies, Anime & Live Channels',
+    description: 'Massive on-demand catalog across Action, Anime, Comedy, Sci-Fi, Retro Cartoons & 200+ live FAST channels.',
+    accentColor: '#ff5e4d',
+    badgeText: 'FREE ON-DEMAND',
+  },
+];
+
+export interface StreamingChannelItem {
+  id: string;
+  platform: StreamingHubPlatform;
+  platformName: string;
+  category: StreamingHubCategory;
+  categoryLabel: string;
+  title: string;
+  subtitle: string;
+  url: string;
+}
+
+export const STREAMING_CHANNEL_GUIDE: readonly StreamingChannelItem[] = [
+  {
+    id: 'pluto-live-tv',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'live-tv',
+    categoryLabel: 'Live TV',
+    title: 'Pluto TV Live Channel Guide',
+    subtitle: '250+ live news, movies, sports & entertainment channels streaming 24/7',
+    url: 'https://pluto.tv/us/live-tv',
+  },
+  {
+    id: 'tubi-live-tv',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'live-tv',
+    categoryLabel: 'Live TV',
+    title: 'Tubi Live TV Channels',
+    subtitle: 'Free live broadcast news, true crime, sports & 24/7 entertainment feeds',
+    url: 'https://tubitv.com/live',
+  },
+  {
+    id: 'pluto-action',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'action',
+    categoryLabel: 'Action Movies',
+    title: 'Pluto TV Action Cinema',
+    subtitle: 'Full-length action hits, espionage thrillers & martial arts classics',
+    url: 'https://pluto.tv/us/on-demand/categories/action',
+  },
+  {
+    id: 'tubi-action',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'action',
+    categoryLabel: 'Action Movies',
+    title: 'Tubi Action Vault',
+    subtitle: 'High-octane blockbusters, heist thrillers & non-stop action features',
+    url: 'https://tubitv.com/category/action',
+  },
+  {
+    id: 'pluto-anime',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'anime',
+    categoryLabel: 'Anime',
+    title: 'Pluto TV Anime All Day',
+    subtitle: 'Dedicated 24/7 anime channels & on-demand shonen series',
+    url: 'https://pluto.tv/us/on-demand/categories/anime',
+  },
+  {
+    id: 'tubi-anime',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'anime',
+    categoryLabel: 'Anime',
+    title: 'Tubi Anime & Sub/Dub Library',
+    subtitle: 'Hundreds of free anime series and animated features on demand',
+    url: 'https://tubitv.com/category/anime',
+  },
+  {
+    id: 'pluto-comedy',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'comedy',
+    categoryLabel: 'Comedy',
+    title: 'Pluto TV Comedy Central & Sitcoms',
+    subtitle: 'Classic sitcoms, stand-up specials & comedy movie marathons',
+    url: 'https://pluto.tv/us/on-demand/categories/comedy',
+  },
+  {
+    id: 'tubi-comedy',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'comedy',
+    categoryLabel: 'Comedy',
+    title: 'Tubi Comedy Collection',
+    subtitle: 'Fan-favorite comedies, buddy films & stand-up specials',
+    url: 'https://tubitv.com/category/comedy',
+  },
+  {
+    id: 'pluto-sci-fi',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'sci-fi',
+    categoryLabel: 'Sci-Fi',
+    title: 'Pluto TV Sci-Fi Universe',
+    subtitle: 'Space exploration, dystopian thrillers & cult sci-fi series',
+    url: 'https://pluto.tv/us/on-demand/categories/sci-fi',
+  },
+  {
+    id: 'tubi-sci-fi',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'sci-fi',
+    categoryLabel: 'Sci-Fi',
+    title: 'Tubi Sci-Fi & Fantasy',
+    subtitle: 'Free HD sci-fi films, time-travel adventures & fantasy epics',
+    url: 'https://tubitv.com/category/sci_fi',
+  },
+  {
+    id: 'pluto-retro-cartoons',
+    platform: 'pluto',
+    platformName: 'Pluto TV',
+    category: 'retro-cartoons',
+    categoryLabel: 'Retro Cartoons',
+    title: 'Pluto TV Retro Cartoons & Kids',
+    subtitle: '90s classics, Saturday morning cartoons & animated marathons',
+    url: 'https://pluto.tv/us/on-demand/categories/kids',
+  },
+  {
+    id: 'tubi-retro-cartoons',
+    platform: 'tubi',
+    platformName: 'Tubi',
+    category: 'retro-cartoons',
+    categoryLabel: 'Retro Cartoons',
+    title: 'Tubi Classic Cartoons & Family',
+    subtitle: 'Retro animated series, nostalgic toons & family favorites',
+    url: 'https://tubitv.com/category/kids_and_family',
+  },
+];
+
+export function filterStreamingChannels(
+  channels: readonly StreamingChannelItem[],
+  category: 'all' | StreamingHubCategory = 'all',
+  platform: 'all' | StreamingHubPlatform = 'all',
+  query: string = ''
+): StreamingChannelItem[] {
+  const q = String(query || '').trim().toLowerCase();
+  return channels.filter((ch) => {
+    if (category !== 'all' && ch.category !== category) return false;
+    if (platform !== 'all' && ch.platform !== platform) return false;
+    if (!q) return true;
+    return (
+      ch.title.toLowerCase().includes(q) ||
+      ch.subtitle.toLowerCase().includes(q) ||
+      ch.platformName.toLowerCase().includes(q) ||
+      ch.categoryLabel.toLowerCase().includes(q)
+    );
+  });
+}
+
+export function buildScramjetLaunchUrl(origin: string, targetUrl: string): string {
+  const cleanOrigin = String(origin || '').replace(/\/+$/, '');
+  return `${cleanOrigin}/scramjet-browser.html?q=${encodeURIComponent(String(targetUrl || '').trim())}`;
+}
+
+export interface QuickWatchItem extends CinemaTitleItem {
+  providerKind: 'archive' | 'youtube';
+  providerLabel: string;
+}
+
+export const QUICK_WATCH_IN_PAGE_CATALOG: readonly QuickWatchItem[] = [
+  {
+    id: 'archive:superman_1941',
+    externalId: 'superman_1941',
+    source: 'archive',
+    providerKind: 'archive',
+    providerLabel: 'Internet Archive',
+    mediaType: 'movie',
+    title: 'Superman: The Mad Scientist',
+    year: '1941',
+    rating: 7.7,
+    genres: ['Retro Cartoons', 'Action', 'Sci-Fi'],
+    categoryTags: ['all', 'movies', 'action', 'sci-fi', 'public-domain'],
+    summary: 'Fleischer Studios’ acclaimed 1941 Technicolor animated sci-fi action classic streaming ad-free.',
+    poster: 'https://archive.org/services/img/superman_1941',
+    backdrop: 'https://archive.org/services/img/superman_1941',
+    networkOrStudio: 'Internet Archive · Retro Cartoon',
+    cast: ['Bud Collyer', 'Joan Alexander'],
+    embedUrl: 'https://archive.org/embed/superman_1941',
+    watchPageUrl: 'https://archive.org/details/superman_1941',
+    isFullMovie: true,
+  },
+  {
+    id: 'ytfree:R6MlUcmOul8',
+    externalId: 'R6MlUcmOul8',
+    source: 'archive',
+    providerKind: 'youtube',
+    providerLabel: 'YouTube Free Movies',
+    mediaType: 'movie',
+    title: 'Tears of Steel',
+    year: '2012',
+    rating: 7.6,
+    genres: ['Sci-Fi', 'Action', 'Free HD'],
+    categoryTags: ['all', 'movies', 'sci-fi', 'action'],
+    summary: 'Live-action cyberpunk sci-fi short film set in futuristic Amsterdam, streaming ad-free via YouTube Free Cinema.',
+    poster: 'https://i.ytimg.com/vi/R6MlUcmOul8/hqdefault.jpg',
+    backdrop: 'https://i.ytimg.com/vi/R6MlUcmOul8/maxresdefault.jpg',
+    networkOrStudio: 'YouTube Free Movies · Blender',
+    cast: ['Derek de Lint', 'Sergio Hasselbaink'],
+    embedUrl: 'https://www.youtube-nocookie.com/embed/R6MlUcmOul8?autoplay=1&rel=0',
+    watchPageUrl: 'https://www.youtube.com/watch?v=R6MlUcmOul8',
+    isFullMovie: true,
+    youtubeKey: 'R6MlUcmOul8',
+  },
+  {
+    id: 'archive:HisGirlFriday1940',
+    externalId: 'HisGirlFriday1940',
+    source: 'archive',
+    providerKind: 'archive',
+    providerLabel: 'Internet Archive',
+    mediaType: 'movie',
+    title: 'His Girl Friday',
+    year: '1940',
+    rating: 7.9,
+    genres: ['Comedy', 'Classic', 'Full Movie'],
+    categoryTags: ['all', 'movies', 'comedy', 'public-domain'],
+    summary: 'Howard Hawks’ fast-talking screwball comedy starring Cary Grant and Rosalind Russell.',
+    poster: 'https://archive.org/services/img/HisGirlFriday1940',
+    backdrop: 'https://archive.org/services/img/HisGirlFriday1940',
+    networkOrStudio: 'Internet Archive · Full Movie',
+    cast: ['Cary Grant', 'Rosalind Russell'],
+    embedUrl: 'https://archive.org/embed/HisGirlFriday1940',
+    watchPageUrl: 'https://archive.org/details/HisGirlFriday1940',
+    isFullMovie: true,
+  },
+  {
+    id: 'ytfree:eRsGyueVLvQ',
+    externalId: 'eRsGyueVLvQ',
+    source: 'archive',
+    providerKind: 'youtube',
+    providerLabel: 'YouTube Free Movies',
+    mediaType: 'movie',
+    title: 'Sintel',
+    year: '2010',
+    rating: 7.9,
+    genres: ['Action', 'Fantasy', 'Animation'],
+    categoryTags: ['all', 'movies', 'action', 'anime'],
+    summary: 'Acclaimed animated fantasy adventure following a lone warrior searching for her lost dragon.',
+    poster: 'https://i.ytimg.com/vi/eRsGyueVLvQ/hqdefault.jpg',
+    backdrop: 'https://i.ytimg.com/vi/eRsGyueVLvQ/maxresdefault.jpg',
+    networkOrStudio: 'YouTube Free Movies · Blender',
+    cast: ['Halina Reijn', 'Thom Hoffman'],
+    embedUrl: 'https://www.youtube-nocookie.com/embed/eRsGyueVLvQ?autoplay=1&rel=0',
+    watchPageUrl: 'https://www.youtube.com/watch?v=eRsGyueVLvQ',
+    isFullMovie: true,
+    youtubeKey: 'eRsGyueVLvQ',
+  },
+  {
+    id: 'archive:house_on_haunted_hill_ipod',
+    externalId: 'house_on_haunted_hill_ipod',
+    source: 'archive',
+    providerKind: 'archive',
+    providerLabel: 'Internet Archive',
+    mediaType: 'movie',
+    title: 'House on Haunted Hill',
+    year: '1959',
+    rating: 7.5,
+    genres: ['Mystery', 'Sci-Fi', 'Classic'],
+    categoryTags: ['all', 'movies', 'sci-fi', 'public-domain'],
+    summary: 'Vincent Price invites five guests to survive one night in a locked mansion for $10,000.',
+    poster: 'https://archive.org/services/img/house_on_haunted_hill_ipod',
+    backdrop: 'https://archive.org/services/img/house_on_haunted_hill_ipod',
+    networkOrStudio: 'Internet Archive · Full Movie',
+    cast: ['Vincent Price', 'Carol Ohmart'],
+    embedUrl: 'https://archive.org/embed/house_on_haunted_hill_ipod',
+    watchPageUrl: 'https://archive.org/details/house_on_haunted_hill_ipod',
+    isFullMovie: true,
+  },
+  {
+    id: 'ytfree:YE7VzlLtp-4',
+    externalId: 'YE7VzlLtp-4',
+    source: 'archive',
+    providerKind: 'youtube',
+    providerLabel: 'YouTube Free Movies',
+    mediaType: 'movie',
+    title: 'Big Buck Bunny',
+    year: '2008',
+    rating: 7.4,
+    genres: ['Comedy', 'Cartoons', 'Family'],
+    categoryTags: ['all', 'movies', 'comedy'],
+    summary: 'Ad-free HD animated slapstick comedy starring a gentle giant rabbit taking on forest bullies.',
+    poster: 'https://i.ytimg.com/vi/YE7VzlLtp-4/hqdefault.jpg',
+    backdrop: 'https://i.ytimg.com/vi/YE7VzlLtp-4/maxresdefault.jpg',
+    networkOrStudio: 'YouTube Free Movies · Blender',
+    cast: ['Open Cinema HD'],
+    embedUrl: 'https://www.youtube-nocookie.com/embed/YE7VzlLtp-4?autoplay=1&rel=0',
+    watchPageUrl: 'https://www.youtube.com/watch?v=YE7VzlLtp-4',
+    isFullMovie: true,
+    youtubeKey: 'YE7VzlLtp-4',
+  },
+  {
+    id: 'archive:Sita_Sings_the_Blues',
+    externalId: 'Sita_Sings_the_Blues',
+    source: 'archive',
+    providerKind: 'archive',
+    providerLabel: 'Internet Archive',
+    mediaType: 'movie',
+    title: 'Sita Sings the Blues',
+    year: '2008',
+    rating: 7.8,
+    genres: ['Animation', 'Comedy', 'Musical'],
+    categoryTags: ['all', 'movies', 'comedy', 'public-domain'],
+    summary: 'Nina Paley’s acclaimed animated feature combining jazz vocals with ancient myth.',
+    poster: 'https://archive.org/services/img/Sita_Sings_the_Blues',
+    backdrop: 'https://archive.org/services/img/Sita_Sings_the_Blues',
+    networkOrStudio: 'Internet Archive · Animated Film',
+    cast: ['Annette Hanshaw', 'Aseem Chhabra'],
+    embedUrl: 'https://archive.org/embed/Sita_Sings_the_Blues',
+    watchPageUrl: 'https://archive.org/details/Sita_Sings_the_Blues',
+    isFullMovie: true,
+  },
+  {
+    id: 'ytfree:Y-rmzh0PI3c',
+    externalId: 'Y-rmzh0PI3c',
+    source: 'archive',
+    providerKind: 'youtube',
+    providerLabel: 'YouTube Free Movies',
+    mediaType: 'movie',
+    title: 'Cosmos Laundromat',
+    year: '2015',
+    rating: 7.5,
+    genres: ['Sci-Fi', 'Comedy', 'Animation'],
+    categoryTags: ['all', 'movies', 'sci-fi', 'comedy'],
+    summary: 'Award-winning surreal sci-fi animated featurette about a sheep offered a second chance at life.',
+    poster: 'https://i.ytimg.com/vi/Y-rmzh0PI3c/hqdefault.jpg',
+    backdrop: 'https://i.ytimg.com/vi/Y-rmzh0PI3c/maxresdefault.jpg',
+    networkOrStudio: 'YouTube Free Movies · Blender',
+    cast: ['Pierre Bokma', 'Reinout Scholten van Aschat'],
+    embedUrl: 'https://www.youtube-nocookie.com/embed/Y-rmzh0PI3c?autoplay=1&rel=0',
+    watchPageUrl: 'https://www.youtube.com/watch?v=Y-rmzh0PI3c',
+    isFullMovie: true,
+    youtubeKey: 'Y-rmzh0PI3c',
+  },
+];
 
 export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
   {
@@ -722,8 +1024,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/xJHokMbljvjADYdit5fK5VQsXEG.jpg',
     networkOrStudio: 'Paramount · Christopher Nolan',
     cast: ['Matthew McConaughey', 'Anne Hathaway', 'Jessica Chastain'],
-    embedUrl: 'https://embed.su/embed/movie/157336',
-    watchPageUrl: 'https://www.themoviedb.org/movie/157336',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/zSWdZVtXT7E?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/Interstellar',
     isFullMovie: true,
     youtubeKey: 'zSWdZVtXT7E',
     imdbId: 'tt0816692',
@@ -743,8 +1045,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg',
     networkOrStudio: 'Sony Pictures Animation',
     cast: ['Shameik Moore', 'Hailee Steinfeld', 'Oscar Isaac'],
-    embedUrl: 'https://embed.su/embed/movie/569094',
-    watchPageUrl: 'https://www.themoviedb.org/movie/569094',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/cqGjhVJWtEg?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/Spider-Man',
     isFullMovie: true,
     youtubeKey: 'cqGjhVJWtEg',
     imdbId: 'tt9362722',
@@ -764,8 +1066,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg',
     networkOrStudio: 'Legendary Pictures',
     cast: ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson'],
-    embedUrl: 'https://embed.su/embed/movie/693134',
-    watchPageUrl: 'https://www.themoviedb.org/movie/693134',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/Way9Dexny3w?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/Dune',
     isFullMovie: true,
     youtubeKey: 'Way9Dexny3w',
     imdbId: 'tt15239678',
@@ -785,8 +1087,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg',
     networkOrStudio: 'Warner Bros.',
     cast: ['Christian Bale', 'Heath Ledger', 'Aaron Eckhart'],
-    embedUrl: 'https://embed.su/embed/movie/155',
-    watchPageUrl: 'https://www.themoviedb.org/movie/155',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/EXeTwQWrcwY?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/The%20Dark%20Knight',
     isFullMovie: true,
     youtubeKey: 'EXeTwQWrcwY',
     imdbId: 'tt0468569',
@@ -804,10 +1106,10 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     summary: 'When a young boy vanishes, a small town uncovers top-secret experiments, terrifying supernatural forces, and one strange girl.',
     poster: 'https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg',
     backdrop: 'https://image.tmdb.org/t/p/w1280/56v2KjBlU4XaOv9rVYEQypROD7P.jpg',
-    networkOrStudio: 'Netflix Original Series',
+    networkOrStudio: 'Series Spotlight',
     cast: ['Millie Bobby Brown', 'Finn Wolfhard', 'Sadie Sink'],
-    embedUrl: 'https://embed.su/embed/tv/66732/1/1',
-    watchPageUrl: 'https://www.themoviedb.org/tv/66732',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/b9EkMc79ZSU?autoplay=1&rel=0',
+    watchPageUrl: 'https://pluto.tv/us/on-demand/categories/sci-fi',
     isFullMovie: false,
     youtubeKey: 'b9EkMc79ZSU',
     imdbId: 'tt4574334',
@@ -827,8 +1129,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg',
     networkOrStudio: 'AMC',
     cast: ['Bryan Cranston', 'Aaron Paul', 'Anna Gunn'],
-    embedUrl: 'https://embed.su/embed/tv/1396/1/1',
-    watchPageUrl: 'https://www.themoviedb.org/tv/1396',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/HhesaQXLuRY?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/Breaking%20Bad',
     isFullMovie: false,
     youtubeKey: 'HhesaQXLuRY',
     imdbId: 'tt0903747',
@@ -846,10 +1148,10 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     summary: 'Yuji Itadori swallows a cursed talisman and joins Tokyo Jujutsu High to exorcise curses alongside Gojo Satoru.',
     poster: 'https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg',
     backdrop: 'https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPJTio2zaL8BPYPu.jpg',
-    networkOrStudio: 'MAPPA · Crunchyroll',
+    networkOrStudio: 'MAPPA · Anime Hub',
     cast: ['Junya Enoki', 'Yuichi Nakamura', 'Yuma Uchida'],
-    embedUrl: 'https://embed.su/embed/tv/95479/1/1',
-    watchPageUrl: 'https://www.themoviedb.org/tv/95479',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/4A_X-Dvl0ws?autoplay=1&rel=0',
+    watchPageUrl: 'https://pluto.tv/us/on-demand/categories/anime',
     isFullMovie: false,
     youtubeKey: '4A_X-Dvl0ws',
     imdbId: 'tt12343534',
@@ -869,8 +1171,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg',
     networkOrStudio: 'Warner Bros. · Syncopy',
     cast: ['Leonardo DiCaprio', 'Joseph Gordon-Levitt', 'Cillian Murphy'],
-    embedUrl: 'https://embed.su/embed/movie/27205',
-    watchPageUrl: 'https://www.themoviedb.org/movie/27205',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/YoHD9XEInc0?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/search/Inception',
     isFullMovie: true,
     youtubeKey: 'YoHD9XEInc0',
     imdbId: 'tt1375666',
@@ -890,8 +1192,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg',
     networkOrStudio: 'Illumination · Nintendo',
     cast: ['Chris Pratt', 'Anya Taylor-Joy', 'Jack Black'],
-    embedUrl: 'https://embed.su/embed/movie/502356',
-    watchPageUrl: 'https://www.themoviedb.org/movie/502356',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/TnGl01FkMMo?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/category/kids_and_family',
     isFullMovie: true,
     youtubeKey: 'TnGl01FkMMo',
     imdbId: 'tt6718170',
@@ -911,8 +1213,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/eV3XnUul4UfIivz3kxGEIozeo50.jpg',
     networkOrStudio: 'Adult Swim',
     cast: ['Ian Cardoni', 'Harry Belden', 'Chris Parnell'],
-    embedUrl: 'https://embed.su/embed/tv/60625/1/1',
-    watchPageUrl: 'https://www.themoviedb.org/tv/60625',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/WNhH00OIPP0?autoplay=1&rel=0',
+    watchPageUrl: 'https://pluto.tv/us/on-demand/categories/comedy',
     isFullMovie: false,
     youtubeKey: 'WNhH00OIPP0',
     imdbId: 'tt2861424',
@@ -932,8 +1234,8 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg',
     networkOrStudio: 'WIT Studio · MAPPA',
     cast: ['Yuki Kaji', 'Yui Ishikawa', 'Marina Inoue'],
-    embedUrl: 'https://embed.su/embed/tv/1429/1/1',
-    watchPageUrl: 'https://www.themoviedb.org/tv/1429',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/MGRm4IzK1SQ?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/category/anime',
     isFullMovie: false,
     youtubeKey: 'MGRm4IzK1SQ',
     imdbId: 'tt2560140',
@@ -953,11 +1255,12 @@ export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
     backdrop: 'https://image.tmdb.org/t/p/w1280/7d6EY00g1c39SGZOoCJ5Py9nNth.jpg',
     networkOrStudio: 'Sony Pictures Animation',
     cast: ['Shameik Moore', 'Jake Johnson', 'Hailee Steinfeld'],
-    embedUrl: 'https://embed.su/embed/movie/324857',
-    watchPageUrl: 'https://www.themoviedb.org/movie/324857',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/tg52up16eq0?autoplay=1&rel=0',
+    watchPageUrl: 'https://tubitv.com/category/action',
     isFullMovie: true,
     youtubeKey: 'tg52up16eq0',
     imdbId: 'tt4633694',
   },
 ];
+
 

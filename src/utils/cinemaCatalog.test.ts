@@ -5,12 +5,17 @@ import {
   TVMAZE_SEARCH_URL,
   TVMAZE_SHOWS_URL,
   CINEMA_TRENDING_CATALOG,
+  STREAMING_HUB_PLATFORMS,
+  STREAMING_HUB_CATEGORIES,
+  STREAMING_CHANNEL_GUIDE,
+  QUICK_WATCH_IN_PAGE_CATALOG,
   buildArchiveMovieFallbackList,
-  buildCinemaServerUrls,
   buildPlayerSourceCandidates,
+  buildScramjetLaunchUrl,
   buildTvFallbackCatalog,
   classifyGenresToTags,
   filterCinemaCatalog,
+  filterStreamingChannels,
   normalizeArchiveMovieDoc,
   normalizeDirectEmbedUrl,
   normalizeTmdbMovie,
@@ -18,7 +23,6 @@ import {
   normalizeTvMazeShow,
   pickBestArchiveMovieIdentifier,
   pickBestDailymotionTrailerId,
-  resolveTemplateEmbedUrl,
   shouldBypassProxyForEmbed,
   stripHtmlTags,
 } from './cinemaCatalog';
@@ -105,9 +109,9 @@ test('filterCinemaCatalog filters by category pills and search query', () => {
   assert.ok(publicDomainOnly.length >= 6);
   assert.ok(publicDomainOnly.every((item) => item.categoryTags.includes('public-domain')));
 
-  const keaton = filterCinemaCatalog(combined, 'comedy', 'general');
-  assert.equal(keaton.length, 1);
-  assert.equal(keaton[0].externalId, 'The_General_1926');
+  const chaplin = filterCinemaCatalog(combined, 'comedy', 'chaplin');
+  assert.equal(chaplin.length, 1);
+  assert.equal(chaplin[0].externalId, 'charlie_chaplin_film_fest');
 
   assert.ok(TVMAZE_SHOWS_URL.includes('api.tvmaze.com/shows'));
   assert.ok(TVMAZE_SEARCH_URL.includes('api.tvmaze.com/search/shows'));
@@ -118,10 +122,9 @@ test('filterCinemaCatalog filters by category pills and search query', () => {
   );
 });
 
-test('shouldBypassProxyForEmbed and normalizeDirectEmbedUrl load video embeds directly without /scram/', () => {
+test('shouldBypassProxyForEmbed, normalizeDirectEmbedUrl, and buildPlayerSourceCandidates resolve only safe in-page Archive/YouTube streams plus Pluto/Tubi search URLs', () => {
   assert.equal(shouldBypassProxyForEmbed('https://archive.org/embed/Charade_1963'), true);
   assert.equal(shouldBypassProxyForEmbed('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ'), true);
-  assert.equal(shouldBypassProxyForEmbed('https://example.org/watch/embed/123'), true);
   assert.equal(shouldBypassProxyForEmbed('https://news.ycombinator.com/'), false);
 
   assert.equal(
@@ -142,14 +145,6 @@ test('shouldBypassProxyForEmbed and normalizeDirectEmbedUrl load video embeds di
   );
   assert.equal(normalizeDirectEmbedUrl('javascript:alert(1)'), '');
 
-  const resolved = resolveTemplateEmbedUrl(
-    'https://player.example.com/embed/{id}?s={season}&e={episode}',
-    '82',
-    3,
-    9
-  );
-  assert.equal(resolved, 'https://player.example.com/embed/82?s=3&e=9');
-
   const arcCandidates = buildPlayerSourceCandidates({
     source: 'archive',
     externalId: 'Charade_1963',
@@ -157,32 +152,27 @@ test('shouldBypassProxyForEmbed and normalizeDirectEmbedUrl load video embeds di
     embedUrl: 'https://archive.org/embed/Charade_1963',
     watchPageUrl: 'https://archive.org/details/Charade_1963',
   });
-  assert.equal(arcCandidates.defaultSource, 'archive');
-  assert.equal(arcCandidates.archiveUrl, 'https://archive.org/embed/Charade_1963');
+  assert.equal(arcCandidates.defaultSource, 'inpage');
+  assert.equal(arcCandidates.inPageUrl, 'https://archive.org/embed/Charade_1963');
   assert.equal(arcCandidates.newTabUrl, 'https://archive.org/embed/Charade_1963');
+  assert.equal(arcCandidates.plutoSearchUrl, 'https://pluto.tv/us/search/details/channels/Charade');
+  assert.equal(arcCandidates.tubiSearchUrl, 'https://tubitv.com/search/Charade');
 
   const tmdbCandidates = buildPlayerSourceCandidates({
     source: 'tmdb',
     externalId: '550',
     title: 'Fight Club',
     embedUrl: '',
-    watchPageUrl: 'https://www.themoviedb.org/movie/550',
+    watchPageUrl: 'https://tubitv.com/search/Fight%20Club',
     youtubeKey: 'SUXWAEX2jlg',
   });
-  assert.equal(tmdbCandidates.defaultSource, 'trailer');
+  assert.equal(tmdbCandidates.defaultSource, 'inpage');
   assert.equal(
     tmdbCandidates.trailerUrl,
     'https://www.youtube-nocookie.com/embed/SUXWAEX2jlg?autoplay=1&rel=0'
   );
+  assert.equal(tmdbCandidates.inPageUrl, tmdbCandidates.trailerUrl);
 
-  assert.equal(
-    normalizeDirectEmbedUrl('https://www.dailymotion.com/video/x2p817f'),
-    'https://www.dailymotion.com/embed/video/x2p817f?autoplay=1'
-  );
-  assert.equal(
-    normalizeDirectEmbedUrl('https://dai.ly/x2p817f'),
-    'https://www.dailymotion.com/embed/video/x2p817f?autoplay=1'
-  );
   assert.equal(
     pickBestDailymotionTrailerId(
       [
@@ -206,30 +196,48 @@ test('shouldBypassProxyForEmbed and normalizeDirectEmbedUrl load video embeds di
   );
 });
 
-test('CINEMA_TRENDING_CATALOG and buildCinemaServerUrls generate Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed and Trailer URLs without dead vidsrc.xyz', () => {
-  assert.ok(CINEMA_TRENDING_CATALOG.length >= 10);
-  for (const item of CINEMA_TRENDING_CATALOG) {
-    assert.ok(!item.embedUrl.includes('vidsrc.xyz'), `Dead vidsrc.xyz found in ${item.id}`);
+test('Pluto TV & Tubi Hub catalogs, 6 category shortcuts, Quick Watch row, and Scramjet launch URL work with zero unverified embed servers', () => {
+  assert.equal(STREAMING_HUB_PLATFORMS.length, 2);
+  assert.deepEqual(
+    STREAMING_HUB_PLATFORMS.map((p) => p.homeUrl),
+    ['https://pluto.tv', 'https://tubitv.com']
+  );
+
+  assert.deepEqual(
+    STREAMING_HUB_CATEGORIES.map((c) => c.label),
+    ['Live TV', 'Action Movies', 'Anime', 'Comedy', 'Sci-Fi', 'Retro Cartoons']
+  );
+
+  assert.equal(STREAMING_CHANNEL_GUIDE.length, 12);
+  const animeChannels = filterStreamingChannels(STREAMING_CHANNEL_GUIDE, 'anime', 'all');
+  assert.equal(animeChannels.length, 2);
+  assert.ok(animeChannels.some((c) => c.platform === 'pluto' && c.url.includes('pluto.tv')));
+  assert.ok(animeChannels.some((c) => c.platform === 'tubi' && c.url.includes('tubitv.com')));
+
+  const plutoOnly = filterStreamingChannels(STREAMING_CHANNEL_GUIDE, 'all', 'pluto');
+  assert.equal(plutoOnly.length, 6);
+  assert.ok(plutoOnly.every((c) => c.url.startsWith('https://pluto.tv')));
+
+  assert.equal(
+    buildScramjetLaunchUrl('https://vux.example/', 'https://pluto.tv/us/live-tv'),
+    'https://vux.example/scramjet-browser.html?q=https%3A%2F%2Fpluto.tv%2Fus%2Flive-tv'
+  );
+
+  assert.ok(QUICK_WATCH_IN_PAGE_CATALOG.length >= 6);
+  for (const item of QUICK_WATCH_IN_PAGE_CATALOG) {
+    assert.ok(
+      item.embedUrl.startsWith('https://archive.org/embed/') ||
+        item.embedUrl.startsWith('https://www.youtube-nocookie.com/embed/'),
+      `Quick Watch item ${item.id} must use archive.org or youtube-nocookie.com embed`
+    );
   }
-  const movie = CINEMA_TRENDING_CATALOG.find((item) => item.mediaType === 'movie');
-  const tvShow = CINEMA_TRENDING_CATALOG.find((item) => item.mediaType === 'tv');
-  assert.ok(movie && tvShow);
 
-  const movieUrls = buildCinemaServerUrls(movie);
-  assert.equal(movieUrls.server1, `https://embed.su/embed/movie/${movie.externalId}`);
-  assert.equal(movieUrls.server2, `https://vidsrc.cc/v2/embed/movie/${movie.externalId}`);
-  assert.equal(movieUrls.server3, `https://vidsrc.in/embed/movie/${movie.externalId}`);
-  assert.equal(movieUrls.server4, `https://multiembed.mov/?video_id=${movie.externalId}&tmdb=1`);
-  assert.ok(movieUrls.server5.includes('youtube-nocookie.com/embed/'));
-  assert.equal(shouldBypassProxyForEmbed(movieUrls.server1), true);
-  assert.equal(shouldBypassProxyForEmbed(movieUrls.server2), true);
-  assert.equal(shouldBypassProxyForEmbed(movieUrls.server3), true);
-  assert.equal(shouldBypassProxyForEmbed(movieUrls.server4), true);
-
-  const tvUrls = buildCinemaServerUrls(tvShow, { season: 2, episode: 5 });
-  assert.equal(tvUrls.server1, `https://embed.su/embed/tv/${tvShow.externalId}/2/5`);
-  assert.equal(tvUrls.server2, `https://vidsrc.cc/v2/embed/tv/${tvShow.externalId}/2/5`);
-  assert.equal(tvUrls.server3, `https://vidsrc.in/embed/tv/${tvShow.externalId}/2/5`);
-  assert.equal(tvUrls.server4, `https://multiembed.mov/?video_id=${tvShow.externalId}&tmdb=1&s=2&e=5`);
-  assert.ok(tvUrls.server5.includes('youtube-nocookie.com/embed/'));
+  const bannedPattern = /embed\.su|vidsrc|multiembed|cineruv|aether/i;
+  for (const item of [...CINEMA_TRENDING_CATALOG, ...QUICK_WATCH_IN_PAGE_CATALOG]) {
+    assert.ok(!bannedPattern.test(item.embedUrl), `Unverified embed found in ${item.id}`);
+    assert.ok(!bannedPattern.test(item.watchPageUrl), `Unverified watchPageUrl found in ${item.id}`);
+  }
+  for (const ch of STREAMING_CHANNEL_GUIDE) {
+    assert.ok(!bannedPattern.test(ch.url), `Unverified channel URL found in ${ch.id}`);
+  }
 });

@@ -1665,7 +1665,7 @@
       line-height: 1.45;
     }
 
-    /* ---------------- 15 PROXY UI SHELL TRANSFORMATIONS ---------------- */
+    /* ---------------- 20 PROXY UI SHELL TRANSFORMATIONS ---------------- */
     .doge-bookmark-bar,
     .pyrus-telemetry-strip,
     .google-stealth-brand,
@@ -1964,6 +1964,65 @@
     body[data-ui-shell="google-stealth"] .home-search-submit {
       display: none;
     }
+
+    /* Monoxide (1:1): Sharp industrial deck, monospace chrome, square omnibar */
+    body[data-ui-shell="monoxide"] .home-search-box,
+    body[data-ui-shell="monoxide"] .omnibar-wrap,
+    body[data-ui-shell="monoxide"] .shortcut-tile,
+    body[data-ui-shell="monoxide"] .sj-tab,
+    body[data-ui-shell="monoxide"] .ctl-btn {
+      border-radius: 3px !important;
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+    body[data-ui-shell="monoxide"] .omnibar {
+      font-family: var(--font-mono);
+    }
+
+    /* SolaraOS Desktop (1:1): Translucent OS window feel, bottom taskbar space, minimalist chrome */
+    body[data-ui-shell="solara-os"] .home-screen {
+      padding-bottom: 5.2rem;
+    }
+    body[data-ui-shell="solara-os"] .home-search-box,
+    body[data-ui-shell="solara-os"] .shortcut-tile {
+      border-radius: 18px;
+      background: rgba(15, 23, 42, 0.72);
+      border-color: rgba(56, 189, 248, 0.34);
+      backdrop-filter: blur(16px);
+    }
+
+    /* Boba Side-Rail (1:1): Warm cozy cream-accent cards & soft pill search */
+    body[data-ui-shell="boba-rail"] .home-search-box,
+    body[data-ui-shell="boba-rail"] .shortcut-tile {
+      border-radius: 18px;
+      background: rgba(34, 24, 28, 0.84);
+      border-color: rgba(244, 194, 159, 0.28);
+    }
+    body[data-ui-shell="boba-rail"] .home-search-submit {
+      border-radius: 999px;
+    }
+
+    /* Frogie's Arcade (1:1): Playful emerald arcade badges, pill search & game-first feel */
+    body[data-ui-shell="frogies-arcade"] .home-search-box {
+      border-radius: 999px;
+      border-color: rgba(74, 222, 128, 0.42);
+      box-shadow: 0 0 28px rgba(74, 222, 128, 0.16);
+    }
+    body[data-ui-shell="frogies-arcade"] .shortcut-tile {
+      border-radius: 16px;
+      border-color: rgba(74, 222, 128, 0.24);
+    }
+
+    /* Voya (1:1): Spatial obsidian floating omnibar & pill chips */
+    body[data-ui-shell="voya"] .home-search-box {
+      border-radius: 22px;
+      background: rgba(17, 17, 23, 0.78);
+      border-color: rgba(255, 255, 255, 0.16);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    body[data-ui-shell="voya"] .shortcut-tile {
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.04);
+    }
   </style>
 </head>
 <body>
@@ -2022,7 +2081,7 @@
     <button type="button" class="ctl-btn solid" id="toolbar-adblock-chip" title="Toggle Scramjet Ad &amp; Tracker Blocker">Shield: On</button>
     <button type="button" class="ctl-btn solid" id="btn-eruda-inspect" title="Toggle Eruda Inspect Console (&lt;/&gt;)">&lt;/&gt;</button>
     <button type="button" class="ctl-btn solid" id="btn-pop-pip" title="Pop current tab into floating Picture-in-Picture widget">PiP</button>
-    <button type="button" class="ctl-btn solid" id="btn-ui-hub-toolbar" title="Open Proxy UI Hub (15 Complete Interface Shells)">UI Hub</button>
+    <button type="button" class="ctl-btn solid" id="btn-ui-hub-toolbar" title="Open Proxy UI Hub (20 Complete Interface Shells)">UI Hub</button>
     <button type="button" class="ctl-btn solid" id="btn-wisp-toggle" aria-expanded="false" aria-controls="wisp-popover" title="Wisp &amp; Browser Settings">Wisp</button>
     <button type="button" class="ctl-btn solid" id="btn-fullscreen" title="Toggle Fullscreen (Alt+F)">Fullscreen</button>
 
