@@ -71,8 +71,8 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('backdrop-filter: blur(24px) saturate(180%)'));
   assert.ok(html.includes('data-theme-preset="liquid-glass"'));
 
-  // Dedicated Apps Hub (31 web apps) + Fixed Game Loading Overlay
-  assert.equal(APPS_CATALOG.length, 31);
+  // Dedicated Apps Hub (56 web apps) + Fixed Game Loading Overlay
+  assert.equal(APPS_CATALOG.length, 56);
   assert.ok(APP_CATEGORIES.length >= 5);
   assert.ok(html.includes('data-view="apps"'));
   assert.ok(html.includes('id="view-apps"'));
@@ -232,15 +232,32 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('hydrateCachedCatalogsFromStorage'));
   assert.ok(html.includes('gn-math Script'));
   assert.ok(html.includes('Movies &amp; TV'));
-  assert.ok(html.includes('id="btn-launch-cineruv"'));
-  assert.ok(html.includes('https://cineruv.website'));
-  assert.ok(html.includes('data-genre="cineruv"'));
-  assert.ok(html.includes('Full Public-Domain Movies'));
+  assert.ok(!html.includes('id="btn-launch-cineruv"'), 'Broken Cineruv launcher must be removed');
+  assert.ok(!html.includes('https://cineruv.website'), 'Broken Cineruv URL must be removed');
+  assert.ok(!html.includes('data-genre="cineruv"'), 'Legacy cineruv filter must be removed');
+  assert.ok(!html.includes('Full Public-Domain Movies'), 'Legacy archive filter must be removed');
+  assert.ok(html.includes('id="cinema-hero-banner"'));
+  assert.ok(html.includes('id="cinema-continue-row"'));
+  assert.ok(html.includes('id="cinema-ad-shield-btn"'));
+  assert.ok(!html.includes('vidsrc.xyz'), 'Dead vidsrc.xyz domain must be completely removed');
+  assert.ok(html.includes('https://embed.su'));
+  assert.ok(html.includes('https://vidsrc.cc/v2/embed/'));
+  assert.ok(html.includes('https://vidsrc.in/embed/'));
+  assert.ok(html.includes('https://multiembed.mov/'));
+  assert.ok(html.includes('id="src-btn-server4"'));
+  assert.ok(html.includes('id="src-btn-server5"'));
   assert.ok(html.includes('api.tvmaze.com/shows'));
   assert.ok(html.includes('id="tmdb-api-key-input"'));
   assert.ok(html.includes('id="cinema-player-frame"'));
-  assert.ok(html.includes('referrerpolicy="no-referrer"'));
-  assert.ok(!html.includes('allowfullscreen'), 'Must not include redundant allowfullscreen alongside allow="fullscreen"');
+  assert.ok(html.includes('allow="autoplay; fullscreen; encrypted-media; picture-in-picture"'));
+  assert.ok(html.includes('allowfullscreen'));
+  assert.ok(html.includes('referrerpolicy="origin"'));
+  assert.ok(html.includes('Strict Sandbox Shield: Off'));
+  assert.ok(html.includes('isSuperEmbedUrlOrServer'));
+  assert.ok(
+    !html.includes('sandbox="allow-scripts allow-same-origin allow-forms allow-presentation"\n            referrerpolicy="origin"'),
+    'Cinema player iframe must omit sandbox attribute by default'
+  );
   assert.ok(html.includes('id="cinema-source-switcher"'));
   assert.ok(html.includes('id="cinema-open-new-tab"'));
   assert.ok(html.includes('id="cinema-fallback-new-tab"'));
@@ -326,8 +343,8 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('.ultra-low-end .pill-btn:not(.active)'));
   assert.ok(html.includes('.ultra-low-end .pill-btn.active'));
 
-  // Proxy UI Hub (15 Complete Proxy Interface & Shell Presets)
-  assert.equal(PROXY_UI_SHELLS.length, 15);
+  // Proxy UI Hub (20 Complete Proxy Interface & Shell Presets w/ Scaled Live Previews)
+  assert.equal(PROXY_UI_SHELLS.length, 20);
   assert.ok(PROXY_UI_SHELL_CATEGORIES.length >= 4);
   const expectedShellIds = [
     'vux-amoled',
@@ -345,6 +362,11 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
     'arc-vertical',
     'studyhub-academic',
     'google-stealth',
+    'monoxide',
+    'solara-os',
+    'boba-rail',
+    'frogies-arcade',
+    'voya',
   ];
   for (const shellId of expectedShellIds) {
     assert.ok(
@@ -356,6 +378,9 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   }
   assert.equal(resolveProxyUiShellById('nonexistent-shell').id, 'vux-amoled');
   assert.ok(expectedShellIds.includes(pickRandomProxyUiShell('vux-amoled').id));
+  assert.ok(html.includes('uihub-live-viewport'));
+  assert.ok(html.includes('uihub-live-canvas'));
+  assert.ok(!html.includes('uihub-wf-topbar'), 'Legacy generic wireframe boxes must be removed');
   assert.ok(html.includes('id="btn-ws-ui-hub"'));
   assert.ok(html.includes('id="btn-ws-cloak-instant"'));
   assert.ok(html.includes('id="vux-ui-hub-modal"'));
@@ -376,6 +401,21 @@ test('buildValBrowseBlobHtml embeds valid JS, Vux branding, Studio customization
   assert.ok(html.includes('vux-open-ui-hub'));
   assert.ok(html.includes('vux-cloak-instant'));
   assert.ok(html.includes('vux-tabs-snapshot'));
+
+  // Discord Social System (#0001 IDs, PFP Customizer, Friends/Activity, Groups, Owner Mod, Soundboard & Collapsible Sidebar)
+  assert.ok(html.includes('class="rail-cat"'));
+  assert.ok(html.includes('vux_nav_groups_v1'));
+  assert.ok(html.includes('id="vux-owner-auth-modal"'));
+  assert.ok(html.includes('id="vux-profile-modal"'));
+  assert.ok(html.includes('id="vux-create-group-modal"'));
+  assert.ok(html.includes('id="vux-owner-mod-modal"'));
+  assert.ok(html.includes('id="vux-ban-screen"'));
+  assert.ok(html.includes('id="vux-call-sfx-row"'));
+  assert.ok(html.includes('id="chat-activity-feed"'));
+  assert.ok(html.includes('id="chat-sidebar-tabs"'));
+  assert.ok(html.includes('id="ctx-mute-user"'));
+  assert.ok(html.includes('id="ctx-ban-user"'));
+  assert.ok(html.includes('playCallSoundboardFx'));
 
   for (const mod of EULER_STUDY_CATALOG.slice(0, 15)) {
     assert.ok(html.includes(mod.slug), `Expected built-in module slug ${mod.slug}`);

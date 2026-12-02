@@ -373,4 +373,286 @@ export const APPS_CATALOG: readonly WebAppEntry[] = [
     iconSvg:
       '<svg viewBox="0 0 36 36" fill="none"><path d="M7 24c4-9 7-13 11-6s7 3 11-8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><line x1="7" y1="18" x2="29" y2="18" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/><line x1="18" y1="7" x2="18" y2="29" stroke="#fff" stroke-opacity="0.4" stroke-width="1.5"/></svg>',
   },
+  // ============================================================================
+  // 5 Newly Added Apps (36 Total Web Apps Hub)
+  // ============================================================================
+  {
+    id: 'geogebra',
+    name: 'GeoGebra',
+    category: 'Dev & Tools',
+    url: 'https://www.geogebra.org/classic',
+    proxyMode: 'direct',
+    description: 'Dynamic geometry, algebra, calculus & 3D math studio',
+    gradient: 'linear-gradient(135deg, #4f46e5 0%, #0284c7 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><ellipse cx="18" cy="18" rx="10" ry="7" transform="rotate(-20 18 18)" stroke="#fff" stroke-width="2.2"/><circle cx="13" cy="12" r="2.2" fill="#e0e7ff"/><circle cx="25" cy="14" r="2.2" fill="#e0e7ff"/><circle cx="22" cy="24" r="2.2" fill="#e0e7ff"/><circle cx="10" cy="21" r="2.2" fill="#e0e7ff"/></svg>',
+  },
+  {
+    id: 'pixlr',
+    name: 'Pixlr',
+    category: 'Creative & 3D',
+    url: 'https://pixlr.com/express/',
+    proxyMode: 'scramjet',
+    description: 'Fast cloud photo editor, layers, filters & retouching',
+    gradient: 'linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="9" width="22" height="18" rx="4" stroke="#fff" stroke-width="2.2"/><circle cx="18" cy="18" r="4.5" stroke="#fff" stroke-width="2.2"/><circle cx="24.5" cy="13" r="1.4" fill="#fff"/></svg>',
+  },
+  {
+    id: 'capcut-web',
+    name: 'CapCut Web',
+    category: 'Creative & 3D',
+    url: 'https://www.capcut.com/editor',
+    proxyMode: 'scramjet',
+    description: 'Timeline video editor, captions, keyframes & transitions',
+    gradient: 'linear-gradient(135deg, #18181b 0%, #27272a 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M9 11l18 7-18 7v-4l10-3-10-3v-4z" fill="#fff"/><path d="M23 11l4 2v10l-4 2" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'notion',
+    name: 'Notion',
+    category: 'Dev & Tools',
+    url: 'https://www.notion.so/',
+    proxyMode: 'scramjet',
+    description: 'Connected notes, wikis, task boards & study databases',
+    gradient: 'linear-gradient(135deg, #27272a 0%, #52525b 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M9 10l3-2h14l1 2v17l-3 1H10l-1-2V10z" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.14"/><path d="M13.5 23V13h2l5 7v-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: 'google-earth',
+    name: 'Google Earth Web',
+    category: 'Dev & Tools',
+    url: 'https://earth.google.com/web/',
+    proxyMode: 'scramjet',
+    description: '3D satellite globe, street exploration & terrain flyovers',
+    gradient: 'linear-gradient(135deg, #0ea5e9 0%, #10b981 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M8.5 15c3.5 1.8 6.5 1 9.5-.5s6-2.5 9.5-.5M9.5 22c3-1.5 6.5-1 9.5.5s5.5 1.5 8-.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>',
+  },
+
+  // ============================================================================
+  // 20 Expanded Video, Audio, Design, 3D, Dev & Math Web Apps (56 Total)
+  // ============================================================================
+  {
+    id: 'pikimov',
+    name: 'Pikimov',
+    category: 'Creative & 3D',
+    url: 'https://pikimov.com/',
+    proxyMode: 'direct',
+    description: 'Premiere & After Effects style motion graphics & video editor in WebGL',
+    gradient: 'linear-gradient(135deg, #1b0036 0%, #4c1d95 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="6" width="24" height="24" rx="6" fill="#00005b" stroke="#ea77ff" stroke-width="2"/><text x="18" y="22.5" text-anchor="middle" fill="#ea77ff" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" letter-spacing="-0.5">Pr</text></svg>',
+  },
+  {
+    id: 'wide-video',
+    name: 'Wide.video',
+    category: 'Creative & 3D',
+    url: 'https://wide.video/',
+    proxyMode: 'direct',
+    description: 'Fast local multi-track WebCodecs video editor & timeline studio',
+    gradient: 'linear-gradient(135deg, #2563eb 0%, #7c3aed 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="6" y="9" width="24" height="18" rx="4" stroke="#fff" stroke-width="2.2"/><path d="M15 14l8 4-8 4v-8z" fill="#fff"/><path d="M8 23h20" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'clipchamp-web',
+    name: 'Clipchamp Web',
+    category: 'Creative & 3D',
+    url: 'https://app.clipchamp.com/',
+    proxyMode: 'scramjet',
+    description: 'Cloud multi-track video editing, captions, stock & exports',
+    gradient: 'linear-gradient(135deg, #7c3aed 0%, #ec4899 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="10" width="16" height="16" rx="4" fill="#fff" fill-opacity="0.22" stroke="#fff" stroke-width="2"/><path d="M13 15l6 3-6 3v-6z" fill="#fff"/><path d="M25 12l5 3v6l-5 3" stroke="#fbcfe8" stroke-width="2" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'canva-web',
+    name: 'Canva Web',
+    category: 'Creative & 3D',
+    url: 'https://www.canva.com/',
+    proxyMode: 'scramjet',
+    description: 'Graphic design studio, presentations, posters & social templates',
+    gradient: 'linear-gradient(135deg, #00c4cc 0%, #7d2ae8 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="11.5" stroke="#fff" stroke-width="2.2" fill="#fff" fill-opacity="0.14"/><path d="M22.8 14.2a5.8 5.8 0 1 0 0 7.6" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'vectr',
+    name: 'Vectr',
+    category: 'Creative & 3D',
+    url: 'https://vectr.com/',
+    proxyMode: 'scramjet',
+    description: 'Free collaborative SVG vector graphics & bezier pen editor',
+    gradient: 'linear-gradient(135deg, #10b981 0%, #0284c7 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M9 10l9 17 9-17" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="10" r="2.2" fill="#a7f3d0"/><circle cx="27" cy="10" r="2.2" fill="#a7f3d0"/><circle cx="18" cy="27" r="2.2" fill="#fff"/></svg>',
+  },
+  {
+    id: 'remove-bg',
+    name: 'Remove.bg',
+    category: 'Creative & 3D',
+    url: 'https://www.remove.bg/',
+    proxyMode: 'scramjet',
+    description: 'Instant automatic image background removal & PNG cutouts',
+    gradient: 'linear-gradient(135deg, #334155 0%, #0ea5e9 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="8" width="14" height="14" rx="3" stroke="#fff" stroke-width="2" stroke-dasharray="3 2"/><rect x="15" y="14" width="14" height="14" rx="3" fill="#fff" fill-opacity="0.25" stroke="#fff" stroke-width="2"/></svg>',
+  },
+  {
+    id: 'squoosh',
+    name: 'Squoosh',
+    category: 'Dev & Tools',
+    url: 'https://squoosh.app/',
+    proxyMode: 'direct',
+    description: 'Fast WebAssembly image compressor, resizer & WebP/AVIF converter',
+    gradient: 'linear-gradient(135deg, #ec4899 0%, #f59e0b 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M10 12h16M13 18h10M10 24h16" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M18 7v4M18 25v4" stroke="#fef08a" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'audiomass',
+    name: 'AudioMass',
+    category: 'Social & Media',
+    url: 'https://audiomass.co/',
+    proxyMode: 'direct',
+    description: 'Audacity-style waveform audio editor, EQ, reverb & MP3 exporter',
+    gradient: 'linear-gradient(135deg, #0f172a 0%, #0284c7 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M7 18h3l2.5-7 3.5 14 3.5-17 3.5 15 2.5-5H29" stroke="#38bdf8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  },
+  {
+    id: 'chrome-music-lab',
+    name: 'Chrome Music Lab',
+    category: 'Social & Media',
+    url: 'https://musiclab.chromeexperiments.com/',
+    proxyMode: 'direct',
+    description: 'Interactive Song Maker, rhythm grid, spectrogram & synth experiments',
+    gradient: 'linear-gradient(135deg, #2563eb 0%, #22c55e 55%, #facc15 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="7" y="10" width="6" height="6" rx="1.5" fill="#fff"/><rect x="15" y="10" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.65"/><rect x="23" y="10" width="6" height="6" rx="1.5" fill="#fff"/><rect x="7" y="19" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.65"/><rect x="15" y="19" width="6" height="6" rx="1.5" fill="#fff"/><rect x="23" y="19" width="6" height="6" rx="1.5" fill="#fff" fill-opacity="0.8"/></svg>',
+  },
+  {
+    id: 'beepbox',
+    name: 'BeepBox',
+    category: 'Social & Media',
+    url: 'https://www.beepbox.co/',
+    proxyMode: 'direct',
+    description: 'Online chiptune synthesizer, tracker & 8-bit loop composer',
+    gradient: 'linear-gradient(135deg, #581c87 0%, #db2777 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M12 24V11l14-3v13" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="24" r="3" fill="#fff"/><circle cx="24" cy="21" r="3" fill="#f9a8d4"/></svg>',
+  },
+  {
+    id: 'js-paint',
+    name: 'JS Paint',
+    category: 'Creative & 3D',
+    url: 'https://jspaint.app/',
+    proxyMode: 'direct',
+    description: 'Classic MS Paint pixel canvas, bucket fill & retro tools in browser',
+    gradient: 'linear-gradient(135deg, #0ea5e9 0%, #f43f5e 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M18 7a11 11 0 1 0 9.5 16.5c1-1.7-.4-3.5-2.3-3.5H22a3 3 0 0 1-3-3v-1c0-2.5 2-4 2-6.5A2.5 2.5 0 0 0 18 7z" fill="#fff" fill-opacity="0.22" stroke="#fff" stroke-width="2"/><circle cx="13" cy="14" r="1.7" fill="#fde047"/><circle cx="11" cy="20" r="1.7" fill="#4ade80"/><circle cx="16" cy="24" r="1.7" fill="#38bdf8"/></svg>',
+  },
+  {
+    id: 'piskel',
+    name: 'Piskel',
+    category: 'Creative & 3D',
+    url: 'https://www.piskelapp.com/',
+    proxyMode: 'scramjet',
+    description: 'Pixel art editor, animated sprite sheets & GIF exporter',
+    gradient: 'linear-gradient(135deg, #0f172a 0%, #f59e0b 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><rect x="9" y="9" width="6" height="6" fill="#fff"/><rect x="15" y="9" width="6" height="6" fill="#fde047"/><rect x="21" y="9" width="6" height="6" fill="#fff"/><rect x="9" y="15" width="6" height="6" fill="#fde047"/><rect x="15" y="15" width="6" height="6" fill="#f97316"/><rect x="21" y="15" width="6" height="6" fill="#fde047"/><rect x="15" y="21" width="6" height="6" fill="#fff"/></svg>',
+  },
+  {
+    id: 'tinkercad',
+    name: 'Tinkercad',
+    category: 'Creative & 3D',
+    url: 'https://www.tinkercad.com/',
+    proxyMode: 'scramjet',
+    description: '3D CAD modeling, Arduino circuit simulator & STL maker',
+    gradient: 'linear-gradient(135deg, #0284c7 0%, #2563eb 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l10 5v12l-10 5-10-5V12l10-5z" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="2.1"/><path d="M13 14h10M18 14v10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'sketchfab',
+    name: 'Sketchfab',
+    category: 'Creative & 3D',
+    url: 'https://sketchfab.com/',
+    proxyMode: 'scramjet',
+    description: 'Interactive 3D model explorer, PBR viewer & asset gallery',
+    gradient: 'linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10.5" stroke="#fff" stroke-width="2.2"/><path d="M18 11l6.5 3.6v6.8L18 25l-6.5-3.6v-6.8L18 11z" fill="#fff" fill-opacity="0.9"/><path d="M11.5 14.6L18 18l6.5-3.4M18 18v7" stroke="#0284c7" stroke-width="1.6"/></svg>',
+  },
+  {
+    id: 'shadertoy',
+    name: 'Shadertoy',
+    category: 'Creative & 3D',
+    url: 'https://www.shadertoy.com/',
+    proxyMode: 'scramjet',
+    description: 'Live GLSL fragment shader studio & real-time WebGL demos',
+    gradient: 'linear-gradient(135deg, #ea580c 0%, #dc2626 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="10" stroke="#fff" stroke-width="2.2"/><path d="M12 22c2-6 5-10 8-10s4 5 5 9" stroke="#fde047" stroke-width="2.3" stroke-linecap="round"/><circle cx="15" cy="14" r="2" fill="#fff"/></svg>',
+  },
+  {
+    id: 'stackblitz',
+    name: 'StackBlitz',
+    category: 'Dev & Tools',
+    url: 'https://stackblitz.com/',
+    proxyMode: 'scramjet',
+    description: 'Full-stack WebContainers IDE for Node.js, React & TypeScript',
+    gradient: 'linear-gradient(135deg, #0284c7 0%, #1d4ed8 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M20 6L9 20h7l-2 10 13-14h-7l2-10z" fill="#fff"/></svg>',
+  },
+  {
+    id: 'glitch',
+    name: 'Glitch',
+    category: 'Dev & Tools',
+    url: 'https://glitch.com/',
+    proxyMode: 'scramjet',
+    description: 'Collaborative live web app builder & instant remix hosting',
+    gradient: 'linear-gradient(135deg, #3b82f6 0%, #ec4899 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M10 19a7.5 7.5 0 0 1 13.5-4.5c2 0 4.5 1.5 4.5 4.5s-2.5 5-5 5H12c-2.5 0-4-1.8-4-4a3.5 3.5 0 0 1 2-3" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="15.5" cy="17.5" r="1.4" fill="#fff"/><circle cx="20.5" cy="17.5" r="1.4" fill="#fff"/></svg>',
+  },
+  {
+    id: 'wolframalpha',
+    name: 'WolframAlpha',
+    category: 'Dev & Tools',
+    url: 'https://www.wolframalpha.com/',
+    proxyMode: 'scramjet',
+    description: 'Computational intelligence engine for calculus, physics & chemistry',
+    gradient: 'linear-gradient(135deg, #ef4444 0%, #f97316 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M18 7l2.5 6.5L27 11l-3.5 6 5.5 3.5-6.5 1.8L25 29l-7-3.8L11 29l2.5-6.7L7 20.5l5.5-3.5L9 11l6.5 2.5L18 7z" stroke="#fff" stroke-width="1.9" fill="#fff" fill-opacity="0.2"/></svg>',
+  },
+  {
+    id: 'mathway',
+    name: 'Photomath / Mathway',
+    category: 'Dev & Tools',
+    url: 'https://www.mathway.com/',
+    proxyMode: 'scramjet',
+    description: 'Step-by-step algebra, geometry, trigonometry & calculus solver',
+    gradient: 'linear-gradient(135deg, #dc2626 0%, #991b1b 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M8 21h5l4 7 6-19h6" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 19l6 6M27 19l-6 6" stroke="#fecaca" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  },
+  {
+    id: 'wayback-machine',
+    name: 'Internet Archive Wayback Machine',
+    category: 'Dev & Tools',
+    url: 'https://web.archive.org/',
+    proxyMode: 'scramjet',
+    description: 'Explore 860B+ archived web snapshots & historical websites',
+    gradient: 'linear-gradient(135deg, #18181b 0%, #52525b 100%)',
+    iconSvg:
+      '<svg viewBox="0 0 36 36" fill="none"><path d="M7 13h22L18 7 7 13z" fill="#fff"/><path d="M10 15v10M15.3 15v10M20.7 15v10M26 15v10" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/><rect x="7" y="26" width="22" height="3" rx="1" fill="#fff"/></svg>',
+  },
 ];

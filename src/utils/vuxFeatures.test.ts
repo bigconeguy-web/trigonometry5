@@ -8,12 +8,21 @@ import {
 } from '../data/vuxAudioCatalog';
 import {
   VUX_CHAT_CHANNELS,
+  AVATAR_PRESETS,
+  AVATAR_BORDER_STYLES,
+  USER_STATUS_OPTIONS,
+  CALL_SOUNDBOARD_SOUNDS,
   getInitialVuxChatMessages,
   sanitizeChatText,
   encodeVuxShareCode,
   decodeVuxShareCode,
   updateDailyStreak,
   evaluateVuxBadges,
+  formatSequentialTag,
+  parseSequentialTag,
+  hashOwnerPinSync,
+  createOwnerModSignature,
+  verifyOwnerModSignature,
 } from './vuxFeatures';
 
 test('VUX_AUDIO_STATIONS & ambient layers provide 6 StudyHub stations and 4 ambient mixers', () => {
@@ -92,4 +101,26 @@ test('Discord-style chat channels and streak/badge evaluation work deterministic
   assert.ok(badges.includes('chatterbox'));
   assert.ok(badges.includes('audiophile'));
   assert.ok(badges.includes('streak-3'));
+});
+
+test('Sequential #0001 tags, 32 avatars, call soundboard, and Owner moderation signatures work deterministically', () => {
+  assert.equal(formatSequentialTag(1), '#0001');
+  assert.equal(formatSequentialTag(42), '#0042');
+  assert.equal(parseSequentialTag('#0001'), 1);
+  assert.equal(parseSequentialTag('0007'), 7);
+  assert.equal(parseSequentialTag('invalid'), null);
+
+  assert.equal(AVATAR_PRESETS.length, 32);
+  assert.ok(USER_STATUS_OPTIONS.length === 4);
+  assert.ok(AVATAR_BORDER_STYLES.length === 5);
+  assert.deepEqual(
+    CALL_SOUNDBOARD_SOUNDS.map((s) => s.id),
+    ['airhorn', 'vine-boom', 'applause', 'bruh']
+  );
+
+  const pinHash = hashOwnerPinSync('9988');
+  const sig = createOwnerModSignature('#0004', 'ban', 1700000000, pinHash);
+  assert.equal(verifyOwnerModSignature('#0004', 'ban', 1700000000, sig, pinHash), true);
+  assert.equal(verifyOwnerModSignature('#0004', 'unban', 1700000000, sig, pinHash), false);
+  assert.equal(verifyOwnerModSignature('#0004', 'ban', 1700000000, sig, hashOwnerPinSync('0000')), false);
 });

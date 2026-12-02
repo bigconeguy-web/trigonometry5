@@ -26,6 +26,7 @@ import {
 } from './gnMathService.js';
 import {
   ARCHIVE_FEATURE_FILMS_URL,
+  CINEMA_TRENDING_CATALOG,
   TVMAZE_SEARCH_URL,
   TVMAZE_SHOWS_URL,
   buildArchiveMovieFallbackList,
@@ -36,6 +37,10 @@ import {
   VUX_AMBIENT_LAYERS,
 } from '../data/vuxAudioCatalog.js';
 import {
+  AVATAR_BORDER_STYLES,
+  AVATAR_PRESETS,
+  CALL_SOUNDBOARD_SOUNDS,
+  USER_STATUS_OPTIONS,
   VUX_CHAT_CHANNELS,
   VUX_BADGE_DEFS,
   getInitialVuxChatMessages,
@@ -144,6 +149,11 @@ export function buildValBrowseBlobHtml(
     archiveFeatureFilmsUrl: ARCHIVE_FEATURE_FILMS_URL,
     cinemaFallbackShows: buildTvFallbackCatalog(),
     cinemaFallbackMovies: buildArchiveMovieFallbackList(),
+    cinemaTrendingCatalog: CINEMA_TRENDING_CATALOG,
+    userStatuses: USER_STATUS_OPTIONS,
+    avatarBorders: AVATAR_BORDER_STYLES,
+    avatarPresets: AVATAR_PRESETS,
+    callSoundboard: CALL_SOUNDBOARD_SOUNDS,
     audioStations: VUX_AUDIO_STATIONS,
     ambientLayers: VUX_AMBIENT_LAYERS,
     chatChannels: VUX_CHAT_CHANNELS,
@@ -354,22 +364,25 @@ export function buildValBrowseBlobHtml(
     }
     .vux-lite-pill {
       position: fixed;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 95;
+      top: 44px;
+      right: 14px;
+      left: auto;
+      bottom: auto;
+      transform: none;
+      z-index: 35;
       display: none;
       align-items: center;
-      gap: 10px;
-      padding: 8px 12px;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px 10px;
       border-radius: 12px;
       background: #0a0a0a;
       border: 1px solid var(--border-strong);
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.72);
       color: var(--text);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 600;
-      max-width: calc(100vw - 24px);
+      max-width: min(520px, calc(100vw - 24px));
     }
     .vux-lite-pill.open {
       display: inline-flex;
@@ -553,6 +566,73 @@ export function buildValBrowseBlobHtml(
       opacity: 0;
       height: 0;
       padding: 0;
+    }
+
+    .rail-cat {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .rail-cat-head {
+      appearance: none;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 6px 8px 3px;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 7px;
+      transition: color 0.14s ease, background 0.14s ease;
+    }
+    .rail-cat-head:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .rail-cat-chevron {
+      font-size: 10px;
+      transition: transform 0.18s var(--ease);
+      opacity: 0.78;
+    }
+    .rail-cat.collapsed .rail-cat-chevron {
+      transform: rotate(-90deg);
+    }
+    .rail-cat-items {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .rail-cat.collapsed .rail-cat-items {
+      display: none;
+    }
+    .rail.compact .rail-cat-head,
+    body[data-nav-pos="top"] .rail-cat-head,
+    body[data-nav-pos="dock"] .rail-cat-head {
+      display: none !important;
+    }
+    .rail.compact .rail-cat.collapsed .rail-cat-items,
+    body[data-nav-pos="top"] .rail-cat.collapsed .rail-cat-items,
+    body[data-nav-pos="dock"] .rail-cat.collapsed .rail-cat-items {
+      display: flex !important;
+    }
+    body[data-nav-pos="top"] .rail-cat,
+    body[data-nav-pos="dock"] .rail-cat {
+      flex-direction: row;
+      align-items: center;
+    }
+    body[data-nav-pos="top"] .rail-cat-items,
+    body[data-nav-pos="dock"] .rail-cat-items {
+      flex-direction: row;
+      align-items: center;
+      gap: 3px;
     }
 
     .rail-divider {
@@ -2784,7 +2864,38 @@ export function buildValBrowseBlobHtml(
       box-shadow: inset 0 2px 0 var(--accent);
     }
     @media (max-width: 760px) {
-      .vux-workspace-bar { padding: 0 8px; }
+      .vux-workspace-bar {
+        height: auto;
+        min-height: 36px;
+        padding: 6px 8px;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .vux-ws-left {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .vux-ws-controls {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 4px;
+        flex-shrink: 1;
+      }
+      .vux-ws-controls .pill-btn {
+        height: 24px !important;
+        padding: 0 8px !important;
+        font-size: 10px !important;
+      }
+      .vux-lite-pill {
+        top: 118px;
+        left: 10px;
+        right: 10px;
+        max-width: none;
+        padding: 6px 10px;
+        font-size: 11px;
+        gap: 6px;
+      }
       .vux-split-controls .select { max-width: 105px; }
       .stage-panes.is-split { flex-direction: column; }
       .stage-panes.is-split .view-panel.split-left {
@@ -3033,8 +3144,258 @@ export function buildValBrowseBlobHtml(
       border-color: #22c55e;
       box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.35), 0 0 12px rgba(34, 197, 94, 0.7);
     }
+    .vux-call-sfx-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px;
+      padding-top: 2px;
+    }
+    .vux-call-sfx-btn {
+      height: 22px;
+      padding: 0 5px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .vux-call-sfx-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
 
-    /* ---------------- PROXY UI HUB (15 SHELLS) & FLOATING NAVIGATION SURFACES ---------------- */
+    /* ---------------- DISCORD SOCIAL: #0001 BADGES, AVATAR BORDERS, FRIENDS & MOD ---------------- */
+    .vux-owner-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 800;
+      color: #fef08a;
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.24), rgba(249, 115, 22, 0.24));
+      border: 1px solid rgba(250, 204, 21, 0.55);
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.28);
+      white-space: nowrap;
+    }
+    .vux-id-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    .vux-status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1.5px solid var(--bg);
+    }
+    .st-online { background: #22c55e; }
+    .st-idle { background: #f59e0b; }
+    .st-dnd { background: #ef4444; }
+    .st-gaming { background: #a855f7; }
+
+    .chat-avatar {
+      position: relative;
+      overflow: hidden;
+    }
+    .chat-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+    .chat-avatar svg {
+      width: 68%;
+      height: 68%;
+      display: block;
+    }
+    .av-border-none { border: 2px solid rgba(255, 255, 255, 0.16); }
+    .av-border-neon-pulse {
+      border: 2px solid var(--accent);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 32%, transparent);
+    }
+    .av-border-prismatic {
+      border: 2px solid #38bdf8;
+      box-shadow: 0 0 10px rgba(168, 85, 247, 0.55);
+    }
+    .av-border-owner-gold {
+      border: 2px solid #facc15;
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
+    }
+    .av-border-cyber-scan {
+      border: 2px solid #10b981;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.52);
+    }
+    .chat-mode-tabs {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .chat-mode-tab {
+      flex: 1;
+      min-width: 64px;
+      height: 27px;
+      padding: 0 7px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: var(--font-ui);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chat-mode-tab.active {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: transparent;
+    }
+    .chat-activity-feed {
+      display: none;
+      gap: 8px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+      background: color-mix(in srgb, var(--surface) 70%, transparent);
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+    .chat-activity-feed.open {
+      display: flex;
+    }
+    .chat-feed-card {
+      min-width: 225px;
+      max-width: 260px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .avatar-preset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+      gap: 7px;
+      max-height: 185px;
+      overflow-y: auto;
+      padding: 2px;
+    }
+    .avatar-preset-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #ffffff;
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .avatar-preset-btn:hover { transform: scale(1.06); }
+    .avatar-preset-btn.active {
+      border-color: #ffffff;
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .avatar-preset-btn svg { width: 24px; height: 24px; }
+
+    .vux-ban-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 255;
+      background: rgba(8, 3, 6, 0.96);
+      backdrop-filter: blur(18px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .vux-ban-screen.open { display: flex; }
+
+    /* ---------------- VUX CINEMA HERO & CONTINUE WATCHING ---------------- */
+    .cinema-hero-banner {
+      position: relative;
+      min-height: 220px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.45);
+    }
+    .cinema-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(4, 6, 12, 0.94) 0%, rgba(4, 6, 12, 0.72) 55%, rgba(4, 6, 12, 0.25) 100%);
+      z-index: 1;
+    }
+    .cinema-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cinema-continue-wrap {
+      display: none;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cinema-continue-wrap.open { display: flex; }
+    .cinema-continue-row {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .cinema-continue-card {
+      width: 210px;
+      flex-shrink: 0;
+      padding: 10px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      transition: border-color 0.14s ease, transform 0.14s ease;
+    }
+    .cinema-continue-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* ---------------- PROXY UI HUB (${PROXY_UI_SHELLS.length} SHELLS) & SCALED LIVE PREVIEWS ---------------- */
     .uihub-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
@@ -3069,114 +3430,211 @@ export function buildValBrowseBlobHtml(
     }
     .uihub-preview {
       width: 100%;
-      height: 112px;
-      border-radius: 8px;
+      height: 122px;
+      border-radius: 9px;
       overflow: hidden;
       position: relative;
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #06070b;
+    }
+    .uihub-live-viewport {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .uihub-live-canvas {
+      width: 454.55%;
+      height: 454.55%;
+      transform: scale(0.22);
+      transform-origin: top left;
       display: flex;
       flex-direction: column;
+      overflow: hidden;
+      user-select: none;
     }
-    .uihub-wf-topbar {
-      height: 16px;
+    .ulc-bar {
+      height: 46px;
+      padding: 0 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 6px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      gap: 4px;
+      gap: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      flex-shrink: 0;
     }
-    .uihub-wf-dots {
+    .ulc-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .ulc-tab {
+      height: 30px;
+      padding: 0 16px;
+      border-radius: 9px;
       display: inline-flex;
-      gap: 3px;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
-    .uihub-wf-dots span {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: currentColor;
-      opacity: 0.45;
+    .ulc-omni {
+      flex: 1;
+      max-width: 420px;
+      height: 30px;
+      border-radius: 999px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
     }
-    .uihub-wf-body {
+    .ulc-body {
       flex: 1;
       min-height: 0;
       display: flex;
       position: relative;
     }
-    .uihub-wf-rail {
-      width: 24px;
-      border-right: 1px solid rgba(255, 255, 255, 0.08);
+    .ulc-rail {
+      width: 158px;
+      padding: 16px 12px;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      padding: 5px 3px;
-      gap: 4px;
+      gap: 9px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
       flex-shrink: 0;
     }
-    .uihub-wf-rail.compact { width: 15px; }
-    .uihub-wf-rail.right { order: 2; border-right: none; border-left: 1px solid rgba(255, 255, 255, 0.08); }
-    .uihub-wf-dot {
-      width: 8px;
-      height: 3px;
-      border-radius: 2px;
-      opacity: 0.65;
+    .ulc-rail.compact { width: 58px; align-items: center; padding: 14px 8px; }
+    .ulc-rail.right { order: 2; border-right: 0; border-left: 1px solid rgba(255, 255, 255, 0.1); }
+    .ulc-nav-item {
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
     }
-    .uihub-wf-stage {
+    .ulc-stage {
       flex: 1;
-      min-width: 0;
+      padding: 26px 34px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 8px;
-      gap: 5px;
+      gap: 18px;
       position: relative;
     }
-    .uihub-wf-search {
-      width: 72%;
-      height: 11px;
+    .ulc-hero-title {
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .ulc-search-big {
+      width: min(640px, 84%);
+      height: 52px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 0 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 4px;
+      font-size: 17px;
+      font-weight: 600;
+      border: 2px solid rgba(255, 255, 255, 0.18);
     }
-    .uihub-wf-grid {
+    .ulc-card-row {
       display: flex;
-      gap: 4px;
+      gap: 14px;
       align-items: center;
       justify-content: center;
       flex-wrap: wrap;
     }
-    .uihub-wf-tile {
-      width: 14px;
-      height: 10px;
-      border-radius: 3px;
-      opacity: 0.72;
+    .ulc-app-card {
+      width: 138px;
+      height: 82px;
+      border-radius: 14px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .uihub-wf-tile.circle {
-      width: 11px;
-      height: 11px;
+    .ulc-circle-app {
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
-    }
-    .uihub-wf-dock {
-      position: absolute;
-      bottom: 5px;
-      left: 50%;
-      transform: translateX(-50%);
-      height: 11px;
-      padding: 0 6px;
-      border-radius: 999px;
       display: flex;
       align-items: center;
-      gap: 4px;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
-    .uihub-wf-dock span {
-      width: 5px;
-      height: 5px;
-      border-radius: 2px;
+    .ulc-dock {
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 52px;
+      padding: 0 18px;
+      border-radius: 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .ulc-solara-desktop {
+      flex: 1;
+      position: relative;
+      padding: 22px 26px 76px;
+      display: flex;
+      gap: 24px;
+    }
+    .ulc-solara-icons {
+      display: grid;
+      grid-template-columns: repeat(2, 66px);
+      gap: 14px;
+      align-content: start;
+    }
+    .ulc-solara-icon {
+      width: 66px;
+      height: 66px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .ulc-solara-win {
+      flex: 1;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .ulc-taskbar {
+      position: absolute;
+      bottom: 12px;
+      left: 18px;
+      right: 18px;
+      height: 50px;
+      border-radius: 16px;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
     .uihub-meta {
       display: flex;
@@ -3457,6 +3915,40 @@ export function buildValBrowseBlobHtml(
       background: #151b23;
       border-bottom-color: #30363d;
     }
+    body[data-ui-shell="monoxide"] .rail,
+    body[data-ui-shell="monoxide"] .vux-workspace-bar,
+    body[data-ui-shell="monoxide"] .card,
+    body[data-ui-shell="monoxide"] .panel-box {
+      border-radius: 6px !important;
+      border-color: #26262b;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+    body[data-ui-shell="solara-os"] .vux-shell-dock {
+      display: flex;
+      left: 12px;
+      right: 12px;
+      transform: none;
+      max-width: none;
+      justify-content: center;
+      border-radius: 14px;
+    }
+    body[data-ui-shell="solara-os"] .rail,
+    body[data-ui-shell="solara-os"] .rail-reopen-btn {
+      display: none !important;
+    }
+    body[data-ui-shell="boba-rail"] .rail {
+      border-right-color: rgba(216, 180, 254, 0.34);
+    }
+    body[data-ui-shell="frogies-arcade"] .vux-workspace-bar,
+    body[data-ui-shell="frogies-arcade"] .rail {
+      border-color: rgba(74, 222, 128, 0.34);
+      box-shadow: 0 0 20px rgba(74, 222, 128, 0.12);
+    }
+    body[data-ui-shell="voya"] .vux-workspace-bar,
+    body[data-ui-shell="voya"] .rail {
+      border-color: rgba(168, 85, 247, 0.34);
+    }
   </style>
   <style id="vux-user-custom-css"></style>
 </head>
@@ -3502,22 +3994,20 @@ export function buildValBrowseBlobHtml(
           <span class="rail-badge">Ctrl+K</span>
         </button>
 
-        <button type="button" class="rail-btn active" data-view="browser" aria-label="Vux Proxy Browser" title="Vux Proxy Browser">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          <span class="rail-label">Vux Browser</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="chat" aria-label="Vux Discord Community Chat" title="Vux Chat">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          <span class="rail-label">Vux Chat</span>
-          <span class="rail-badge" id="badge-chat">4 ch</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-ai" data-view="ai" aria-label="Vux.ai Private Assistant" title="Vux.ai">
-          ${VUX_AI_CREST_SVG}
-          <span class="rail-label">Vux.ai</span>
-          <span class="rail-badge">AI</span>
-        </button>
+        <div class="rail-cat" data-rcat="browse">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Browse</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn active" data-view="browser" aria-label="Vux Proxy Browser" title="Vux Proxy Browser">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span class="rail-label">Vux Browser</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-ai" data-view="ai" aria-label="Vux.ai Private Assistant" title="Vux.ai">
+              ${VUX_AI_CREST_SVG}
+              <span class="rail-label">Vux.ai</span>
+              <span class="rail-badge">AI</span>
+            </button>
+          </div>
+        </div>
 
         <div class="vux-arc-workspace-panel" id="vux-arc-workspace-panel" aria-label="Arc Vertical Workspace">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -3534,67 +4024,111 @@ export function buildValBrowseBlobHtml(
           <div class="vux-arc-tabs-list" id="vux-arc-tabs-list"></div>
         </div>
 
-        <div class="rail-group-label">Arcade Hub</div>
+        <div class="rail-cat" data-rcat="play">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Play</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="modules" aria-label="All Games Hub" title="All Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
+              <span class="rail-label">All Games</span>
+              <span class="rail-badge" id="badge-modules">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="seraph" aria-label="Seraph Games Library" title="Seraph Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="rail-label">Seraph Games</span>
+              <span class="rail-badge" id="badge-seraph">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="gmshelf" aria-label="GMShelf Games Library" title="GMShelf Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
+              <span class="rail-label">GMShelf</span>
+              <span class="rail-badge" id="badge-gmshelf">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="ckv" aria-label="CKV Games Library" title="CKV Games">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 6.5 19 17.5 12 22 5 17.5 5 6.5 12 2"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+              <span class="rail-label">CKV Games</span>
+              <span class="rail-badge" id="badge-ckv">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="gnmath" aria-label="gn-math Script and Zones" title="gn-math Script">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span class="rail-label">gn-math Script</span>
+              <span class="rail-badge" id="badge-gn">0</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="retro" aria-label="Retro Consoles Emulator" title="Retro Consoles (GBA, NDS, N64, SNES, NES, PS1)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4"/><path d="M8 10v4"/><circle cx="15.5" cy="11" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>
+              <span class="rail-label">Retro Consoles</span>
+              <span class="rail-badge">ROM</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="modules" aria-label="All Games Hub" title="All Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
-          <span class="rail-label">All Games</span>
-          <span class="rail-badge" id="badge-modules">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="watch">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Watch</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="movies" aria-label="Vux Cinema Movies and TV" title="Vux Cinema (Movies & TV)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+              <span class="rail-label">Vux Cinema</span>
+            </button>
+            <button type="button" class="rail-btn" data-view="books" aria-label="Books and Manga" title="Books & Manga">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span class="rail-label">Books &amp; Manga</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="seraph" aria-label="Seraph Games Library" title="Seraph Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          <span class="rail-label">Seraph Games</span>
-          <span class="rail-badge" id="badge-seraph">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="listen">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Listen</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="music" aria-label="Vux StudyHub MP3 Player" title="MP3 &amp; Ambient Player">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              <span class="rail-label">MP3 &amp; Ambient</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="gmshelf" aria-label="GMShelf Games Library" title="GMShelf Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><line x1="7" y1="7" x2="11" y2="7"/><line x1="7" y1="17" x2="13" y2="17"/></svg>
-          <span class="rail-label">GMShelf</span>
-          <span class="rail-badge" id="badge-gmshelf">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="social">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Social</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="chat" aria-label="Vux Discord Community Chat" title="Vux Chat">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span class="rail-label">Vux Chat</span>
+              <span class="rail-badge" id="badge-chat">#ID</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="ckv" aria-label="CKV Games Library" title="CKV Games">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 19 6.5 19 17.5 12 22 5 17.5 5 6.5 12 2"/><path d="M9.5 12l2 2 3.5-4"/></svg>
-          <span class="rail-label">CKV Games</span>
-          <span class="rail-badge" id="badge-ckv">0</span>
-        </button>
+        <div class="rail-cat" data-rcat="apps">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Apps</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" data-view="apps" aria-label="Web Apps Hub (${APPS_CATALOG.length} Apps)" title="Apps Hub (${APPS_CATALOG.length} Web Apps)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+              <span class="rail-label">Apps</span>
+              <span class="rail-badge" id="badge-apps">${APPS_CATALOG.length}</span>
+            </button>
+          </div>
+        </div>
 
-        <button type="button" class="rail-btn" data-view="apps" aria-label="Web Apps Hub (${APPS_CATALOG.length} Apps)" title="Apps Hub (${APPS_CATALOG.length} Web Apps)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
-          <span class="rail-label">Apps</span>
-          <span class="rail-badge" id="badge-apps">${APPS_CATALOG.length}</span>
-        </button>
-
-        <div class="rail-divider"></div>
-        <div class="rail-group-label">Media &amp; Library</div>
-
-        <button type="button" class="rail-btn" data-view="gnmath" aria-label="gn-math Script and Zones" title="gn-math Script">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          <span class="rail-label">gn-math Script</span>
-          <span class="rail-badge" id="badge-gn">0</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="retro" aria-label="Retro Consoles Emulator" title="Retro Consoles (GBA, NDS, N64, SNES, NES, PS1)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="3"/><path d="M6 12h4"/><path d="M8 10v4"/><circle cx="15.5" cy="11" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>
-          <span class="rail-label">Retro Consoles</span>
-          <span class="rail-badge">ROM</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="movies" aria-label="Movies and TV" title="Movies & TV">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-          <span class="rail-label">Movies &amp; TV</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="books" aria-label="Books and Manga" title="Books & Manga">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <span class="rail-label">Books &amp; Manga</span>
-        </button>
-
-        <button type="button" class="rail-btn" data-view="music" aria-label="Vux StudyHub MP3 Player" title="MP3 &amp; Ambient Player">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-          <span class="rail-label">MP3 &amp; Ambient</span>
-        </button>
+        <div class="rail-cat" data-rcat="studio">
+          <button type="button" class="rail-cat-head" aria-expanded="true"><span>Studio</span><span class="rail-cat-chevron">▾</span></button>
+          <div class="rail-cat-items">
+            <button type="button" class="rail-btn" id="btn-rail-notes" aria-label="Open Scratchpad Notes" title="Scratchpad Notes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span class="rail-label">Scratchpad</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-tools" aria-label="Open Utility Tools Drawer (Calculator, Whiteboard, Timer)" title="Utility Tools (Calculator, Whiteboard, Timer)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg>
+              <span class="rail-label">Tools Drawer</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-rail-badges" aria-label="Daily Streak and Badges" title="Streak &amp; Badges">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span class="rail-label">Streak &amp; Badges</span>
+              <span class="rail-badge" id="badge-streak-days">1d</span>
+            </button>
+            <button type="button" class="rail-btn" id="btn-open-settings" aria-label="Vux Customization Studio &amp; ${THEMES_CATALOG.length} Themes" title="Vux Customization Studio (${THEMES_CATALOG.length} Themes, ${FONT_LIBRARY_CATALOG.length}+ Fonts)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span class="rail-label">Studio Settings</span>
+              <span class="rail-badge">${THEMES_CATALOG.length}</span>
+            </button>
+          </div>
+        </div>
       </div>
 
       <div class="rail-bottom">
@@ -3616,28 +4150,15 @@ export function buildValBrowseBlobHtml(
             <button type="button" class="btn" id="vux-call-deafen" style="flex:1;height:24px;padding:0 6px;font-size:10px;">Deafen</button>
             <button type="button" class="btn" id="vux-call-hangup" style="height:24px;padding:0 8px;font-size:10px;border-color:rgba(244,63,94,0.5);color:#fda4af;">End</button>
           </div>
+          <div class="vux-call-sfx-row" id="vux-call-sfx-row" aria-label="Call Soundboard">
+            ${CALL_SOUNDBOARD_SOUNDS.map((s) => `<button type="button" class="vux-call-sfx-btn" data-callsfx="${s.id}" title="Play ${s.label} soundboard SFX">${s.label}</button>`).join('')}
+          </div>
         </div>
         <div class="vux-perf-pill" id="vux-perf-pill">
           <span id="vux-fps-text">60 FPS</span>
           <span id="vux-ping-text">Wisp: --</span>
           <button type="button" class="vux-wake-btn" id="btn-wake-wisp" title="Ping Mercury &amp; Render Wisp servers">Wake</button>
         </div>
-
-        <button type="button" class="rail-btn" id="btn-rail-notes" aria-label="Open Scratchpad Notes" title="Scratchpad Notes">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          <span class="rail-label">Scratchpad</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-tools" aria-label="Open Utility Tools Drawer (Calculator, Whiteboard, Timer)" title="Utility Tools (Calculator, Whiteboard, Timer)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="16" x2="10" y2="16"/><line x1="14" y1="16" x2="16" y2="16"/></svg>
-          <span class="rail-label">Tools Drawer</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-rail-badges" aria-label="Daily Streak and Badges" title="Streak &amp; Badges">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-          <span class="rail-label">Streak &amp; Badges</span>
-          <span class="rail-badge" id="badge-streak-days">1d</span>
-        </button>
 
         <button type="button" class="rail-btn" id="btn-rail-standalone-blob" aria-label="Open Standalone :blob Window" title="Open Standalone :blob Window">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -3647,12 +4168,6 @@ export function buildValBrowseBlobHtml(
         <button type="button" class="rail-btn" id="btn-rail-hide" aria-label="Auto-Hide Sidebar" title="Hide Sidebar for Fullscreen Width">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
           <span class="rail-label">Hide Sidebar</span>
-        </button>
-
-        <button type="button" class="rail-btn" id="btn-open-settings" aria-label="Vux Customization Studio &amp; ${THEMES_CATALOG.length} Themes" title="Vux Customization Studio (${THEMES_CATALOG.length} Themes, ${FONT_LIBRARY_CATALOG.length}+ Fonts)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-          <span class="rail-label">Studio Settings</span>
-          <span class="rail-badge">${THEMES_CATALOG.length}</span>
         </button>
 
         <button type="button" class="rail-btn panic" id="btn-rail-panic" aria-label="Panic Redirect to Google Classroom (Esc)" title="Panic (Esc) — Google Classroom">
@@ -3681,7 +4196,7 @@ export function buildValBrowseBlobHtml(
             <button type="button" class="btn" id="btn-split-swap" style="height:26px;padding:0 8px;font-size:11px;" title="Swap Split Panes">Swap</button>
             <select class="select" id="split-right-select" aria-label="Right Split Pane View"></select>
           </div>
-          <button type="button" class="pill-btn" id="btn-ws-ui-hub" style="height:26px;padding:0 10px;font-size:11px;" title="Open Proxy UI Hub (15 Complete Interface Shells)">UI Hub (${PROXY_UI_SHELLS.length} Shells)</button>
+          <button type="button" class="pill-btn" id="btn-ws-ui-hub" style="height:26px;padding:0 10px;font-size:11px;" title="Open Proxy UI Hub (${PROXY_UI_SHELLS.length} Complete Interface Shells)">UI Hub (${PROXY_UI_SHELLS.length} Shells)</button>
           <button type="button" class="pill-btn vux-cloak-front-btn" id="btn-ws-cloak-instant" style="height:26px;padding:0 10px;font-size:11px;" title="Instantly cloak tab title &amp; favicon">Instant Cloak</button>
           <button type="button" class="pill-btn" id="btn-ws-tools" style="height:26px;padding:0 10px;font-size:11px;">Tools</button>
           <button type="button" class="pill-btn" id="btn-ws-boss" style="height:26px;padding:0 10px;font-size:11px;" title="Double-tap Shift anywhere to toggle Boss Screen">Boss Doc (Shift×2)</button>
@@ -3705,33 +4220,75 @@ export function buildValBrowseBlobHtml(
         ></iframe>
       </section>
 
-      <!-- 1B. Built-In Discord-Styled Community Chat (Vux Chat) -->
+      <!-- 1B. Built-In Discord-Styled Community Chat + #0001 IDs + Friends + Groups + Mod (Vux Chat) -->
       <section class="view-panel" id="view-chat" aria-label="Vux Community Chat Room">
         <div class="vux-chat-shell">
           <div class="chat-sidebar">
-            <div style="display:flex;flex-direction:column;gap:12px;">
-              <div style="display:flex;flex-direction:column;gap:8px;">
-                <div style="display:flex;align-items:center;justify-content:space-between;padding:0 4px;">
-                  <span class="eyebrow">Vux Chat Channels</span>
-                  <span class="sub" id="chat-sync-status">Live Sync</span>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;padding:0 2px;">
+                <span class="eyebrow">Vux Social</span>
+                <span class="sub" id="chat-sync-status">Live Sync</span>
+              </div>
+
+              <div class="chat-mode-tabs" id="chat-sidebar-tabs" role="tablist" aria-label="Social Sections">
+                <button type="button" class="chat-mode-tab active" data-socialtab="channels">Channels</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="friends">Friends</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="groups">Groups</button>
+                <button type="button" class="chat-mode-tab" data-socialtab="dms">DMs</button>
+              </div>
+
+              <div id="social-pane-channels" style="display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;flex-direction:column;gap:4px;" id="chat-channel-list"></div>
+              </div>
+
+              <div id="social-pane-friends" style="display:none;flex-direction:column;gap:8px;">
+                <form id="chat-add-friend-form" style="display:flex;gap:4px;">
+                  <input type="text" class="input" id="chat-add-friend-input" placeholder="Add #0002..." aria-label="Friend Tag ID" maxlength="10" style="flex:1;height:28px;font-size:11px;padding:0 8px;" />
+                  <button type="submit" class="btn btn-primary" style="height:28px;padding:0 8px;font-size:11px;">Add</button>
+                </form>
+                <div id="chat-friend-requests" style="display:flex;flex-direction:column;gap:4px;"></div>
+                <span class="eyebrow" style="font-size:10px;padding:0 2px;">Friends List</span>
+                <div id="chat-friends-list" class="chat-online-list" style="max-height:130px;"></div>
+              </div>
+
+              <div id="social-pane-groups" style="display:none;flex-direction:column;gap:6px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span class="eyebrow" style="font-size:10px;">Group Chats</span>
+                  <button type="button" class="btn btn-primary" id="btn-open-create-group" style="height:24px;padding:0 8px;font-size:11px;" title="Create Group Chat">+ New</button>
                 </div>
-                <div id="chat-channel-list" style="display:flex;flex-direction:column;gap:4px;"></div>
+                <div id="chat-groups-list" style="display:flex;flex-direction:column;gap:4px;"></div>
               </div>
-              <div style="display:flex;flex-direction:column;gap:6px;">
-                <span class="eyebrow" id="chat-online-heading" style="padding:0 4px;">Online Users (1)</span>
-                <div class="chat-online-list" id="chat-online-users"></div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:6px;" id="chat-dm-section">
-                <span class="eyebrow" style="padding:0 4px;">Direct Messages</span>
+
+              <div id="social-pane-dms" style="display:none;flex-direction:column;gap:6px;">
+                <span class="eyebrow" style="font-size:10px;">Direct Messages</span>
                 <div class="chat-online-list" id="chat-dm-list"></div>
               </div>
+
+              <div style="display:flex;flex-direction:column;gap:6px;">
+                <span class="eyebrow" id="chat-online-heading" style="padding:0 2px;">Online Users (1)</span>
+                <div class="chat-online-list" id="chat-online-users"></div>
+              </div>
             </div>
+
             <div class="panel-box" style="padding:10px;gap:8px;">
-              <span class="eyebrow">Chat Identity</span>
-              <input type="text" class="input" id="chat-profile-name" placeholder="Nickname..." maxlength="20" style="height:30px;font-size:12px;" />
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
-                <span class="sub">Avatar Color</span>
-                <div id="chat-color-swatches" style="display:flex;gap:4px;"></div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div class="chat-avatar av-border-none" id="chat-my-avatar-preview" style="width:34px;height:34px;font-size:13px;">G</div>
+                <div style="min-width:0;flex:1;">
+                  <div style="display:flex;align-items:center;gap:4px;flex-wrap:wrap;">
+                    <strong id="chat-my-name-label" style="font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Guest</strong>
+                    <span class="vux-id-tag" id="chat-my-id-pill">#0002</span>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:4px;margin-top:2px;">
+                    <span class="vux-status-dot st-online" id="chat-my-status-dot"></span>
+                    <span class="sub" id="chat-my-status-label" style="font-size:10px;">Online</span>
+                    <span class="vux-owner-pill" id="chat-my-owner-badge" style="display:none;">👑 Owner #0001</span>
+                  </div>
+                </div>
+              </div>
+              <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                <button type="button" class="btn" id="btn-open-profile-modal" style="flex:1;height:26px;font-size:10px;padding:0 7px;">Customize PFP</button>
+                <button type="button" class="btn" id="btn-open-owner-auth" style="height:26px;font-size:10px;padding:0 7px;" title="Claim or verify Owner #0001">👑 #0001</button>
+                <button type="button" class="btn" id="btn-open-owner-mod" style="display:none;height:26px;font-size:10px;padding:0 7px;border-color:rgba(250,204,21,0.5);color:#fef08a;">Mod</button>
               </div>
             </div>
           </div>
@@ -3740,13 +4297,16 @@ export function buildValBrowseBlobHtml(
             <div class="chat-topbar">
               <div>
                 <div style="font-family:var(--font-display);font-size:16px;font-weight:800;" id="chat-active-channel-title">#general</div>
-                <div class="sub" id="chat-active-channel-topic">Hang out, share links, right-click usernames to call or DM</div>
+                <div class="sub" id="chat-active-channel-topic">Hang out, share links, right-click usernames to call, add friend, or DM</div>
               </div>
               <div class="pill-row">
+                <button type="button" class="pill-btn" id="btn-toggle-activity-feed" style="height:28px;font-size:11px;">Friends Activity</button>
                 <button type="button" class="btn" id="chat-call-dm-peer-btn" style="display:none;height:28px;font-size:11px;">Call User</button>
                 <button type="button" class="btn" id="chat-clear-channel-btn" style="height:28px;font-size:11px;">Reset Room</button>
               </div>
             </div>
+
+            <div class="chat-activity-feed" id="chat-activity-feed" aria-label="Live Friends Activity Feed"></div>
 
             <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
 
@@ -4067,36 +4627,56 @@ export function buildValBrowseBlobHtml(
         </div>
       </section>
 
-      <!-- 4. Movies & TV Catalog (TVMaze + Internet Archive + Optional TMDB) -->
-      <section class="view-panel" id="view-movies" aria-label="Movies and TV">
+      <!-- 4. Native Vux Cinema (Movies & TV Player · VidSrc / Embed.su / AutoEmbed / Trailers) -->
+      <section class="view-panel" id="view-movies" aria-label="Vux Cinema Movies and TV">
         <div class="view-scroll">
           <div class="container">
             <div class="section-head">
               <div>
-                <div class="eyebrow">TVMaze Live API · Internet Archive Cinema · Optional TMDB</div>
-                <h1 class="h1">Movies &amp; TV</h1>
+                <div class="eyebrow">Vux Cinema · Native Multi-Server Player · Episode Guides · Ad Shield</div>
+                <h1 class="h1">Vux Cinema</h1>
               </div>
               <div class="pill-row">
-                <span class="sub" id="movies-status">Loading live TVMaze &amp; Archive.org catalog...</span>
-                <button type="button" class="btn btn-primary" id="btn-launch-cineruv" style="height:28px;font-size:11px;">Launch Cineruv</button>
+                <span class="sub" id="movies-status">Ready to stream trending movies &amp; series...</span>
                 <button type="button" class="btn" id="btn-movies-tmdb-shortcut" style="height:28px;font-size:11px;">TMDB Key</button>
               </div>
+            </div>
+
+            <div class="cinema-hero-banner" id="cinema-hero-banner">
+              <div class="cinema-hero-overlay"></div>
+              <div class="cinema-hero-content">
+                <span class="eyebrow" id="cinema-hero-eyebrow">FEATURED TRENDING</span>
+                <h2 id="cinema-hero-title" style="font-family:var(--font-display);font-size:26px;font-weight:900;color:#ffffff;margin:0;">Interstellar</h2>
+                <p id="cinema-hero-summary" class="sub" style="color:#e2e8f0;line-height:1.5;max-width:520px;">A team of explorers travels through a newly discovered wormhole in space to secure humanity&apos;s survival.</p>
+                <div class="pill-row" style="margin-top:4px;">
+                  <button type="button" class="btn btn-primary" id="cinema-hero-play">Watch Now</button>
+                  <button type="button" class="btn" id="cinema-hero-next">Next Featured</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="cinema-continue-wrap" id="cinema-continue-wrap">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <span class="eyebrow">Continue Watching</span>
+                <button type="button" class="btn" id="btn-clear-continue-watching" style="height:24px;padding:0 8px;font-size:10px;">Clear</button>
+              </div>
+              <div class="cinema-continue-row" id="cinema-continue-row"></div>
             </div>
 
             <div class="toolbar">
               <div class="pill-row" id="movie-genres">
                 <button type="button" class="pill-btn active" data-genre="all">All</button>
                 <button type="button" class="pill-btn" data-genre="trending">Trending</button>
+                <button type="button" class="pill-btn" data-genre="movies">Movies</button>
+                <button type="button" class="pill-btn" data-genre="series">Series</button>
                 <button type="button" class="pill-btn" data-genre="action">Action</button>
                 <button type="button" class="pill-btn" data-genre="sci-fi">Sci-Fi</button>
                 <button type="button" class="pill-btn" data-genre="comedy">Comedy</button>
                 <button type="button" class="pill-btn" data-genre="anime">Anime</button>
-                <button type="button" class="pill-btn" data-genre="public-domain">Full Public-Domain Movies</button>
-                <button type="button" class="pill-btn" data-genre="cineruv">Cineruv</button>
               </div>
 
               <form id="movies-search-form" class="pill-row">
-                <input type="text" class="input" id="movies-query" placeholder="Search TVMaze shows, anime, or Archive films..." style="width:265px;" />
+                <input type="text" class="input" id="movies-query" placeholder="Search movies, series, anime..." style="width:265px;" />
                 <button type="submit" class="btn btn-primary">Search</button>
                 <button type="button" class="btn" id="btn-movies-reset">Reset</button>
               </form>
@@ -4303,58 +4883,65 @@ export function buildValBrowseBlobHtml(
     <div class="theater-body">
       <div class="theater-inner">
         <div class="theater-source-bar" id="cinema-source-bar">
-          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Player Source Switcher">
-            <span class="eyebrow" style="margin-right:4px;">Player Source</span>
-            <button type="button" class="pill-btn" data-player-source="trailer" id="src-btn-trailer">Trailer</button>
-            <button type="button" class="pill-btn" data-player-source="archive" id="src-btn-archive">Internet Archive</button>
-            <button type="button" class="pill-btn" data-player-source="custom" id="src-btn-custom">Custom Embed URL</button>
+          <div class="pill-row" id="cinema-source-switcher" role="tablist" aria-label="Cinema Server Switcher">
+            <span class="eyebrow" style="margin-right:4px;">Servers</span>
+            <button type="button" class="pill-btn active" data-player-source="server1" id="src-btn-server1">Server 1 (Embed.su)</button>
+            <button type="button" class="pill-btn" data-player-source="server2" id="src-btn-server2">Server 2 (VidSrc.cc)</button>
+            <button type="button" class="pill-btn" data-player-source="server3" id="src-btn-server3">Server 3 (VidSrc.in)</button>
+            <button type="button" class="pill-btn" data-player-source="server4" id="src-btn-server4">Server 4 (SuperEmbed)</button>
+            <button type="button" class="pill-btn" data-player-source="server5" id="src-btn-server5">Server 5 (Official Trailer)</button>
+            <button type="button" class="pill-btn" data-player-source="custom" id="src-btn-custom">Custom URL</button>
           </div>
-          <a
-            id="cinema-open-new-tab"
-            class="btn"
-            href="https://archive.org"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Open current player directly in a new tab if X-Frame-Options blocks embedding"
-          >Open Player in New Tab</a>
+          <div class="pill-row">
+            <button type="button" class="pill-btn" id="cinema-ad-shield-btn" title="Optional strict sandbox mode (Off by default so SuperEmbed, Embed.su &amp; VidSrc play cleanly)">Strict Sandbox Shield: Off</button>
+            <a
+              id="cinema-open-new-tab"
+              class="btn"
+              href="https://embed.su"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open current player directly in a new tab"
+            >Open in New Tab</a>
+          </div>
         </div>
 
         <div class="theater-player-box" id="movie-ov-stage">
           <iframe
             id="cinema-player-frame"
-            title="Vux Embedded Theater Player"
+            title="Vux Cinema Video Player"
             allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-            referrerpolicy="no-referrer"
+            allowfullscreen
+            referrerpolicy="origin"
           ></iframe>
           <div class="theater-fallback" id="cinema-player-fallback">
-            <span class="eyebrow">Embedded Player Notice</span>
-            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">No direct video stream attached to this metadata title</strong>
+            <span class="eyebrow">Vux Cinema Player</span>
+            <strong id="cinema-fallback-title" style="font-size:16px;color:var(--text);">Select a server or load a stream</strong>
             <p class="sub" id="cinema-fallback-msg" style="max-width:520px;line-height:1.5;">
-              TVMaze provides full episode guides, cast, and metadata without requiring an API key. Switch to Internet Archive, paste a custom embed URL below, or open the player directly in a new tab if the host blocks embedding.
+              Switch between Server 1 (Embed.su), Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer), or toggle Strict Sandbox Shield above.
             </p>
             <div class="pill-row" style="justify-content:center;">
               <button type="button" class="btn btn-primary" id="cinema-fallback-retry">Reload Embed</button>
               <a
                 id="cinema-fallback-new-tab"
                 class="btn"
-                href="https://archive.org"
+                href="https://embed.su"
                 target="_blank"
                 rel="noopener noreferrer"
-              >Open Player in New Tab</a>
-              <button type="button" class="btn" id="cinema-fallback-proxy">Search Watch Page in Vux</button>
+              >Open in New Tab</a>
+              <button type="button" class="btn" id="cinema-fallback-proxy">Search in Vux Browser</button>
             </div>
           </div>
         </div>
 
         <form class="panel-box" id="cinema-embed-form" style="padding:12px 14px;gap:8px;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-            <span class="eyebrow">Configurable Embed Player URL</span>
-            <span class="sub" id="cinema-embed-hint">Supports Archive.org embeds, YouTube embeds, or custom player URLs</span>
+            <span class="eyebrow">Custom Stream / Template URL</span>
+            <span class="sub" id="cinema-embed-hint">Supports Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed, YouTube embeds, or {id}/{season}/{episode} templates</span>
           </div>
           <div class="pill-row" style="width:100%;">
-            <input type="text" class="input" id="cinema-embed-input" placeholder="https://archive.org/embed/... or custom embed URL..." style="flex:1;min-width:220px;" />
+            <input type="text" class="input" id="cinema-embed-input" placeholder="https://embed.su/embed/movie/... or custom embed URL..." style="flex:1;min-width:220px;" />
             <button type="submit" class="btn btn-primary">Load Embed</button>
-            <button type="button" class="btn" id="cinema-embed-auto">Auto Stream</button>
+            <button type="button" class="btn" id="cinema-embed-auto">Server 1</button>
           </div>
         </form>
 
@@ -5008,7 +5595,10 @@ export function buildValBrowseBlobHtml(
     <div class="vux-ctx-head" id="vux-ctx-target-label">User Actions</div>
     <button type="button" class="vux-ctx-item" id="ctx-call-user">📞 Call User</button>
     <button type="button" class="vux-ctx-item" id="ctx-dm-user">💬 Direct Message</button>
-    <button type="button" class="vux-ctx-item" id="ctx-copy-user">📋 Copy Username</button>
+    <button type="button" class="vux-ctx-item" id="ctx-friend-user">🤝 Add Friend</button>
+    <button type="button" class="vux-ctx-item" id="ctx-copy-user">📋 Copy Name &amp; #ID</button>
+    <button type="button" class="vux-ctx-item" id="ctx-mute-user" style="display:none;color:#fcd34d;">🔇 Mute #ID</button>
+    <button type="button" class="vux-ctx-item" id="ctx-ban-user" style="display:none;color:#fda4af;">🔨 Ban #ID</button>
   </div>
 
   <!-- Incoming 1-on-1 Voice Call Modal -->
@@ -5033,13 +5623,13 @@ export function buildValBrowseBlobHtml(
     <button type="button" class="btn" id="btn-lite-pill-dismiss" style="height:24px;padding:0 8px;font-size:11px;" aria-label="Dismiss Lite Mode notice">&times;</button>
   </div>
 
-  <!-- Floating Proxy UI Hub Modal (15 Shells Gallery) -->
-  <div class="modal-backdrop" id="vux-ui-hub-modal" role="dialog" aria-modal="true" aria-label="Proxy UI Hub (15 Shells)">
+  <!-- Floating Proxy UI Hub Modal (${PROXY_UI_SHELLS.length} Shells Gallery) -->
+  <div class="modal-backdrop" id="vux-ui-hub-modal" role="dialog" aria-modal="true" aria-label="Proxy UI Hub (${PROXY_UI_SHELLS.length} Shells)">
     <div class="modal-card" style="max-width:980px;">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
         <div>
           <strong style="font-size:18px;font-family:var(--font-display);">Proxy UI Hub (${PROXY_UI_SHELLS.length} Interface Shells)</strong>
-          <div class="sub">Switch layout, navigation chrome, and homepage style instantaneously with zero reload — active tabs, music &amp; calls stay live.</div>
+          <div class="sub">Scaled 1:1 live previews — switch layout, navigation chrome, and homepage style instantaneously with zero reload.</div>
         </div>
         <button type="button" class="btn" id="btn-close-ui-hub">Close</button>
       </div>
@@ -5054,6 +5644,139 @@ export function buildValBrowseBlobHtml(
         </div>
       </div>
       <div class="uihub-grid" id="modal-uihub-grid" style="max-height:460px;"></div>
+    </div>
+  </div>
+
+  <!-- Profile & PFP Customizer Modal -->
+  <div class="modal-backdrop" id="vux-profile-modal" role="dialog" aria-modal="true" aria-label="Customize Profile and Avatar">
+    <div class="modal-card" style="max-width:620px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow">Vux Identity</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Profile &amp; Avatar Customizer</h3>
+        </div>
+        <button type="button" class="btn" id="vux-profile-close">Close</button>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label class="eyebrow" for="vux-prof-name-in">Display Name</label>
+          <input type="text" class="input" id="vux-prof-name-in" maxlength="20" placeholder="Your name..." />
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label class="eyebrow" for="vux-prof-status-sel">Status</label>
+          <select class="select" id="vux-prof-status-sel">
+            ${USER_STATUS_OPTIONS.map((st) => `<option value="${st.id}">${st.label}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <label class="eyebrow" for="vux-prof-bio-in">Bio</label>
+        <input type="text" class="input" id="vux-prof-bio-in" maxlength="100" placeholder="Short bio or favorite game..." />
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Animated Avatar Border</span>
+        <div class="pill-row" id="vux-prof-borders">
+          ${AVATAR_BORDER_STYLES.map((b) => `<button type="button" class="pill-btn" data-avborder="${b.id}">${b.label}</button>`).join('')}
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+        <div>
+          <span class="eyebrow">Custom Photo Upload (128x128)</span>
+          <div class="sub">Upload any image or pick from 32 SVG/gradient presets below</div>
+        </div>
+        <div class="pill-row">
+          <input type="file" id="vux-pfp-upload" accept="image/*" style="font-size:11px;max-width:190px;" aria-label="Upload custom profile picture" />
+          <button type="button" class="btn" id="vux-pfp-clear-upload" style="height:28px;font-size:11px;">Use Preset</button>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">32 Avatar Presets</span>
+        <div class="avatar-preset-grid" id="vux-avatar-preset-grid"></div>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn btn-primary" id="vux-profile-save">Save Profile</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner #0001 PIN Claim & Verification Modal -->
+  <div class="modal-backdrop" id="vux-owner-auth-modal" role="dialog" aria-modal="true" aria-label="Owner #0001 Verification">
+    <div class="modal-card" style="max-width:440px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow" style="color:#facc15;">👑 Reserved ID #0001</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Owner Account Verification</h3>
+        </div>
+        <button type="button" class="btn" id="vux-owner-auth-close">Close</button>
+      </div>
+      <p class="sub" id="vux-owner-auth-desc" style="line-height:1.5;">
+        ID #0001 (Val) is locked by an Owner PIN so nobody else can spoof it. Set your Owner PIN on first setup or enter your PIN to unlock Owner #0001 moderation controls.
+      </p>
+      <form id="vux-owner-auth-form" style="display:flex;flex-direction:column;gap:10px;">
+        <input type="password" class="input" id="vux-owner-pin-input" placeholder="Enter Owner #0001 PIN (min 4 chars)..." minlength="4" maxlength="32" required />
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn" id="vux-owner-release-btn" style="display:none;">Sign Out #0001</button>
+          <button type="submit" class="btn btn-primary" id="vux-owner-submit-btn">Verify / Claim #0001</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Create Group Chat Modal -->
+  <div class="modal-backdrop" id="vux-create-group-modal" role="dialog" aria-modal="true" aria-label="Create Group Chat">
+    <div class="modal-card" style="max-width:480px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow">Group Room</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">Create Group Chat</h3>
+        </div>
+        <button type="button" class="btn" id="vux-group-create-close">Close</button>
+      </div>
+      <form id="vux-create-group-form" style="display:flex;flex-direction:column;gap:10px;">
+        <input type="text" class="input" id="vux-group-name-in" placeholder="Group name (e.g. Squad Lobby)..." maxlength="32" required />
+        <input type="text" class="input" id="vux-group-invites-in" placeholder="Invite #IDs comma-separated (e.g. #0002, #0004)..." />
+        <div id="vux-group-friend-checks" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+        <button type="submit" class="btn btn-primary">Create Group Room</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Owner #0001 Moderation Panel Modal -->
+  <div class="modal-backdrop" id="vux-owner-mod-modal" role="dialog" aria-modal="true" aria-label="Owner #0001 Moderation Panel">
+    <div class="modal-card" style="max-width:620px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <div>
+          <span class="eyebrow" style="color:#facc15;">👑 Owner #0001 Controls</span>
+          <h3 style="font-family:var(--font-display);font-size:19px;font-weight:800;">User Moderation &amp; Ban Panel</h3>
+        </div>
+        <button type="button" class="btn" id="vux-owner-mod-close">Close</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <input type="text" class="input" id="vux-mod-target-tag" placeholder="Target #ID (e.g. #0003)" style="width:155px;" />
+        <input type="text" class="input" id="vux-mod-reason" placeholder="Reason (optional)" style="flex:1;min-width:160px;" />
+        <button type="button" class="btn" id="vux-mod-mute-btn">Mute</button>
+        <button type="button" class="btn btn-primary" id="vux-mod-ban-btn" style="background:#e11d48;color:#fff;">Ban ID</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Active Online Tags</span>
+        <div id="vux-mod-online-list" class="chat-online-list" style="max-height:140px;"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:6px;">
+        <span class="eyebrow">Banned &amp; Muted Registry</span>
+        <div id="vux-mod-registry-list" class="chat-online-list" style="max-height:150px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banned Account Lock Screen (Enforced for Banned #IDs) -->
+  <div class="vux-ban-screen" id="vux-ban-screen" role="alertdialog" aria-modal="true" aria-label="Account Restricted">
+    <div class="modal-card" style="max-width:440px;text-align:center;border-color:rgba(244,63,94,0.6);">
+      <span class="eyebrow" style="color:#fb7185;">🔨 Moderation Enforcement</span>
+      <h2 style="font-family:var(--font-display);font-size:22px;font-weight:900;">Your ID <span id="vux-ban-tag-label">#0000</span> Has Been Banned</h2>
+      <p class="sub" id="vux-ban-reason-text" style="line-height:1.5;">Access to Vux Chat and WebRTC voice calling was suspended by 👑 Owner #0001.</p>
+      <div class="pill-row" style="justify-content:center;">
+        <button type="button" class="btn" id="vux-ban-leave-chat">Return to Vux Browser</button>
+      </div>
     </div>
   </div>
 
@@ -5557,6 +6280,28 @@ export function buildValBrowseBlobHtml(
         railEl.classList.toggle('mobile-open');
       });
 
+      /* Collapsible Categorized Sidebar Groups */
+      var railCatStates = Object.create(null);
+      try {
+        var savedCats = safeLSGet('vux_nav_groups_v1');
+        if (savedCats) railCatStates = JSON.parse(savedCats) || Object.create(null);
+      } catch (_e) {}
+      document.querySelectorAll('.rail-cat[data-rcat]').forEach(function (grp) {
+        var catKey = grp.getAttribute('data-rcat');
+        var head = grp.querySelector('.rail-cat-head');
+        if (!catKey || !head) return;
+        var isCollapsed = Boolean(railCatStates[catKey]);
+        grp.classList.toggle('collapsed', isCollapsed);
+        head.setAttribute('aria-expanded', isCollapsed ? 'false' : 'true');
+        head.addEventListener('click', function () {
+          var nextCol = !grp.classList.contains('collapsed');
+          grp.classList.toggle('collapsed', nextCol);
+          head.setAttribute('aria-expanded', nextCol ? 'false' : 'true');
+          railCatStates[catKey] = nextCol;
+          safeLSSet('vux_nav_groups_v1', JSON.stringify(railCatStates));
+        });
+      });
+
       window.addEventListener('message', function (ev) {
         if (!ev || !ev.data) return;
         if (ev.data.type === 'valbrowse-panic') {
@@ -5574,7 +6319,7 @@ export function buildValBrowseBlobHtml(
           }
         } else if (ev.data.type === 'gn-switch-tab' && typeof ev.data.tab === 'string') {
           var targetTab = ev.data.tab === 'games' ? 'modules' : ev.data.tab;
-          var allowed = { browser: 1, chat: 1, ai: 1, modules: 1, seraph: 1, gmshelf: 1, ckv: 1, gnmath: 1, retro: 1, movies: 1, books: 1, music: 1 };
+          var allowed = { browser: 1, chat: 1, ai: 1, modules: 1, seraph: 1, gmshelf: 1, ckv: 1, apps: 1, gnmath: 1, retro: 1, movies: 1, books: 1, music: 1 };
           if (allowed[targetTab]) {
             switchView(targetTab);
           }
@@ -6923,16 +7668,21 @@ export function buildValBrowseBlobHtml(
         openInValBrowse('https://cdn.jsdelivr.net/gh/gn-math/gn-math.github.io@main/index.html');
       });
 
-      /* ---------------- MOVIES & TV (TVMAZE + ARCHIVE.ORG + OPTIONAL TMDB) ---------------- */
+      /* ---------------- NATIVE VUX CINEMA (TRENDING + TVMAZE + TMDB + 3-SERVER PLAYER + AD SHIELD) ---------------- */
       var movieGenre = 'all';
       var activeMovieObj = null;
       var activeMovieEpisodes = [];
       var activeSelectedEpisode = null;
-      var tvMazeShowsCache = Array.isArray(CFG.cinemaFallbackShows) ? CFG.cinemaFallbackShows.slice() : [];
-      var archiveMoviesCache = Array.isArray(CFG.cinemaFallbackMovies) ? CFG.cinemaFallbackMovies.slice() : [];
+      var trendingCatalogCache = Array.isArray(CFG.cinemaTrendingCatalog) ? CFG.cinemaTrendingCatalog.slice() : [];
+      var tvMazeShowsCache = (Array.isArray(CFG.cinemaFallbackShows) ? CFG.cinemaFallbackShows.slice() : []).map(function (s) {
+        if (s && Array.isArray(s.categoryTags) && s.categoryTags.indexOf('series') === -1) s.categoryTags.push('series');
+        return s;
+      });
       var tmdbMoviesCache = [];
       var cinemaSearchResults = null;
       var cinemaLiveFetched = false;
+      var cinemaHeroIdx = 0;
+      var cinemaAdShieldOn = safeLSGet('vux_cinema_strict_sandbox') === '1';
 
       function stripHtmlClient(raw) {
         return String(raw || '')
@@ -6947,10 +7697,11 @@ export function buildValBrowseBlobHtml(
           .trim();
       }
 
-      function mapGenresClient(genres, source, showType, lang, rating) {
+      function mapGenresClient(genres, source, showType, lang, rating, mediaType) {
         var tags = ['all'];
-        if (source === 'archive') tags.push('public-domain');
         if (source === 'tmdb' || (typeof rating === 'number' && rating >= 7.8)) tags.push('trending');
+        if (mediaType === 'movie') tags.push('movies');
+        else if (mediaType === 'tv' || source === 'tvmaze') tags.push('series');
         var gs = (genres || []).map(function (g) { return String(g || '').toLowerCase(); });
         var st = String(showType || '').toLowerCase();
         var ln = String(lang || '').toLowerCase();
@@ -6971,11 +7722,12 @@ export function buildValBrowseBlobHtml(
           id: 'tvmaze:' + show.id,
           externalId: String(show.id),
           source: 'tvmaze',
+          mediaType: 'tv',
           title: String(show.name).trim(),
           year: ym ? ym[1] : '',
           rating: rating,
           genres: genres,
-          categoryTags: mapGenresClient(genres, 'tvmaze', show.type, show.language, rating),
+          categoryTags: mapGenresClient(genres, 'tvmaze', show.type, show.language, rating, 'tv'),
           summary: stripHtmlClient(show.summary) || 'No synopsis available.',
           poster: (show.image && (show.image.medium || show.image.original)) || null,
           backdrop: (show.image && (show.image.original || show.image.medium)) || null,
@@ -6988,60 +7740,168 @@ export function buildValBrowseBlobHtml(
         };
       }
 
-      function normalizeArchiveClient(doc) {
-        if (!doc || !doc.identifier) return null;
-        var id = String(doc.identifier).trim();
-        var title = Array.isArray(doc.title) ? String(doc.title[0] || id).trim() : String(doc.title || id).trim();
-        var desc = stripHtmlClient(Array.isArray(doc.description) ? doc.description[0] : doc.description) || 'Complete legal public-domain feature film on Internet Archive.';
-        var yr = Array.isArray(doc.year) ? doc.year[0] : doc.year;
-        var low = (title + ' ' + desc).toLowerCase();
-        var tags = ['all', 'public-domain'];
-        var genres = ['Public Domain'];
-        if (/comedy|keaton|chaplin|friday/.test(low)) { genres.push('Comedy'); tags.push('comedy'); }
-        if (/sci-fi|space|living dead|plan 9|superman|scientist/.test(low)) { genres.push('Sci-Fi'); tags.push('sci-fi'); }
-        if (/action|adventure|general|war|western/.test(low)) { genres.push('Action'); tags.push('action'); }
-        return {
-          id: 'archive:' + id,
-          externalId: id,
-          source: 'archive',
-          title: title,
-          year: yr ? String(yr).slice(0, 4) : '',
-          rating: null,
-          genres: genres,
-          categoryTags: tags,
-          summary: desc,
-          poster: 'https://archive.org/services/img/' + encodeURIComponent(id),
-          backdrop: 'https://archive.org/services/img/' + encodeURIComponent(id),
-          networkOrStudio: 'Internet Archive Cinema',
-          cast: ['Public Domain Feature'],
-          embedUrl: 'https://archive.org/embed/' + encodeURIComponent(id),
-          watchPageUrl: 'https://archive.org/details/' + encodeURIComponent(id),
-          isFullMovie: true
-        };
-      }
-
-      function normalizeTmdbClient(m) {
+      function normalizeTmdbClient(m, mediaTypeHint) {
         if (!m || !m.id || !(m.title || m.name)) return null;
         var rel = String(m.release_date || m.first_air_date || '');
         var rating = typeof m.vote_average === 'number' && m.vote_average > 0 ? Number(m.vote_average.toFixed(1)) : null;
+        var mType = mediaTypeHint || (m.media_type === 'tv' || m.first_air_date ? 'tv' : 'movie');
+        var baseTags = ['all', 'trending', mType === 'tv' ? 'series' : 'movies'];
         return {
           id: 'tmdb:' + m.id,
           externalId: String(m.id),
           source: 'tmdb',
+          mediaType: mType,
           title: String(m.title || m.name).trim(),
           year: rel ? rel.slice(0, 4) : '',
           rating: rating,
-          genres: ['TMDB Trending'],
-          categoryTags: ['all', 'trending'],
-          summary: String(m.overview || '').trim() || 'Trending TMDB movie.',
+          genres: [mType === 'tv' ? 'Series' : 'Movie'],
+          categoryTags: baseTags,
+          summary: String(m.overview || '').trim() || 'Trending title ready to stream.',
           poster: m.poster_path ? ('https://image.tmdb.org/t/p/w500' + m.poster_path) : null,
-          backdrop: m.backdrop_path ? ('https://image.tmdb.org/t/p/w780' + m.backdrop_path) : null,
-          networkOrStudio: 'TMDB',
+          backdrop: m.backdrop_path ? ('https://image.tmdb.org/t/p/w1280' + m.backdrop_path) : (m.poster_path ? ('https://image.tmdb.org/t/p/w780' + m.poster_path) : null),
+          networkOrStudio: 'Vux Cinema · TMDB',
           cast: [],
           embedUrl: '',
-          watchPageUrl: 'https://www.themoviedb.org/movie/' + m.id,
-          isFullMovie: false
+          watchPageUrl: 'https://www.themoviedb.org/' + mType + '/' + m.id,
+          isFullMovie: mType === 'movie'
         };
+      }
+
+      function buildCinemaServerUrlsClient(m, season, episode, tmdbOverrideId) {
+        var s = Math.max(1, Number(season || 1));
+        var e = Math.max(1, Number(episode || 1));
+        var kind = (tmdbOverrideId && m && m.source === 'tvmaze') ? 'tv' : ((m && m.mediaType) || (m && m.isFullMovie ? 'movie' : 'tv'));
+        var rawId = String(tmdbOverrideId || (m && (m.imdbId || m.externalId)) || '').trim();
+        if (m && m.source === 'tmdb' && m.externalId) rawId = String(m.externalId).trim();
+        if (m && m.source === 'tvmaze' && !tmdbOverrideId && m.imdbId) rawId = String(m.imdbId).trim();
+        var safeId = encodeURIComponent(rawId);
+        var isImdb = /^tt\\d+/i.test(rawId);
+        var server1 = rawId ? (kind === 'movie' ? ('https://embed.su/embed/movie/' + safeId) : ('https://embed.su/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
+        var server2 = rawId ? (kind === 'movie' ? ('https://vidsrc.cc/v2/embed/movie/' + safeId) : ('https://vidsrc.cc/v2/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
+        var server3 = rawId ? (kind === 'movie' ? ('https://vidsrc.in/embed/movie/' + safeId) : ('https://vidsrc.in/embed/tv/' + safeId + '/' + s + '/' + e)) : '';
+        var server4 = rawId
+          ? (kind === 'movie'
+            ? ('https://multiembed.mov/?video_id=' + safeId + (isImdb ? '' : '&tmdb=1'))
+            : ('https://multiembed.mov/?video_id=' + safeId + (isImdb ? '' : '&tmdb=1') + '&s=' + s + '&e=' + e))
+          : '';
+        var server5 = m && m.youtubeKey ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0') : '';
+        return {
+          server1: server1,
+          server2: server2,
+          server3: server3,
+          server4: server4,
+          server5: server5
+        };
+      }
+
+      function loadCinemaContinueWatching() {
+        try {
+          var raw = safeLSGet('vux_cinema_continue_v1');
+          var arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (_e) {
+          return [];
+        }
+      }
+
+      function saveCinemaContinueWatching(m, season, episode) {
+        if (!m || !m.id) return;
+        var list = loadCinemaContinueWatching().filter(function (x) { return x && x.id !== m.id; });
+        list.unshift({
+          id: m.id,
+          externalId: m.externalId || '',
+          source: m.source || 'tmdb',
+          mediaType: m.mediaType || (m.isFullMovie ? 'movie' : 'tv'),
+          title: m.title,
+          year: m.year || '',
+          poster: m.poster || null,
+          backdrop: m.backdrop || null,
+          summary: m.summary || '',
+          rating: m.rating || null,
+          genres: m.genres || [],
+          networkOrStudio: m.networkOrStudio || 'Vux Cinema',
+          youtubeKey: m.youtubeKey || null,
+          imdbId: m.imdbId || null,
+          isFullMovie: Boolean(m.isFullMovie),
+          season: Number(season || 1),
+          episode: Number(episode || 1),
+          updatedAt: Date.now()
+        });
+        safeLSSet('vux_cinema_continue_v1', JSON.stringify(list.slice(0, 10)));
+        renderCinemaContinueWatching();
+      }
+
+      function renderCinemaContinueWatching() {
+        var wrap = document.getElementById('cinema-continue-wrap');
+        var row = document.getElementById('cinema-continue-row');
+        if (!wrap || !row) return;
+        var list = loadCinemaContinueWatching();
+        if (!list.length) {
+          wrap.classList.remove('open');
+          row.innerHTML = '';
+          return;
+        }
+        wrap.classList.add('open');
+        row.innerHTML = '';
+        list.forEach(function (item) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'cinema-continue-card';
+          b.onclick = function () { openMovie(item, { season: item.season || 1, episode: item.episode || 1 }); };
+          var img = document.createElement('img');
+          img.src = item.poster || '';
+          img.alt = item.title;
+          img.referrerPolicy = 'no-referrer';
+          img.style.cssText = 'width:42px;height:58px;border-radius:6px;object-fit:cover;background:var(--surface-2);flex-shrink:0;';
+          img.onerror = function () { img.style.display = 'none'; };
+          var meta = document.createElement('div');
+          meta.style.cssText = 'min-width:0;flex:1;display:flex;flex-direction:column;gap:2px;';
+          var nm = document.createElement('strong');
+          nm.style.cssText = 'font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+          nm.textContent = item.title;
+          var sub = document.createElement('span');
+          sub.className = 'sub';
+          sub.textContent = item.mediaType === 'tv' ? ('Resume S' + (item.season || 1) + 'E' + (item.episode || 1)) : ('Resume ' + (item.year || 'Movie'));
+          meta.appendChild(nm);
+          meta.appendChild(sub);
+          b.appendChild(img);
+          b.appendChild(meta);
+          row.appendChild(b);
+        });
+      }
+
+      function renderCinemaHero() {
+        var banner = document.getElementById('cinema-hero-banner');
+        var eye = document.getElementById('cinema-hero-eyebrow');
+        var titleEl = document.getElementById('cinema-hero-title');
+        var sumEl = document.getElementById('cinema-hero-summary');
+        var playBtn = document.getElementById('cinema-hero-play');
+        if (!banner || !trendingCatalogCache.length) return;
+        var item = trendingCatalogCache[cinemaHeroIdx % trendingCatalogCache.length];
+        if (!item) return;
+        if (item.backdrop || item.poster) {
+          banner.style.backgroundImage = 'url("' + (item.backdrop || item.poster) + '")';
+        }
+        if (eye) eye.textContent = 'FEATURED · ' + (item.mediaType === 'tv' ? 'SERIES' : 'MOVIE') + (item.rating ? ' · ★ ' + item.rating.toFixed(1) : '');
+        if (titleEl) titleEl.textContent = item.title + (item.year ? ' (' + item.year + ')' : '');
+        if (sumEl) sumEl.textContent = item.summary;
+        if (playBtn) playBtn.onclick = function () { openMovie(item); };
+      }
+
+      var heroNextBtn = document.getElementById('cinema-hero-next');
+      if (heroNextBtn) {
+        heroNextBtn.addEventListener('click', function () {
+          cinemaHeroIdx = (cinemaHeroIdx + 1) % Math.max(1, trendingCatalogCache.length);
+          renderCinemaHero();
+        });
+      }
+      var clearContBtn = document.getElementById('btn-clear-continue-watching');
+      if (clearContBtn) {
+        clearContBtn.addEventListener('click', function () {
+          safeLSSet('vux_cinema_continue_v1', '[]');
+          renderCinemaContinueWatching();
+          showToast('Cleared Continue Watching row.');
+        });
       }
 
       function getActiveCinemaPool() {
@@ -7055,42 +7915,18 @@ export function buildValBrowseBlobHtml(
             combined.push(item);
           });
         }
-        if (movieGenre === 'public-domain') {
-          pushUnique(archiveMoviesCache);
-        } else {
-          pushUnique(tmdbMoviesCache);
-          pushUnique(tvMazeShowsCache);
-          pushUnique(archiveMoviesCache);
-        }
+        pushUnique(trendingCatalogCache);
+        pushUnique(tmdbMoviesCache);
+        pushUnique(tvMazeShowsCache);
         return combined;
       }
 
       function renderMoviesFiltered() {
         var grid = document.getElementById('movies-grid');
         if (!grid) return;
+        renderCinemaHero();
+        renderCinemaContinueWatching();
         var q = (document.getElementById('movies-query').value || '').trim().toLowerCase();
-
-        if (movieGenre === 'cineruv') {
-          grid.innerHTML = '';
-          var cCard = document.createElement('div');
-          cCard.className = 'panel-box';
-          cCard.style.cssText = 'grid-column:1 / -1;gap:12px;';
-          cCard.innerHTML =
-            '<div><span class="eyebrow">Cineruv Theater Stream</span><h2 style="font-family:var(--font-display);font-size:20px;font-weight:800;margin-top:4px;">Stream Movies &amp; Shows on Cineruv</h2>' +
-            '<p class="sub" style="margin-top:4px;line-height:1.5;">Routes https://cineruv.website inside the Vux Embedded Theater via Scramjet v2 + Wisp so you stay inside your workspace.</p></div>' +
-            '<div class="pill-row">' +
-            '<button type="button" class="btn btn-primary" id="btn-cineruv-card-launch">Launch Cineruv Theater</button>' +
-            '<button type="button" class="btn" id="btn-cineruv-card-browser">Open in Vux Browser</button>' +
-            '</div>';
-          grid.appendChild(cCard);
-          var launchBtn = document.getElementById('btn-cineruv-card-launch');
-          var browserBtn = document.getElementById('btn-cineruv-card-browser');
-          if (launchBtn) launchBtn.onclick = function () { launchCineruvTheater(); };
-          if (browserBtn) browserBtn.onclick = function () { openInValBrowse('https://cineruv.website'); };
-          var cSt = document.getElementById('movies-status');
-          if (cSt) cSt.textContent = 'Cineruv ready via Scramjet proxy';
-          return;
-        }
 
         var pool = getActiveCinemaPool();
         var list = pool.filter(function (m) {
@@ -7106,12 +7942,12 @@ export function buildValBrowseBlobHtml(
         if (list.length === 0) {
           var empty = document.createElement('div');
           empty.className = 'sub';
-          empty.textContent = 'No titles matched this filter. Try searching TVMaze or switching to All / Full Public-Domain Movies.';
+          empty.textContent = 'No titles matched this filter. Try searching or switching to All / Trending.';
           grid.appendChild(empty);
           return;
         }
 
-        list.slice(0, 60).forEach(function (m) {
+        list.slice(0, 64).forEach(function (m) {
           var card = document.createElement('div');
           card.className = 'card';
           card.setAttribute('data-cinema-id', m.id);
@@ -7122,7 +7958,7 @@ export function buildValBrowseBlobHtml(
 
           var srcChip = document.createElement('span');
           srcChip.className = 'provider-chip';
-          srcChip.textContent = m.source === 'archive' ? 'FULL MOVIE' : (m.source === 'tmdb' ? 'TMDB' : 'TVMAZE');
+          srcChip.textContent = m.mediaType === 'tv' ? 'SERIES' : 'MOVIE';
           thumb.appendChild(srcChip);
 
           if (typeof m.rating === 'number') {
@@ -7166,21 +8002,20 @@ export function buildValBrowseBlobHtml(
         });
 
         var statusEl = document.getElementById('movies-status');
-        if (statusEl && cinemaLiveFetched) {
-          statusEl.textContent = 'Showing ' + Math.min(list.length, 60) + ' of ' + list.length + ' titles';
+        if (statusEl) {
+          statusEl.textContent = 'Showing ' + Math.min(list.length, 64) + ' of ' + list.length + ' titles';
         }
       }
 
       async function loadCinemaLiveCatalog() {
         var statusEl = document.getElementById('movies-status');
-        if (statusEl) statusEl.textContent = 'Syncing TVMaze + Internet Archive cinema...';
+        if (statusEl) statusEl.textContent = 'Syncing Vux Cinema catalog...';
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
 
         var tasks = [
           fetch(CFG.tvmazeShowsUrl).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-          fetch(CFG.archiveFeatureFilmsUrl).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
           tmdbKey
-            ? fetch('https://api.themoviedb.org/3/trending/movie/week?api_key=' + encodeURIComponent(tmdbKey)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+            ? fetch('https://api.themoviedb.org/3/trending/all/week?api_key=' + encodeURIComponent(tmdbKey)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
             : Promise.resolve(null)
         ];
 
@@ -7188,14 +8023,8 @@ export function buildValBrowseBlobHtml(
         if (Array.isArray(results[0]) && results[0].length > 0) {
           tvMazeShowsCache = results[0].slice(0, 72).map(normalizeTvMazeClient).filter(Boolean);
         }
-        if (results[1] && results[1].response && Array.isArray(results[1].response.docs) && results[1].response.docs.length > 0) {
-          var liveArchive = results[1].response.docs.map(normalizeArchiveClient).filter(Boolean);
-          archiveMoviesCache = liveArchive.concat(CFG.cinemaFallbackMovies || []).filter(function (item, idx, arr) {
-            return arr.findIndex(function (x) { return x.id === item.id; }) === idx;
-          });
-        }
-        if (results[2] && Array.isArray(results[2].results)) {
-          tmdbMoviesCache = results[2].results.slice(0, 24).map(normalizeTmdbClient).filter(Boolean);
+        if (results[1] && Array.isArray(results[1].results)) {
+          tmdbMoviesCache = results[1].results.slice(0, 24).map(function (it) { return normalizeTmdbClient(it); }).filter(Boolean);
         } else {
           tmdbMoviesCache = [];
         }
@@ -7203,8 +8032,8 @@ export function buildValBrowseBlobHtml(
         renderMoviesFiltered();
       }
 
-      var activePlayerSource = 'archive';
-      var activePlayerSources = { trailer: '', archive: '', custom: '' };
+      var activePlayerSource = 'server1';
+      var activePlayerSources = { server1: '', server2: '', server3: '', server4: '', server5: '', custom: '' };
 
       function normalizeDirectEmbedUrlClient(rawUrl) {
         var trimmed = String(rawUrl || '').trim();
@@ -7238,30 +8067,10 @@ export function buildValBrowseBlobHtml(
           if (ytId) {
             return 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
           }
-          if (host === 'archive.org') {
-            var am = parsed.pathname.match(/^\\/(?:details|embed)\\/([^\\/?#]+)/);
-            if (am && am[1]) {
-              return 'https://archive.org/embed/' + encodeURIComponent(decodeURIComponent(am[1]));
-            }
-          }
           if (host === 'vimeo.com') {
             var vm = parsed.pathname.match(/^\\/(\\d+)/);
             if (vm && vm[1]) {
               return 'https://player.vimeo.com/video/' + vm[1];
-            }
-          }
-          if (host === 'dailymotion.com' || host === 'dai.ly' || host === 'geo.dailymotion.com') {
-            if (host === 'dai.ly') {
-              var dmShort = parsed.pathname.replace(/^\\/+/, '').split('/')[0];
-              if (dmShort) return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(dmShort) + '?autoplay=1';
-            }
-            if (host === 'geo.dailymotion.com') {
-              var vidParam = parsed.searchParams.get('video');
-              if (vidParam) return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(vidParam) + '?autoplay=1';
-            }
-            var dmm = parsed.pathname.match(/^\\/(?:embed\\/)?video\\/([^\\/?#_]+)/);
-            if (dmm && dmm[1]) {
-              return 'https://www.dailymotion.com/embed/video/' + encodeURIComponent(dmm[1]) + '?autoplay=1';
             }
           }
           return parsed.toString();
@@ -7270,30 +8079,35 @@ export function buildValBrowseBlobHtml(
         }
       }
 
-      function pickBestArchiveMovieIdClient(docs, showTitle) {
-        if (!Array.isArray(docs) || docs.length === 0) return null;
-        var cleanTitle = String(showTitle || '').toLowerCase().trim();
-        var bestId = null;
-        var bestScore = -999;
-        for (var i = 0; i < docs.length; i++) {
-          var d = docs[i];
-          if (!d || !d.identifier) continue;
-          var id = String(d.identifier).trim();
-          var rawTitle = Array.isArray(d.title) ? d.title[0] : d.title;
-          var t = String(rawTitle || id).toLowerCase();
-          var lowId = id.toLowerCase();
-          var score = 0;
-          if (cleanTitle && t.indexOf(cleanTitle) !== -1) score += 6;
-          if (/trailer|promo|teaser|intro|clip|episode|feature|film|movie/.test(t)) score += 4;
-          if (lowId.indexOf('youtube-') === 0 || t.indexOf('video') !== -1) score += 1;
-          if (/podcast|soundtrack|score|audio|mp3|radio|coptx-/.test(lowId + ' ' + t)) score -= 10;
-          if (/essay|review|disaster|promotes|violence|explained|analysis|reaction|debate/.test(t)) score -= 6;
-          if (score > bestScore) {
-            bestScore = score;
-            bestId = id;
+      function isSuperEmbedUrlOrServer(urlHint) {
+        var u = String(urlHint || '');
+        if (!u) {
+          var ifrEl = document.getElementById('cinema-player-frame');
+          u = ifrEl ? (ifrEl.getAttribute('src') || '') : '';
+        }
+        return activePlayerSource === 'server4' || /multiembed\.mov|streamingnow\.mov/i.test(u);
+      }
+
+      function syncAdShieldUi(urlHint) {
+        var shieldBtn = document.getElementById('cinema-ad-shield-btn');
+        var ifr = document.getElementById('cinema-player-frame');
+        var forceUnsandboxed = isSuperEmbedUrlOrServer(urlHint);
+        if (forceUnsandboxed && cinemaAdShieldOn) {
+          cinemaAdShieldOn = false;
+          safeLSSet('vux_cinema_strict_sandbox', '0');
+        }
+        var activeShield = Boolean(cinemaAdShieldOn && !forceUnsandboxed);
+        if (shieldBtn) {
+          shieldBtn.classList.toggle('active', activeShield);
+          shieldBtn.textContent = 'Strict Sandbox Shield: ' + (activeShield ? 'On' : 'Off');
+        }
+        if (ifr) {
+          if (activeShield) {
+            ifr.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-presentation');
+          } else {
+            ifr.removeAttribute('sandbox');
           }
         }
-        return bestId;
       }
 
       function syncSourceSwitcherUi(mode) {
@@ -7306,7 +8120,7 @@ export function buildValBrowseBlobHtml(
       function syncNewTabPlayerLinks(candidateUrl) {
         var fallbackSearch = activeMovieObj
           ? (activeMovieObj.watchPageUrl || ('https://www.youtube.com/results?search_query=' + encodeURIComponent(activeMovieObj.title + ' trailer')))
-          : 'https://archive.org';
+          : 'https://embed.su';
         var href = String(candidateUrl || '').trim() || fallbackSearch;
         var topLink = document.getElementById('cinema-open-new-tab');
         var fbLink = document.getElementById('cinema-fallback-new-tab');
@@ -7321,81 +8135,36 @@ export function buildValBrowseBlobHtml(
         var cleanUrl = normalizeDirectEmbedUrlClient(url);
         if (embedIn && cleanUrl) embedIn.value = cleanUrl;
         syncNewTabPlayerLinks(cleanUrl);
+        syncAdShieldUi(cleanUrl);
         if (!cleanUrl) {
           ifr.removeAttribute('src');
-          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'No direct embed stream selected';
-          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Use Internet Archive for full public-domain streams, paste a custom embed URL below, or click Open Player in New Tab.';
+          document.getElementById('cinema-fallback-title').textContent = fallbackTitle || 'No stream selected for this server';
+          document.getElementById('cinema-fallback-msg').textContent = fallbackMsg || 'Switch between Server 1 (Embed.su), Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer).';
           fb.classList.add('open');
           return;
         }
         fb.classList.remove('open');
         ifr.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
-        ifr.setAttribute('referrerpolicy', 'no-referrer');
-        ifr.removeAttribute('sandbox');
+        ifr.setAttribute('allowfullscreen', '');
+        ifr.allowFullscreen = true;
+        ifr.setAttribute('referrerpolicy', 'origin');
+        ifr.referrerPolicy = 'origin';
         ifr.onerror = function () {
-          document.getElementById('cinema-fallback-title').textContent = 'External embed blocked or unavailable';
-          document.getElementById('cinema-fallback-msg').textContent = 'This host may block iframe embedding via X-Frame-Options. Click "Open Player in New Tab" or switch Player Source above.';
+          document.getElementById('cinema-fallback-title').textContent = 'Stream blocked or unavailable';
+          document.getElementById('cinema-fallback-msg').textContent = 'Try switching servers above, turning Strict Sandbox Shield Off, or clicking Open in New Tab.';
           fb.classList.add('open');
         };
         ifr.src = cleanUrl;
       }
 
-      async function launchCineruvTheater() {
-        activeMovieObj = {
-          id: 'cineruv:home',
-          externalId: 'cineruv',
-          source: 'cineruv',
-          title: 'Cineruv',
-          year: '',
-          rating: null,
-          genres: ['Movies', 'TV Shows', 'Streaming'],
-          summary: 'Streaming https://cineruv.website inside the Vux Theater frame via Scramjet v2 + Wisp.',
-          networkOrStudio: 'cineruv.website',
-          cast: [],
-          watchPageUrl: 'https://cineruv.website'
-        };
-        activeMovieEpisodes = [];
-        activeSelectedEpisode = null;
-        activePlayerSources = { trailer: '', archive: '', custom: 'https://cineruv.website' };
-        syncSourceSwitcherUi('custom');
-        if (typeof setCurrentUserActivity === 'function') {
-          setCurrentUserActivity('movie', 'Watching Cineruv Theater', 'cineruv.website', {
-            id: 'cineruv:home',
-            source: 'cineruv',
-            title: 'Cineruv',
-            watchPageUrl: 'https://cineruv.website'
-          });
-        }
-
-        document.getElementById('movie-ov-title').textContent = 'Cineruv — Free Streaming Theater';
-        document.getElementById('movie-ov-source').textContent = 'CINERUV PROXY STREAM';
-        document.getElementById('cinema-ov-network').textContent = 'cineruv.website';
-        document.getElementById('cinema-ov-rating').textContent = 'HD Streams via Scramjet';
-        document.getElementById('cinema-ov-genres').textContent = 'Movies · TV Series · Anime';
-        document.getElementById('cinema-ov-synopsis').textContent = 'Loading Cineruv through Scramjet v2 + Wisp. If a server refuses framing, click Open Player in New Tab or Open in Vux.';
-        document.getElementById('cinema-ov-cast').textContent = '';
-        document.getElementById('cinema-episodes-panel').style.display = 'none';
-        var embedIn = document.getElementById('cinema-embed-input');
-        if (embedIn) embedIn.value = 'https://cineruv.website';
-        syncNewTabPlayerLinks('https://cineruv.website');
-
-        var ifr = document.getElementById('cinema-player-frame');
-        var fb = document.getElementById('cinema-player-fallback');
-        fb.classList.remove('open');
-        ifr.removeAttribute('sandbox');
-        document.getElementById('movie-overlay').classList.add('open');
-        if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
-
-        try {
-          var res = await resolveScramUrlViaBridge('https://cineruv.website');
-          if (activeMovieObj && activeMovieObj.id === 'cineruv:home') {
-            ifr.src = (res && res.encodedUrl) || (CFG.origin + '/scram/' + encodeURIComponent('https://cineruv.website'));
-          }
-        } catch (_e) {
-          if (activeMovieObj && activeMovieObj.id === 'cineruv:home') {
-            ifr.src = CFG.origin + '/scram/' + encodeURIComponent('https://cineruv.website');
-          }
-        }
+      function refreshCinemaServerUrls(m, season, episode, tmdbOverrideId) {
+        if (!m) return;
+        var built = buildCinemaServerUrlsClient(m, season, episode, tmdbOverrideId);
+        activePlayerSources.server1 = built.server1;
+        activePlayerSources.server2 = built.server2;
+        activePlayerSources.server3 = built.server3;
+        activePlayerSources.server4 = built.server4;
+        if (built.server5) activePlayerSources.server5 = built.server5;
       }
 
       async function selectPlayerSource(mode) {
@@ -7411,125 +8180,95 @@ export function buildValBrowseBlobHtml(
             activePlayerSources.custom = candidate;
             setTheaterIframeUrl(candidate);
           } else {
-            setTheaterIframeUrl(
-              '',
-              'Paste a Custom Embed URL below',
-              'Supports direct YouTube, youtube-nocookie, Archive.org, Vimeo, or custom embed URLs (never routed through /scram/).'
-            );
+            setTheaterIframeUrl('', 'Paste a Custom Stream URL below', 'Supports Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed, YouTube embeds, or {id}/{season}/{episode} templates.');
             if (embedIn) embedIn.focus();
           }
           return;
         }
 
-        if (mode === 'archive') {
-          if (activePlayerSources.archive) {
-            setTheaterIframeUrl(activePlayerSources.archive);
-            return;
-          }
-          setTheaterIframeUrl('', 'Searching Internet Archive for "' + m.title + '"...', 'Looking up public-domain Archive.org embed stream...');
-          try {
-            var queries = [
-              'title:("' + m.title + '") AND mediatype:(movies)',
-              'title:(' + m.title + ') AND mediatype:(movies)',
-              '("' + m.title + '") AND mediatype:(movies)'
-            ];
-            for (var qi = 0; qi < queries.length; qi++) {
-              var arcRes = await fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(queries[qi]) + '&fl[]=identifier,title&rows=10&output=json');
-              if (arcRes.ok && activeMovieObj === m) {
-                var arcJson = await arcRes.json();
-                var docs = (arcJson && arcJson.response && Array.isArray(arcJson.response.docs)) ? arcJson.response.docs : [];
-                var pickedId = pickBestArchiveMovieIdClient(docs, m.title);
-                if (pickedId) {
-                  var foundUrl = 'https://archive.org/embed/' + encodeURIComponent(pickedId);
-                  activePlayerSources.archive = foundUrl;
-                  if (activePlayerSource === 'archive') setTheaterIframeUrl(foundUrl);
-                  return;
-                }
-              }
-            }
-          } catch (_e) {}
-          if (activeMovieObj === m && activePlayerSource === 'archive') {
-            setTheaterIframeUrl(
-              '',
-              'No public-domain Internet Archive stream matched "' + m.title + '"',
-              'Switch to Trailer or Custom Embed URL above, or click Open Player in New Tab.'
-            );
+        if (mode === 'server1') {
+          if (activePlayerSources.server1) {
+            setTheaterIframeUrl(activePlayerSources.server1);
+          } else {
+            setTheaterIframeUrl('', 'Server 1 (Embed.su) stream unavailable', 'Try Server 2 (VidSrc.cc), Server 3 (VidSrc.in), Server 4 (SuperEmbed), or Server 5 (Official Trailer).');
           }
           return;
         }
 
-        // Trailer mode: try TMDB (if key present), then Internet Archive video stream (zero 403/no-referrer issues), then /api/cinema/trailer fallback
-        if (activePlayerSources.trailer) {
-          setTheaterIframeUrl(activePlayerSources.trailer);
+        if (mode === 'server2') {
+          if (activePlayerSources.server2) {
+            setTheaterIframeUrl(activePlayerSources.server2);
+          } else {
+            setTheaterIframeUrl('', 'Server 2 (VidSrc.cc) unavailable', 'Try Server 1 (Embed.su), Server 3 (VidSrc.in), or Server 4 (SuperEmbed).');
+          }
           return;
         }
-        setTheaterIframeUrl('', 'Loading video stream for "' + m.title + '"...', 'Resolving playable theater embed...');
+
+        if (mode === 'server3') {
+          if (activePlayerSources.server3) {
+            setTheaterIframeUrl(activePlayerSources.server3);
+          } else {
+            setTheaterIframeUrl('', 'Server 3 (VidSrc.in) unavailable', 'Try Server 1 (Embed.su), Server 2 (VidSrc.cc), or Server 4 (SuperEmbed).');
+          }
+          return;
+        }
+
+        if (mode === 'server4') {
+          cinemaAdShieldOn = false;
+          safeLSSet('vux_cinema_strict_sandbox', '0');
+          syncAdShieldUi(activePlayerSources.server4);
+          if (activePlayerSources.server4) {
+            setTheaterIframeUrl(activePlayerSources.server4);
+          } else {
+            setTheaterIframeUrl('', 'Server 4 (SuperEmbed) unavailable', 'Try Server 1 (Embed.su), Server 2 (VidSrc.cc), or Server 5 (Official Trailer).');
+          }
+          return;
+        }
+
+        // Server 5 (Official Trailer)
+        if (activePlayerSources.server5) {
+          setTheaterIframeUrl(activePlayerSources.server5);
+          return;
+        }
+        setTheaterIframeUrl('', 'Loading Official Trailer for "' + m.title + '"...', 'Looking up trailer stream...');
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
         if (tmdbKey) {
           try {
-            var tmdbVidEndpoint = '';
-            if (m.source === 'tmdb') {
-              tmdbVidEndpoint = 'https://api.themoviedb.org/3/movie/' + encodeURIComponent(m.externalId) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
-            } else {
+            var epUrl = m.source === 'tmdb'
+              ? ('https://api.themoviedb.org/3/' + (m.mediaType === 'tv' ? 'tv' : 'movie') + '/' + encodeURIComponent(m.externalId) + '/videos?api_key=' + encodeURIComponent(tmdbKey))
+              : '';
+            if (!epUrl) {
               var sr = await fetch('https://api.themoviedb.org/3/search/tv?query=' + encodeURIComponent(m.title) + '&api_key=' + encodeURIComponent(tmdbKey));
               if (sr.ok) {
                 var srJson = await sr.json();
-                var firstMatch = srJson && Array.isArray(srJson.results) ? srJson.results[0] : null;
-                if (firstMatch && firstMatch.id) {
-                  tmdbVidEndpoint = 'https://api.themoviedb.org/3/tv/' + encodeURIComponent(firstMatch.id) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
-                }
+                var fm = srJson && Array.isArray(srJson.results) ? srJson.results[0] : null;
+                if (fm && fm.id) epUrl = 'https://api.themoviedb.org/3/tv/' + encodeURIComponent(fm.id) + '/videos?api_key=' + encodeURIComponent(tmdbKey);
               }
             }
-            if (tmdbVidEndpoint) {
-              var vRes = await fetch(tmdbVidEndpoint);
-              if (vRes.ok && activeMovieObj === m) {
-                var vJson = await vRes.json();
-                var vids = Array.isArray(vJson && vJson.results) ? vJson.results : [];
+            if (epUrl) {
+              var vr = await fetch(epUrl);
+              if (vr.ok && activeMovieObj === m) {
+                var vj = await vr.json();
+                var vids = Array.isArray(vj && vj.results) ? vj.results : [];
                 var tr = vids.find(function (v) { return v.site === 'YouTube' && v.type === 'Trailer' && v.key; }) ||
                          vids.find(function (v) { return v.site === 'YouTube' && v.key; });
                 if (tr) {
-                  var ytUrl = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
-                  activePlayerSources.trailer = ytUrl;
-                  if (activePlayerSource === 'trailer') setTheaterIframeUrl(ytUrl);
+                  activePlayerSources.server5 = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(tr.key) + '?autoplay=1&rel=0';
+                  if (activePlayerSource === 'server5') setTheaterIframeUrl(activePlayerSources.server5);
                   return;
                 }
               }
             }
           } catch (_e) {}
         }
-
-        // Lookup matching video/trailer clip on Internet Archive (embeds reliably with referrerpolicy="no-referrer")
-        try {
-          var arcTrailerQueries = [
-            'title:(' + m.title + ') AND mediatype:(movies)',
-            '("' + m.title + '") AND mediatype:(movies)'
-          ];
-          for (var ati = 0; ati < arcTrailerQueries.length; ati++) {
-            var fbArcRes = await fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(arcTrailerQueries[ati]) + '&fl[]=identifier,title&rows=10&output=json');
-            if (fbArcRes.ok && activeMovieObj === m) {
-              var fbArcJson = await fbArcRes.json();
-              var fbDocs = (fbArcJson && fbArcJson.response && Array.isArray(fbArcJson.response.docs)) ? fbArcJson.response.docs : [];
-              var bestArcId = pickBestArchiveMovieIdClient(fbDocs, m.title);
-              if (bestArcId) {
-                var fbArcUrl = 'https://archive.org/embed/' + encodeURIComponent(bestArcId);
-                activePlayerSources.archive = fbArcUrl;
-                activePlayerSources.trailer = fbArcUrl;
-                if (activePlayerSource === 'trailer') setTheaterIframeUrl(fbArcUrl);
-                return;
-              }
-            }
-          }
-        } catch (_e) {}
-
-        // Server-side trailer ID fallback (sets both iframe & Open Player in New Tab URL)
         try {
           if (CFG.originUrl && /^https?:/i.test(CFG.originUrl)) {
             var srvRes = await fetch(CFG.originUrl + '/api/cinema/trailer?q=' + encodeURIComponent(m.title + (m.year ? ' ' + m.year : '') + ' official trailer'));
             if (srvRes.ok && activeMovieObj === m) {
               var srvJson = await srvRes.json();
               if (srvJson && srvJson.embedUrl) {
-                activePlayerSources.trailer = srvJson.embedUrl;
-                if (activePlayerSource === 'trailer') {
+                activePlayerSources.server5 = srvJson.embedUrl;
+                if (activePlayerSource === 'server5') {
                   setTheaterIframeUrl(srvJson.embedUrl);
                   if (srvJson.watchUrl) syncNewTabPlayerLinks(srvJson.watchUrl);
                 }
@@ -7539,13 +8278,10 @@ export function buildValBrowseBlobHtml(
           }
         } catch (_e) {}
 
-        if (activeMovieObj === m && activePlayerSource === 'trailer') {
+        if (activeMovieObj === m && activePlayerSource === 'server5') {
           var ytSearchUrl = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(m.title + (m.year ? ' ' + m.year : '') + ' trailer');
           syncNewTabPlayerLinks(ytSearchUrl);
-          document.getElementById('cinema-player-frame').removeAttribute('src');
-          document.getElementById('cinema-fallback-title').textContent = m.title + ' — Trailer Ready in New Tab';
-          document.getElementById('cinema-fallback-msg').textContent = 'Click Open Player in New Tab to watch "' + m.title + '" trailer directly, or paste a Custom Embed URL below.';
-          document.getElementById('cinema-player-fallback').classList.add('open');
+          setTheaterIframeUrl('', m.title + ' — Trailer Ready in New Tab', 'Click Open in New Tab to watch "' + m.title + '" trailer, or switch back to Servers 1–4.');
         }
       }
 
@@ -7575,16 +8311,21 @@ export function buildValBrowseBlobHtml(
             listWrap.querySelectorAll('.episode-btn').forEach(function (x) { x.classList.remove('active'); });
             b.classList.add('active');
             detailEl.textContent = 'S' + ep.season + 'E' + ep.number + ' — ' + ep.name + ': ' + ep.summary;
-            var tmpl = (safeLSGet('valem_embed_template') || '').trim();
-            if (tmpl && activeMovieObj) {
-              var resolved = tmpl
-                .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj.externalId))
-                .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj.imdbId || activeMovieObj.externalId))
-                .replace(/\\{season\\}/gi, String(ep.season))
-                .replace(/\\{episode\\}/gi, String(ep.number));
-              activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
-              syncSourceSwitcherUi('custom');
-              setTheaterIframeUrl(activePlayerSources.custom);
+            if (activeMovieObj) {
+              saveCinemaContinueWatching(activeMovieObj, ep.season, ep.number);
+              refreshCinemaServerUrls(activeMovieObj, ep.season, ep.number);
+              var tmpl = (safeLSGet('valem_embed_template') || '').trim();
+              if (tmpl && activePlayerSource === 'custom') {
+                var resolved = tmpl
+                  .replace(/\\{id\\}/gi, encodeURIComponent(activeMovieObj.externalId))
+                  .replace(/\\{imdb\\}/gi, encodeURIComponent(activeMovieObj.imdbId || activeMovieObj.externalId))
+                  .replace(/\\{season\\}/gi, String(ep.season))
+                  .replace(/\\{episode\\}/gi, String(ep.number));
+                activePlayerSources.custom = normalizeDirectEmbedUrlClient(resolved);
+                setTheaterIframeUrl(activePlayerSources.custom);
+              } else if (activePlayerSource === 'server1' || activePlayerSource === 'server2' || activePlayerSource === 'server3' || activePlayerSource === 'server4') {
+                selectPlayerSource(activePlayerSource);
+              }
             }
           };
           listWrap.appendChild(b);
@@ -7594,15 +8335,22 @@ export function buildValBrowseBlobHtml(
         detailEl.textContent = 'S' + firstEp.season + 'E' + firstEp.number + ' — ' + firstEp.name + ': ' + firstEp.summary;
       }
 
-      async function openMovie(m) {
+      async function openMovie(m, opts) {
+        if (!m) return;
+        var openOpts = opts || {};
+        var initSeason = Number(openOpts.season || 1);
+        var initEp = Number(openOpts.episode || 1);
         activeMovieObj = m;
         activeMovieEpisodes = [];
-        activeSelectedEpisode = null;
-        if (typeof setCurrentUserActivity === 'function' && m) {
-          setCurrentUserActivity('movie', 'Watching ' + m.title, m.networkOrStudio || m.source || 'Cinema', {
+        activeSelectedEpisode = { id: 0, season: initSeason, number: initEp, name: 'Episode ' + initEp, summary: '' };
+        saveCinemaContinueWatching(m, initSeason, initEp);
+
+        if (typeof setCurrentUserActivity === 'function') {
+          setCurrentUserActivity('movie', 'Watching ' + m.title, m.networkOrStudio || m.source || 'Vux Cinema', {
             id: m.id,
             externalId: m.externalId,
             source: m.source,
+            mediaType: m.mediaType || (m.isFullMovie ? 'movie' : 'tv'),
             title: m.title,
             year: m.year || '',
             watchPageUrl: m.watchPageUrl || ''
@@ -7613,99 +8361,145 @@ export function buildValBrowseBlobHtml(
         var templateUrl = tmpl
           ? normalizeDirectEmbedUrlClient(
               tmpl
-                .replace(/\\{id\\}/gi, encodeURIComponent(m.externalId))
-                .replace(/\\{imdb\\}/gi, encodeURIComponent(m.imdbId || m.externalId))
-                .replace(/\\{season\\}/gi, '1')
-                .replace(/\\{episode\\}/gi, '1')
+                .replace(/\\{id\\}/gi, encodeURIComponent(m.externalId || ''))
+                .replace(/\\{imdb\\}/gi, encodeURIComponent(m.imdbId || m.externalId || ''))
+                .replace(/\\{season\\}/gi, String(initSeason))
+                .replace(/\\{episode\\}/gi, String(initEp))
             )
           : '';
-        activePlayerSources = {
-          trailer: m.youtubeKey ? ('https://www.youtube-nocookie.com/embed/' + encodeURIComponent(m.youtubeKey) + '?autoplay=1&rel=0') : '',
-          archive: m.source === 'archive' ? ('https://archive.org/embed/' + encodeURIComponent(m.externalId)) : '',
-          custom: templateUrl
-        };
+        activePlayerSources = { server1: '', server2: '', server3: '', server4: '', server5: '', custom: templateUrl };
+        refreshCinemaServerUrls(m, initSeason, initEp);
 
         document.getElementById('movie-ov-title').textContent = m.title + (m.year ? ' (' + m.year + ')' : '');
-        document.getElementById('movie-ov-source').textContent = m.source === 'archive' ? 'FULL PUBLIC-DOMAIN MOVIE' : (m.source === 'tmdb' ? 'TMDB DISCOVERY' : 'TVMAZE SERIES');
-        document.getElementById('cinema-ov-network').textContent = m.networkOrStudio || 'Cinema';
+        document.getElementById('movie-ov-source').textContent = m.mediaType === 'tv' ? 'SERIES STREAM' : 'MOVIE STREAM';
+        document.getElementById('cinema-ov-network').textContent = m.networkOrStudio || 'Vux Cinema';
         document.getElementById('cinema-ov-rating').textContent = typeof m.rating === 'number' ? ('Rating: ★ ' + m.rating.toFixed(1) + ' / 10') : '';
         document.getElementById('cinema-ov-genres').textContent = (m.genres || []).join(' · ');
         document.getElementById('cinema-ov-synopsis').textContent = m.summary || 'No synopsis available.';
         document.getElementById('cinema-ov-cast').textContent = (m.cast && m.cast.length) ? ('Cast: ' + m.cast.join(', ')) : '';
-        var embedIn = document.getElementById('cinema-embed-input');
-        if (embedIn) embedIn.value = activePlayerSources.archive || activePlayerSources.trailer || activePlayerSources.custom || '';
+        syncAdShieldUi();
 
         var epPanel = document.getElementById('cinema-episodes-panel');
         epPanel.style.display = 'none';
         document.getElementById('movie-overlay').classList.add('open');
         if (typeof syncBackgroundActivityState === 'function') syncBackgroundActivityState();
 
-        if (m.source === 'archive') {
-          await selectPlayerSource('archive');
-          return;
-        }
+        var playTask = selectPlayerSource(activePlayerSources.custom ? 'custom' : 'server1');
 
-        if (m.source === 'tmdb') {
-          await selectPlayerSource(activePlayerSources.custom ? 'custom' : 'trailer');
-          return;
-        }
-
-        // TVMaze Show: auto-play live official trailer AND load episodes/cast concurrently
-        var trailerTask = selectPlayerSource(activePlayerSources.custom ? 'custom' : 'trailer');
-
-        try {
-          var epRes = await fetch('https://api.tvmaze.com/shows/' + encodeURIComponent(m.externalId) + '?embed[]=episodes&embed[]=cast');
-          if (epRes.ok && activeMovieObj === m) {
-            var details = await epRes.json();
-            var castArr = (details && details._embedded && Array.isArray(details._embedded.cast))
-              ? details._embedded.cast.slice(0, 8).map(function (c) {
-                  return c && c.person ? (c.person.name + (c.character && c.character.name ? ' (' + c.character.name + ')' : '')) : '';
-                }).filter(Boolean)
-              : [];
-            if (castArr.length) {
-              document.getElementById('cinema-ov-cast').textContent = 'Cast: ' + castArr.join(', ');
-            }
-            var epsRaw = (details && details._embedded && Array.isArray(details._embedded.episodes)) ? details._embedded.episodes : [];
-            activeMovieEpisodes = epsRaw.map(function (ep) {
-              return {
-                id: ep.id,
-                season: Number(ep.season || 1),
-                number: Number(ep.number || 1),
-                name: String(ep.name || ('Episode ' + (ep.number || 1))),
-                runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
-                airdate: String(ep.airdate || ''),
-                summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
-              };
-            });
-            if (activeMovieEpisodes.length > 0) {
-              var seasonNums = [];
-              activeMovieEpisodes.forEach(function (ep) {
-                if (seasonNums.indexOf(ep.season) === -1) seasonNums.push(ep.season);
+        if (m.source === 'tvmaze' && m.externalId) {
+          try {
+            var epRes = await fetch('https://api.tvmaze.com/shows/' + encodeURIComponent(m.externalId) + '?embed[]=episodes&embed[]=cast');
+            if (epRes.ok && activeMovieObj === m) {
+              var details = await epRes.json();
+              var castArr = (details && details._embedded && Array.isArray(details._embedded.cast))
+                ? details._embedded.cast.slice(0, 8).map(function (c) {
+                    return c && c.person ? (c.person.name + (c.character && c.character.name ? ' (' + c.character.name + ')' : '')) : '';
+                  }).filter(Boolean)
+                : [];
+              if (castArr.length) document.getElementById('cinema-ov-cast').textContent = 'Cast: ' + castArr.join(', ');
+              var epsRaw = (details && details._embedded && Array.isArray(details._embedded.episodes)) ? details._embedded.episodes : [];
+              activeMovieEpisodes = epsRaw.map(function (ep) {
+                return {
+                  id: ep.id,
+                  season: Number(ep.season || 1),
+                  number: Number(ep.number || 1),
+                  name: String(ep.name || ('Episode ' + (ep.number || 1))),
+                  runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
+                  airdate: String(ep.airdate || ''),
+                  summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
+                };
               });
-              seasonNums.sort(function (a, b) { return a - b; });
-              var seasonSel = document.getElementById('cinema-season-select');
-              seasonSel.innerHTML = '';
-              seasonNums.forEach(function (sn) {
-                var opt = document.createElement('option');
-                opt.value = String(sn);
-                opt.textContent = 'Season ' + sn;
-                seasonSel.appendChild(opt);
-              });
-              document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
-              epPanel.style.display = 'flex';
-              renderEpisodesForSeason(seasonNums[0]);
+              if (activeMovieEpisodes.length > 0) {
+                var seasonNums = [];
+                activeMovieEpisodes.forEach(function (ep) {
+                  if (seasonNums.indexOf(ep.season) === -1) seasonNums.push(ep.season);
+                });
+                seasonNums.sort(function (a, b) { return a - b; });
+                var seasonSel = document.getElementById('cinema-season-select');
+                seasonSel.innerHTML = '';
+                seasonNums.forEach(function (sn) {
+                  var opt = document.createElement('option');
+                  opt.value = String(sn);
+                  opt.textContent = 'Season ' + sn;
+                  seasonSel.appendChild(opt);
+                });
+                seasonSel.value = String(seasonNums.indexOf(initSeason) !== -1 ? initSeason : seasonNums[0]);
+                document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
+                epPanel.style.display = 'flex';
+                renderEpisodesForSeason(Number(seasonSel.value) || seasonNums[0]);
+              }
             }
-          }
-        } catch (_e) {}
-        await trailerTask;
+          } catch (_e) {}
+        } else if (m.mediaType === 'tv') {
+          try {
+            var tvEpRes = await fetch('https://api.tvmaze.com/singlesearch/shows?q=' + encodeURIComponent(m.title) + '&embed=episodes');
+            if (tvEpRes.ok && activeMovieObj === m) {
+              var tvDet = await tvEpRes.json();
+              var tvEps = (tvDet && tvDet._embedded && Array.isArray(tvDet._embedded.episodes)) ? tvDet._embedded.episodes : [];
+              activeMovieEpisodes = tvEps.map(function (ep) {
+                return {
+                  id: ep.id,
+                  season: Number(ep.season || 1),
+                  number: Number(ep.number || 1),
+                  name: String(ep.name || ('Episode ' + (ep.number || 1))),
+                  runtime: typeof ep.runtime === 'number' ? ep.runtime : null,
+                  airdate: String(ep.airdate || ''),
+                  summary: stripHtmlClient(ep.summary) || 'Episode synopsis unavailable.'
+                };
+              });
+              if (activeMovieEpisodes.length > 0) {
+                var tvSeasons = [];
+                activeMovieEpisodes.forEach(function (ep) {
+                  if (tvSeasons.indexOf(ep.season) === -1) tvSeasons.push(ep.season);
+                });
+                tvSeasons.sort(function (a, b) { return a - b; });
+                var tvSel = document.getElementById('cinema-season-select');
+                tvSel.innerHTML = '';
+                tvSeasons.forEach(function (sn) {
+                  var opt = document.createElement('option');
+                  opt.value = String(sn);
+                  opt.textContent = 'Season ' + sn;
+                  tvSel.appendChild(opt);
+                });
+                tvSel.value = String(tvSeasons.indexOf(initSeason) !== -1 ? initSeason : tvSeasons[0]);
+                document.getElementById('cinema-episodes-heading').textContent = m.title + ' · ' + activeMovieEpisodes.length + ' Episodes';
+                epPanel.style.display = 'flex';
+                renderEpisodesForSeason(Number(tvSel.value) || tvSeasons[0]);
+              }
+            }
+          } catch (_e) {}
+        }
+        await playTask;
       }
 
       document.querySelectorAll('#cinema-source-switcher [data-player-source]').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          var mode = btn.getAttribute('data-player-source') || 'trailer';
+          var mode = btn.getAttribute('data-player-source') || 'server1';
           selectPlayerSource(mode);
         });
       });
+
+      var adShieldBtn = document.getElementById('cinema-ad-shield-btn');
+      if (adShieldBtn) {
+        adShieldBtn.addEventListener('click', function () {
+          if (isSuperEmbedUrlOrServer()) {
+            cinemaAdShieldOn = false;
+            safeLSSet('vux_cinema_strict_sandbox', '0');
+            syncAdShieldUi();
+            showToast('Strict Sandbox Shield is disabled for SuperEmbed ("no sandboxing" compatibility).');
+            return;
+          }
+          cinemaAdShieldOn = !cinemaAdShieldOn;
+          safeLSSet('vux_cinema_strict_sandbox', cinemaAdShieldOn ? '1' : '0');
+          syncAdShieldUi();
+          var ifr = document.getElementById('cinema-player-frame');
+          if (ifr && ifr.getAttribute('src')) {
+            var curSrc = ifr.getAttribute('src');
+            ifr.src = curSrc;
+          }
+          showToast('Strict Sandbox Shield: ' + (cinemaAdShieldOn ? 'On' : 'Off'));
+        });
+      }
 
       document.getElementById('cinema-season-select').addEventListener('change', function () {
         renderEpisodesForSeason(Number(this.value) || 1);
@@ -7737,11 +8531,7 @@ export function buildValBrowseBlobHtml(
 
       document.getElementById('cinema-embed-auto').addEventListener('click', function () {
         if (!activeMovieObj) return;
-        if (activeMovieObj.source === 'archive') {
-          selectPlayerSource('archive');
-        } else {
-          openMovie(activeMovieObj);
-        }
+        selectPlayerSource('server1');
       });
 
       document.getElementById('cinema-fallback-retry').addEventListener('click', function () {
@@ -7842,24 +8632,23 @@ export function buildValBrowseBlobHtml(
           renderMoviesFiltered();
           return;
         }
-        document.getElementById('movies-status').textContent = 'Searching TVMaze & Internet Archive for "' + q + '"...';
+        document.getElementById('movies-status').textContent = 'Searching Vux Cinema for "' + q + '"...';
         var tmdbKey = (safeLSGet('valem_tmdb_api_key') || '').trim();
         try {
           var resArr = await Promise.all([
             fetch(CFG.tvmazeSearchUrl + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
-            fetch('https://archive.org/advancedsearch.php?q=' + encodeURIComponent(q + ' AND mediatype:(movies) AND collection:(feature_films)') + '&fl[]=identifier,title,description,year&rows=20&output=json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
             tmdbKey
-              ? fetch('https://api.themoviedb.org/3/search/movie?api_key=' + encodeURIComponent(tmdbKey) + '&query=' + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+              ? fetch('https://api.themoviedb.org/3/search/multi?api_key=' + encodeURIComponent(tmdbKey) + '&query=' + encodeURIComponent(q)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
               : Promise.resolve(null)
           ]);
           var mappedTv = Array.isArray(resArr[0]) ? resArr[0].map(function (entry) { return normalizeTvMazeClient(entry && entry.show); }).filter(Boolean) : [];
-          var mappedArc = (resArr[1] && resArr[1].response && Array.isArray(resArr[1].response.docs))
-            ? resArr[1].response.docs.map(normalizeArchiveClient).filter(Boolean)
+          var mappedTmdb = (resArr[1] && Array.isArray(resArr[1].results))
+            ? resArr[1].results.slice(0, 14).map(function (it) { return normalizeTmdbClient(it); }).filter(Boolean)
             : [];
-          var mappedTmdb = (resArr[2] && Array.isArray(resArr[2].results))
-            ? resArr[2].results.slice(0, 12).map(normalizeTmdbClient).filter(Boolean)
-            : [];
-          var mergedSearch = mappedTmdb.concat(mappedTv).concat(mappedArc);
+          var localHits = trendingCatalogCache.filter(function (c) {
+            return (c.title + ' ' + c.summary).toLowerCase().indexOf(q.toLowerCase()) !== -1;
+          });
+          var mergedSearch = localHits.concat(mappedTmdb).concat(mappedTv);
           if (mergedSearch.length > 0) {
             cinemaSearchResults = mergedSearch;
             renderMoviesFiltered();
@@ -7867,7 +8656,7 @@ export function buildValBrowseBlobHtml(
           } else {
             cinemaSearchResults = null;
             renderMoviesFiltered();
-            document.getElementById('movies-status').textContent = 'No live API hits — filtering local catalog';
+            document.getElementById('movies-status').textContent = 'Filtering built-in cinema catalog';
           }
         } catch (_e) {
           cinemaSearchResults = null;
@@ -7875,12 +8664,7 @@ export function buildValBrowseBlobHtml(
         }
       });
 
-      var cineruvBtn = document.getElementById('btn-launch-cineruv');
-      if (cineruvBtn) {
-        cineruvBtn.addEventListener('click', function () {
-          launchCineruvTheater();
-        });
-      }
+      syncAdShieldUi();
 
       /* Deferred until Movies view opens for faster startup */
 
@@ -10562,70 +11346,230 @@ export function buildValBrowseBlobHtml(
       function buildShellWireframeHtml(sh) {
         var p = sh.palette;
         var kind = sh.previewKind;
-        var isRight = kind === 'right-organic';
-        var isCompactRail = kind === 'compact-split' || kind === 'shadow-cloak';
-        var showLeftRail = kind === 'amoled-sidebar' || kind === 'compact-split' || kind === 'arc-tabs' || kind === 'shadow-cloak' || isRight;
-        var isDock = kind === 'macos-dock' || kind === 'utopia-clock';
-        var isCircleTiles = kind === 'cosmic-top';
-        var isAngledTabs = kind === 'cyber-angled';
 
-        var railHtml = showLeftRail
-          ? '<div class="uihub-wf-rail' + (isCompactRail ? ' compact' : '') + (isRight ? ' right' : '') + '" style="background:' + p.bgSec + ';">' +
-              '<span class="uihub-wf-dot" style="background:' + p.accent + ';opacity:1;"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-              '<span class="uihub-wf-dot" style="background:' + p.text + ';"></span>' +
-            '</div>'
-          : '';
-
-        var barStyle = isAngledTabs
-          ? 'border-bottom:1px solid ' + p.accent + ';box-shadow:0 2px 10px ' + p.accent + '44;'
-          : '';
-        var clockLine = (kind === 'utopia-clock' || kind === 'macos-dock')
-          ? '<div style="font-family:var(--font-mono);font-size:10px;font-weight:800;color:' + p.text + ';letter-spacing:0.06em;">12:48</div>'
-          : '';
-        var brandLine = kind === 'google-search'
-          ? '<div style="font-size:11px;font-weight:800;letter-spacing:-0.03em;"><span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span></div>'
-          : (kind === 'studyhub-portal'
-            ? '<div style="font-size:9px;font-weight:700;color:' + p.accent + ';">StudyHub · 25:00</div>'
-            : '<div style="font-size:9px;font-weight:800;color:' + p.accent + ';letter-spacing:0.02em;">' + (kind === 'shadow-cloak' ? 'Cloak Ready' : sh.name.split(' ')[0]) + '</div>');
-
-        var tilesHtml = '';
-        if (kind === 'google-search') {
-          tilesHtml = '<div style="display:flex;gap:4px;"><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Search</span><span style="padding:1px 6px;border-radius:3px;background:' + p.surface + ';font-size:7px;color:' + p.muted + ';">Lucky</span></div>';
-        } else if (kind === 'studyhub-portal') {
-          tilesHtml = '<div class="uihub-wf-grid"><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span><span style="width:32px;height:14px;border-radius:3px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span></div>';
-        } else {
-          for (var ti = 0; ti < 4; ti++) {
-            tilesHtml += '<span class="uihub-wf-tile' + (isCircleTiles ? ' circle' : '') + '" style="background:' + (ti === 0 ? p.accent : p.surface) + ';border:1px solid ' + p.border + ';"></span>';
-          }
-          tilesHtml = '<div class="uihub-wf-grid">' + tilesHtml + '</div>';
+        function liveWrap(inner) {
+          return '<div class="uihub-preview" style="background:' + p.bg + ';color:' + p.text + ';">' +
+            '<div class="uihub-live-viewport"><div class="uihub-live-canvas" style="background:' + p.bg + ';color:' + p.text + ';border-color:' + p.border + ';">' +
+            inner +
+            '</div></div></div>';
         }
 
+        if (kind === 'solara-desktop') {
+          return liveWrap(
+            '<div class="ulc-solara-desktop" style="background:radial-gradient(circle at 20% 20%,' + p.accent + '33,transparent 55%),' + p.bg + ';">' +
+              '<div class="ulc-solara-icons">' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.accent + ';">Browser</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Games</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Apps</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Chat</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Cinema</div>' +
+                '<div class="ulc-solara-icon" style="background:' + p.surface + ';">Studio</div>' +
+              '</div>' +
+              '<div class="ulc-solara-win" style="background:' + p.surface + 'ee;border-color:' + p.border + ';">' +
+                '<div style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid ' + p.border + ';padding-bottom:10px;">' +
+                  '<strong style="font-size:17px;">SolaraOS Workspace</strong>' +
+                  '<span style="color:' + p.accent + ';font-size:13px;font-weight:700;">● ● ●</span>' +
+                '</div>' +
+                '<div class="ulc-search-big" style="width:100%;background:' + p.bgSec + ';border-color:' + p.accent + ';color:' + p.muted + ';">' +
+                  '<span>Search the web securely...</span><span style="color:' + p.accent + ';">→</span>' +
+                '</div>' +
+                '<div class="ulc-card-row" style="justify-content:flex-start;">' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>Discord</span><span style="color:' + p.accent + ';font-size:11px;">Open</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>YouTube</span><span style="color:' + p.accent + ';font-size:11px;">Open</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.bgSec + ';border-color:' + p.border + ';"><span>Roblox / Now.gg</span><span style="color:' + p.accent + ';font-size:11px;">Play</span></div>' +
+                '</div>' +
+              '</div>' +
+              '<div class="ulc-taskbar" style="background:' + p.bgSec + 'ee;border-color:' + p.border + ';">' +
+                '<strong style="color:' + p.accent + ';font-size:14px;">⊞ Solara</strong>' +
+                '<div class="ulc-tabs"><span class="ulc-tab" style="background:' + p.accent + ';color:#000;">Browser</span><span class="ulc-tab" style="background:' + p.surface + ';">Games</span><span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span><span class="ulc-tab" style="background:' + p.surface + ';">Chat</span></div>' +
+                '<span style="font-size:13px;color:' + p.muted + ';">12:48 PM</span>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'cosmic-top') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:17px;color:' + p.accent + ';">INTERSTELLAR</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Home</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Apps</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Settings</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 50% 35%,' + p.accent + '28,transparent 65%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.text + ';text-shadow:0 0 28px ' + p.accent + ';">Interstellar</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';box-shadow:0 0 28px ' + p.accent + '44;color:' + p.muted + ';">' +
+                '<span>Search freely or enter a URL...</span><span style="color:' + p.accent + ';">GO</span>' +
+              '</div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.accent + ';">YT</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">DC</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">TT</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">GM</div>' +
+                '<div class="ulc-circle-app" style="background:' + p.surface + ';border-color:' + p.border + ';">AI</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'shadow-cloak') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:16px;color:' + p.text + ';">SHADOW // STEALTH</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.accent + ';">Proxy</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Instant Cloak</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Boss Doc</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:' + p.bg + ';">' +
+              '<div class="ulc-hero-title" style="color:' + p.accent + ';font-size:52px;">Shadow</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:10px;color:' + p.muted + ';">' +
+                '<span>Enter stealth URL or search query...</span><span style="color:' + p.accent + ';">⌘</span>' +
+              '</div>' +
+              '<div style="display:flex;gap:12px;">' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.border + ';">about:blank / :blob</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';border-color:' + p.border + ';">Esc Panic</span>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'monoxide-deck') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:16px;letter-spacing:0.14em;color:' + p.accent + ';">MONOXIDE</strong>' +
+              '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.border + ';color:' + p.muted + ';"><span>vux://monoxide</span><span>Libcurl</span></div>' +
+              '<span class="ulc-tab" style="background:' + p.accent + ';color:#000;">New Tab</span>' +
+            '</div>' +
+            '<div class="ulc-body">' +
+              '<div class="ulc-rail compact" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+                '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#000;">M</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">G</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">A</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';">C</div>' +
+              '</div>' +
+              '<div class="ulc-stage">' +
+                '<div class="ulc-hero-title" style="color:' + p.text + ';">Monoxide</div>' +
+                '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.muted + ';"><span>Search cleanly in obsidian mode...</span><span style="color:' + p.accent + ';">↵</span></div>' +
+                '<div class="ulc-card-row">' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Browser</span><span style="color:' + p.muted + ';font-size:11px;">Active</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Games</span><span style="color:' + p.muted + ';font-size:11px;">Catalog</span></div>' +
+                  '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Apps</span><span style="color:' + p.muted + ';font-size:11px;">36</span></div>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'boba-rail') {
+          return liveWrap(
+            '<div class="ulc-body">' +
+              '<div class="ulc-rail compact" style="width:74px;background:' + p.bgSec + ';border-color:' + p.accent + '55;">' +
+                '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#140d09;border-radius:18px;">Boba</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Play</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Watch</div>' +
+                '<div class="ulc-nav-item" style="background:' + p.surface + ';border-radius:14px;">Chat</div>' +
+              '</div>' +
+              '<div class="ulc-stage" style="align-items:flex-start;padding:34px 44px;background:radial-gradient(circle at 80% 20%,' + p.accent + '22,transparent 55%);">' +
+                '<div class="ulc-hero-title" style="color:' + p.accent + ';">Boba Workspace</div>' +
+                '<div class="ulc-search-big" style="width:100%;border-radius:20px;background:' + p.surface + ';border-color:' + p.accent + '88;color:' + p.muted + ';"><span>Sip &amp; browse via Scramjet + Render Wisp...</span><span style="color:' + p.accent + ';">→</span></div>' +
+                '<div class="ulc-card-row" style="justify-content:flex-start;">' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Arcade</span><span style="color:' + p.accent + ';font-size:11px;">Warm Glass</span></div>' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Music</span><span style="color:' + p.accent + ';font-size:11px;">Lofi Mix</span></div>' +
+                  '<div class="ulc-app-card" style="border-radius:18px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Social</span><span style="color:' + p.accent + ';font-size:11px;">#0001</span></div>' +
+                '</div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'frogies-arcade') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.accent + '66;">' +
+              '<strong style="font-size:18px;color:' + p.accent + ';">FROGIE&apos;S ARCADE</strong>' +
+              '<div class="ulc-tabs">' +
+                '<span class="ulc-tab" style="background:' + p.accent + ';color:#031208;">Games</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Proxy</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Apps</span>' +
+                '<span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 50% 0%,' + p.accent + '28,transparent 60%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.accent + ';">Frogie&apos;s Arcade</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.accent + ';color:' + p.muted + ';"><span>Search 1,000+ games or unblock URLs...</span><span style="color:' + p.accent + ';">PLAY</span></div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.accent + ';"><span>gn-math</span><span style="color:' + p.accent + ';font-size:11px;">Featured</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Seraph</span><span style="color:' + p.accent + ';font-size:11px;">Hot</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>CKV</span><span style="color:' + p.accent + ';font-size:11px;">Catalog</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Retro</span><span style="color:' + p.accent + ';font-size:11px;">ROMs</span></div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        if (kind === 'voya-spatial') {
+          return liveWrap(
+            '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<strong style="font-size:17px;color:' + p.accent + ';">VOYA</strong>' +
+              '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.accent + '55;color:' + p.muted + ';"><span>Spatial explorer omnibox...</span><span style="color:' + p.accent + ';">Wisp</span></div>' +
+              '<div class="ulc-tabs"><span class="ulc-tab" style="background:' + p.surface + ';">Cinema</span><span class="ulc-tab" style="background:' + p.surface + ';">Apps</span></div>' +
+            '</div>' +
+            '<div class="ulc-stage" style="background:radial-gradient(circle at 25% 30%,' + p.accent + '2b,transparent 55%);">' +
+              '<div class="ulc-hero-title" style="color:' + p.text + ';">Voya Spatial</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + 'cc;border-color:' + p.accent + ';color:' + p.muted + ';"><span>Navigate privately anywhere...</span><span style="color:' + p.accent + ';">Launch</span></div>' +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.accent + '55;"><span>Web Explorer</span><span style="color:' + p.accent + ';font-size:11px;">Scramjet v2</span></div>' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Vux Cinema</span><span style="color:' + p.accent + ';font-size:11px;">3 Servers</span></div>' +
+                '<div class="ulc-app-card" style="width:170px;background:' + p.surface + ';border-color:' + p.border + ';"><span>Discord Social</span><span style="color:' + p.accent + ';font-size:11px;">Live</span></div>' +
+              '</div>' +
+            '</div>'
+          );
+        }
+
+        var isRight = kind === 'right-organic';
+        var isCompactRail = kind === 'compact-split';
+        var showLeftRail = kind === 'amoled-sidebar' || kind === 'compact-split' || kind === 'arc-tabs' || isRight;
+        var isDock = kind === 'macos-dock' || kind === 'utopia-clock';
+        var railHtml = showLeftRail
+          ? '<div class="ulc-rail' + (isCompactRail ? ' compact' : '') + (isRight ? ' right' : '') + '" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+              '<div class="ulc-nav-item" style="background:' + p.accent + ';color:#09090b;">Browser</div>' +
+              (!isCompactRail ? '<div class="ulc-nav-item" style="background:' + p.surface + ';">Games</div><div class="ulc-nav-item" style="background:' + p.surface + ';">Cinema</div><div class="ulc-nav-item" style="background:' + p.surface + ';">Chat</div>' : '') +
+            '</div>'
+          : '';
+        var brandTitle = kind === 'google-search'
+          ? '<span style="color:#4285F4;">G</span><span style="color:#EA4335;">o</span><span style="color:#FBBC05;">o</span><span style="color:#4285F4;">g</span><span style="color:#34A853;">l</span><span style="color:#EA4335;">e</span>'
+          : (kind === 'utopia-clock' ? '12:48' : sh.name);
         var dockHtml = isDock
-          ? '<div class="uihub-wf-dock" style="background:' + p.surface + ';"><span style="background:' + p.accent + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span><span style="background:' + p.muted + ';"></span></div>'
+          ? '<div class="ulc-dock" style="background:' + p.surface + ';border-color:' + p.border + ';"><span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Browser</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Games</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Cinema</span><span class="ulc-tab" style="background:' + p.bgSec + ';">Chat</span></div>'
           : '';
 
-        return '<div class="uihub-preview" style="background:' + p.bg + ';color:' + p.text + ';">' +
-          '<div class="uihub-wf-topbar" style="background:' + p.bgSec + ';' + barStyle + '">' +
-            '<span class="uihub-wf-dots"><span></span><span></span><span></span></span>' +
-            '<span style="width:44%;height:6px;border-radius:99px;background:' + p.surface + ';border:1px solid ' + p.border + ';"></span>' +
-            '<span style="width:10px;height:6px;border-radius:3px;background:' + p.accent + ';opacity:0.8;"></span>' +
+        return liveWrap(
+          '<div class="ulc-bar" style="background:' + p.bgSec + ';border-color:' + p.border + ';">' +
+            '<strong style="font-size:15px;color:' + p.accent + ';">' + sh.name + '</strong>' +
+            '<div class="ulc-omni" style="background:' + p.surface + ';border-color:' + p.border + ';color:' + p.muted + ';"><span>vux://workspace</span><span>Scramjet v2</span></div>' +
+            '<span class="ulc-tab" style="background:' + p.accent + ';color:#09090b;">Wisp</span>' +
           '</div>' +
-          '<div class="uihub-wf-body">' +
+          '<div class="ulc-body">' +
             railHtml +
-            '<div class="uihub-wf-stage">' +
-              brandLine +
-              clockLine +
-              '<div class="uihub-wf-search" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:' + (kind === 'retro-bar' ? '2px' : '999px') + ';">' +
-                '<span style="width:40%;height:3px;border-radius:2px;background:' + p.muted + ';opacity:0.5;"></span>' +
-                '<span style="width:8px;height:5px;border-radius:99px;background:' + p.accent + ';"></span>' +
+            '<div class="ulc-stage">' +
+              '<div class="ulc-hero-title" style="color:' + (kind === 'google-search' ? '#fff' : p.accent) + ';">' + brandTitle + '</div>' +
+              '<div class="ulc-search-big" style="background:' + p.surface + ';border-color:' + p.border + ';border-radius:' + (kind === 'retro-bar' ? '6px' : '999px') + ';color:' + p.muted + ';">' +
+                '<span>Search Brave or enter URL...</span><span style="color:' + p.accent + ';">→</span>' +
               '</div>' +
-              tilesHtml +
+              '<div class="ulc-card-row">' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Games</span><span style="color:' + p.accent + ';font-size:11px;">Ready</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Cinema</span><span style="color:' + p.accent + ';font-size:11px;">Stream</span></div>' +
+                '<div class="ulc-app-card" style="background:' + p.surface + ';border-color:' + p.border + ';"><span>Apps</span><span style="color:' + p.accent + ';font-size:11px;">36</span></div>' +
+              '</div>' +
               dockHtml +
             '</div>' +
-          '</div>' +
-        '</div>';
+          '</div>'
+        );
       }
 
       function renderUiHubInto(gridEl, countEl) {
@@ -11365,7 +12309,7 @@ export function buildValBrowseBlobHtml(
         });
       });
 
-      /* ---------------- LIVE MULTI-DEVICE MQTT + MULTI-TAB PRESENCE, CHAT, DMs & WEBRTC CALLS ---------------- */
+      /* ---------------- LIVE MULTI-DEVICE MQTT + #0001 TAGS, PROFILE, FRIENDS, GROUPS, MOD & WEBRTC ---------------- */
       var onlineCountEl = document.getElementById('vux-online-count');
       var chatStatusBadgeEl = document.getElementById('chat-sync-status');
       var presenceTabId = 'vux_' + Math.random().toString(36).slice(2, 10);
@@ -11376,18 +12320,159 @@ export function buildValBrowseBlobHtml(
       var chatSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_chat_sync') : null;
       var rtcSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_rtc_sync') : null;
       var dmSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_dm_sync') : null;
+      var modSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_mod_chan') : null;
+      var friendSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_friend_chan') : null;
+      var groupSyncChan = typeof BroadcastChannel === 'function' ? new BroadcastChannel('vux_group_chan') : null;
       var seenMqttMsgIds = Object.create(null);
       var seenMqttReacts = Object.create(null);
       var seenRtcOps = Object.create(null);
       var seenDmIds = Object.create(null);
+      var seenModIds = Object.create(null);
+      var seenGroupMsgIds = Object.create(null);
       var lastChatSendAt = 0;
 
+      function formatTagClient(num) {
+        var clamped = Math.max(1, Math.min(99999, Math.floor(Number(num) || 2)));
+        var s = String(clamped);
+        while (s.length < 4) s = '0' + s;
+        return '#' + s;
+      }
+
+      function parseTagNumClient(raw) {
+        var m = String(raw || '').trim().match(/^#?(\\d{1,5})$/);
+        if (!m) return null;
+        var v = Number(m[1]);
+        return isFinite(v) && v >= 1 ? v : null;
+      }
+
+      function normalizeTagClient(raw) {
+        var n = parseTagNumClient(raw);
+        return n ? formatTagClient(n) : '';
+      }
+
+      function hashPinClient(pin, salt) {
+        var input = String(salt || 'vux-owner-0001') + '::' + String(pin || '').trim();
+        var h1 = 0x811c9dc5;
+        var h2 = 0x9e3779b9;
+        for (var i = 0; i < input.length; i++) {
+          var c = input.charCodeAt(i);
+          h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+          h2 = Math.imul(h2 ^ (c + i * 17), 0x85ebca6b) >>> 0;
+        }
+        return ('00000000' + h1.toString(16)).slice(-8) + ('00000000' + h2.toString(16)).slice(-8);
+      }
+
+      function createOwnerModSig(targetTag, action, ts, pinHash) {
+        return hashPinClient(String(targetTag) + '|' + String(action) + '|' + String(ts) + '|' + String(pinHash), 'vux-mod-sig-v1');
+      }
+
+      var avatarPresetsList = Array.isArray(CFG.avatarPresets) ? CFG.avatarPresets : [];
+      function findAvatarPresetById(id) {
+        for (var i = 0; i < avatarPresetsList.length; i++) {
+          if (avatarPresetsList[i] && avatarPresetsList[i].id === id) return avatarPresetsList[i];
+        }
+        return avatarPresetsList[0] || null;
+      }
+
+      function allocateNextSequentialTag() {
+        var cur = Number(safeLSGet('vux_id_counter_v1') || '1');
+        var next = Math.max(2, (isFinite(cur) ? Math.floor(cur) : 1) + 1);
+        safeLSSet('vux_id_counter_v1', String(next));
+        var t = formatTagClient(next);
+        safeLSSet('vux_user_tag_v1', t);
+        return t;
+      }
+
+      var initialStoredTag = normalizeTagClient(safeLSGet('vux_user_tag_v1'));
+      var ownerClaimedFlag = safeLSGet('vux_owner_claimed_v1') === '1' && Boolean(safeLSGet('vux_owner_pin_hash_v1'));
+      if (!initialStoredTag || (initialStoredTag === '#0001' && !ownerClaimedFlag)) {
+        initialStoredTag = allocateNextSequentialTag();
+      } else {
+        var existingNum = parseTagNumClient(initialStoredTag);
+        if (existingNum && existingNum > Number(safeLSGet('vux_id_counter_v1') || '1')) {
+          safeLSSet('vux_id_counter_v1', String(existingNum));
+        }
+      }
+
       var CHAT_COLORS = ['#ffffff', '#38bdf8', '#34d399', '#a855f7', '#f59e0b', '#ec4899'];
-      var chatProfile = { name: 'Guest-' + Math.floor(100 + Math.random() * 899), color: CHAT_COLORS[1] };
+      var chatProfile = {
+        name: ownerClaimedFlag ? 'Val' : ('Guest-' + initialStoredTag.replace('#', '')),
+        color: CHAT_COLORS[1],
+        tag: ownerClaimedFlag ? '#0001' : initialStoredTag,
+        prevTag: initialStoredTag === '#0001' ? '' : initialStoredTag,
+        bio: '',
+        status: 'online',
+        border: ownerClaimedFlag ? 'owner-gold' : 'none',
+        avatarPresetId: 'preset-1',
+        avatarDataUrl: '',
+        isOwner: ownerClaimedFlag
+      };
       try {
         var savedProf = safeLSGet('vux_chat_profile');
-        if (savedProf) chatProfile = Object.assign(chatProfile, JSON.parse(savedProf));
+        if (savedProf) {
+          var parsedProf = JSON.parse(savedProf);
+          if (parsedProf && typeof parsedProf === 'object') {
+            chatProfile = Object.assign(chatProfile, parsedProf);
+          }
+        }
       } catch (_e) {}
+      if (!ownerClaimedFlag) {
+        chatProfile.isOwner = false;
+        if (!chatProfile.tag || chatProfile.tag === '#0001') {
+          chatProfile.tag = chatProfile.prevTag && chatProfile.prevTag !== '#0001' ? chatProfile.prevTag : initialStoredTag;
+        }
+      } else {
+        chatProfile.isOwner = true;
+        chatProfile.tag = '#0001';
+      }
+      safeLSSet('vux_user_tag_v1', chatProfile.tag);
+      safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+
+      var bannedTagsMap = Object.create(null);
+      var mutedTagsMap = Object.create(null);
+      try {
+        var sb = safeLSGet('vux_banned_tags_v1');
+        if (sb) bannedTagsMap = JSON.parse(sb) || Object.create(null);
+      } catch (_e) {}
+      try {
+        var sm = safeLSGet('vux_muted_tags_v1');
+        if (sm) mutedTagsMap = JSON.parse(sm) || Object.create(null);
+      } catch (_e) {}
+
+      var friendsList = [];
+      var friendRequests = [];
+      try {
+        var sf = safeLSGet('vux_friends_v1');
+        if (sf) friendsList = JSON.parse(sf) || [];
+      } catch (_e) {}
+      try {
+        var sfr = safeLSGet('vux_friend_reqs_v1');
+        if (sfr) friendRequests = JSON.parse(sfr) || [];
+      } catch (_e) {}
+
+      var groupChats = [];
+      var groupMessagesMap = Object.create(null);
+      try {
+        var sg = safeLSGet('vux_group_chats_v1');
+        if (sg) groupChats = JSON.parse(sg) || [];
+      } catch (_e) {}
+      try {
+        var sgm = safeLSGet('vux_group_msgs_v1');
+        if (sgm) groupMessagesMap = JSON.parse(sgm) || Object.create(null);
+      } catch (_e) {}
+
+      function persistModLists() {
+        try { safeLSSet('vux_banned_tags_v1', JSON.stringify(bannedTagsMap)); } catch (_e) {}
+        try { safeLSSet('vux_muted_tags_v1', JSON.stringify(mutedTagsMap)); } catch (_e) {}
+      }
+      function persistFriends() {
+        try { safeLSSet('vux_friends_v1', JSON.stringify(friendsList.slice(0, 120))); } catch (_e) {}
+        try { safeLSSet('vux_friend_reqs_v1', JSON.stringify(friendRequests.slice(0, 60))); } catch (_e) {}
+      }
+      function persistGroups() {
+        try { safeLSSet('vux_group_chats_v1', JSON.stringify(groupChats.slice(0, 40))); } catch (_e) {}
+        try { safeLSSet('vux_group_msgs_v1', JSON.stringify(groupMessagesMap)); } catch (_e) {}
+      }
 
       var currentUserActivity = { kind: 'browsing', label: 'Browsing Vux', detail: '', payload: null };
 
@@ -11405,35 +12490,102 @@ export function buildValBrowseBlobHtml(
         };
       }
 
-      function upsertPresencePeer(id, name, color, activity) {
+      function applyAvatarVisual(el, metaObj) {
+        if (!el) return;
+        var m = metaObj || {};
+        var nm = String(m.name || 'V').trim() || 'V';
+        var col = /^#[0-9a-f]{6}$/i.test(String(m.color || '')) ? m.color : '#38bdf8';
+        var border = String(m.border || 'none');
+        el.className = 'chat-avatar av-border-' + (border === 'neon-pulse' || border === 'prismatic' || border === 'owner-gold' || border === 'cyber-scan' ? border : 'none');
+        el.innerHTML = '';
+        var dataUrl = String(m.avatarDataUrl || '');
+        if (dataUrl.indexOf('data:image/') === 0) {
+          el.style.background = '#111114';
+          var img = document.createElement('img');
+          img.src = dataUrl;
+          img.alt = nm;
+          el.appendChild(img);
+          return;
+        }
+        var preset = m.avatarPresetId ? findAvatarPresetById(m.avatarPresetId) : null;
+        if (preset) {
+          el.style.background = preset.gradient;
+          el.style.color = '#ffffff';
+          var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 36 36');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2.1');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          var path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', preset.glyphPath);
+          svg.appendChild(path);
+          el.appendChild(svg);
+          return;
+        }
+        el.style.background = col;
+        el.style.color = getContrastInk(col);
+        el.textContent = nm.charAt(0).toUpperCase();
+      }
+
+      function buildSelfPresenceEnvelope(op) {
+        return {
+          op: op || 'ping',
+          type: op || 'ping',
+          id: presenceTabId,
+          tag: chatProfile.tag,
+          name: chatProfile.name,
+          color: chatProfile.color,
+          bio: chatProfile.bio || '',
+          status: chatProfile.status || 'online',
+          border: chatProfile.border || 'none',
+          avatarPresetId: chatProfile.avatarPresetId || 'preset-1',
+          avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+          isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
+          activity: currentUserActivity
+        };
+      }
+
+      function upsertPresencePeer(id, dataObj, colorArg, actArg) {
         if (!id) return;
+        var info = (dataObj && typeof dataObj === 'object') ? dataObj : { name: dataObj, color: colorArg, activity: actArg };
         presencePeers[id] = Date.now();
-        var prev = presenceMeta[id];
-        var nextAct = activity ? sanitizeActivityPayload(activity) : (id === presenceTabId ? sanitizeActivityPayload(currentUserActivity) : (prev ? prev.activity : null));
+        var prev = presenceMeta[id] || {};
+        var tagVal = normalizeTagClient(info.tag) || prev.tag || '';
+        var tagN = parseTagNumClient(tagVal);
+        if (tagN && tagN > Number(safeLSGet('vux_id_counter_v1') || '1')) {
+          safeLSSet('vux_id_counter_v1', String(tagN));
+        }
+        var nextAct = info.activity ? sanitizeActivityPayload(info.activity) : (id === presenceTabId ? sanitizeActivityPayload(currentUserActivity) : (prev.activity || null));
+        var isOwnerPeer = Boolean(info.isOwner && tagVal === '#0001');
         presenceMeta[id] = {
           id: id,
-          name: String(name || (id === presenceTabId ? chatProfile.name : 'Vux User')).slice(0, 24),
-          color: /^#[0-9a-f]{6}$/i.test(String(color || '')) ? color : '#38bdf8',
+          tag: tagVal || '#0002',
+          name: String(info.name || prev.name || (id === presenceTabId ? chatProfile.name : 'Vux User')).slice(0, 24),
+          color: /^#[0-9a-f]{6}$/i.test(String(info.color || '')) ? info.color : (prev.color || '#38bdf8'),
+          bio: String(info.bio !== undefined ? info.bio : (prev.bio || '')).slice(0, 100),
+          status: String(info.status || prev.status || 'online'),
+          border: String(info.border || prev.border || 'none'),
+          avatarPresetId: String(info.avatarPresetId || prev.avatarPresetId || 'preset-1'),
+          avatarDataUrl: String(info.avatarDataUrl !== undefined ? info.avatarDataUrl : (prev.avatarDataUrl || '')),
+          isOwner: isOwnerPeer,
           activity: nextAct,
           lastSeen: Date.now()
         };
       }
-      upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+      upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
 
       function broadcastPresencePingNow() {
+        var env = buildSelfPresenceEnvelope('ping');
+        upsertPresencePeer(presenceTabId, env);
+        if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
         if (presenceChan) {
-          try {
-            presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-          } catch (_e) {}
+          try { presenceChan.postMessage(env); } catch (_e) {}
         }
         if (typeof mqttPublishJson === 'function' && typeof mqttReady !== 'undefined' && mqttReady) {
-          mqttPublishJson('vux-global-chat-v1/presence', {
-            id: presenceTabId,
-            name: chatProfile.name,
-            color: chatProfile.color,
-            activity: currentUserActivity,
-            op: 'ping'
-          });
+          mqttPublishJson('vux-global-chat-v1/presence', env);
         }
       }
 
@@ -11444,8 +12596,9 @@ export function buildValBrowseBlobHtml(
           detail: String(detail || '').slice(0, 48),
           payload: payload || null
         };
-        upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+        upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
         if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
         broadcastPresencePingNow();
       }
 
@@ -11470,7 +12623,7 @@ export function buildValBrowseBlobHtml(
 
       function updateOnlineBadgeCount() {
         var now = Date.now();
-        upsertPresencePeer(presenceTabId, chatProfile.name, chatProfile.color, currentUserActivity);
+        upsertPresencePeer(presenceTabId, buildSelfPresenceEnvelope('ping'));
         var count = 0;
         Object.keys(presencePeers).forEach(function (id) {
           if (now - presencePeers[id] > 42000) {
@@ -11483,29 +12636,27 @@ export function buildValBrowseBlobHtml(
         if (onlineCountEl) {
           onlineCountEl.textContent = Math.max(1, count) + ' active';
         }
-        if (typeof renderChatOnlineUsers === 'function') {
-          renderChatOnlineUsers();
-        }
+        if (typeof renderChatOnlineUsers === 'function') renderChatOnlineUsers();
+        if (typeof renderActivityFeed === 'function') renderActivityFeed();
+        if (typeof renderOwnerModLists === 'function') renderOwnerModLists();
       }
 
       if (presenceChan) {
         presenceChan.onmessage = function (ev) {
           if (!ev || !ev.data) return;
-          if (ev.data.type === 'ping' && ev.data.id) {
-            upsertPresencePeer(ev.data.id, ev.data.name, ev.data.color, ev.data.activity);
+          if ((ev.data.type === 'ping' || ev.data.op === 'ping') && ev.data.id) {
+            upsertPresencePeer(ev.data.id, ev.data);
             updateOnlineBadgeCount();
-          } else if (ev.data.type === 'bye' && ev.data.id) {
+          } else if ((ev.data.type === 'bye' || ev.data.op === 'bye') && ev.data.id) {
             delete presencePeers[ev.data.id];
             delete presenceMeta[ev.data.id];
             updateOnlineBadgeCount();
           }
         };
-        try {
-          presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-        } catch (_e) {}
+        try { presenceChan.postMessage(buildSelfPresenceEnvelope('ping')); } catch (_e) {}
       }
 
-      /* Pure-JS MQTT 3.1.1 over WebSockets (Cross-Device Real-Time Room, Presence, DMs & WebRTC Signaling) */
+      /* Pure-JS MQTT 3.1.1 over WebSockets (Cross-Device Real-Time Room, Presence, DMs, Friends, Groups, Mod & WebRTC) */
       var MQTT_BROKERS = ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
       var mqttBrokerIdx = 0;
       var mqttSocket = null;
@@ -11584,26 +12735,29 @@ export function buildValBrowseBlobHtml(
         } catch (_e) {}
       }
 
+      function subscribeSocialMqttTopics() {
+        if (!mqttReady) return;
+        mqttSendSubscribe([
+          'vux-global-chat-v1/msg/+',
+          'vux-global-chat-v1/react/+',
+          'vux-global-chat-v1/presence',
+          'vux-global-chat-v1/rtc/' + presenceTabId,
+          'vux-global-chat-v1/dm/' + presenceTabId,
+          'vux-global-chat-v1/friend/' + chatProfile.tag,
+          'vux-global-chat-v1/group-invite/' + chatProfile.tag,
+          'vux-global-chat-v1/group-msg/+',
+          'vux-global-chat-v1/mod'
+        ]);
+      }
+
       function handleMqttIncomingPacket(byte0, pkt) {
         var ptype = byte0 >> 4;
         if (ptype === 2) {
           if (pkt.length >= 2 && pkt[1] === 0) {
             mqttReady = true;
             setChatSyncStatusLabel('MQTT Live');
-            mqttSendSubscribe([
-              'vux-global-chat-v1/msg/+',
-              'vux-global-chat-v1/react/+',
-              'vux-global-chat-v1/presence',
-              'vux-global-chat-v1/rtc/' + presenceTabId,
-              'vux-global-chat-v1/dm/' + presenceTabId
-            ]);
-            mqttPublishJson('vux-global-chat-v1/presence', {
-              id: presenceTabId,
-              name: chatProfile.name,
-              color: chatProfile.color,
-              activity: currentUserActivity,
-              op: 'ping'
-            });
+            subscribeSocialMqttTopics();
+            mqttPublishJson('vux-global-chat-v1/presence', buildSelfPresenceEnvelope('ping'));
           }
           return;
         }
@@ -11626,24 +12780,47 @@ export function buildValBrowseBlobHtml(
                 delete presenceMeta[data.id];
                 updateOnlineBadgeCount();
               } else if (data.id) {
-                upsertPresencePeer(data.id, data.name, data.color, data.activity);
+                upsertPresencePeer(data.id, data);
                 updateOnlineBadgeCount();
               }
             } else if (topic.indexOf('vux-global-chat-v1/rtc/') === 0) {
               if (typeof handleRtcSignal === 'function') handleRtcSignal(data);
             } else if (topic.indexOf('vux-global-chat-v1/dm/') === 0) {
               if (typeof handleIncomingDmPayload === 'function') handleIncomingDmPayload(data);
+            } else if (topic.indexOf('vux-global-chat-v1/friend/') === 0) {
+              if (typeof handleIncomingFriendEvent === 'function') handleIncomingFriendEvent(data);
+            } else if (topic.indexOf('vux-global-chat-v1/group-invite/') === 0) {
+              if (typeof handleIncomingGroupInvite === 'function') handleIncomingGroupInvite(data);
+            } else if (topic.indexOf('vux-global-chat-v1/group-msg/') === 0) {
+              if (typeof handleIncomingGroupMsg === 'function') handleIncomingGroupMsg(data);
+            } else if (topic === 'vux-global-chat-v1/mod') {
+              if (typeof handleIncomingModEvent === 'function') handleIncomingModEvent(data);
             } else if (topic.indexOf('vux-global-chat-v1/msg/') === 0) {
               if (!data.id || !data.text || seenMqttMsgIds[data.id]) return;
               seenMqttMsgIds[data.id] = true;
               if (chatMessages.some(function (m) { return m && m.id === data.id; })) return;
-              if (data.peerId && data.author) upsertPresencePeer(data.peerId, data.author, data.avatarColor);
+              if (data.peerId && data.author) {
+                upsertPresencePeer(data.peerId, {
+                  name: data.author,
+                  color: data.avatarColor,
+                  tag: data.authorTag,
+                  isOwner: data.isOwner,
+                  avatarPresetId: data.avatarPresetId,
+                  avatarDataUrl: data.avatarDataUrl,
+                  border: data.avatarBorder
+                });
+              }
               chatMessages.push({
                 id: String(data.id).slice(0, 64),
                 channelId: String(data.channelId || 'general').slice(0, 24),
                 peerId: data.peerId ? String(data.peerId).slice(0, 32) : undefined,
                 author: String(data.author || 'Guest').slice(0, 24),
+                authorTag: normalizeTagClient(data.authorTag) || undefined,
+                isOwner: Boolean(data.isOwner && data.authorTag === '#0001'),
                 avatarColor: /^#[0-9a-f]{6}$/i.test(String(data.avatarColor || '')) ? data.avatarColor : '#ffffff',
+                avatarPresetId: data.avatarPresetId ? String(data.avatarPresetId) : undefined,
+                avatarDataUrl: data.avatarDataUrl ? String(data.avatarDataUrl) : undefined,
+                avatarBorder: data.avatarBorder ? String(data.avatarBorder) : undefined,
                 text: String(data.text).slice(0, 420),
                 activityCard: sanitizeActivityPayload(data.activityCard),
                 timestamp: Number(data.timestamp) || Date.now(),
@@ -11712,13 +12889,7 @@ export function buildValBrowseBlobHtml(
               if (ws.readyState === 1) {
                 try { ws.send(new Uint8Array([0xc0, 0x00])); } catch (_e) {}
                 if (mqttReady) {
-                  mqttPublishJson('vux-global-chat-v1/presence', {
-                    id: presenceTabId,
-                    name: chatProfile.name,
-                    color: chatProfile.color,
-                    activity: currentUserActivity,
-                    op: 'ping'
-                  });
+                  mqttPublishJson('vux-global-chat-v1/presence', buildSelfPresenceEnvelope('ping'));
                 }
               }
             }, 15000);
@@ -11745,19 +12916,12 @@ export function buildValBrowseBlobHtml(
         if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat' && !activeCallPeerId) {
           return;
         }
+        var env = buildSelfPresenceEnvelope('ping');
         if (presenceChan) {
-          try {
-            presenceChan.postMessage({ type: 'ping', id: presenceTabId, name: chatProfile.name, color: chatProfile.color, activity: currentUserActivity });
-          } catch (_e) {}
+          try { presenceChan.postMessage(env); } catch (_e) {}
         }
         if (mqttReady) {
-          mqttPublishJson('vux-global-chat-v1/presence', {
-            id: presenceTabId,
-            name: chatProfile.name,
-            color: chatProfile.color,
-            activity: currentUserActivity,
-            op: 'ping'
-          });
+          mqttPublishJson('vux-global-chat-v1/presence', env);
         }
         updateOnlineBadgeCount();
       }, 15000);
@@ -11765,7 +12929,7 @@ export function buildValBrowseBlobHtml(
       window.addEventListener('beforeunload', function () {
         if (typeof teardownActiveCall === 'function') teardownActiveCall(true);
         if (presenceChan) {
-          try { presenceChan.postMessage({ type: 'bye', id: presenceTabId }); } catch (_e) {}
+          try { presenceChan.postMessage({ type: 'bye', op: 'bye', id: presenceTabId }); } catch (_e) {}
         }
         if (mqttReady) {
           mqttPublishJson('vux-global-chat-v1/presence', { id: presenceTabId, op: 'bye' });
@@ -11842,12 +13006,15 @@ export function buildValBrowseBlobHtml(
       }
       setTimeout(function () { probeWispLatency(false); }, 1800);
 
-      /* ---------------- 1-ON-1 WEBRTC VOICE CALLING & RIGHT-CLICK USER CONTEXT MENU ---------------- */
+      /* ---------------- 1-ON-1 WEBRTC VOICE CALLING, SOUNDBOARD & CONTEXT MENU ---------------- */
       var ctxMenuEl = document.getElementById('vux-user-ctx-menu');
       var ctxTargetLabel = document.getElementById('vux-ctx-target-label');
       var ctxCallBtn = document.getElementById('ctx-call-user');
       var ctxDmBtn = document.getElementById('ctx-dm-user');
+      var ctxFriendBtn = document.getElementById('ctx-friend-user');
       var ctxCopyBtn = document.getElementById('ctx-copy-user');
+      var ctxMuteBtn = document.getElementById('ctx-mute-user');
+      var ctxBanBtn = document.getElementById('ctx-ban-user');
       var ctxTargetUser = null;
 
       var incCallModal = document.getElementById('vux-incoming-call-modal');
@@ -11891,9 +13058,20 @@ export function buildValBrowseBlobHtml(
         var ids = Object.keys(presenceMeta);
         for (var i = 0; i < ids.length; i++) {
           var pm = presenceMeta[ids[i]];
-          if (pm && pm.id !== presenceTabId && String(pm.name || '').toLowerCase() === lower) {
+          if (pm && pm.id !== presenceTabId && (String(pm.name || '').toLowerCase() === lower || String(pm.tag || '').toLowerCase() === lower)) {
             return pm.id;
           }
+        }
+        return '';
+      }
+
+      function resolvePeerIdByTag(tag) {
+        var norm = normalizeTagClient(tag);
+        if (!norm) return '';
+        var ids = Object.keys(presenceMeta);
+        for (var i = 0; i < ids.length; i++) {
+          var pm = presenceMeta[ids[i]];
+          if (pm && pm.id !== presenceTabId && pm.tag === norm) return pm.id;
         }
         return '';
       }
@@ -11903,6 +13081,7 @@ export function buildValBrowseBlobHtml(
         var msg = Object.assign({
           seq: Date.now() + '_' + Math.random().toString(36).slice(2, 6),
           from: presenceTabId,
+          fromTag: chatProfile.tag,
           fromName: chatProfile.name || 'Guest',
           fromColor: chatProfile.color || '#38bdf8',
           to: targetPeerId
@@ -11914,6 +13093,82 @@ export function buildValBrowseBlobHtml(
           mqttPublishJson('vux-global-chat-v1/rtc/' + targetPeerId, msg);
         }
       }
+
+      function playCallSoundboardFx(soundId) {
+        try {
+          var AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          var ctx = rtcState.audioCtx || new AC();
+          rtcState.audioCtx = ctx;
+          if (ctx.state === 'suspended') ctx.resume().catch(function () {});
+          var t0 = ctx.currentTime;
+          if (soundId === 'airhorn') {
+            [370, 440, 554.37].forEach(function (f) {
+              var o = ctx.createOscillator();
+              var g = ctx.createGain();
+              o.type = 'sawtooth';
+              o.frequency.setValueAtTime(f, t0);
+              o.frequency.linearRampToValueAtTime(f * 0.96, t0 + 0.55);
+              g.gain.setValueAtTime(0.001, t0);
+              g.gain.linearRampToValueAtTime(0.07, t0 + 0.03);
+              g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.58);
+              o.connect(g);
+              g.connect(ctx.destination);
+              o.start(t0);
+              o.stop(t0 + 0.6);
+            });
+          } else if (soundId === 'vine-boom') {
+            var bo = ctx.createOscillator();
+            var bg = ctx.createGain();
+            bo.type = 'sine';
+            bo.frequency.setValueAtTime(115, t0);
+            bo.frequency.exponentialRampToValueAtTime(34, t0 + 0.55);
+            bg.gain.setValueAtTime(0.24, t0);
+            bg.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.72);
+            bo.connect(bg);
+            bg.connect(ctx.destination);
+            bo.start(t0);
+            bo.stop(t0 + 0.74);
+          } else if (soundId === 'applause') {
+            for (var k = 0; k < 6; k++) {
+              var ao = ctx.createOscillator();
+              var ag = ctx.createGain();
+              ao.type = 'triangle';
+              ao.frequency.setValueAtTime(320 + k * 55, t0 + k * 0.07);
+              ag.gain.setValueAtTime(0.001, t0 + k * 0.07);
+              ag.gain.linearRampToValueAtTime(0.06, t0 + k * 0.07 + 0.015);
+              ag.gain.exponentialRampToValueAtTime(0.0001, t0 + k * 0.07 + 0.14);
+              ao.connect(ag);
+              ag.connect(ctx.destination);
+              ao.start(t0 + k * 0.07);
+              ao.stop(t0 + k * 0.07 + 0.16);
+            }
+          } else {
+            var br = ctx.createOscillator();
+            var brg = ctx.createGain();
+            br.type = 'sawtooth';
+            br.frequency.setValueAtTime(175, t0);
+            br.frequency.exponentialRampToValueAtTime(98, t0 + 0.34);
+            brg.gain.setValueAtTime(0.09, t0);
+            brg.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.36);
+            br.connect(brg);
+            brg.connect(ctx.destination);
+            br.start(t0);
+            br.stop(t0 + 0.38);
+          }
+        } catch (_e) {}
+      }
+
+      document.querySelectorAll('#vux-call-sfx-row [data-callsfx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var sid = btn.getAttribute('data-callsfx') || 'airhorn';
+          if (!rtcState.deafened) playCallSoundboardFx(sid);
+          if (rtcState.peerId && rtcState.callId) {
+            sendRtcSignal(rtcState.peerId, { op: 'call-sfx', callId: rtcState.callId, soundId: sid });
+          }
+          showToast('Soundboard: ' + btn.textContent);
+        });
+      });
 
       function playCallRingtoneBurst() {
         try {
@@ -12118,7 +13373,12 @@ export function buildValBrowseBlobHtml(
       }
 
       async function initiateVoiceCall(target) {
-        if (!target || !target.peerId || target.peerId === presenceTabId) {
+        if (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]) {
+          showToast('Voice calling disabled while banned.');
+          return;
+        }
+        var resolvedId = (target && target.peerId) || (target && target.tag ? resolvePeerIdByTag(target.tag) : '');
+        if (!resolvedId || resolvedId === presenceTabId) {
           showToast('That user is currently offline or is your own session.');
           return;
         }
@@ -12134,14 +13394,14 @@ export function buildValBrowseBlobHtml(
           var stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
           var cid = 'call_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
           rtcState.callId = cid;
-          rtcState.peerId = target.peerId;
+          rtcState.peerId = resolvedId;
           rtcState.peerName = target.name || 'Vux User';
           rtcState.peerColor = target.color || '#38bdf8';
           rtcState.localStream = stream;
           updateCallDockUi('Calling...');
-          sendRtcSignal(target.peerId, { op: 'call-invite', callId: cid });
+          sendRtcSignal(resolvedId, { op: 'call-invite', callId: cid });
           showToast('Calling ' + rtcState.peerName + '...');
-        } catch (err) {
+        } catch (_err) {
           teardownActiveCall(false);
           showToast('Microphone permission required for voice calls.');
         }
@@ -12185,10 +13445,10 @@ export function buildValBrowseBlobHtml(
         if (data.op !== 'rtc-ice' && seenRtcOps[sigKey]) return;
         seenRtcOps[sigKey] = true;
 
-        if (data.fromName) upsertPresencePeer(data.from, data.fromName, data.fromColor);
+        if (data.fromName) upsertPresencePeer(data.from, { name: data.fromName, color: data.fromColor, tag: data.fromTag });
 
         if (data.op === 'call-invite') {
-          if (rtcState.callId || rtcState.incomingOffer) {
+          if (rtcState.callId || rtcState.incomingOffer || (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag])) {
             sendRtcSignal(data.from, { op: 'call-decline', callId: data.callId, busy: true });
             return;
           }
@@ -12198,7 +13458,7 @@ export function buildValBrowseBlobHtml(
             incAvatarEl.style.color = getContrastInk(data.fromColor || '#38bdf8');
             incAvatarEl.textContent = String(data.fromName || 'V').charAt(0).toUpperCase();
           }
-          if (incNameEl) incNameEl.textContent = data.fromName || 'Vux User';
+          if (incNameEl) incNameEl.textContent = (data.fromName || 'Vux User') + (data.fromTag ? (' (' + data.fromTag + ')') : '');
           if (incCallModal) incCallModal.classList.add('open');
           playCallRingtoneBurst();
           if (rtcState.ringTimer) clearInterval(rtcState.ringTimer);
@@ -12227,6 +13487,11 @@ export function buildValBrowseBlobHtml(
           if (rtcState.callId === data.callId) {
             showToast((rtcState.peerName || 'Peer') + ' ended the call.');
             teardownActiveCall(false);
+          }
+        } else if (data.op === 'call-sfx') {
+          if (rtcState.callId === data.callId && !rtcState.deafened) {
+            playCallSoundboardFx(data.soundId || 'airhorn');
+            showToast((data.fromName || 'Peer') + ' played ' + String(data.soundId || 'SFX'));
           }
         } else if (data.op === 'rtc-offer') {
           if (!rtcState.callId || rtcState.callId !== data.callId) return;
@@ -12299,14 +13564,16 @@ export function buildValBrowseBlobHtml(
 
       function openUserContextMenu(clientX, clientY, userObj) {
         if (!ctxMenuEl || !userObj) return;
-        var resolvedPeer = userObj.peerId || resolvePeerIdByName(userObj.name);
+        var targetTag = normalizeTagClient(userObj.tag);
+        var resolvedPeer = userObj.peerId || (targetTag ? resolvePeerIdByTag(targetTag) : resolvePeerIdByName(userObj.name));
         ctxTargetUser = {
           peerId: resolvedPeer,
+          tag: targetTag || '',
           name: String(userObj.name || 'Guest').slice(0, 24),
           color: userObj.color || '#38bdf8'
         };
         if (ctxTargetLabel) {
-          ctxTargetLabel.textContent = ctxTargetUser.name + (resolvedPeer === presenceTabId ? ' (You)' : (resolvedPeer ? ' · Online' : ' · Offline'));
+          ctxTargetLabel.textContent = ctxTargetUser.name + (ctxTargetUser.tag ? (' ' + ctxTargetUser.tag) : '') + (resolvedPeer === presenceTabId ? ' (You)' : (resolvedPeer ? ' · Online' : ' · Offline'));
         }
         if (ctxCallBtn) {
           var canCall = Boolean(resolvedPeer && resolvedPeer !== presenceTabId);
@@ -12316,8 +13583,20 @@ export function buildValBrowseBlobHtml(
         if (ctxDmBtn) {
           ctxDmBtn.disabled = resolvedPeer === presenceTabId;
         }
-        var maxX = Math.max(8, window.innerWidth - 210);
-        var maxY = Math.max(8, window.innerHeight - 150);
+        if (ctxFriendBtn) {
+          ctxFriendBtn.disabled = !ctxTargetUser.tag || ctxTargetUser.tag === chatProfile.tag;
+        }
+        var showOwnerTools = Boolean(chatProfile.isOwner && chatProfile.tag === '#0001' && ctxTargetUser.tag && ctxTargetUser.tag !== '#0001');
+        if (ctxMuteBtn) {
+          ctxMuteBtn.style.display = showOwnerTools ? 'flex' : 'none';
+          ctxMuteBtn.textContent = (ctxTargetUser.tag && mutedTagsMap[ctxTargetUser.tag]) ? ('🔊 Unmute ' + ctxTargetUser.tag) : ('🔇 Mute ' + (ctxTargetUser.tag || '#ID'));
+        }
+        if (ctxBanBtn) {
+          ctxBanBtn.style.display = showOwnerTools ? 'flex' : 'none';
+          ctxBanBtn.textContent = (ctxTargetUser.tag && bannedTagsMap[ctxTargetUser.tag]) ? ('🔓 Unban ' + ctxTargetUser.tag) : ('🔨 Ban ' + (ctxTargetUser.tag || '#ID'));
+        }
+        var maxX = Math.max(8, window.innerWidth - 220);
+        var maxY = Math.max(8, window.innerHeight - 210);
         ctxMenuEl.style.left = Math.min(maxX, Math.max(8, clientX)) + 'px';
         ctxMenuEl.style.top = Math.min(maxY, Math.max(8, clientY)) + 'px';
         ctxMenuEl.classList.add('open');
@@ -12346,23 +13625,860 @@ export function buildValBrowseBlobHtml(
           }
         });
       }
+      if (ctxFriendBtn) {
+        ctxFriendBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) sendFriendRequestToTag(t.tag, t.name);
+        });
+      }
       if (ctxCopyBtn) {
         ctxCopyBtn.addEventListener('click', function () {
           var t = ctxTargetUser;
           closeUserContextMenu();
           if (t && t.name) {
-            try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.name); } catch (_e) {}
-            showToast('Copied username: ' + t.name);
+            var copyText = t.name + (t.tag ? (' ' + t.tag) : '');
+            try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(copyText); } catch (_e) {}
+            showToast('Copied: ' + copyText);
           }
+        });
+      }
+      if (ctxMuteBtn) {
+        ctxMuteBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) {
+            var act = mutedTagsMap[t.tag] ? 'unmute' : 'mute';
+            dispatchOwnerModAction(t.tag, act, '');
+          }
+        });
+      }
+      if (ctxBanBtn) {
+        ctxBanBtn.addEventListener('click', function () {
+          var t = ctxTargetUser;
+          closeUserContextMenu();
+          if (t && t.tag) {
+            var modTargetIn = document.getElementById('vux-mod-target-tag');
+            if (modTargetIn) modTargetIn.value = t.tag;
+            var modModal = document.getElementById('vux-owner-mod-modal');
+            if (modModal) {
+              renderOwnerModLists();
+              modModal.classList.add('open');
+            }
+          }
+        });
+      }
+
+      /* ---------------- #0001 OWNER PIN AUTH, BAN ENFORCEMENT, PROFILE CUSTOMIZER, FRIENDS & GROUPS ---------------- */
+      var banScreenEl = document.getElementById('vux-ban-screen');
+      var banTagLabelEl = document.getElementById('vux-ban-tag-label');
+      var banReasonTextEl = document.getElementById('vux-ban-reason-text');
+      var banLeaveChatBtn = document.getElementById('vux-ban-leave-chat');
+
+      function enforceModerationState() {
+        var isSelfBanned = Boolean(!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]);
+        if (banTagLabelEl) banTagLabelEl.textContent = chatProfile.tag;
+        if (banReasonTextEl) {
+          var bInfo = bannedTagsMap[chatProfile.tag];
+          banReasonTextEl.textContent = (bInfo && bInfo.reason)
+            ? ('Reason: ' + bInfo.reason + ' — enforced by 👑 Owner #0001.')
+            : 'Access to Vux Chat and WebRTC voice calling was suspended by 👑 Owner #0001.';
+        }
+        if (isSelfBanned) {
+          if (rtcState.callId) teardownActiveCall(true);
+          if (banScreenEl && currentView === 'chat') banScreenEl.classList.add('open');
+        } else if (banScreenEl) {
+          banScreenEl.classList.remove('open');
+        }
+      }
+      if (banLeaveChatBtn) {
+        banLeaveChatBtn.addEventListener('click', function () {
+          if (banScreenEl) banScreenEl.classList.remove('open');
+          switchView('browser');
+        });
+      }
+
+      function dispatchOwnerModAction(rawTag, action, reason) {
+        if (!chatProfile.isOwner || chatProfile.tag !== '#0001') {
+          showToast('Only verified 👑 Owner #0001 can moderate IDs.');
+          return;
+        }
+        var targetTag = normalizeTagClient(rawTag);
+        if (!targetTag || targetTag === '#0001') {
+          showToast('Enter a valid #0002+ user tag.');
+          return;
+        }
+        var pinHash = safeLSGet('vux_owner_pin_hash_v1') || '';
+        if (!pinHash) {
+          showToast('Verify your Owner #0001 PIN first.');
+          return;
+        }
+        var ts = Date.now();
+        var sig = createOwnerModSig(targetTag, action, ts, pinHash);
+        var payload = {
+          id: 'mod_' + ts + '_' + Math.random().toString(36).slice(2, 6),
+          op: action,
+          targetTag: targetTag,
+          reason: String(reason || '').trim().slice(0, 120),
+          ts: ts,
+          sig: sig,
+          ownerPinHash: pinHash
+        };
+        applyModPayload(payload);
+        if (modSyncChan) { try { modSyncChan.postMessage(payload); } catch (_e) {} }
+        if (mqttReady) mqttPublishJson('vux-global-chat-v1/mod', payload);
+        showToast('Owner #0001: ' + action.toUpperCase() + ' ' + targetTag);
+      }
+
+      function applyModPayload(data) {
+        if (!data || !data.op) return;
+        if (data.id && seenModIds[data.id]) return;
+        if (data.id) seenModIds[data.id] = true;
+
+        var knownHash = safeLSGet('vux_known_owner_pin_hash_v1') || safeLSGet('vux_owner_pin_hash_v1') || '';
+        if (data.op === 'claim') {
+          if (data.ownerPinHash && (!knownHash || knownHash === data.ownerPinHash)) {
+            safeLSSet('vux_known_owner_pin_hash_v1', String(data.ownerPinHash));
+          }
+          return;
+        }
+
+        if (data.ownerPinHash && !knownHash) {
+          knownHash = String(data.ownerPinHash);
+          safeLSSet('vux_known_owner_pin_hash_v1', knownHash);
+        }
+        var expectedSig = createOwnerModSig(data.targetTag, data.op, Number(data.ts), knownHash);
+        if (!knownHash || expectedSig !== data.sig) return;
+
+        var tg = normalizeTagClient(data.targetTag);
+        if (!tg || tg === '#0001') return;
+        if (data.op === 'ban') {
+          bannedTagsMap[tg] = { reason: data.reason || 'Moderated by Owner #0001', ts: Number(data.ts) || Date.now() };
+        } else if (data.op === 'unban') {
+          delete bannedTagsMap[tg];
+        } else if (data.op === 'mute') {
+          mutedTagsMap[tg] = { reason: data.reason || 'Muted by Owner #0001', ts: Number(data.ts) || Date.now() };
+        } else if (data.op === 'unmute') {
+          delete mutedTagsMap[tg];
+        }
+        persistModLists();
+        enforceModerationState();
+        if (typeof renderOwnerModLists === 'function') renderOwnerModLists();
+        if (typeof renderChatView === 'function') renderChatView();
+      }
+
+      function handleIncomingModEvent(data) {
+        applyModPayload(data);
+      }
+      if (modSyncChan) {
+        modSyncChan.onmessage = function (ev) {
+          if (ev && ev.data) applyModPayload(ev.data);
+        };
+      }
+
+      var ownerAuthModal = document.getElementById('vux-owner-auth-modal');
+      var ownerAuthForm = document.getElementById('vux-owner-auth-form');
+      var ownerPinIn = document.getElementById('vux-owner-pin-input');
+      var ownerReleaseBtn = document.getElementById('vux-owner-release-btn');
+      var btnOpenOwnerAuth = document.getElementById('btn-open-owner-auth');
+      var btnCloseOwnerAuth = document.getElementById('vux-owner-auth-close');
+      var btnOpenOwnerMod = document.getElementById('btn-open-owner-mod');
+      var ownerModModal = document.getElementById('vux-owner-mod-modal');
+      var ownerModClose = document.getElementById('vux-owner-mod-close');
+
+      function refreshProfileHeaderUi() {
+        var avPrev = document.getElementById('chat-my-avatar-preview');
+        var nameLbl = document.getElementById('chat-my-name-label');
+        var idPill = document.getElementById('chat-my-id-pill');
+        var stDot = document.getElementById('chat-my-status-dot');
+        var stLbl = document.getElementById('chat-my-status-label');
+        var ownBadge = document.getElementById('chat-my-owner-badge');
+        var badgeChat = document.getElementById('badge-chat');
+
+        applyAvatarVisual(avPrev, chatProfile);
+        if (nameLbl) nameLbl.textContent = chatProfile.name || 'Guest';
+        if (idPill) idPill.textContent = chatProfile.tag || '#0002';
+        if (badgeChat) badgeChat.textContent = chatProfile.isOwner ? '👑#0001' : (chatProfile.tag || '#ID');
+        if (stDot) stDot.className = 'vux-status-dot st-' + (chatProfile.status || 'online');
+        if (stLbl) {
+          var stMatch = (CFG.userStatusOptions || []).find(function (s) { return s.id === chatProfile.status; });
+          stLbl.textContent = stMatch ? stMatch.label : 'Online';
+        }
+        var isOwn = Boolean(chatProfile.isOwner && chatProfile.tag === '#0001');
+        if (ownBadge) ownBadge.style.display = isOwn ? 'inline-flex' : 'none';
+        if (btnOpenOwnerMod) btnOpenOwnerMod.style.display = isOwn ? 'inline-flex' : 'none';
+        if (ownerReleaseBtn) ownerReleaseBtn.style.display = isOwn ? 'inline-flex' : 'none';
+      }
+
+      if (btnOpenOwnerAuth && ownerAuthModal) {
+        btnOpenOwnerAuth.addEventListener('click', function () {
+          refreshProfileHeaderUi();
+          if (ownerPinIn) ownerPinIn.value = '';
+          ownerAuthModal.classList.add('open');
+          if (ownerPinIn) setTimeout(function () { ownerPinIn.focus(); }, 30);
+        });
+      }
+      if (btnCloseOwnerAuth && ownerAuthModal) {
+        btnCloseOwnerAuth.addEventListener('click', function () { ownerAuthModal.classList.remove('open'); });
+      }
+      if (ownerAuthModal) {
+        ownerAuthModal.addEventListener('click', function (e) { if (e.target === ownerAuthModal) ownerAuthModal.classList.remove('open'); });
+      }
+      if (ownerAuthForm && ownerPinIn) {
+        ownerAuthForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var pin = (ownerPinIn.value || '').trim();
+          if (pin.length < 4) {
+            showToast('Owner PIN must be at least 4 characters.');
+            return;
+          }
+          var enteredHash = hashPinClient(pin, 'vux-owner-0001');
+          var knownHash = safeLSGet('vux_known_owner_pin_hash_v1') || safeLSGet('vux_owner_pin_hash_v1') || '';
+          if (knownHash && knownHash !== enteredHash) {
+            showToast('Incorrect Owner #0001 PIN.');
+            return;
+          }
+          safeLSSet('vux_owner_pin_hash_v1', enteredHash);
+          safeLSSet('vux_known_owner_pin_hash_v1', enteredHash);
+          safeLSSet('vux_owner_claimed_v1', '1');
+          if (chatProfile.tag !== '#0001') chatProfile.prevTag = chatProfile.tag;
+          chatProfile.tag = '#0001';
+          chatProfile.isOwner = true;
+          if (!chatProfile.name || chatProfile.name.indexOf('Guest') === 0) chatProfile.name = 'Val';
+          if (!chatProfile.border || chatProfile.border === 'none') chatProfile.border = 'owner-gold';
+          safeLSSet('vux_user_tag_v1', '#0001');
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          subscribeSocialMqttTopics();
+          broadcastPresencePingNow();
+          var ts = Date.now();
+          var claimPayload = {
+            id: 'claim_' + ts,
+            op: 'claim',
+            targetTag: '#0001',
+            ts: ts,
+            sig: createOwnerModSig('#0001', 'claim', ts, enteredHash),
+            ownerPinHash: enteredHash
+          };
+          if (modSyncChan) { try { modSyncChan.postMessage(claimPayload); } catch (_e) {} }
+          if (mqttReady) mqttPublishJson('vux-global-chat-v1/mod', claimPayload);
+          enforceModerationState();
+          renderChatView();
+          ownerAuthModal.classList.remove('open');
+          showToast('👑 Verified as Owner #0001 (Val)!');
+        });
+      }
+      if (ownerReleaseBtn) {
+        ownerReleaseBtn.addEventListener('click', function () {
+          safeLSSet('vux_owner_claimed_v1', '0');
+          chatProfile.isOwner = false;
+          chatProfile.tag = (chatProfile.prevTag && chatProfile.prevTag !== '#0001') ? chatProfile.prevTag : allocateNextSequentialTag();
+          if (chatProfile.border === 'owner-gold') chatProfile.border = 'none';
+          safeLSSet('vux_user_tag_v1', chatProfile.tag);
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          subscribeSocialMqttTopics();
+          broadcastPresencePingNow();
+          enforceModerationState();
+          renderChatView();
+          if (ownerAuthModal) ownerAuthModal.classList.remove('open');
+          showToast('Signed out of #0001 — active tag: ' + chatProfile.tag);
+        });
+      }
+
+      function renderOwnerModLists() {
+        var onList = document.getElementById('vux-mod-online-list');
+        var regList = document.getElementById('vux-mod-registry-list');
+        if (onList) {
+          onList.innerHTML = '';
+          Object.keys(presencePeers).forEach(function (id) {
+            var m = presenceMeta[id];
+            if (!m || m.tag === '#0001') return;
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            var lbl = document.createElement('span');
+            lbl.style.fontSize = '12px';
+            lbl.textContent = m.name + ' (' + (m.tag || '#0002') + ')';
+            var acts = document.createElement('div');
+            acts.className = 'pill-row';
+            var mb = document.createElement('button');
+            mb.type = 'button';
+            mb.className = 'btn';
+            mb.style.cssText = 'height:22px;padding:0 7px;font-size:10px;';
+            mb.textContent = mutedTagsMap[m.tag] ? 'Unmute' : 'Mute';
+            mb.onclick = function () { dispatchOwnerModAction(m.tag, mutedTagsMap[m.tag] ? 'unmute' : 'mute', ''); };
+            var bb = document.createElement('button');
+            bb.type = 'button';
+            bb.className = 'btn';
+            bb.style.cssText = 'height:22px;padding:0 7px;font-size:10px;border-color:rgba(244,63,94,0.5);color:#fda4af;';
+            bb.textContent = bannedTagsMap[m.tag] ? 'Unban' : 'Ban';
+            bb.onclick = function () { dispatchOwnerModAction(m.tag, bannedTagsMap[m.tag] ? 'unban' : 'ban', document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : ''); };
+            acts.appendChild(mb);
+            acts.appendChild(bb);
+            row.appendChild(lbl);
+            row.appendChild(acts);
+            onList.appendChild(row);
+          });
+          if (!onList.children.length) {
+            onList.innerHTML = '<div class="sub" style="padding:4px 6px;">No other online #IDs detected right now — enter any #0002+ ID above.</div>';
+          }
+        }
+        if (regList) {
+          regList.innerHTML = '';
+          Object.keys(bannedTagsMap).forEach(function (tg) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:12px;color:#fda4af;">🔨 BANNED ' + tg + '</span>';
+            var ub = document.createElement('button');
+            ub.type = 'button';
+            ub.className = 'btn';
+            ub.style.cssText = 'height:22px;padding:0 8px;font-size:10px;';
+            ub.textContent = 'Unban';
+            ub.onclick = function () { dispatchOwnerModAction(tg, 'unban', ''); };
+            row.appendChild(ub);
+            regList.appendChild(row);
+          });
+          Object.keys(mutedTagsMap).forEach(function (tg) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:12px;color:#fcd34d;">🔇 MUTED ' + tg + '</span>';
+            var um = document.createElement('button');
+            um.type = 'button';
+            um.className = 'btn';
+            um.style.cssText = 'height:22px;padding:0 8px;font-size:10px;';
+            um.textContent = 'Unmute';
+            um.onclick = function () { dispatchOwnerModAction(tg, 'unmute', ''); };
+            row.appendChild(um);
+            regList.appendChild(row);
+          });
+          if (!regList.children.length) {
+            regList.innerHTML = '<div class="sub" style="padding:4px 6px;">No banned or muted #IDs.</div>';
+          }
+        }
+      }
+
+      if (btnOpenOwnerMod && ownerModModal) {
+        btnOpenOwnerMod.addEventListener('click', function () {
+          renderOwnerModLists();
+          ownerModModal.classList.add('open');
+        });
+      }
+      if (ownerModClose && ownerModModal) {
+        ownerModClose.addEventListener('click', function () { ownerModModal.classList.remove('open'); });
+      }
+      if (ownerModModal) {
+        ownerModModal.addEventListener('click', function (e) { if (e.target === ownerModModal) ownerModModal.classList.remove('open'); });
+      }
+      var modMuteBtn = document.getElementById('vux-mod-mute-btn');
+      var modBanBtn = document.getElementById('vux-mod-ban-btn');
+      if (modMuteBtn) {
+        modMuteBtn.addEventListener('click', function () {
+          var tg = document.getElementById('vux-mod-target-tag') ? document.getElementById('vux-mod-target-tag').value : '';
+          var rsn = document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : '';
+          dispatchOwnerModAction(tg, 'mute', rsn);
+        });
+      }
+      if (modBanBtn) {
+        modBanBtn.addEventListener('click', function () {
+          var tg = document.getElementById('vux-mod-target-tag') ? document.getElementById('vux-mod-target-tag').value : '';
+          var rsn = document.getElementById('vux-mod-reason') ? document.getElementById('vux-mod-reason').value : '';
+          dispatchOwnerModAction(tg, 'ban', rsn);
+        });
+      }
+
+      /* Profile & Avatar Customizer Modal */
+      var profileModal = document.getElementById('vux-profile-modal');
+      var btnOpenProfModal = document.getElementById('btn-open-profile-modal');
+      var btnCloseProfModal = document.getElementById('vux-profile-close');
+      var profNameIn = document.getElementById('vux-prof-name-in');
+      var profStatusSel = document.getElementById('vux-prof-status-sel');
+      var profBioIn = document.getElementById('vux-prof-bio-in');
+      var profBordersEl = document.getElementById('vux-prof-borders');
+      var profUploadIn = document.getElementById('vux-pfp-upload');
+      var profClearUploadBtn = document.getElementById('vux-pfp-clear-upload');
+      var profPresetGrid = document.getElementById('vux-avatar-preset-grid');
+      var profSaveBtn = document.getElementById('vux-profile-save');
+      var draftProfState = { border: 'none', avatarPresetId: 'preset-1', avatarDataUrl: '' };
+
+      function renderProfileModalDraft() {
+        if (profBordersEl) {
+          profBordersEl.querySelectorAll('[data-avborder]').forEach(function (b) {
+            b.classList.toggle('active', b.getAttribute('data-avborder') === draftProfState.border);
+          });
+        }
+        if (profPresetGrid) {
+          profPresetGrid.innerHTML = '';
+          avatarPresetsList.forEach(function (pr) {
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'avatar-preset-btn' + (!draftProfState.avatarDataUrl && draftProfState.avatarPresetId === pr.id ? ' active' : '');
+            b.style.background = pr.gradient;
+            b.title = pr.label;
+            b.innerHTML = '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="' + pr.glyphPath + '"/></svg>';
+            b.onclick = function () {
+              draftProfState.avatarPresetId = pr.id;
+              draftProfState.avatarDataUrl = '';
+              renderProfileModalDraft();
+            };
+            profPresetGrid.appendChild(b);
+          });
+        }
+      }
+
+      if (profBordersEl) {
+        profBordersEl.querySelectorAll('[data-avborder]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            draftProfState.border = b.getAttribute('data-avborder') || 'none';
+            renderProfileModalDraft();
+          });
+        });
+      }
+      if (profUploadIn) {
+        profUploadIn.addEventListener('change', function () {
+          var file = profUploadIn.files && profUploadIn.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function (ev) {
+            var img = new Image();
+            img.onload = function () {
+              try {
+                var c = document.createElement('canvas');
+                c.width = 128;
+                c.height = 128;
+                var ctx = c.getContext('2d');
+                var side = Math.min(img.width, img.height);
+                var sx = Math.max(0, (img.width - side) / 2);
+                var sy = Math.max(0, (img.height - side) / 2);
+                ctx.drawImage(img, sx, sy, side, side, 0, 0, 128, 128);
+                draftProfState.avatarDataUrl = c.toDataURL('image/webp', 0.82);
+                renderProfileModalDraft();
+                showToast('Custom PFP cropped (128×128) — click Save Profile!');
+              } catch (_e) {}
+            };
+            img.src = String(ev.target && ev.target.result ? ev.target.result : '');
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+      if (profClearUploadBtn) {
+        profClearUploadBtn.addEventListener('click', function () {
+          draftProfState.avatarDataUrl = '';
+          if (profUploadIn) profUploadIn.value = '';
+          renderProfileModalDraft();
+        });
+      }
+      if (btnOpenProfModal && profileModal) {
+        btnOpenProfModal.addEventListener('click', function () {
+          if (profNameIn) profNameIn.value = chatProfile.name || '';
+          if (profStatusSel) profStatusSel.value = chatProfile.status || 'online';
+          if (profBioIn) profBioIn.value = chatProfile.bio || '';
+          draftProfState.border = chatProfile.border || 'none';
+          draftProfState.avatarPresetId = chatProfile.avatarPresetId || 'preset-1';
+          draftProfState.avatarDataUrl = chatProfile.avatarDataUrl || '';
+          renderProfileModalDraft();
+          profileModal.classList.add('open');
+        });
+      }
+      if (btnCloseProfModal && profileModal) {
+        btnCloseProfModal.addEventListener('click', function () { profileModal.classList.remove('open'); });
+      }
+      if (profileModal) {
+        profileModal.addEventListener('click', function (e) { if (e.target === profileModal) profileModal.classList.remove('open'); });
+      }
+      if (profSaveBtn) {
+        profSaveBtn.addEventListener('click', function () {
+          if (profNameIn) chatProfile.name = (profNameIn.value || '').trim().slice(0, 20) || 'Guest';
+          if (profStatusSel) chatProfile.status = profStatusSel.value || 'online';
+          if (profBioIn) chatProfile.bio = (profBioIn.value || '').trim().slice(0, 100);
+          chatProfile.border = draftProfState.border || 'none';
+          chatProfile.avatarPresetId = draftProfState.avatarPresetId || 'preset-1';
+          chatProfile.avatarDataUrl = draftProfState.avatarDataUrl || '';
+          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
+          refreshProfileHeaderUi();
+          broadcastPresencePingNow();
+          renderChatView();
+          if (profileModal) profileModal.classList.remove('open');
+          showToast('Profile & avatar saved!');
+        });
+      }
+
+      /* Friends, Friend Requests & Live Activity Feed */
+      var activeSocialTab = 'channels';
+      var socialTabBtns = document.querySelectorAll('#chat-sidebar-tabs [data-socialtab]');
+      function setSocialSidebarTab(tabId) {
+        activeSocialTab = tabId || 'channels';
+        socialTabBtns.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-socialtab') === activeSocialTab);
+        });
+        ['channels', 'friends', 'groups', 'dms'].forEach(function (pane) {
+          var el = document.getElementById('social-pane-' + pane);
+          if (el) el.style.display = pane === activeSocialTab ? 'flex' : 'none';
+        });
+      }
+      socialTabBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          setSocialSidebarTab(b.getAttribute('data-socialtab') || 'channels');
+        });
+      });
+
+      function sendFriendRequestToTag(rawTag, optName) {
+        var norm = normalizeTagClient(rawTag);
+        if (!norm) {
+          showToast('Enter a valid tag like #0002');
+          return;
+        }
+        if (norm === chatProfile.tag) {
+          showToast('Cannot add your own tag.');
+          return;
+        }
+        if (friendsList.some(function (f) { return f && f.tag === norm; })) {
+          showToast(norm + ' is already in your friends list.');
+          return;
+        }
+        var ev = {
+          id: 'fr_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          op: 'request',
+          fromTag: chatProfile.tag,
+          fromName: chatProfile.name,
+          fromPeerId: presenceTabId,
+          toTag: norm,
+          toName: optName || '',
+          ts: Date.now()
+        };
+        if (friendSyncChan) { try { friendSyncChan.postMessage(ev); } catch (_e) {} }
+        if (mqttReady) mqttPublishJson('vux-global-chat-v1/friend/' + norm, ev);
+        showToast('Sent friend request to ' + norm + '!');
+      }
+
+      function handleIncomingFriendEvent(data) {
+        if (!data || !data.op) return;
+        if (data.toTag !== chatProfile.tag) return;
+        if (data.op === 'request') {
+          if (friendsList.some(function (f) { return f && f.tag === data.fromTag; })) return;
+          if (!friendRequests.some(function (r) { return r && r.fromTag === data.fromTag; })) {
+            friendRequests.push({
+              fromTag: data.fromTag,
+              fromName: data.fromName || 'Vux User',
+              fromPeerId: data.fromPeerId || ''
+            });
+            persistFriends();
+            renderFriendsSidebar();
+            showToast('Friend request from ' + (data.fromName || 'User') + ' (' + data.fromTag + ')');
+          }
+        } else if (data.op === 'accept') {
+          if (!friendsList.some(function (f) { return f && f.tag === data.fromTag; })) {
+            friendsList.push({
+              tag: data.fromTag,
+              name: data.fromName || 'Friend',
+              peerId: data.fromPeerId || ''
+            });
+            persistFriends();
+            renderFriendsSidebar();
+            showToast((data.fromName || data.fromTag) + ' accepted your friend request!');
+          }
+        }
+      }
+      if (friendSyncChan) {
+        friendSyncChan.onmessage = function (ev) {
+          if (ev && ev.data) handleIncomingFriendEvent(ev.data);
+        };
+      }
+
+      function renderFriendsSidebar() {
+        var reqEl = document.getElementById('chat-friend-requests');
+        var listEl = document.getElementById('chat-friends-list');
+        if (reqEl) {
+          reqEl.innerHTML = '';
+          friendRequests.forEach(function (req, idx) {
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            row.innerHTML = '<span style="font-size:11px;font-weight:700;">' + req.fromName + ' ' + req.fromTag + '</span>';
+            var btns = document.createElement('div');
+            btns.className = 'pill-row';
+            var acc = document.createElement('button');
+            acc.type = 'button';
+            acc.className = 'btn btn-primary';
+            acc.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            acc.textContent = 'Accept';
+            acc.onclick = function () {
+              friendRequests.splice(idx, 1);
+              if (!friendsList.some(function (f) { return f && f.tag === req.fromTag; })) {
+                friendsList.push({ tag: req.fromTag, name: req.fromName, peerId: req.fromPeerId || '' });
+              }
+              persistFriends();
+              var ack = { op: 'accept', fromTag: chatProfile.tag, fromName: chatProfile.name, fromPeerId: presenceTabId, toTag: req.fromTag };
+              if (friendSyncChan) { try { friendSyncChan.postMessage(ack); } catch (_e) {} }
+              if (mqttReady) mqttPublishJson('vux-global-chat-v1/friend/' + req.fromTag, ack);
+              renderFriendsSidebar();
+            };
+            var dec = document.createElement('button');
+            dec.type = 'button';
+            dec.className = 'btn';
+            dec.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            dec.textContent = '×';
+            dec.onclick = function () {
+              friendRequests.splice(idx, 1);
+              persistFriends();
+              renderFriendsSidebar();
+            };
+            btns.appendChild(acc);
+            btns.appendChild(dec);
+            row.appendChild(btns);
+            reqEl.appendChild(row);
+          });
+        }
+        if (listEl) {
+          listEl.innerHTML = '';
+          if (!friendsList.length) {
+            listEl.innerHTML = '<div class="sub" style="padding:3px 6px;font-size:11px;">Add friends by #ID above or right-click users</div>';
+            return;
+          }
+          friendsList.forEach(function (fr) {
+            var onlineId = resolvePeerIdByTag(fr.tag);
+            var meta = onlineId ? presenceMeta[onlineId] : null;
+            var row = document.createElement('div');
+            row.className = 'chat-peer-row';
+            row.style.justifyContent = 'space-between';
+            var left = document.createElement('div');
+            left.style.cssText = 'display:flex;align-items:center;gap:6px;min-width:0;flex:1;';
+            var dot = document.createElement('span');
+            dot.className = 'vux-status-dot ' + (meta ? ('st-' + (meta.status || 'online')) : '');
+            if (!meta) dot.style.background = '#52525b';
+            var nm = document.createElement('span');
+            nm.style.cssText = 'font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;';
+            nm.textContent = (meta ? meta.name : fr.name) + ' ' + fr.tag;
+            left.appendChild(dot);
+            left.appendChild(nm);
+            var acts = document.createElement('div');
+            acts.className = 'pill-row';
+            var dmBtn = document.createElement('button');
+            dmBtn.type = 'button';
+            dmBtn.className = 'btn';
+            dmBtn.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+            dmBtn.textContent = 'DM';
+            dmBtn.onclick = function () {
+              openDirectMessageThread({ peerId: onlineId || ('tag_' + fr.tag), tag: fr.tag, name: (meta ? meta.name : fr.name), color: (meta ? meta.color : '#38bdf8') });
+            };
+            acts.appendChild(dmBtn);
+            if (onlineId) {
+              var clBtn = document.createElement('button');
+              clBtn.type = 'button';
+              clBtn.className = 'btn btn-primary';
+              clBtn.style.cssText = 'height:20px;padding:0 6px;font-size:10px;';
+              clBtn.textContent = 'Call';
+              clBtn.onclick = function () { initiateVoiceCall({ peerId: onlineId, tag: fr.tag, name: meta.name, color: meta.color }); };
+              acts.appendChild(clBtn);
+            }
+            row.appendChild(left);
+            row.appendChild(acts);
+            listEl.appendChild(row);
+          });
+        }
+      }
+
+      var addFriendForm = document.getElementById('chat-add-friend-form');
+      var addFriendInput = document.getElementById('chat-add-friend-input');
+      if (addFriendForm && addFriendInput) {
+        addFriendForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          sendFriendRequestToTag(addFriendInput.value);
+          addFriendInput.value = '';
+        });
+      }
+
+      var activityFeedEl = document.getElementById('chat-activity-feed');
+      var btnToggleActFeed = document.getElementById('btn-toggle-activity-feed');
+      if (btnToggleActFeed && activityFeedEl) {
+        btnToggleActFeed.addEventListener('click', function () {
+          activityFeedEl.classList.toggle('open');
+          btnToggleActFeed.classList.toggle('active', activityFeedEl.classList.contains('open'));
+          renderActivityFeed();
+        });
+      }
+
+      function renderActivityFeed() {
+        if (!activityFeedEl) return;
+        activityFeedEl.innerHTML = '';
+        var cards = [];
+        Object.keys(presencePeers).forEach(function (id) {
+          var m = presenceMeta[id];
+          if (!m) return;
+          if (m.activity && m.activity.kind !== 'browsing') {
+            cards.push({ meta: m, act: m.activity });
+          }
+        });
+        if (!cards.length) {
+          var empty = document.createElement('div');
+          empty.className = 'sub';
+          empty.style.fontSize = '11px';
+          empty.textContent = 'No friends in a game, movie, or track right now — launch one or share your own activity!';
+          activityFeedEl.appendChild(empty);
+          return;
+        }
+        cards.forEach(function (item) {
+          var card = document.createElement('div');
+          card.className = 'chat-feed-card';
+          var left = document.createElement('div');
+          left.style.cssText = 'min-width:0;flex:1;';
+          left.innerHTML = '<div style="font-size:11px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + item.meta.name + ' <span style="opacity:0.65;">' + (item.meta.tag || '') + '</span></div>' +
+            '<div class="sub" style="font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + item.act.label + '</div>';
+          var jBtn = document.createElement('button');
+          jBtn.type = 'button';
+          jBtn.className = 'btn btn-primary';
+          jBtn.style.cssText = 'height:24px;padding:0 9px;font-size:10px;flex-shrink:0;';
+          jBtn.textContent = 'Join';
+          jBtn.onclick = function () {
+            if (typeof launchSharedActivity === 'function') launchSharedActivity(item.act);
+          };
+          card.appendChild(left);
+          card.appendChild(jBtn);
+          activityFeedEl.appendChild(card);
+        });
+      }
+
+      /* Group Chats */
+      var createGroupModal = document.getElementById('vux-create-group-modal');
+      var btnOpenCreateGroup = document.getElementById('btn-open-create-group');
+      var btnCloseCreateGroup = document.getElementById('vux-group-create-close');
+      var createGroupForm = document.getElementById('vux-create-group-form');
+      var groupNameIn = document.getElementById('vux-group-name-in');
+      var groupInvitesIn = document.getElementById('vux-group-invites-in');
+      var groupFriendChecks = document.getElementById('vux-group-friend-checks');
+      var activeChatMode = 'channel';
+      var activeChatChannel = 'general';
+      var activeDmKey = '';
+      var activeGroupId = '';
+      var chatReplyState = null;
+
+      function handleIncomingGroupInvite(data) {
+        if (!data || !data.id || !data.name) return;
+        if (Array.isArray(data.members) && data.members.indexOf(chatProfile.tag) === -1 && data.targetTag !== chatProfile.tag) return;
+        if (!groupChats.some(function (g) { return g && g.id === data.id; })) {
+          groupChats.push({
+            id: String(data.id),
+            name: String(data.name).slice(0, 32),
+            members: Array.isArray(data.members) ? data.members : [chatProfile.tag],
+            creatorTag: String(data.creatorTag || '#0002')
+          });
+          persistGroups();
+          renderGroupsSidebar();
+          showToast('Added to group chat: ' + data.name);
+        }
+      }
+
+      function handleIncomingGroupMsg(data) {
+        if (!data || !data.id || !data.groupId || !data.text || seenGroupMsgIds[data.id]) return;
+        seenGroupMsgIds[data.id] = true;
+        if (!groupChats.some(function (g) { return g && g.id === data.groupId; })) return;
+        groupMessagesMap[data.groupId] = groupMessagesMap[data.groupId] || [];
+        if (groupMessagesMap[data.groupId].some(function (m) { return m && m.id === data.id; })) return;
+        groupMessagesMap[data.groupId].push(data);
+        groupMessagesMap[data.groupId] = groupMessagesMap[data.groupId].slice(-150);
+        persistGroups();
+        renderChatView();
+      }
+      if (groupSyncChan) {
+        groupSyncChan.onmessage = function (ev) {
+          if (!ev || !ev.data) return;
+          if (ev.data.op === 'invite') handleIncomingGroupInvite(ev.data.group);
+          else if (ev.data.op === 'msg') handleIncomingGroupMsg(ev.data.msg);
+        };
+      }
+
+      function renderGroupsSidebar() {
+        var el = document.getElementById('chat-groups-list');
+        if (!el) return;
+        el.innerHTML = '';
+        if (!groupChats.length) {
+          el.innerHTML = '<div class="sub" style="padding:3px 6px;font-size:11px;">No group rooms yet — click + New</div>';
+          return;
+        }
+        groupChats.forEach(function (grp) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'chat-ch-btn' + (activeChatMode === 'group' && activeGroupId === grp.id ? ' active' : '');
+          btn.textContent = '👥 ' + grp.name + ' (' + (grp.members ? grp.members.length : 1) + ')';
+          btn.onclick = function () {
+            activeChatMode = 'group';
+            activeGroupId = grp.id;
+            renderChatView();
+          };
+          el.appendChild(btn);
+        });
+      }
+
+      if (btnOpenCreateGroup && createGroupModal) {
+        btnOpenCreateGroup.addEventListener('click', function () {
+          if (groupNameIn) groupNameIn.value = '';
+          if (groupInvitesIn) groupInvitesIn.value = '';
+          if (groupFriendChecks) {
+            groupFriendChecks.innerHTML = '';
+            friendsList.forEach(function (fr) {
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'pill-btn';
+              b.style.cssText = 'height:24px;padding:0 8px;font-size:10px;';
+              b.textContent = '+ ' + fr.name + ' (' + fr.tag + ')';
+              b.onclick = function () {
+                if (!groupInvitesIn) return;
+                var cur = groupInvitesIn.value ? groupInvitesIn.value.split(',').map(function (s) { return s.trim(); }).filter(Boolean) : [];
+                if (cur.indexOf(fr.tag) === -1) cur.push(fr.tag);
+                groupInvitesIn.value = cur.join(', ');
+              };
+              groupFriendChecks.appendChild(b);
+            });
+          }
+          createGroupModal.classList.add('open');
+          if (groupNameIn) setTimeout(function () { groupNameIn.focus(); }, 30);
+        });
+      }
+      if (btnCloseCreateGroup && createGroupModal) {
+        btnCloseCreateGroup.addEventListener('click', function () { createGroupModal.classList.remove('open'); });
+      }
+      if (createGroupModal) {
+        createGroupModal.addEventListener('click', function (e) { if (e.target === createGroupModal) createGroupModal.classList.remove('open'); });
+      }
+      if (createGroupForm && groupNameIn) {
+        createGroupForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var gName = (groupNameIn.value || '').trim().slice(0, 32);
+          if (!gName) return;
+          var rawInv = groupInvitesIn ? groupInvitesIn.value : '';
+          var members = [chatProfile.tag];
+          rawInv.split(/[,\\s]+/).forEach(function (tok) {
+            var nt = normalizeTagClient(tok);
+            if (nt && members.indexOf(nt) === -1) members.push(nt);
+          });
+          var grp = {
+            id: 'grp_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+            name: gName,
+            members: members,
+            creatorTag: chatProfile.tag
+          };
+          groupChats.push(grp);
+          groupMessagesMap[grp.id] = [];
+          persistGroups();
+          members.forEach(function (tg) {
+            if (tg === chatProfile.tag) return;
+            var invObj = Object.assign({ targetTag: tg }, grp);
+            if (groupSyncChan) { try { groupSyncChan.postMessage({ op: 'invite', group: invObj }); } catch (_e) {} }
+            if (mqttReady) mqttPublishJson('vux-global-chat-v1/group-invite/' + tg, invObj);
+          });
+          activeChatMode = 'group';
+          activeGroupId = grp.id;
+          setSocialSidebarTab('groups');
+          renderChatView();
+          if (createGroupModal) createGroupModal.classList.remove('open');
+          showToast('Created group room: ' + gName);
         });
       }
 
       /* ---------------- BUILT-IN DISCORD-STYLED COMMUNITY CHAT & DIRECT MESSAGES (VUX CHAT) ---------------- */
       var chatChannels = Array.isArray(CFG.chatChannels) ? CFG.chatChannels : [{ id: 'general', name: 'general', topic: 'Vux chat' }];
-      var activeChatMode = 'channel';
-      var activeChatChannel = 'general';
-      var activeDmKey = '';
-      var chatReplyState = null;
 
       var dmThreads = Object.create(null);
       try {
@@ -12407,19 +14523,22 @@ export function buildValBrowseBlobHtml(
         var peerId = data.from === presenceTabId ? data.to : data.from;
         var peerName = data.from === presenceTabId ? (data.toName || 'Vux User') : (data.fromName || 'Vux User');
         var peerColor = data.from === presenceTabId ? (data.toColor || '#38bdf8') : (data.fromColor || '#38bdf8');
-        if (peerId) upsertPresencePeer(peerId, peerName, peerColor);
+        if (peerId) upsertPresencePeer(peerId, { name: peerName, color: peerColor, tag: data.from === presenceTabId ? data.toTag : data.fromTag });
         var key = 'dm_' + peerId;
         if (!dmThreads[key]) {
-          dmThreads[key] = { peerId: peerId, peerName: peerName, peerColor: peerColor, messages: [] };
+          dmThreads[key] = { peerId: peerId, peerTag: data.from === presenceTabId ? (data.toTag || '') : (data.fromTag || ''), peerName: peerName, peerColor: peerColor, messages: [] };
         }
         dmThreads[key].peerName = peerName;
         dmThreads[key].peerColor = peerColor;
         dmThreads[key].messages.push({
           id: String(data.id).slice(0, 64),
           author: String(data.fromName || 'Guest').slice(0, 24),
+          authorTag: normalizeTagClient(data.fromTag) || undefined,
+          isOwner: Boolean(data.isOwner && data.fromTag === '#0001'),
           avatarColor: data.fromColor || '#38bdf8',
           peerId: String(data.from || '').slice(0, 32),
           text: String(data.text).slice(0, 420),
+          activityCard: sanitizeActivityPayload(data.activityCard),
           timestamp: Number(data.timestamp) || Date.now()
         });
         dmThreads[key].messages = dmThreads[key].messages.slice(-120);
@@ -12437,11 +14556,12 @@ export function buildValBrowseBlobHtml(
 
       function openDirectMessageThread(userObj) {
         if (!userObj) return;
-        var peerId = userObj.peerId || resolvePeerIdByName(userObj.name) || ('name_' + String(userObj.name || 'guest').toLowerCase().replace(/[^a-z0-9]/g, ''));
+        var peerId = userObj.peerId || (userObj.tag ? resolvePeerIdByTag(userObj.tag) : '') || resolvePeerIdByName(userObj.name) || ('name_' + String(userObj.name || 'guest').toLowerCase().replace(/[^a-z0-9]/g, ''));
         var key = 'dm_' + peerId;
         if (!dmThreads[key]) {
           dmThreads[key] = {
             peerId: peerId,
+            peerTag: userObj.tag || '',
             peerName: userObj.name || 'Vux User',
             peerColor: userObj.color || '#38bdf8',
             messages: []
@@ -12450,6 +14570,7 @@ export function buildValBrowseBlobHtml(
         }
         activeChatMode = 'dm';
         activeDmKey = key;
+        setSocialSidebarTab('dms');
         switchView('chat');
         renderChatView();
         var msgInEl = document.getElementById('chat-message-input');
@@ -12475,13 +14596,27 @@ export function buildValBrowseBlobHtml(
           var left = document.createElement('div');
           left.style.cssText = 'display:flex;align-items:center;gap:7px;min-width:0;flex:1;';
           var dot = document.createElement('span');
-          dot.className = 'chat-peer-dot';
+          dot.className = 'vux-status-dot st-' + (meta.status || 'online');
           var nameStack = document.createElement('div');
           nameStack.style.cssText = 'display:flex;flex-direction:column;min-width:0;flex:1;';
+          var nmRow = document.createElement('div');
+          nmRow.style.cssText = 'display:flex;align-items:center;gap:4px;min-width:0;';
           var nm = document.createElement('span');
           nm.style.cssText = 'white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;color:' + (meta.color || 'var(--text)') + ';';
           nm.textContent = meta.name + (id === presenceTabId ? ' (You)' : '');
-          nameStack.appendChild(nm);
+          nmRow.appendChild(nm);
+          if (meta.isOwner && meta.tag === '#0001') {
+            var ow = document.createElement('span');
+            ow.className = 'vux-owner-pill';
+            ow.textContent = '👑 #0001';
+            nmRow.appendChild(ow);
+          } else if (meta.tag) {
+            var tg = document.createElement('span');
+            tg.className = 'vux-id-tag';
+            tg.textContent = meta.tag;
+            nmRow.appendChild(tg);
+          }
+          nameStack.appendChild(nmRow);
           if (meta.activity && meta.activity.label && meta.activity.kind !== 'browsing') {
             var actEl = document.createElement('span');
             actEl.className = 'chat-peer-activity';
@@ -12495,19 +14630,19 @@ export function buildValBrowseBlobHtml(
           moreBtn.type = 'button';
           moreBtn.className = 'chat-peer-more-btn';
           moreBtn.textContent = '⋯';
-          moreBtn.title = 'User actions (Call, DM, Copy)';
+          moreBtn.title = 'User actions (Call, DM, Add Friend, Copy)';
           moreBtn.onclick = function (ev) {
             ev.stopPropagation();
             var r = moreBtn.getBoundingClientRect();
-            openUserContextMenu(r.left, r.bottom + 4, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(r.left, r.bottom + 4, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           };
           row.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
-            openUserContextMenu(ev.clientX, ev.clientY, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(ev.clientX, ev.clientY, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           });
           row.onclick = function (ev) {
             var r = row.getBoundingClientRect();
-            openUserContextMenu(ev.clientX || r.left, (ev.clientY || r.bottom) + 4, { peerId: id, name: meta.name, color: meta.color });
+            openUserContextMenu(ev.clientX || r.left, (ev.clientY || r.bottom) + 4, { peerId: id, tag: meta.tag, name: meta.name, color: meta.color });
           };
           row.appendChild(left);
           row.appendChild(moreBtn);
@@ -12534,7 +14669,7 @@ export function buildValBrowseBlobHtml(
           var btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'chat-ch-btn' + (activeChatMode === 'dm' && activeDmKey === k ? ' active' : '');
-          btn.textContent = '@ ' + thr.peerName;
+          btn.textContent = '@ ' + thr.peerName + (thr.peerTag ? (' ' + thr.peerTag) : '');
           btn.onclick = function () {
             activeChatMode = 'dm';
             activeDmKey = k;
@@ -12545,25 +14680,7 @@ export function buildValBrowseBlobHtml(
       }
 
       function renderChatProfileControls() {
-        var nameIn = document.getElementById('chat-profile-name');
-        var swWrap = document.getElementById('chat-color-swatches');
-        if (nameIn && document.activeElement !== nameIn) nameIn.value = chatProfile.name;
-        if (swWrap) {
-          swWrap.innerHTML = '';
-          CHAT_COLORS.forEach(function (hex) {
-            var b = document.createElement('button');
-            b.type = 'button';
-            b.style.cssText = 'width:16px;height:16px;border-radius:50%;border:2px solid ' + (chatProfile.color === hex ? '#fff' : 'rgba(255,255,255,0.22)') + ';background:' + hex + ';cursor:pointer;';
-            b.title = 'Avatar color ' + hex;
-            b.onclick = function () {
-              chatProfile.color = hex;
-              safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
-              renderChatProfileControls();
-              updateOnlineBadgeCount();
-            };
-            swWrap.appendChild(b);
-          });
-        }
+        refreshProfileHeaderUi();
       }
 
       function reactToChatMsg(msg, emoji) {
@@ -12608,8 +14725,13 @@ export function buildValBrowseBlobHtml(
 
         renderChatOnlineUsers();
         renderChatDmSidebar();
+        renderFriendsSidebar();
+        renderGroupsSidebar();
+        refreshProfileHeaderUi();
+        enforceModerationState();
 
         var activeDmThread = activeChatMode === 'dm' ? dmThreads[activeDmKey] : null;
+        var activeGroup = activeChatMode === 'group' ? groupChats.find(function (g) { return g && g.id === activeGroupId; }) : null;
         if (activeDmThread) {
           if (titleEl) titleEl.textContent = '@ ' + activeDmThread.peerName;
           if (topicEl) topicEl.textContent = 'Private direct message thread · right-click or use Call User for 1-on-1 WebRTC voice';
@@ -12619,11 +14741,17 @@ export function buildValBrowseBlobHtml(
             callDmBtn.onclick = function () {
               initiateVoiceCall({
                 peerId: activeDmThread.peerId,
+                tag: activeDmThread.peerTag,
                 name: activeDmThread.peerName,
                 color: activeDmThread.peerColor
               });
             };
           }
+        } else if (activeGroup) {
+          if (titleEl) titleEl.textContent = '👥 ' + activeGroup.name;
+          if (topicEl) topicEl.textContent = 'Members: ' + (activeGroup.members || []).join(', ');
+          if (msgInEl) msgInEl.placeholder = 'Message ' + activeGroup.name + '...';
+          if (callDmBtn) callDmBtn.style.display = 'none';
         } else {
           activeChatMode = 'channel';
           if (titleEl && activeSpec) titleEl.textContent = '#' + activeSpec.name;
@@ -12634,19 +14762,26 @@ export function buildValBrowseBlobHtml(
 
         var roomMsgs = activeDmThread
           ? (activeDmThread.messages || [])
-          : chatMessages.filter(function (m) { return m && m.channelId === activeChatChannel; });
+          : (activeGroup
+              ? (groupMessagesMap[activeGroup.id] || [])
+              : chatMessages.filter(function (m) { return m && m.channelId === activeChatChannel; }));
+
         msgListEl.innerHTML = '';
         roomMsgs.forEach(function (m) {
+          if (m.authorTag && bannedTagsMap[m.authorTag]) return;
           var row = document.createElement('div');
           row.className = 'chat-msg';
-          var userCtxPayload = { peerId: m.peerId || '', name: m.author, color: m.avatarColor || '#38bdf8' };
+          var userCtxPayload = { peerId: m.peerId || '', tag: m.authorTag || '', name: m.author, color: m.avatarColor || '#38bdf8' };
 
           var av = document.createElement('div');
-          av.className = 'chat-avatar';
-          av.style.background = m.avatarColor || '#38bdf8';
-          av.style.color = getContrastInk(m.avatarColor || '#38bdf8');
+          applyAvatarVisual(av, {
+            name: m.author,
+            color: m.avatarColor || '#38bdf8',
+            border: m.avatarBorder || (m.isOwner ? 'owner-gold' : 'none'),
+            avatarPresetId: m.avatarPresetId,
+            avatarDataUrl: m.avatarDataUrl
+          });
           av.style.cursor = 'pointer';
-          av.textContent = String(m.author || 'V').charAt(0).toUpperCase();
           av.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
             openUserContextMenu(ev.clientX, ev.clientY, userCtxPayload);
@@ -12663,20 +14798,31 @@ export function buildValBrowseBlobHtml(
           }
 
           var meta = document.createElement('div');
-          meta.style.cssText = 'display:flex;align-items:baseline;gap:8px;';
+          meta.style.cssText = 'display:flex;align-items:center;gap:6px;flex-wrap:wrap;';
           var auth = document.createElement('span');
           auth.style.cssText = 'font-size:13px;font-weight:700;cursor:pointer;color:' + (m.avatarColor || 'var(--accent)') + ';';
           auth.textContent = m.author;
-          auth.title = 'Right-click for Call / DM / Copy';
+          auth.title = 'Right-click for Call / DM / Add Friend';
           auth.addEventListener('contextmenu', function (ev) {
             ev.preventDefault();
             openUserContextMenu(ev.clientX, ev.clientY, userCtxPayload);
           });
+          meta.appendChild(auth);
+          if (m.isOwner && m.authorTag === '#0001') {
+            var ownPill = document.createElement('span');
+            ownPill.className = 'vux-owner-pill';
+            ownPill.textContent = '👑 Owner #0001';
+            meta.appendChild(ownPill);
+          } else if (m.authorTag) {
+            var idPillEl = document.createElement('span');
+            idPillEl.className = 'vux-id-tag';
+            idPillEl.textContent = m.authorTag;
+            meta.appendChild(idPillEl);
+          }
           var ts = document.createElement('span');
           ts.className = 'sub';
           ts.style.fontSize = '10px';
           ts.textContent = new Date(m.timestamp || Date.now()).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-          meta.appendChild(auth);
           meta.appendChild(ts);
 
           var txt = document.createElement('div');
@@ -12727,7 +14873,7 @@ export function buildValBrowseBlobHtml(
           moreUserBtn.type = 'button';
           moreUserBtn.className = 'chat-tool-btn';
           moreUserBtn.textContent = '⋯';
-          moreUserBtn.title = 'Call / DM / Copy Username';
+          moreUserBtn.title = 'Call / DM / Add Friend / Copy';
           moreUserBtn.onclick = function () {
             var r = moreUserBtn.getBoundingClientRect();
             openUserContextMenu(r.left, r.bottom + 4, userCtxPayload);
@@ -12777,14 +14923,6 @@ export function buildValBrowseBlobHtml(
         msgListEl.scrollTop = msgListEl.scrollHeight;
       }
 
-      var chatNameIn = document.getElementById('chat-profile-name');
-      if (chatNameIn) {
-        chatNameIn.addEventListener('input', function () {
-          chatProfile.name = (chatNameIn.value || '').trim().slice(0, 20) || 'Guest';
-          safeLSSet('vux_chat_profile', JSON.stringify(chatProfile));
-          updateOnlineBadgeCount();
-        });
-      }
       var chatReplyCancel = document.getElementById('chat-reply-cancel');
       if (chatReplyCancel) {
         chatReplyCancel.addEventListener('click', function () {
@@ -12803,6 +14941,13 @@ export function buildValBrowseBlobHtml(
             showToast('Cleared DM thread.');
             return;
           }
+          if (activeChatMode === 'group' && activeGroupId) {
+            groupMessagesMap[activeGroupId] = [];
+            persistGroups();
+            renderChatView();
+            showToast('Cleared group chat.');
+            return;
+          }
           var seeds = (CFG.initialChatMessages || []).filter(function (m) { return m.channelId === activeChatChannel; });
           chatMessages = chatMessages.filter(function (m) { return m.channelId !== activeChatChannel; }).concat(seeds);
           persistAndBroadcastChat();
@@ -12815,6 +14960,14 @@ export function buildValBrowseBlobHtml(
       if (chatForm && chatInput) {
         chatForm.addEventListener('submit', function (e) {
           e.preventDefault();
+          if (!chatProfile.isOwner && bannedTagsMap[chatProfile.tag]) {
+            enforceModerationState();
+            return;
+          }
+          if (!chatProfile.isOwner && mutedTagsMap[chatProfile.tag]) {
+            showToast('You are muted by 👑 Owner #0001.');
+            return;
+          }
           var text = (chatInput.value || '').trim().slice(0, 420);
           if (!text) return;
           var now = Date.now();
@@ -12826,9 +14979,12 @@ export function buildValBrowseBlobHtml(
             var dmPayload = {
               id: 'dm_' + now + '_' + Math.random().toString(36).slice(2, 7),
               from: presenceTabId,
+              fromTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
               fromName: chatProfile.name || 'Guest',
               fromColor: chatProfile.color || '#38bdf8',
               to: thr.peerId,
+              toTag: thr.peerTag || '',
               toName: thr.peerName,
               toColor: thr.peerColor,
               text: text,
@@ -12841,12 +14997,40 @@ export function buildValBrowseBlobHtml(
             return;
           }
 
+          if (activeChatMode === 'group' && activeGroupId) {
+            var gMsg = {
+              id: 'gmsg_' + now + '_' + Math.random().toString(36).slice(2, 7),
+              groupId: activeGroupId,
+              peerId: presenceTabId,
+              author: chatProfile.name || 'Guest',
+              authorTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
+              avatarColor: chatProfile.color || '#38bdf8',
+              avatarPresetId: chatProfile.avatarPresetId,
+              avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+              avatarBorder: chatProfile.border,
+              text: text,
+              timestamp: now,
+              reactions: {}
+            };
+            chatInput.value = '';
+            handleIncomingGroupMsg(gMsg);
+            if (groupSyncChan) { try { groupSyncChan.postMessage({ op: 'msg', msg: gMsg }); } catch (_e) {} }
+            if (mqttReady) mqttPublishJson('vux-global-chat-v1/group-msg/' + activeGroupId, gMsg);
+            return;
+          }
+
           var nextMsg = {
             id: 'msg_' + now + '_' + Math.random().toString(36).slice(2, 7),
             channelId: activeChatChannel,
             peerId: presenceTabId,
             author: chatProfile.name || 'Guest',
+            authorTag: chatProfile.tag,
+            isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
             avatarColor: chatProfile.color || '#38bdf8',
+            avatarPresetId: chatProfile.avatarPresetId,
+            avatarDataUrl: (chatProfile.avatarDataUrl && chatProfile.avatarDataUrl.length < 28000) ? chatProfile.avatarDataUrl : '',
+            avatarBorder: chatProfile.border,
             text: text,
             timestamp: now,
             replyToAuthor: chatReplyState ? chatReplyState.author : undefined,
@@ -12890,10 +15074,6 @@ export function buildValBrowseBlobHtml(
             showToast('Could not match shared game URL — opened Games Hub.');
           }
         } else if (card.kind === 'movie') {
-          if (p.source === 'cineruv' || p.id === 'cineruv:home') {
-            launchCineruvTheater();
-            return;
-          }
           var pool = typeof getActiveCinemaPool === 'function' ? getActiveCinemaPool() : [];
           var foundMovie = p.id ? pool.find(function (m) { return m && m.id === p.id; }) : null;
           if (!foundMovie && p.title) {
@@ -12946,6 +15126,10 @@ export function buildValBrowseBlobHtml(
       var shareActivityBtn = document.getElementById('chat-share-activity-btn');
       if (shareActivityBtn) {
         shareActivityBtn.addEventListener('click', function () {
+          if (!chatProfile.isOwner && mutedTagsMap[chatProfile.tag]) {
+            showToast('You are muted by 👑 Owner #0001.');
+            return;
+          }
           var act = sanitizeActivityPayload(currentUserActivity);
           if (!act || act.kind === 'browsing') {
             if (activeModuleObj) {
@@ -12984,9 +15168,12 @@ export function buildValBrowseBlobHtml(
             var dmPayload = {
               id: 'dm_' + now + '_' + Math.random().toString(36).slice(2, 7),
               from: presenceTabId,
+              fromTag: chatProfile.tag,
+              isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
               fromName: chatProfile.name || 'Guest',
               fromColor: chatProfile.color || '#38bdf8',
               to: thr.peerId,
+              toTag: thr.peerTag || '',
               toName: thr.peerName,
               toColor: thr.peerColor,
               text: act.label,
@@ -13003,7 +15190,11 @@ export function buildValBrowseBlobHtml(
             channelId: activeChatChannel,
             peerId: presenceTabId,
             author: chatProfile.name || 'Guest',
+            authorTag: chatProfile.tag,
+            isOwner: Boolean(chatProfile.isOwner && chatProfile.tag === '#0001'),
             avatarColor: chatProfile.color || '#38bdf8',
+            avatarPresetId: chatProfile.avatarPresetId,
+            avatarBorder: chatProfile.border,
             text: 'Shared live activity:',
             activityCard: act,
             timestamp: now,
@@ -13027,6 +15218,7 @@ export function buildValBrowseBlobHtml(
 
       updateOnlineBadgeCount();
       renderChatProfileControls();
+      enforceModerationState();
       setTimeout(function () {
         if (customSettings && customSettings.ultraLowEnd && currentView !== 'chat') {
           setChatSyncStatusLabel('Paused (Potato Mode)');
@@ -13135,7 +15327,7 @@ export function buildValBrowseBlobHtml(
         add('Pomodoro Study Timer', 'Utility', function () { if (typeof toggleToolsDrawer === 'function') { toggleToolsDrawer(true); if (typeof activateToolTab === 'function') activateToolTab('timer'); } });
         add('Adblocker & Custom Userscripts', 'Proxy', function () { openStudioModal('scripts'); });
         add('Toggle Boss Screen (Fake Google Doc)', 'Stealth', function () { if (typeof toggleBossScreen === 'function') toggleBossScreen(); });
-        add('Proxy UI Hub (15 Interface Shells)', 'Studio', function () { openUiHubModal(); });
+        add('Proxy UI Hub (' + (Array.isArray(CFG.proxyUiShells) ? CFG.proxyUiShells.length : 20) + ' Interface Shells)', 'Studio', function () { openUiHubModal(); });
         add('Customization Studio Settings', 'Studio', function () { openStudioModal('appearance'); });
         add('Cursive & Calligraphy Fonts', 'Studio', function () { activeFontCat = 'Cursive & Calligraphy'; openStudioModal('fonts'); });
         add('Streak & Achievement Badges', 'Profile', function () { openBadgesModal(); });

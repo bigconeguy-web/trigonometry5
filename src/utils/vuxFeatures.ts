@@ -188,3 +188,142 @@ export function updateDailyStreak(stats: VuxUserStats, todayIso: string): VuxUse
 export function evaluateVuxBadges(stats: VuxUserStats): string[] {
   return VUX_BADGE_DEFS.filter((b) => b.check(stats)).map((b) => b.id);
 }
+
+// ============================================================================
+// Discord-Style Social System: #0001 Sequential Tags, Avatars, Borders & Mod
+// ============================================================================
+
+export type VuxUserStatus = 'online' | 'idle' | 'dnd' | 'gaming';
+
+export interface VuxUserStatusMeta {
+  id: VuxUserStatus;
+  label: string;
+  color: string;
+}
+
+export const USER_STATUS_OPTIONS: readonly VuxUserStatusMeta[] = [
+  { id: 'online', label: 'Online', color: '#22c55e' },
+  { id: 'idle', label: 'Idle', color: '#f59e0b' },
+  { id: 'dnd', label: 'Do Not Disturb', color: '#ef4444' },
+  { id: 'gaming', label: 'Gaming', color: '#a855f7' },
+];
+
+export type VuxAvatarBorderStyle =
+  | 'none'
+  | 'neon-pulse'
+  | 'prismatic'
+  | 'owner-gold'
+  | 'cyber-scan';
+
+export const AVATAR_BORDER_STYLES: readonly { id: VuxAvatarBorderStyle; label: string }[] = [
+  { id: 'none', label: 'Clean Ring' },
+  { id: 'neon-pulse', label: 'Neon Pulse' },
+  { id: 'prismatic', label: 'Prismatic Gradient' },
+  { id: 'owner-gold', label: 'Crown Gold' },
+  { id: 'cyber-scan', label: 'Cyber Holo' },
+];
+
+export interface VuxAvatarPreset {
+  id: string;
+  label: string;
+  gradient: string;
+  glyphPath: string;
+}
+
+const AVATAR_GLYPHS = [
+  'M18 8l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8L18 8z',
+  'M18 9a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6z',
+  'M10 14h16l-2 10H12l-2-10zm4-4l4 4 4-4',
+  'M18 8c5.5 0 10 4.5 10 10s-4.5 10-10 10S8 23.5 8 18 12.5 8 18 8zm-3 8h2v4h-2v-4zm4 0h2v4h-2v-4z',
+  'M11 23V13l7-4 7 4v10l-7 4-7-4z',
+  'M19 8l-7 10h5l-2 10 9-12h-5l0-8z',
+  'M10 18a8 8 0 0 1 16 0c0 4-3 7-8 7s-8-3-8-7zm5-2h2m2 0h2',
+  'M12 10h12v10a6 6 0 0 1-12 0V10zm4 4h4',
+];
+
+const AVATAR_GRADIENTS = [
+  ['Coral Spark', 'linear-gradient(135deg,#ff5c7c,#a855f7)'],
+  ['Cobalt Pulse', 'linear-gradient(135deg,#38bdf8,#4f46e5)'],
+  ['Emerald Mint', 'linear-gradient(135deg,#10b981,#06b6d4)'],
+  ['Solar Flare', 'linear-gradient(135deg,#f59e0b,#ef4444)'],
+  ['Royal Crown', 'linear-gradient(135deg,#fbbf24,#f97316)'],
+  ['Cyber Magenta', 'linear-gradient(135deg,#ec4899,#6366f1)'],
+  ['Frost Cyan', 'linear-gradient(135deg,#22d3ee,#0284c7)'],
+  ['Obsidian Pearl', 'linear-gradient(135deg,#3f3f46,#18181b)'],
+  ['Violet Haze', 'linear-gradient(135deg,#8b5cf6,#d946ef)'],
+  ['Matcha Jade', 'linear-gradient(135deg,#22c55e,#15803d)'],
+  ['Sunset Peach', 'linear-gradient(135deg,#fb7185,#fb923c)'],
+  ['Deep Ocean', 'linear-gradient(135deg,#0ea5e9,#1e3a8a)'],
+  ['Crimson Edge', 'linear-gradient(135deg,#dc2626,#7f1d1d)'],
+  ['Aurora Borealis', 'linear-gradient(135deg,#34d399,#6366f1)'],
+  ['Electric Lime', 'linear-gradient(135deg,#84cc16,#0d9488)'],
+  ['Velvet Plum', 'linear-gradient(135deg,#9333ea,#4c1d95)'],
+] as const;
+
+export const AVATAR_PRESETS: readonly VuxAvatarPreset[] = Array.from({ length: 32 }, (_, idx) => {
+  const [name, gradient] = AVATAR_GRADIENTS[idx % AVATAR_GRADIENTS.length];
+  const glyphPath = AVATAR_GLYPHS[idx % AVATAR_GLYPHS.length];
+  return {
+    id: `preset-${idx + 1}`,
+    label: `${name} ${Math.floor(idx / AVATAR_GRADIENTS.length) + 1}`,
+    gradient,
+    glyphPath,
+  };
+});
+
+export interface VuxCallSoundboardDef {
+  id: 'airhorn' | 'vine-boom' | 'applause' | 'bruh';
+  label: string;
+}
+
+export const CALL_SOUNDBOARD_SOUNDS: readonly VuxCallSoundboardDef[] = [
+  { id: 'airhorn', label: 'Airhorn' },
+  { id: 'vine-boom', label: 'Vine Boom' },
+  { id: 'applause', label: 'Applause' },
+  { id: 'bruh', label: 'Bruh' },
+];
+
+export function formatSequentialTag(num: number): string {
+  const clamped = Math.max(1, Math.min(99999, Math.floor(Number(num) || 1)));
+  return `#${String(clamped).padStart(4, '0')}`;
+}
+
+export function parseSequentialTag(raw: unknown): number | null {
+  const match = String(raw || '').trim().match(/^#?(\d{1,5})$/);
+  if (!match) return null;
+  const val = Number(match[1]);
+  return Number.isFinite(val) && val >= 1 ? val : null;
+}
+
+export function hashOwnerPinSync(pin: string, salt: string = 'vux-owner-0001'): string {
+  const input = `${salt}::${String(pin || '').trim()}`;
+  let h1 = 0x811c9dc5;
+  let h2 = 0x9e3779b9;
+  for (let i = 0; i < input.length; i += 1) {
+    const c = input.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+    h2 = Math.imul(h2 ^ (c + i * 17), 0x85ebca6b) >>> 0;
+  }
+  return `${h1.toString(16).padStart(8, '0')}${h2.toString(16).padStart(8, '0')}`;
+}
+
+export function createOwnerModSignature(
+  targetTag: string,
+  action: 'ban' | 'unban' | 'mute' | 'unmute' | 'claim',
+  ts: number,
+  pinHash: string
+): string {
+  return hashOwnerPinSync(`${targetTag}|${action}|${ts}|${pinHash}`, 'vux-mod-sig-v1');
+}
+
+export function verifyOwnerModSignature(
+  targetTag: string,
+  action: 'ban' | 'unban' | 'mute' | 'unmute' | 'claim',
+  ts: number,
+  sig: string,
+  expectedPinHash: string
+): boolean {
+  if (!expectedPinHash || !sig) return false;
+  return createOwnerModSignature(targetTag, action, ts, expectedPinHash) === sig;
+}
+

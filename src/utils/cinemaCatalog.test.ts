@@ -4,7 +4,9 @@ import {
   ARCHIVE_FEATURE_FILMS_URL,
   TVMAZE_SEARCH_URL,
   TVMAZE_SHOWS_URL,
+  CINEMA_TRENDING_CATALOG,
   buildArchiveMovieFallbackList,
+  buildCinemaServerUrls,
   buildPlayerSourceCandidates,
   buildTvFallbackCatalog,
   classifyGenresToTags,
@@ -202,4 +204,32 @@ test('shouldBypassProxyForEmbed and normalizeDirectEmbedUrl load video embeds di
     ),
     'funny_or_die_video_7becba1362'
   );
+});
+
+test('CINEMA_TRENDING_CATALOG and buildCinemaServerUrls generate Embed.su, VidSrc.cc, VidSrc.in, SuperEmbed and Trailer URLs without dead vidsrc.xyz', () => {
+  assert.ok(CINEMA_TRENDING_CATALOG.length >= 10);
+  for (const item of CINEMA_TRENDING_CATALOG) {
+    assert.ok(!item.embedUrl.includes('vidsrc.xyz'), `Dead vidsrc.xyz found in ${item.id}`);
+  }
+  const movie = CINEMA_TRENDING_CATALOG.find((item) => item.mediaType === 'movie');
+  const tvShow = CINEMA_TRENDING_CATALOG.find((item) => item.mediaType === 'tv');
+  assert.ok(movie && tvShow);
+
+  const movieUrls = buildCinemaServerUrls(movie);
+  assert.equal(movieUrls.server1, `https://embed.su/embed/movie/${movie.externalId}`);
+  assert.equal(movieUrls.server2, `https://vidsrc.cc/v2/embed/movie/${movie.externalId}`);
+  assert.equal(movieUrls.server3, `https://vidsrc.in/embed/movie/${movie.externalId}`);
+  assert.equal(movieUrls.server4, `https://multiembed.mov/?video_id=${movie.externalId}&tmdb=1`);
+  assert.ok(movieUrls.server5.includes('youtube-nocookie.com/embed/'));
+  assert.equal(shouldBypassProxyForEmbed(movieUrls.server1), true);
+  assert.equal(shouldBypassProxyForEmbed(movieUrls.server2), true);
+  assert.equal(shouldBypassProxyForEmbed(movieUrls.server3), true);
+  assert.equal(shouldBypassProxyForEmbed(movieUrls.server4), true);
+
+  const tvUrls = buildCinemaServerUrls(tvShow, { season: 2, episode: 5 });
+  assert.equal(tvUrls.server1, `https://embed.su/embed/tv/${tvShow.externalId}/2/5`);
+  assert.equal(tvUrls.server2, `https://vidsrc.cc/v2/embed/tv/${tvShow.externalId}/2/5`);
+  assert.equal(tvUrls.server3, `https://vidsrc.in/embed/tv/${tvShow.externalId}/2/5`);
+  assert.equal(tvUrls.server4, `https://multiembed.mov/?video_id=${tvShow.externalId}&tmdb=1&s=2&e=5`);
+  assert.ok(tvUrls.server5.includes('youtube-nocookie.com/embed/'));
 });

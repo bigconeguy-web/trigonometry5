@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { APPS_CATALOG, APP_CATEGORIES } from './appsCatalog';
 
-test('APPS_CATALOG contains all 31 required web apps with valid URLs and SVG icons', () => {
-  assert.equal(APPS_CATALOG.length, 31);
+test('APPS_CATALOG contains all 56 required web apps with valid URLs and SVG icons', () => {
+  assert.equal(APPS_CATALOG.length, 56);
   assert.deepEqual(APP_CATEGORIES, [
     'All',
     'Creative & 3D',
@@ -54,6 +54,31 @@ test('APPS_CATALOG contains all 31 required web apps with valid URLs and SVG ico
     'Spotify Web',
     'Twitch',
     'Desmos Graphing Calculator',
+    'GeoGebra',
+    'Pixlr',
+    'CapCut Web',
+    'Notion',
+    'Google Earth Web',
+    'Pikimov',
+    'Wide.video',
+    'Clipchamp Web',
+    'Canva Web',
+    'Vectr',
+    'Remove.bg',
+    'Squoosh',
+    'AudioMass',
+    'Chrome Music Lab',
+    'BeepBox',
+    'JS Paint',
+    'Piskel',
+    'Tinkercad',
+    'Sketchfab',
+    'Shadertoy',
+    'StackBlitz',
+    'Glitch',
+    'WolframAlpha',
+    'Photomath / Mathway',
+    'Internet Archive Wayback Machine',
   ];
 
   const actualNames = new Set(APPS_CATALOG.map((a) => a.name));

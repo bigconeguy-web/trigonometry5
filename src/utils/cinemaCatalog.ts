@@ -1,6 +1,8 @@
 export type CinemaCategory =
   | 'all'
   | 'trending'
+  | 'movies'
+  | 'series'
   | 'action'
   | 'sci-fi'
   | 'comedy'
@@ -37,6 +39,7 @@ export interface CinemaTitleItem {
   embedUrl: string;
   watchPageUrl: string;
   isFullMovie: boolean;
+  mediaType?: 'movie' | 'tv';
   youtubeKey?: string | null;
   imdbId?: string | null;
 }
@@ -389,6 +392,10 @@ const DIRECT_EMBED_HOSTS = [
   'twitch.tv',
   'soundcloud.com',
   'streamable.com',
+  'embed.su',
+  'vidsrc.cc',
+  'vidsrc.in',
+  'multiembed.mov',
 ];
 
 function stripScramPrefixIfAny(rawUrl: string): string {
@@ -640,4 +647,317 @@ export function buildPlayerSourceCandidates(
     newTabUrl,
   };
 }
+
+export interface VuxCinemaServerUrls {
+  server1: string;
+  server2: string;
+  server3: string;
+  server4: string;
+  server5: string;
+}
+
+export function buildCinemaServerUrls(
+  item: Pick<CinemaTitleItem, 'externalId' | 'source' | 'isFullMovie' | 'mediaType' | 'youtubeKey' | 'imdbId' | 'embedUrl'>,
+  options: { season?: number; episode?: number; tmdbOverrideId?: string } = {}
+): VuxCinemaServerUrls {
+  const season = Math.max(1, Number(options.season || 1));
+  const episode = Math.max(1, Number(options.episode || 1));
+  const mediaKind: 'movie' | 'tv' =
+    options.tmdbOverrideId && item.source === 'tvmaze'
+      ? 'tv'
+      : item.mediaType || (item.isFullMovie ? 'movie' : 'tv');
+  let rawId = String(options.tmdbOverrideId || item.externalId || item.imdbId || '').trim();
+  if (item.source === 'tvmaze' && !options.tmdbOverrideId && item.imdbId) {
+    rawId = String(item.imdbId).trim();
+  }
+  const safeId = encodeURIComponent(rawId);
+  const isImdb = /^tt\d+/i.test(rawId);
+
+  const server1 = rawId
+    ? mediaKind === 'movie'
+      ? `https://embed.su/embed/movie/${safeId}`
+      : `https://embed.su/embed/tv/${safeId}/${season}/${episode}`
+    : '';
+  const server2 = rawId
+    ? mediaKind === 'movie'
+      ? `https://vidsrc.cc/v2/embed/movie/${safeId}`
+      : `https://vidsrc.cc/v2/embed/tv/${safeId}/${season}/${episode}`
+    : '';
+  const server3 = rawId
+    ? mediaKind === 'movie'
+      ? `https://vidsrc.in/embed/movie/${safeId}`
+      : `https://vidsrc.in/embed/tv/${safeId}/${season}/${episode}`
+    : '';
+  const server4 = rawId
+    ? mediaKind === 'movie'
+      ? `https://multiembed.mov/?video_id=${safeId}${isImdb ? '' : '&tmdb=1'}`
+      : `https://multiembed.mov/?video_id=${safeId}${isImdb ? '' : '&tmdb=1'}&s=${season}&e=${episode}`
+    : '';
+  const server5 = item.youtubeKey
+    ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(item.youtubeKey)}?autoplay=1&rel=0`
+    : '';
+
+  return {
+    server1,
+    server2,
+    server3,
+    server4,
+    server5,
+  };
+}
+
+export const CINEMA_TRENDING_CATALOG: readonly CinemaTitleItem[] = [
+  {
+    id: 'tmdb:157336',
+    externalId: '157336',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'Interstellar',
+    year: '2014',
+    rating: 8.7,
+    genres: ['Sci-Fi', 'Adventure', 'Drama'],
+    categoryTags: ['all', 'trending', 'movies', 'sci-fi', 'action'],
+    summary: 'A team of explorers travels through a newly discovered wormhole in space to secure humanity’s survival.',
+    poster: 'https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/xJHokMbljvjADYdit5fK5VQsXEG.jpg',
+    networkOrStudio: 'Paramount · Christopher Nolan',
+    cast: ['Matthew McConaughey', 'Anne Hathaway', 'Jessica Chastain'],
+    embedUrl: 'https://embed.su/embed/movie/157336',
+    watchPageUrl: 'https://www.themoviedb.org/movie/157336',
+    isFullMovie: true,
+    youtubeKey: 'zSWdZVtXT7E',
+    imdbId: 'tt0816692',
+  },
+  {
+    id: 'tmdb:569094',
+    externalId: '569094',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'Spider-Man: Across the Spider-Verse',
+    year: '2023',
+    rating: 8.4,
+    genres: ['Animation', 'Action', 'Sci-Fi'],
+    categoryTags: ['all', 'trending', 'movies', 'action', 'sci-fi'],
+    summary: 'Miles Morales catapults across the Multiverse and encounters a team of Spider-People charged with protecting its existence.',
+    poster: 'https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg',
+    networkOrStudio: 'Sony Pictures Animation',
+    cast: ['Shameik Moore', 'Hailee Steinfeld', 'Oscar Isaac'],
+    embedUrl: 'https://embed.su/embed/movie/569094',
+    watchPageUrl: 'https://www.themoviedb.org/movie/569094',
+    isFullMovie: true,
+    youtubeKey: 'cqGjhVJWtEg',
+    imdbId: 'tt9362722',
+  },
+  {
+    id: 'tmdb:693134',
+    externalId: '693134',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'Dune: Part Two',
+    year: '2024',
+    rating: 8.3,
+    genres: ['Sci-Fi', 'Adventure', 'Action'],
+    categoryTags: ['all', 'trending', 'movies', 'sci-fi', 'action'],
+    summary: 'Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.',
+    poster: 'https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg',
+    networkOrStudio: 'Legendary Pictures',
+    cast: ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson'],
+    embedUrl: 'https://embed.su/embed/movie/693134',
+    watchPageUrl: 'https://www.themoviedb.org/movie/693134',
+    isFullMovie: true,
+    youtubeKey: 'Way9Dexny3w',
+    imdbId: 'tt15239678',
+  },
+  {
+    id: 'tmdb:155',
+    externalId: '155',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'The Dark Knight',
+    year: '2008',
+    rating: 8.5,
+    genres: ['Action', 'Crime', 'Thriller'],
+    categoryTags: ['all', 'trending', 'movies', 'action'],
+    summary: 'Batman raises the stakes in his war on crime as the enigmatic Joker unleashes chaos across Gotham City.',
+    poster: 'https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg',
+    networkOrStudio: 'Warner Bros.',
+    cast: ['Christian Bale', 'Heath Ledger', 'Aaron Eckhart'],
+    embedUrl: 'https://embed.su/embed/movie/155',
+    watchPageUrl: 'https://www.themoviedb.org/movie/155',
+    isFullMovie: true,
+    youtubeKey: 'EXeTwQWrcwY',
+    imdbId: 'tt0468569',
+  },
+  {
+    id: 'tmdb:66732',
+    externalId: '66732',
+    source: 'tmdb',
+    mediaType: 'tv',
+    title: 'Stranger Things',
+    year: '2016',
+    rating: 8.6,
+    genres: ['Sci-Fi', 'Mystery', 'Drama'],
+    categoryTags: ['all', 'trending', 'series', 'sci-fi'],
+    summary: 'When a young boy vanishes, a small town uncovers top-secret experiments, terrifying supernatural forces, and one strange girl.',
+    poster: 'https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/56v2KjBlU4XaOv9rVYEQypROD7P.jpg',
+    networkOrStudio: 'Netflix Original Series',
+    cast: ['Millie Bobby Brown', 'Finn Wolfhard', 'Sadie Sink'],
+    embedUrl: 'https://embed.su/embed/tv/66732/1/1',
+    watchPageUrl: 'https://www.themoviedb.org/tv/66732',
+    isFullMovie: false,
+    youtubeKey: 'b9EkMc79ZSU',
+    imdbId: 'tt4574334',
+  },
+  {
+    id: 'tmdb:1396',
+    externalId: '1396',
+    source: 'tmdb',
+    mediaType: 'tv',
+    title: 'Breaking Bad',
+    year: '2008',
+    rating: 8.9,
+    genres: ['Drama', 'Crime', 'Thriller'],
+    categoryTags: ['all', 'trending', 'series', 'action'],
+    summary: 'A chemistry teacher diagnosed with terminal cancer turns to cooking with a former student to secure his family’s future.',
+    poster: 'https://image.tmdb.org/t/p/w500/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg',
+    networkOrStudio: 'AMC',
+    cast: ['Bryan Cranston', 'Aaron Paul', 'Anna Gunn'],
+    embedUrl: 'https://embed.su/embed/tv/1396/1/1',
+    watchPageUrl: 'https://www.themoviedb.org/tv/1396',
+    isFullMovie: false,
+    youtubeKey: 'HhesaQXLuRY',
+    imdbId: 'tt0903747',
+  },
+  {
+    id: 'tmdb:95479',
+    externalId: '95479',
+    source: 'tmdb',
+    mediaType: 'tv',
+    title: 'Jujutsu Kaisen',
+    year: '2020',
+    rating: 8.6,
+    genres: ['Anime', 'Action', 'Sci-Fi'],
+    categoryTags: ['all', 'trending', 'series', 'anime', 'action'],
+    summary: 'Yuji Itadori swallows a cursed talisman and joins Tokyo Jujutsu High to exorcise curses alongside Gojo Satoru.',
+    poster: 'https://image.tmdb.org/t/p/w500/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPJTio2zaL8BPYPu.jpg',
+    networkOrStudio: 'MAPPA · Crunchyroll',
+    cast: ['Junya Enoki', 'Yuichi Nakamura', 'Yuma Uchida'],
+    embedUrl: 'https://embed.su/embed/tv/95479/1/1',
+    watchPageUrl: 'https://www.themoviedb.org/tv/95479',
+    isFullMovie: false,
+    youtubeKey: '4A_X-Dvl0ws',
+    imdbId: 'tt12343534',
+  },
+  {
+    id: 'tmdb:27205',
+    externalId: '27205',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'Inception',
+    year: '2010',
+    rating: 8.4,
+    genres: ['Action', 'Sci-Fi', 'Adventure'],
+    categoryTags: ['all', 'trending', 'movies', 'sci-fi', 'action'],
+    summary: 'A thief who steals corporate secrets through dream-sharing technology is tasked with planting an idea into a CEO’s mind.',
+    poster: 'https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg',
+    networkOrStudio: 'Warner Bros. · Syncopy',
+    cast: ['Leonardo DiCaprio', 'Joseph Gordon-Levitt', 'Cillian Murphy'],
+    embedUrl: 'https://embed.su/embed/movie/27205',
+    watchPageUrl: 'https://www.themoviedb.org/movie/27205',
+    isFullMovie: true,
+    youtubeKey: 'YoHD9XEInc0',
+    imdbId: 'tt1375666',
+  },
+  {
+    id: 'tmdb:502356',
+    externalId: '502356',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'The Super Mario Bros. Movie',
+    year: '2023',
+    rating: 7.7,
+    genres: ['Comedy', 'Animation', 'Adventure'],
+    categoryTags: ['all', 'trending', 'movies', 'comedy', 'action'],
+    summary: 'Brooklyn plumbers Mario and Luigi are transported through a mysterious pipe into a vibrant magical kingdom.',
+    poster: 'https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg',
+    networkOrStudio: 'Illumination · Nintendo',
+    cast: ['Chris Pratt', 'Anya Taylor-Joy', 'Jack Black'],
+    embedUrl: 'https://embed.su/embed/movie/502356',
+    watchPageUrl: 'https://www.themoviedb.org/movie/502356',
+    isFullMovie: true,
+    youtubeKey: 'TnGl01FkMMo',
+    imdbId: 'tt6718170',
+  },
+  {
+    id: 'tmdb:60625',
+    externalId: '60625',
+    source: 'tmdb',
+    mediaType: 'tv',
+    title: 'Rick and Morty',
+    year: '2013',
+    rating: 8.7,
+    genres: ['Comedy', 'Sci-Fi', 'Animation'],
+    categoryTags: ['all', 'trending', 'series', 'comedy', 'sci-fi'],
+    summary: 'An eccentric scientist drags his anxious grandson across chaotic multiverses, alien worlds, and sci-fi misadventures.',
+    poster: 'https://image.tmdb.org/t/p/w500/gdIrmf2DdY5mgN6ycVP0XHzK56o.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/eV3XnUul4UfIivz3kxGEIozeo50.jpg',
+    networkOrStudio: 'Adult Swim',
+    cast: ['Ian Cardoni', 'Harry Belden', 'Chris Parnell'],
+    embedUrl: 'https://embed.su/embed/tv/60625/1/1',
+    watchPageUrl: 'https://www.themoviedb.org/tv/60625',
+    isFullMovie: false,
+    youtubeKey: 'WNhH00OIPP0',
+    imdbId: 'tt2861424',
+  },
+  {
+    id: 'tmdb:1429',
+    externalId: '1429',
+    source: 'tmdb',
+    mediaType: 'tv',
+    title: 'Attack on Titan',
+    year: '2013',
+    rating: 8.7,
+    genres: ['Anime', 'Action', 'Sci-Fi'],
+    categoryTags: ['all', 'trending', 'series', 'anime', 'action'],
+    summary: 'Humanity fights for survival behind colossal walls against towering Titans threatening to wipe out civilization.',
+    poster: 'https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg',
+    networkOrStudio: 'WIT Studio · MAPPA',
+    cast: ['Yuki Kaji', 'Yui Ishikawa', 'Marina Inoue'],
+    embedUrl: 'https://embed.su/embed/tv/1429/1/1',
+    watchPageUrl: 'https://www.themoviedb.org/tv/1429',
+    isFullMovie: false,
+    youtubeKey: 'MGRm4IzK1SQ',
+    imdbId: 'tt2560140',
+  },
+  {
+    id: 'tmdb:324857',
+    externalId: '324857',
+    source: 'tmdb',
+    mediaType: 'movie',
+    title: 'Spider-Man: Into the Spider-Verse',
+    year: '2018',
+    rating: 8.4,
+    genres: ['Animation', 'Action', 'Comedy'],
+    categoryTags: ['all', 'trending', 'movies', 'action', 'comedy'],
+    summary: 'Teen Miles Morales becomes Spider-Man of his universe and teams up with counterparts from other dimensions.',
+    poster: 'https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg',
+    backdrop: 'https://image.tmdb.org/t/p/w1280/7d6EY00g1c39SGZOoCJ5Py9nNth.jpg',
+    networkOrStudio: 'Sony Pictures Animation',
+    cast: ['Shameik Moore', 'Jake Johnson', 'Hailee Steinfeld'],
+    embedUrl: 'https://embed.su/embed/movie/324857',
+    watchPageUrl: 'https://www.themoviedb.org/movie/324857',
+    isFullMovie: true,
+    youtubeKey: 'tg52up16eq0',
+    imdbId: 'tt4633694',
+  },
+];
 

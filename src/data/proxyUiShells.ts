@@ -13,7 +13,12 @@ export type ProxyUiShellId =
   | 'shadow-stealth'
   | 'arc-vertical'
   | 'studyhub-academic'
-  | 'google-stealth';
+  | 'google-stealth'
+  | 'monoxide'
+  | 'solara-os'
+  | 'boba-rail'
+  | 'frogies-arcade'
+  | 'voya';
 
 export type ShellPreviewKind =
   | 'amoled-sidebar'
@@ -30,12 +35,17 @@ export type ShellPreviewKind =
   | 'shadow-cloak'
   | 'arc-tabs'
   | 'studyhub-portal'
-  | 'google-search';
+  | 'google-search'
+  | 'monoxide-deck'
+  | 'solara-desktop'
+  | 'boba-rail'
+  | 'frogies-arcade'
+  | 'voya-spatial';
 
 export interface ProxyUiShellPreset {
   id: ProxyUiShellId;
   name: string;
-  category: 'Dark Glass' | 'Minimal' | 'Browser & Workspace' | 'Cosmic & Cyber' | 'Stealth';
+  category: 'Dark Glass' | 'Minimal' | 'Browser & Workspace' | 'Cosmic & Cyber' | 'Stealth' | 'OS & Desktop';
   tagline: string;
   navMode: 'left' | 'right' | 'top' | 'dock' | 'compact-left' | 'hidden-min';
   homeLayout: 'split' | 'normal' | 'side' | 'minimal';
@@ -97,9 +107,9 @@ export const PROXY_UI_SHELLS: readonly ProxyUiShellPreset[] = [
   },
   {
     id: 'interstellar-cosmic',
-    name: 'Interstellar Cosmic',
+    name: 'Interstellar (1:1)',
     category: 'Cosmic & Cyber',
-    tagline: 'Sleek top horizontal nav bar, glowing cosmic search bar, and circular app grid.',
+    tagline: '1:1 Interstellar top horizontal bar, luminous centered cosmic hero search & circular app shelf.',
     navMode: 'top',
     homeLayout: 'normal',
     radius: 16,
@@ -277,13 +287,13 @@ export const PROXY_UI_SHELLS: readonly ProxyUiShellPreset[] = [
   },
   {
     id: 'shadow-stealth',
-    name: 'Shadow Stealth',
+    name: 'Shadow (1:1)',
     category: 'Stealth',
-    tagline: 'Ultra-dark matte charcoal chrome with front-and-center Instant Cloak and Boss Doc.',
-    navMode: 'compact-left',
+    tagline: '1:1 Shadow matte charcoal stealth shell with top nav tabs, Instant Cloak & Boss Doc.',
+    navMode: 'top',
     homeLayout: 'minimal',
-    radius: 8,
-    glassBlur: 6,
+    radius: 10,
+    glassBlur: 8,
     previewKind: 'shadow-cloak',
     palette: {
       bg: '#09090b',
@@ -353,6 +363,107 @@ export const PROXY_UI_SHELLS: readonly ProxyUiShellPreset[] = [
       muted: '#9aa0a6',
       accent: '#8ab4f8',
       border: '#3c4043',
+      isLight: false,
+    },
+  },
+  {
+    id: 'monoxide',
+    name: 'Monoxide (1:1)',
+    category: 'Minimal',
+    tagline: '1:1 Monoxide obsidian contrast shell with monochrome side-rail, pill omnibox & clean app deck.',
+    navMode: 'compact-left',
+    homeLayout: 'normal',
+    radius: 14,
+    glassBlur: 14,
+    previewKind: 'monoxide-deck',
+    palette: {
+      bg: '#050505',
+      bgSec: '#0c0c0e',
+      surface: '#141417',
+      text: '#fafafa',
+      muted: '#a1a1aa',
+      accent: '#ffffff',
+      border: '#27272a',
+    },
+  },
+  {
+    id: 'solara-os',
+    name: 'SolaraOS Desktop (1:1)',
+    category: 'OS & Desktop',
+    tagline: '1:1 SolaraOS desktop shell with icon wallpaper grid, floating glass windows & bottom taskbar.',
+    navMode: 'dock',
+    homeLayout: 'split',
+    radius: 16,
+    glassBlur: 20,
+    previewKind: 'solara-desktop',
+    palette: {
+      bg: '#060913',
+      bgSec: '#0b1224',
+      surface: '#121c36',
+      text: '#f8fafc',
+      muted: '#94a3b8',
+      accent: '#38bdf8',
+      border: '#253559',
+    },
+  },
+  {
+    id: 'boba-rail',
+    name: 'Boba Side-Rail (1:1)',
+    category: 'Dark Glass',
+    tagline: '1:1 Boba espresso-and-cream glass shell with curved vertical side rail & cozy shortcut tiles.',
+    navMode: 'compact-left',
+    homeLayout: 'side',
+    radius: 18,
+    glassBlur: 16,
+    previewKind: 'boba-rail',
+    palette: {
+      bg: '#120d0a',
+      bgSec: '#1c1410',
+      surface: '#261b15',
+      text: '#fdf4eb',
+      muted: '#d6b49c',
+      accent: '#eab38f',
+      border: '#3f2d23',
+    },
+  },
+  {
+    id: 'frogies-arcade',
+    name: "Frogie's Arcade (1:1)",
+    category: 'Cosmic & Cyber',
+    tagline: "1:1 Frogie's Arcade neon-emerald top bar, giant search banner & crisp featured game shelves.",
+    navMode: 'top',
+    homeLayout: 'split',
+    radius: 14,
+    glassBlur: 12,
+    previewKind: 'frogies-arcade',
+    palette: {
+      bg: '#041109',
+      bgSec: '#071c10',
+      surface: '#0c2918',
+      text: '#ecfdf5',
+      muted: '#86efac',
+      accent: '#22c55e',
+      border: '#184a2c',
+    },
+  },
+  {
+    id: 'voya',
+    name: 'Voya (1:1)',
+    category: 'Dark Glass',
+    tagline: '1:1 Voya indigo-cyan explorer bar with wide spatial launcher cards & sleek glass search.',
+    navMode: 'top',
+    homeLayout: 'normal',
+    radius: 16,
+    glassBlur: 18,
+    previewKind: 'voya-spatial',
+    palette: {
+      bg: '#050d1a',
+      bgSec: '#091529',
+      surface: '#0f203d',
+      text: '#f0f9ff',
+      muted: '#7dd3fc',
+      accent: '#38bdf8',
+      border: '#1d3a66',
     },
   },
 ];
@@ -361,6 +472,7 @@ export const PROXY_UI_SHELL_CATEGORIES = [
   'Dark Glass',
   'Minimal',
   'Browser & Workspace',
+  'OS & Desktop',
   'Cosmic & Cyber',
   'Stealth',
 ] as const;
