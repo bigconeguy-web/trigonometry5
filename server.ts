@@ -7,15 +7,15 @@ import type { Request, Response } from 'express';
 import { GoogleGenAI, ThinkingLevel } from '@google/genai';
 import {
   buildSystemInstruction,
-  classifyGeminiError,
+  classifyServiceError,
   normalizeMessages,
   normalizeStyle,
-} from './src/utils/aiChat.ts';
+} from './src/utils/threadEngine.ts';
 
 const PORT = Number(process.env.PORT) || 3000;
 const MODEL_NAME = 'gemini-4-hydrogen';
 
-function getGeminiClient(): GoogleGenAI | null {
+function getBackendClient(): GoogleGenAI | null {
   const apiKey = (process.env.GEMINI_API_KEY || '').trim();
   if (!apiKey || apiKey === 'MY_GEMINI_API_KEY') {
     return null;
@@ -31,17 +31,17 @@ function getGeminiClient(): GoogleGenAI | null {
 }
 
 async function createStreamWithRetry(
-  ai: GoogleGenAI,
+  client: GoogleGenAI,
   params: Parameters<GoogleGenAI['models']['generateContentStream']>[0],
   maxAttempts = 2
 ) {
   let lastError: unknown;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
-      return await ai.models.generateContentStream(params);
+      return await client.models.generateContentStream(params);
     } catch (err) {
       lastError = err;
-      const classified = classifyGeminiError(err);
+      const classified = classifyServiceError(err);
       if (!classified.retryable || attempt === maxAttempts) {
         throw err;
       }
@@ -67,14 +67,14 @@ async function startServer() {
   });
 
   app.get('/api/health', (_req: Request, res: Response) => {
-    res.json({ ok: true, model: MODEL_NAME });
+    res.json({ ok: true });
   });
 
-  app.post('/api/ai/chat', async (req: Request, res: Response) => {
-    const ai = getGeminiClient();
-    if (!ai) {
+  app.post('/api/threads/reply', async (req: Request, res: Response) => {
+    const client = getBackendClient();
+    if (!client) {
       res.status(503).json({
-        error: 'Gemini API key is not configured. Add GEMINI_API_KEY in Settings > Secrets.',
+        error: 'Service key is not configured. Add the server key in Settings > Secrets.',
       });
       return;
     }
@@ -87,7 +87,7 @@ async function startServer() {
 
     const messages = normalizeMessages(body.messages);
     if (messages.length === 0 || messages[messages.length - 1].role !== 'user') {
-      res.status(400).json({ error: 'Please enter a prompt or attach an image.' });
+      res.status(400).json({ error: 'Please enter a note or attach an image.' });
       return;
     }
 
@@ -130,7 +130,7 @@ async function startServer() {
     });
 
     try {
-      const stream = await createStreamWithRetry(ai, {
+      const stream = await createStreamWithRetry(client, {
         model: MODEL_NAME,
         contents,
         config,
@@ -156,7 +156,7 @@ async function startServer() {
       }
     } catch (err) {
       if (clientClosed) return;
-      const classified = classifyGeminiError(err);
+      const classified = classifyServiceError(err);
       if (sseStarted) {
         res.write(`data: ${JSON.stringify({ error: classified.message })}\n\n`);
         res.end();

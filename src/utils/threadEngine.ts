@@ -1,22 +1,22 @@
-export type AiRole = 'user' | 'model';
-export type AiStyle = 'concise' | 'balanced' | 'detailed';
+export type ThreadRole = 'user' | 'model';
+export type ReplyDepth = 'concise' | 'balanced' | 'detailed';
 
-export interface AiImageAttachment {
+export interface ImageAttachment {
   mimeType: string;
   data: string;
   name?: string;
 }
 
-export interface ChatTurnInput {
+export interface ThreadTurnInput {
   role?: unknown;
   text?: unknown;
   image?: unknown;
 }
 
-export interface NormalizedChatTurn {
-  role: AiRole;
+export interface NormalizedThreadTurn {
+  role: ThreadRole;
   text: string;
-  image?: AiImageAttachment;
+  image?: ImageAttachment;
 }
 
 export interface NoteContextInput {
@@ -24,22 +24,22 @@ export interface NoteContextInput {
   body?: unknown;
 }
 
-export interface ConversationMessage {
+export interface NotebookEntry {
   id: string;
-  role: AiRole;
+  role: ThreadRole;
   text: string;
   createdAt: number;
-  image?: AiImageAttachment;
+  image?: ImageAttachment;
   error?: boolean;
 }
 
-export interface ConversationThread {
+export interface NotebookThread {
   id: string;
   title: string;
-  style: AiStyle;
+  style: ReplyDepth;
   contextTitle: string;
   contextBody: string;
-  messages: ConversationMessage[];
+  messages: NotebookEntry[];
   updatedAt: number;
 }
 
@@ -49,7 +49,7 @@ const MAX_NOTE_CHARS = 6000;
 const MAX_IMAGE_BASE64_CHARS = 5_500_000;
 const ALLOWED_IMAGE_MIME = new Set(['image/png', 'image/jpeg', 'image/webp', 'image/gif']);
 
-export function normalizeImageAttachment(raw: unknown): AiImageAttachment | null {
+export function normalizeImageAttachment(raw: unknown): ImageAttachment | null {
   if (!raw || typeof raw !== 'object') return null;
   const candidate = raw as { mimeType?: unknown; data?: unknown; name?: unknown };
   const mimeType = typeof candidate.mimeType === 'string' ? candidate.mimeType.trim().toLowerCase() : '';
@@ -62,13 +62,13 @@ export function normalizeImageAttachment(raw: unknown): AiImageAttachment | null
   return name ? { mimeType, data: cleanData, name } : { mimeType, data: cleanData };
 }
 
-export function normalizeMessages(raw: unknown): NormalizedChatTurn[] {
+export function normalizeMessages(raw: unknown): NormalizedThreadTurn[] {
   if (!Array.isArray(raw)) return [];
-  const cleaned: NormalizedChatTurn[] = [];
+  const cleaned: NormalizedThreadTurn[] = [];
   for (const item of raw) {
     if (!item || typeof item !== 'object') continue;
-    const turn = item as ChatTurnInput;
-    const role: AiRole | null = turn.role === 'model' ? 'model' : turn.role === 'user' ? 'user' : null;
+    const turn = item as ThreadTurnInput;
+    const role: ThreadRole | null = turn.role === 'model' ? 'model' : turn.role === 'user' ? 'user' : null;
     if (!role) continue;
     const trimmed = typeof turn.text === 'string' ? turn.text.trim().slice(0, MAX_MESSAGE_CHARS) : '';
     const image = role === 'user' ? normalizeImageAttachment(turn.image) : null;
@@ -81,14 +81,14 @@ export function normalizeMessages(raw: unknown): NormalizedChatTurn[] {
   return cleaned;
 }
 
-export function normalizeStyle(raw: unknown): AiStyle {
+export function normalizeStyle(raw: unknown): ReplyDepth {
   if (raw === 'concise' || raw === 'balanced' || raw === 'detailed') return raw;
   return 'balanced';
 }
 
-export function buildSystemInstruction(style: AiStyle, noteContext?: NoteContextInput | null): string {
+export function buildSystemInstruction(style: ReplyDepth, noteContext?: NoteContextInput | null): string {
   const base =
-    'You are Vux AI, a clear, accurate, and thoughtful AI assistant. Format technical explanations, steps, and code cleanly using Markdown headings, lists, and fenced code blocks with language tags when helpful.';
+    'You are a clear, accurate, and thoughtful collaborator for Random Project. Never mention AI, language models, or assistants; focus purely on the user notes and questions. Format technical explanations, steps, and code cleanly using Markdown headings, lists, and fenced code blocks with language tags when helpful.';
 
   const styleGuide =
     style === 'concise'
@@ -116,8 +116,8 @@ export interface ClassifiedApiError {
   retryable: boolean;
 }
 
-export function classifyGeminiError(err: unknown): ClassifiedApiError {
-  const rawMessage = err instanceof Error ? err.message : String(err || 'Unknown AI error');
+export function classifyServiceError(err: unknown): ClassifiedApiError {
+  const rawMessage = err instanceof Error ? err.message : String(err || 'Unknown service error');
   const upper = rawMessage.toUpperCase();
 
   if (
@@ -128,7 +128,7 @@ export function classifyGeminiError(err: unknown): ClassifiedApiError {
   ) {
     return {
       status: 403,
-      message: 'API key rejected or missing permission. Check GEMINI_API_KEY in Settings > Secrets.',
+      message: 'Service key rejected or missing permission. Check your secret configuration in Settings > Secrets.',
       retryable: false,
     };
   }
@@ -144,7 +144,7 @@ export function classifyGeminiError(err: unknown): ClassifiedApiError {
   if (upper.includes('NOT_FOUND') || upper.includes('404')) {
     return {
       status: 404,
-      message: 'Requested Gemini model was not found or is unavailable.',
+      message: 'Requested backend resource was not found or is unavailable.',
       retryable: false,
     };
   }
@@ -159,23 +159,23 @@ export function classifyGeminiError(err: unknown): ClassifiedApiError {
   ) {
     return {
       status: 503,
-      message: 'Gemini service is temporarily busy. Please try again in a few seconds.',
+      message: 'Service is temporarily busy. Please try again in a few seconds.',
       retryable: true,
     };
   }
 
   return {
     status: 500,
-    message: rawMessage.slice(0, 300) || 'Failed to generate AI response.',
+    message: rawMessage.slice(0, 300) || 'Failed to generate response.',
     retryable: false,
   };
 }
 
-export function deriveConversationTitle(firstPrompt: string): string {
-  const clean = String(firstPrompt || '')
+export function deriveThreadTitle(firstEntry: string): string {
+  const clean = String(firstEntry || '')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!clean) return 'Image prompt';
+  if (!clean) return 'Image note';
   if (clean.length <= 46) return clean;
   return `${clean.slice(0, 45).trimEnd()}…`;
 }
@@ -221,11 +221,12 @@ export type MarkdownInlineSegment =
   | { type: 'link'; label: string; href: string };
 
 export type MarkdownBlock =
-  | { type: 'heading'; level: 1 | 2 | 3; segments: MarkdownInlineSegment[] }
+  | { type: 'heading'; level: 1 | 2 | 3 | 4 | 5 | 6; segments: MarkdownInlineSegment[] }
   | { type: 'paragraph'; segments: MarkdownInlineSegment[] }
   | { type: 'code'; language: string; content: string }
   | { type: 'list'; ordered: boolean; items: MarkdownInlineSegment[][] }
-  | { type: 'blockquote'; segments: MarkdownInlineSegment[] };
+  | { type: 'blockquote'; segments: MarkdownInlineSegment[] }
+  | { type: 'hr' };
 
 export function parseInlineMarkdown(text: string): MarkdownInlineSegment[] {
   const segments: MarkdownInlineSegment[] = [];
@@ -294,10 +295,17 @@ export function parseMarkdownBlocks(raw: string): MarkdownBlock[] {
       continue;
     }
 
+    // Horizontal rule
+    if (/^(-{3,}|\*{3,}|_{3,})\s*$/.test(line.trim())) {
+      blocks.push({ type: 'hr' });
+      i++;
+      continue;
+    }
+
     // Headings
-    const headingMatch = line.match(/^(#{1,3})\s+(.+)$/);
+    const headingMatch = line.match(/^(#{1,6})\s+(.+)$/);
     if (headingMatch) {
-      const level = headingMatch[1].length as 1 | 2 | 3;
+      const level = headingMatch[1].length as 1 | 2 | 3 | 4 | 5 | 6;
       blocks.push({ type: 'heading', level, segments: parseInlineMarkdown(headingMatch[2].trim()) });
       i++;
       continue;
@@ -337,7 +345,8 @@ export function parseMarkdownBlocks(raw: string): MarkdownBlock[] {
       i < lines.length &&
       lines[i].trim() !== '' &&
       !/^```/.test(lines[i]) &&
-      !/^#{1,3}\s+/.test(lines[i]) &&
+      !/^#{1,6}\s+/.test(lines[i]) &&
+      !/^(-{3,}|\*{3,}|_{3,})\s*$/.test(lines[i].trim()) &&
       !lines[i].startsWith('>') &&
       !/^\s*[-*•]\s+/.test(lines[i]) &&
       !/^\s*\d+[.)]\s+/.test(lines[i])

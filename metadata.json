@@ -1,6 +1,6 @@
 {
   "name": "Vux — Private Proxy Browser, Chat & Media Workspace",
-  "description": "Focused AI assistant with streaming answers, code blocks, image understanding, and local conversation history.",
+  "description": "Focused notes, code snippets, image inspection, and local thread history.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

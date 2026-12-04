@@ -2,14 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   buildSystemInstruction,
-  classifyGeminiError,
-  deriveConversationTitle,
+  classifyServiceError,
+  deriveThreadTitle,
   normalizeImageAttachment,
   normalizeMessages,
   normalizeStyle,
   parseMarkdownBlocks,
   parseSseLines,
-} from './aiChat.ts';
+} from './threadEngine.ts';
 
 test('normalizeMessages filters invalid entries, preserves valid user image attachments, and caps history', () => {
   const input = [
@@ -74,25 +74,25 @@ test('buildSystemInstruction includes style and optional reference context', () 
   assert.match(withNote, /Chlorophyll absorbs red and blue wavelengths/);
 });
 
-test('classifyGeminiError maps API key, rate limit, and transient errors accurately', () => {
-  const keyErr = classifyGeminiError(new Error('403 PERMISSION_DENIED: API_KEY_INVALID'));
+test('classifyServiceError maps key, rate limit, and transient errors accurately', () => {
+  const keyErr = classifyServiceError(new Error('403 PERMISSION_DENIED: API_KEY_INVALID'));
   assert.equal(keyErr.status, 403);
   assert.equal(keyErr.retryable, false);
   assert.match(keyErr.message, /Settings > Secrets/);
 
-  const quotaErr = classifyGeminiError(new Error('429 RESOURCE_EXHAUSTED'));
+  const quotaErr = classifyServiceError(new Error('429 RESOURCE_EXHAUSTED'));
   assert.equal(quotaErr.status, 429);
   assert.equal(quotaErr.retryable, false);
 
-  const busyErr = classifyGeminiError(new Error('503 Service Unavailable'));
+  const busyErr = classifyServiceError(new Error('503 Service Unavailable'));
   assert.equal(busyErr.status, 503);
   assert.equal(busyErr.retryable, true);
 });
 
-test('deriveConversationTitle collapses whitespace and truncates long prompts cleanly', () => {
-  assert.equal(deriveConversationTitle('  Explain   quantum tunneling \n simply '), 'Explain quantum tunneling simply');
-  assert.equal(deriveConversationTitle(''), 'Image prompt');
-  const longTitle = deriveConversationTitle('A'.repeat(80));
+test('deriveThreadTitle collapses whitespace and truncates long entries cleanly', () => {
+  assert.equal(deriveThreadTitle('  Explain   quantum tunneling \n simply '), 'Explain quantum tunneling simply');
+  assert.equal(deriveThreadTitle(''), 'Image note');
+  const longTitle = deriveThreadTitle('A'.repeat(80));
   assert.equal(longTitle.length, 46);
   assert.ok(longTitle.endsWith('…'));
 });
@@ -108,6 +108,10 @@ test('parseMarkdownBlocks handles headings, fenced code, lists, quotes, and inli
   const md = [
     '# Summary',
     '',
+    '#### Step 1',
+    '',
+    '---',
+    '',
     'Use **bold**, *italic*, `npm run build`, and [Docs](https://example.com/docs).',
     '',
     '- First item',
@@ -120,11 +124,13 @@ test('parseMarkdownBlocks handles headings, fenced code, lists, quotes, and inli
 
   const blocks = parseMarkdownBlocks(md);
   assert.equal(blocks[0].type, 'heading');
-  assert.equal(blocks[1].type, 'paragraph');
-  assert.equal(blocks[2].type, 'list');
-  assert.equal(blocks[3].type, 'code');
-  if (blocks[3].type === 'code') {
-    assert.equal(blocks[3].language, 'ts');
-    assert.equal(blocks[3].content, 'const x = 1;');
+  assert.equal(blocks[1].type, 'heading');
+  assert.equal(blocks[2].type, 'hr');
+  assert.equal(blocks[3].type, 'paragraph');
+  assert.equal(blocks[4].type, 'list');
+  assert.equal(blocks[5].type, 'code');
+  if (blocks[5].type === 'code') {
+    assert.equal(blocks[5].language, 'ts');
+    assert.equal(blocks[5].content, 'const x = 1;');
   }
 });

@@ -32,7 +32,7 @@ export function ContextDrawer({
           <div>
             <h2 className="text-sm font-semibold text-white">Reference Context</h2>
             <p className="text-xs text-slate-400">
-              Attach notes, code snippets, or specifications for the assistant to reference in this thread.
+              Attach notes, code snippets, or specifications to keep pinned as reference material for this thread.
             </p>
           </div>
           <div className="flex items-center gap-2 shrink-0">
@@ -81,7 +81,7 @@ export function ContextDrawer({
               onChange={(e) => onChangeBody(e.target.value)}
               rows={3}
               maxLength={6000}
-              placeholder="Paste text, outline, or code you want Vux AI to reference..."
+              placeholder="Paste text, outline, or code to include as reference notes..."
               className="w-full px-3 py-2 rounded-lg bg-[#090b10] border border-white/[0.08] text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-sky-400/60 resize-y"
             />
           </div>

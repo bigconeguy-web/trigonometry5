@@ -3,7 +3,7 @@ import { Check, Copy } from 'lucide-react';
 import {
   type MarkdownInlineSegment,
   parseMarkdownBlocks,
-} from '../utils/aiChat';
+} from '../utils/threadEngine';
 
 function renderInlineSegments(segments: MarkdownInlineSegment[], keyPrefix: string) {
   return segments.map((seg, idx) => {
@@ -96,6 +96,8 @@ export function MarkdownMessage({ content }: { content: string }) {
       {blocks.map((block, idx) => {
         const key = `blk-${idx}`;
         switch (block.type) {
+          case 'hr':
+            return <hr key={key} className="my-4 border-0 border-t border-white/[0.08]" />;
           case 'heading': {
             if (block.level === 1) {
               return (
@@ -111,10 +113,17 @@ export function MarkdownMessage({ content }: { content: string }) {
                 </h2>
               );
             }
+            if (block.level === 3) {
+              return (
+                <h3 key={key} className="font-display text-base font-semibold text-white pt-0.5">
+                  {renderInlineSegments(block.segments, key)}
+                </h3>
+              );
+            }
             return (
-              <h3 key={key} className="font-display text-base font-semibold text-white pt-0.5">
+              <h4 key={key} className="font-display text-[15px] font-semibold text-slate-100 pt-0.5">
                 {renderInlineSegments(block.segments, key)}
-              </h3>
+              </h4>
             );
           }
           case 'code':

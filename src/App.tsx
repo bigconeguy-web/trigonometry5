@@ -18,48 +18,48 @@ import { ConversationSidebar } from './components/ConversationSidebar';
 import { ContextDrawer } from './components/ContextDrawer';
 import { MarkdownMessage } from './components/MarkdownMessage';
 import {
-  type AiImageAttachment,
-  type AiStyle,
-  type ConversationMessage,
-  type ConversationThread,
-  deriveConversationTitle,
+  type ImageAttachment,
+  type NotebookEntry,
+  type NotebookThread,
+  type ReplyDepth,
+  deriveThreadTitle,
   parseSseLines,
-} from './utils/aiChat';
+} from './utils/threadEngine';
 
-const THREADS_STORAGE_KEY = 'vux_ai_threads_v1';
-const ACTIVE_THREAD_STORAGE_KEY = 'vux_ai_active_thread_v1';
+const THREADS_STORAGE_KEY = 'random_project_threads_v1';
+const ACTIVE_THREAD_STORAGE_KEY = 'random_project_active_thread_v1';
 const MAX_STORED_THREADS = 40;
 const MAX_UPLOAD_BYTES = 4 * 1024 * 1024;
 
-const STARTER_PROMPTS = [
+const QUICK_STARTERS = [
   {
     title: 'Debug or explain code',
-    prompt: 'Explain how async/await error handling works in TypeScript with a clean try/catch pattern and common pitfalls.',
+    body: 'Explain how async/await error handling works in TypeScript with a clean try/catch pattern and common pitfalls.',
   },
   {
     title: 'Break down a complex topic',
-    prompt: 'Give me an intuitive breakdown of how transformer attention layers process context step by step.',
+    body: 'Give me an intuitive breakdown of how database B-tree indexes speed up queries step by step.',
   },
   {
     title: 'Draft clear documentation',
-    prompt: 'Write a concise README template for a full-stack TypeScript web service with setup and API usage sections.',
+    body: 'Write a concise README template for a full-stack TypeScript web service with setup and API usage sections.',
   },
   {
     title: 'Compare architectural options',
-    prompt: 'Compare Server-Sent Events vs WebSockets for streaming AI responses and when to choose each.',
+    body: 'Compare Server-Sent Events vs WebSockets for live workspace updates and when to choose each.',
   },
 ] as const;
 
-const STYLE_OPTIONS: ReadonlyArray<{ id: AiStyle; label: string }> = [
+const STYLE_OPTIONS: ReadonlyArray<{ id: ReplyDepth; label: string }> = [
   { id: 'concise', label: 'Concise' },
   { id: 'balanced', label: 'Balanced' },
   { id: 'detailed', label: 'Detailed' },
 ];
 
-function createEmptyThread(): ConversationThread {
+function createEmptyThread(): NotebookThread {
   return {
-    id: `chat_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
-    title: 'New Conversation',
+    id: `thread_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    title: 'Untitled Thread',
     style: 'balanced',
     contextTitle: '',
     contextBody: '',
@@ -68,14 +68,14 @@ function createEmptyThread(): ConversationThread {
   };
 }
 
-function loadStoredThreads(): ConversationThread[] {
+function loadStoredThreads(): NotebookThread[] {
   try {
     const raw = localStorage.getItem(THREADS_STORAGE_KEY);
     if (!raw) return [createEmptyThread()];
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed) || parsed.length === 0) return [createEmptyThread()];
     const valid = parsed.filter(
-      (item): item is ConversationThread =>
+      (item): item is NotebookThread =>
         Boolean(item && typeof item === 'object' && typeof item.id === 'string' && Array.isArray(item.messages))
     );
     return valid.length > 0 ? valid.slice(0, MAX_STORED_THREADS) : [createEmptyThread()];
@@ -85,7 +85,7 @@ function loadStoredThreads(): ConversationThread[] {
 }
 
 export default function App() {
-  const [threads, setThreads] = useState<ConversationThread[]>(() => loadStoredThreads());
+  const [threads, setThreads] = useState<NotebookThread[]>(() => loadStoredThreads());
   const [activeThreadId, setActiveThreadId] = useState<string>(() => {
     try {
       const saved = localStorage.getItem(ACTIVE_THREAD_STORAGE_KEY);
@@ -103,7 +103,7 @@ export default function App() {
   const [contextOpen, setContextOpen] = useState(false);
 
   const [draft, setDraft] = useState('');
-  const [pendingImage, setPendingImage] = useState<AiImageAttachment | null>(null);
+  const [pendingImage, setPendingImage] = useState<ImageAttachment | null>(null);
   const [imageError, setImageError] = useState<string | null>(null);
   const [isStreaming, setIsStreaming] = useState(false);
   const [requestError, setRequestError] = useState<string | null>(null);
@@ -156,7 +156,7 @@ export default function App() {
   }, [draft]);
 
   const updateThread = useCallback(
-    (threadId: string, updater: (prev: ConversationThread) => ConversationThread) => {
+    (threadId: string, updater: (prev: NotebookThread) => NotebookThread) => {
       setThreads((prev) =>
         prev.map((thread) => (thread.id === threadId ? updater(thread) : thread))
       );
@@ -229,7 +229,7 @@ export default function App() {
     setRequestError(null);
     updateThread(activeThread.id, (prev) => ({
       ...prev,
-      title: 'New Conversation',
+      title: 'Untitled Thread',
       messages: [],
       updatedAt: Date.now(),
     }));
@@ -237,16 +237,16 @@ export default function App() {
   }, [activeThread, updateThread]);
 
   const streamResponse = useCallback(
-    async (threadSnapshot: ConversationThread, messagesToSend: ConversationMessage[]) => {
+    async (threadSnapshot: NotebookThread, messagesToSend: NotebookEntry[]) => {
       if (abortControllerRef.current) {
         abortControllerRef.current.abort();
       }
       const controller = new AbortController();
       abortControllerRef.current = controller;
 
-      const assistantMsgId = `msg_${Date.now()}_model`;
-      const placeholderAssistant: ConversationMessage = {
-        id: assistantMsgId,
+      const replyMsgId = `msg_${Date.now()}_reply`;
+      const placeholderReply: NotebookEntry = {
+        id: replyMsgId,
         role: 'model',
         text: '',
         createdAt: Date.now(),
@@ -257,12 +257,12 @@ export default function App() {
 
       updateThread(threadSnapshot.id, (prev) => ({
         ...prev,
-        messages: [...messagesToSend, placeholderAssistant],
+        messages: [...messagesToSend, placeholderReply],
         updatedAt: Date.now(),
       }));
 
       try {
-        const response = await fetch('/api/ai/chat', {
+        const response = await fetch('/api/threads/reply', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           signal: controller.signal,
@@ -322,7 +322,7 @@ export default function App() {
               updateThread(threadSnapshot.id, (prev) => ({
                 ...prev,
                 messages: prev.messages.map((m) =>
-                  m.id === assistantMsgId ? { ...m, text: nextText } : m
+                  m.id === replyMsgId ? { ...m, text: nextText } : m
                 ),
                 updatedAt: Date.now(),
               }));
@@ -331,24 +331,24 @@ export default function App() {
         }
 
         if (!accumulated.trim()) {
-          throw new Error('The assistant returned an empty response.');
+          throw new Error('No response body was returned.');
         }
       } catch (err) {
         if (err instanceof DOMException && err.name === 'AbortError') {
           updateThread(threadSnapshot.id, (prev) => ({
             ...prev,
             messages: prev.messages.filter(
-              (m) => !(m.id === assistantMsgId && !m.text.trim())
+              (m) => !(m.id === replyMsgId && !m.text.trim())
             ),
           }));
           return;
         }
-        const errMessage = err instanceof Error ? err.message : 'Unable to reach AI service.';
+        const errMessage = err instanceof Error ? err.message : 'Unable to reach workspace service.';
         setRequestError(errMessage);
         updateThread(threadSnapshot.id, (prev) => ({
           ...prev,
           messages: prev.messages.filter(
-            (m) => !(m.id === assistantMsgId && !m.text.trim())
+            (m) => !(m.id === replyMsgId && !m.text.trim())
           ),
         }));
       } finally {
@@ -362,13 +362,13 @@ export default function App() {
   );
 
   const handleSend = useCallback(
-    async (overridePrompt?: string) => {
+    async (overrideEntry?: string) => {
       if (!activeThread || isStreaming) return;
-      const text = (overridePrompt !== undefined ? overridePrompt : draft).trim();
-      const image = overridePrompt !== undefined ? null : pendingImage;
+      const text = (overrideEntry !== undefined ? overrideEntry : draft).trim();
+      const image = overrideEntry !== undefined ? null : pendingImage;
       if (!text && !image) return;
 
-      const userMsg: ConversationMessage = {
+      const userMsg: NotebookEntry = {
         id: `msg_${Date.now()}_user`,
         role: 'user',
         text,
@@ -377,9 +377,9 @@ export default function App() {
       };
 
       const isFirstTurn = activeThread.messages.length === 0;
-      const nextTitle = isFirstTurn ? deriveConversationTitle(text) : activeThread.title;
+      const nextTitle = isFirstTurn ? deriveThreadTitle(text) : activeThread.title;
       const nextMessages = [...activeThread.messages, userMsg];
-      const nextThread: ConversationThread = {
+      const nextThread: NotebookThread = {
         ...activeThread,
         title: nextTitle,
         messages: nextMessages,
@@ -387,7 +387,7 @@ export default function App() {
       };
 
       updateThread(activeThread.id, () => nextThread);
-      if (overridePrompt === undefined) {
+      if (overrideEntry === undefined) {
         setDraft('');
         setPendingImage(null);
         setImageError(null);
@@ -407,9 +407,9 @@ export default function App() {
   }, []);
 
   const handleRegenerate = useCallback(
-    async (assistantMsgId: string) => {
+    async (replyMsgId: string) => {
       if (!activeThread || isStreaming) return;
-      const idx = activeThread.messages.findIndex((m) => m.id === assistantMsgId);
+      const idx = activeThread.messages.findIndex((m) => m.id === replyMsgId);
       if (idx <= 0) return;
       const truncated = activeThread.messages.slice(0, idx);
       await streamResponse(activeThread, truncated);
@@ -426,7 +426,7 @@ export default function App() {
     await streamResponse(activeThread, baseMessages);
   }, [activeThread, isStreaming, streamResponse]);
 
-  const handleCopyMessage = useCallback(async (msg: ConversationMessage) => {
+  const handleCopyMessage = useCallback(async (msg: NotebookEntry) => {
     try {
       await navigator.clipboard.writeText(msg.text);
       setCopiedMessageId(msg.id);
@@ -496,7 +496,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => setSidebarOpenMobile(true)}
-              aria-label="Open conversation sidebar"
+              aria-label="Open notebook sidebar"
               className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/[0.06] transition-colors cursor-pointer shrink-0"
             >
               <Menu className="w-4 h-4" />
@@ -504,7 +504,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => setSidebarCollapsedDesktop((v) => !v)}
-              aria-label={sidebarCollapsedDesktop ? 'Show conversation sidebar' : 'Hide conversation sidebar'}
+              aria-label={sidebarCollapsedDesktop ? 'Show notebook sidebar' : 'Hide notebook sidebar'}
               className="hidden md:inline-flex p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors cursor-pointer shrink-0"
             >
               {sidebarCollapsedDesktop ? (
@@ -514,14 +514,14 @@ export default function App() {
               )}
             </button>
             <span className="font-display text-lg font-semibold tracking-tight text-white whitespace-nowrap shrink-0">
-              Vux AI
+              Random Project
             </span>
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <div
               role="group"
-              aria-label="Response style"
+              aria-label="Reply depth"
               className="hidden sm:flex items-center gap-0.5 p-1 rounded-lg bg-[#11151e] border border-white/[0.07]"
             >
               {STYLE_OPTIONS.map((opt) => {
@@ -564,7 +564,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={handleClearCurrentChat}
-                aria-label="Clear current conversation"
+                aria-label="Clear current thread"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-white/[0.08] bg-white/[0.03] text-xs font-medium text-slate-300 hover:text-white hover:bg-white/[0.06] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Trash2 className="w-3.5 h-3.5" />
@@ -604,24 +604,24 @@ export default function App() {
                     className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-white"
                     style={{ textWrap: 'balance' }}
                   >
-                    Ask anything, write code, or analyze an image.
+                    Draft notes, debug code, or inspect an uploaded image.
                   </h1>
                   <p className="text-sm sm:text-[15px] text-slate-400 max-w-xl mx-auto leading-relaxed">
-                    Conversations stay organized in your sidebar, with optional reference context and adjustable response depth.
+                    Threads stay organized in your sidebar, with optional reference context and adjustable reply depth.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {STARTER_PROMPTS.map((item) => (
+                  {QUICK_STARTERS.map((item) => (
                     <button
                       key={item.title}
                       type="button"
-                      onClick={() => void handleSend(item.prompt)}
+                      onClick={() => void handleSend(item.body)}
                       className="text-left p-4 rounded-xl bg-[#10141d] hover:bg-[#151a26] border border-white/[0.08] hover:border-white/[0.16] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
                     >
                       <div className="text-sm font-semibold text-white">{item.title}</div>
                       <div className="mt-1 text-xs text-slate-400 leading-relaxed line-clamp-2">
-                        {item.prompt}
+                        {item.body}
                       </div>
                     </button>
                   ))}
@@ -645,7 +645,7 @@ export default function App() {
                           {msg.image && (
                             <img
                               src={`data:${msg.image.mimeType};base64,${msg.image.data}`}
-                              alt={msg.image.name || 'Uploaded prompt attachment'}
+                              alt={msg.image.name || 'Uploaded image attachment'}
                               referrerPolicy="no-referrer"
                               className="max-h-64 rounded-lg border border-white/[0.08] object-contain"
                             />
@@ -662,7 +662,7 @@ export default function App() {
                   return (
                     <article key={msg.id} className="space-y-2.5">
                       <div className="flex items-center gap-2 text-xs text-slate-400 tabular-nums">
-                        <span className="font-semibold text-slate-200">Vux AI</span>
+                        <span className="font-semibold text-slate-200">Random Project</span>
                         <span aria-hidden="true">·</span>
                         <span>{timeStr}</span>
                       </div>
@@ -671,7 +671,7 @@ export default function App() {
                         <MarkdownMessage content={msg.text} />
                       ) : (
                         <div className="text-sm text-slate-400">
-                          Thinking…
+                          Working…
                         </div>
                       )}
 
@@ -697,7 +697,7 @@ export default function App() {
                             className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs text-slate-400 hover:text-white hover:bg-white/[0.06] disabled:opacity-40 transition-colors cursor-pointer"
                           >
                             <RotateCcw className="w-3.5 h-3.5" />
-                            <span>Regenerate</span>
+                            <span>Refresh</span>
                           </button>
                         </div>
                       )}
@@ -733,10 +733,10 @@ export default function App() {
         {/* Composer */}
         <footer className="shrink-0 border-t border-white/[0.08] bg-[#090b10] px-4 md:px-6 py-3.5">
           <div className="max-w-3xl mx-auto space-y-2.5">
-            {/* Mobile Style Selector */}
+            {/* Mobile Reply Depth Selector */}
             <div
               role="group"
-              aria-label="Response style"
+              aria-label="Reply depth"
               className="flex sm:hidden items-center gap-1 p-1 rounded-lg bg-[#11151e] border border-white/[0.07] w-fit"
             >
               {STYLE_OPTIONS.map((opt) => {
@@ -813,11 +813,11 @@ export default function App() {
                 <ImagePlus className="w-4 h-4" />
               </button>
 
-              <label htmlFor="ai-prompt-input" className="sr-only">
-                Message Vux AI
+              <label htmlFor="thread-entry-input" className="sr-only">
+                Write to Random Project
               </label>
               <textarea
-                id="ai-prompt-input"
+                id="thread-entry-input"
                 ref={textareaRef}
                 rows={1}
                 value={draft}
@@ -828,7 +828,7 @@ export default function App() {
                     void handleSend();
                   }
                 }}
-                placeholder="Ask Vux AI anything..."
+                placeholder="Write a note or question..."
                 className="flex-1 min-w-0 bg-transparent text-sm sm:text-[15px] text-slate-100 placeholder:text-slate-500 py-2 px-1 resize-none focus:outline-none max-h-[180px]"
               />
 

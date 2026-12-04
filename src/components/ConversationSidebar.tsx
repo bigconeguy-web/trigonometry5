@@ -1,9 +1,9 @@
 import React from 'react';
 import { MessageSquarePlus, Search, Trash2, X } from 'lucide-react';
-import type { ConversationThread } from '../utils/aiChat';
+import type { NotebookThread } from '../utils/threadEngine';
 
 interface ConversationSidebarProps {
-  threads: ConversationThread[];
+  threads: NotebookThread[];
   activeThreadId: string;
   searchQuery: string;
   onSearchChange: (q: string) => void;
@@ -59,12 +59,12 @@ export function ConversationSidebar({
           className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
         >
           <MessageSquarePlus className="w-4 h-4" />
-          <span>New Chat</span>
+          <span>New Note</span>
         </button>
         <button
           type="button"
           onClick={onCloseMobile}
-          aria-label="Close conversation sidebar"
+          aria-label="Close notebook sidebar"
           className="md:hidden p-2.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/[0.06] transition-colors cursor-pointer"
         >
           <X className="w-4 h-4" />
@@ -73,7 +73,7 @@ export function ConversationSidebar({
 
       <div className="px-4 pt-3 pb-2">
         <label htmlFor="conversation-search" className="sr-only">
-          Search conversations
+          Search threads
         </label>
         <div className="relative">
           <Search className="w-3.5 h-3.5 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -82,19 +82,19 @@ export function ConversationSidebar({
             type="search"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            placeholder="Search conversations..."
+            placeholder="Search threads..."
             className="w-full h-9 pl-8 pr-3 rounded-lg bg-white/[0.04] border border-white/[0.07] text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-sky-400/60"
           />
         </div>
       </div>
 
       <nav
-        aria-label="Conversation history"
+        aria-label="Notebook threads"
         className="flex-1 overflow-y-auto scrollbar-thin px-2.5 py-2 space-y-1"
       >
         {filtered.length === 0 ? (
           <div className="px-3 py-8 text-center text-xs text-slate-500">
-            {query ? 'No matching conversations.' : 'Start a new conversation to see history here.'}
+            {query ? 'No matching threads.' : 'Start a new note to see history here.'}
           </div>
         ) : (
           filtered.map((thread) => {
@@ -128,7 +128,7 @@ export function ConversationSidebar({
                 <button
                   type="button"
                   onClick={() => onDeleteThread(thread.id)}
-                  aria-label={`Delete conversation ${thread.title}`}
+                  aria-label={`Delete thread ${thread.title}`}
                   className="mr-1.5 p-2 rounded-md text-slate-500 hover:text-rose-400 hover:bg-white/[0.06] opacity-70 md:opacity-0 md:group-hover:opacity-100 focus:opacity-100 transition-opacity cursor-pointer"
                 >
                   <Trash2 className="w-3.5 h-3.5" />
